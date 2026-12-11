@@ -1,0 +1,206 @@
+// dev-pmo — clean polish layer
+// The Tailwind visual language: white surfaces, gray-200 hairlines, blue-600
+// accents, barely-there shadows, tight blue focus rings.
+
+// Selection
+// -----------------------------------------------------------------------------
+::selection {
+  color: $pma-gray-900;
+  background-color: $pma-blue-100;
+}
+
+// Scrollbars — slim, rounded, unobtrusive
+// -----------------------------------------------------------------------------
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-color) var(--scrollbar-bg);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-color);
+  border-radius: 10px;
+  border: 2px solid var(--scrollbar-bg);
+
+  &:hover {
+    background-color: $pma-gray-400;
+  }
+}
+
+// Motion — quiet, consistent transitions
+// -----------------------------------------------------------------------------
+.btn,
+.nav-link,
+.nav-tabs .nav-link,
+.nav-pills .nav-link,
+.page-link,
+.form-control,
+.form-select,
+.dropdown-item,
+.list-group-item,
+.card,
+.alert {
+  transition:
+    color .15s ease-in-out,
+    background-color .15s ease-in-out,
+    border-color .15s ease-in-out,
+    box-shadow .15s ease-in-out;
+}
+
+// Cards — white surfaces on hairline borders
+// -----------------------------------------------------------------------------
+.card {
+  border: 1px solid $pma-gray-200;
+  box-shadow: $box-shadow-sm;
+
+  .card-header {
+    background-color: transparent;
+    border-bottom: 1px solid $pma-gray-200;
+  }
+}
+
+// Buttons — Tailwind-style buttons
+// -----------------------------------------------------------------------------
+.btn {
+  font-weight: 500;
+
+  &:focus {
+    box-shadow: 0 0 0 3px rgba($pma-blue-500, .3);
+  }
+}
+
+.btn-outline-secondary {
+  --bs-btn-hover-bg: #{$pma-gray-100};
+  --bs-btn-hover-border-color: #{$pma-gray-400};
+  --bs-btn-hover-color: #{$pma-gray-900};
+}
+
+// Forms — blue focus ring, Tailwind style
+// -----------------------------------------------------------------------------
+.form-control,
+.form-select {
+  &:focus {
+    border-color: $pma-blue-500;
+    box-shadow: 0 0 0 3px rgba($pma-blue-500, .25);
+  }
+}
+
+// Nav tabs — quiet underline tabs (no boxes)
+// -----------------------------------------------------------------------------
+.nav-tabs {
+  border-bottom-color: $pma-gray-200;
+
+  .nav-link {
+    border: 0;
+    border-bottom: 2px solid transparent;
+    color: $pma-gray-500;
+    font-weight: 500;
+
+    &:hover {
+      color: $pma-gray-900;
+      border-color: transparent;
+    }
+
+    &.active {
+      color: $pma-blue-600;
+      background-color: transparent;
+      border-bottom-color: $pma-blue-600;
+    }
+  }
+}
+
+// Active top-menu tab
+// -----------------------------------------------------------------------------
+.navbar-light .navbar-nav .nav-item.active {
+  .nav-link {
+    font-weight: 600;
+  }
+}
+
+// Navigation tree — clean sidebar with a selected pill in blue-50
+// -----------------------------------------------------------------------------
+#pma_navigation {
+  #pma_navigation_tree {
+    a {
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: none;
+      }
+    }
+
+    li {
+      &.activePointer,
+      &.selected {
+        background-color: transparent;
+
+        > a,
+        > i {
+          color: $pma-blue-700;
+        }
+      }
+
+      &.activePointer {
+        > a {
+          background-color: $pma-blue-50;
+          border-radius: $border-radius;
+        }
+      }
+    }
+  }
+}
+
+// Top bars — clean hairline separation
+// -----------------------------------------------------------------------------
+.navbar-light {
+  border-bottom: 1px solid $pma-gray-200;
+}
+
+.breadcrumb-navbar {
+  border-bottom: 1px solid $pma-gray-200;
+}
+
+// Tables — quiet headers
+// -----------------------------------------------------------------------------
+.table {
+  thead th {
+    color: $pma-gray-500;
+    font-weight: 500;
+  }
+
+  > :not(caption) > * > * {
+    box-shadow: none;
+  }
+}
+
+// Dropdowns — soft elevation
+// -----------------------------------------------------------------------------
+.dropdown-menu {
+  border: 1px solid $pma-gray-200;
+  box-shadow: $box-shadow-lg;
+}
+
+// Modal — elevated surface
+// -----------------------------------------------------------------------------
+.modal-content {
+  border: 1px solid $pma-gray-200;
+  box-shadow: $box-shadow-lg;
+}
+
+// Console — dark editor surface (Tailwind docs: light page, dark code)
+// -----------------------------------------------------------------------------
+#pma_console {
+  .content {
+    .console_message {
+      border-color: rgba($pma-slate-700, 1);
+    }
+  }
+}

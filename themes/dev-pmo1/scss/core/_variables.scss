@@ -1,0 +1,288 @@
+// stylelint-disable scss/dollar-variable-colon-space-after
+// Variables
+// =============================================================================
+
+// Theme version
+// -----------------------------------------------------------------------------
+$pma-theme-version: "1.0.0";
+
+// Theme color scheme
+// -----------------------------------------------------------------------------
+// Slate: a single, focused indigo scheme on a deep slate background.
+$pma-color-scheme: $pma-indigo;
+
+// PMA Base Style
+// -----------------------------------------------------------------------------
+$pma-primary:                 $pma-color-scheme;
+$pma-primary-soft:            $pma-indigo-soft;
+$pma-body-color:              $pma-gray-100;
+$pma-body-bg:                 $pma-gray-950;
+$pma-component-bg:            #161b22;
+$pma-component-hover-bg:      $pma-gray-800;
+$pma-component-active-color:  $white;
+$pma-component-active-bg:     $pma-primary;
+$pma-table-bg:                $pma-component-bg;
+$pma-form-border-color:       $pma-gray-950;
+$pma-selected-bg:             rgba($pma-indigo, .16);
+$pma-fieldset-color:          $pma-gray-300;
+$pma-fieldset-bg:             $pma-gray-800;
+$pma-border-color:            $pma-gray-700;
+$pma-disable-color:           $pma-gray-500;
+$pma-cond-border-color:       $pma-gray-800;
+$pma-button-color:            $pma-primary-soft;
+$pma-link-color:              $pma-indigo-soft;
+$pma-link-hover-color:        $pma-indigo-light;
+$pma-custom-color:            $pma-orange;
+
+// Bootstrap variables
+// -----------------------------------------------------------------------------
+// Color system
+$primary:                     $pma-primary;
+$secondary:                   $pma-gray-700;
+$light:                       $pma-gray-800;
+// Indigo (#6366f1) pairs best with white text; 4.06:1 is above GitHub's bar
+$min-contrast-ratio:          3.5;
+// Options
+// Gradient
+// Spacing — spacious, breathable components
+$spacer: 1rem;
+$btn-padding-y:               .5rem;
+$btn-padding-x:               1rem;
+$btn-padding-y-sm:            .35rem;
+$btn-padding-x-sm:            .75rem;
+$btn-padding-y-lg:            .65rem;
+$btn-padding-x-lg:            1.25rem;
+$input-padding-y:             .5rem;
+$input-padding-x:             .9rem;
+$form-label-margin-bottom:    .6rem;
+$nav-link-padding-y:          .55rem;
+$nav-link-padding-x:          1rem;
+$card-spacer-y:               1.25rem;
+$card-spacer-x:               1.25rem;
+$list-group-item-padding-y:   .8rem;
+$list-group-item-padding-x:   1rem;
+$dropdown-item-padding-y:     .5rem;
+$dropdown-item-padding-x:     1rem;
+$modal-inner-padding:         1.5rem;
+$alert-padding-y:             1rem;
+$alert-padding-x:             1.25rem;
+// Body
+$body-color:                  $pma-body-color;
+$body-bg:                     $pma-body-bg;
+// Border radius — soft, rounded surfaces
+$border-radius:               .5rem;
+$border-radius-sm:            .375rem;
+$border-radius-lg:            .75rem;
+$border-radius-xl:            1rem;
+$btn-border-radius:           .5rem;
+$btn-border-radius-sm:        .375rem;
+$btn-border-radius-lg:        .75rem;
+$card-border-radius:          .75rem;
+$dropdown-border-radius:      .625rem;
+$modal-border-radius:         .75rem;
+$alert-border-radius:         .625rem;
+$nav-item-border-radius:      .5rem;
+// Shadows — subtle depth for a dark UI
+$box-shadow:                  0 1px 3px rgba(1, 4, 9, .45), 0 8px 24px rgba(1, 4, 9, .32);
+$box-shadow-sm:               0 1px 2px rgba(1, 4, 9, .4);
+$box-shadow-lg:               0 8px 32px rgba(1, 4, 9, .55);
+$box-shadow-inset:            inset 0 1px 2px rgba(1, 4, 9, .4);
+// Utilities maps
+// Links
+$link-color:                  $pma-link-color;
+$link-hover-color:            $pma-link-hover-color;
+$link-decoration:             none;
+$link-hover-decoration:       underline;
+// Paragraphs
+// Grid breakpoints
+// Grid containers
+// Grid columns
+// Container padding
+// Components
+$border-color:                $pma-border-color;
+$component-active-bg:         $pma-primary;
+// Focus
+$focus-ring-width:            .2rem;
+$focus-ring-opacity:          .4;
+$focus-ring-color:            rgba($pma-indigo-soft, .55);
+$focus-ring-blur:             0;
+// Typography
+$text-muted:                  $pma-gray-400;
+// Tables
+$table-color:                 $pma-body-color;
+$table-bg:                    $pma-component-bg;
+$table-accent-bg:             transparent;
+$table-striped-color:         $table-color;
+$table-striped-bg:            rgba($pma-gray-950, .45);
+$table-active-color:          $table-color;
+$table-active-bg:             rgba($pma-indigo, .14);
+$table-hover-color:           $table-color;
+$table-hover-bg:              rgba($pma-indigo, .08);
+$table-border-color:          rgba($pma-gray-950, .8);
+$table-group-separator-color: $pma-border-color;
+// Buttons + Forms
+// Buttons
+// Forms
+$input-bg:                    #0e131a;
+$input-disabled-bg:           $pma-gray-800;
+$input-border-color:          $pma-gray-700;
+$input-border-radius:         .5rem;
+$input-placeholder-color:     $pma-gray-500;
+$input-group-addon-bg:        $pma-component-bg;
+$form-check-input-border:     1px solid $pma-gray-600;
+$form-select-indicator-color: $pma-gray-300;
+$form-switch-color:           rgba($pma-body-color, .75);
+$form-file-button-color:      $pma-gray-200;
+$form-file-button-bg:         $pma-gray-800;
+$form-file-button-hover-bg:   $pma-primary;
+// Form validation
+// Z-index master list
+// Nav Tabs — minimal underline-free tabs
+$nav-tabs-bg:                 $pma-gray-900;
+$nav-tabs-border-color:       $pma-gray-800;
+$nav-tabs-border-width:       1px;
+$nav-tabs-border-radius:       .5rem;
+$nav-tabs-link-hover-color:   $pma-indigo-light;
+$nav-tabs-link-hover-border-color: transparent;
+$nav-tabs-link-active-color:  $pma-component-active-color;
+$nav-tabs-link-active-bg:     $pma-component-active-bg;
+$nav-tabs-link-active-border-color: rgba($pma-body-bg, .5);
+// Nav Pills
+$nav-pills-bg:                $pma-gray-900;
+$nav-pills-link-active-color: $pma-component-active-color;
+$nav-pills-link-active-bg:    $pma-component-active-bg;
+// Navbar
+$navbar-light-color:          $pma-gray-200;
+$navbar-light-hover-color:    $white;
+$navbar-light-active-color:   $white;
+$navbar-light-disabled-color: rgba($white, .3);
+$navbar-light-toggler-focus-bg: $pma-gray-900;
+$navbar-light-toggler-icon-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path stroke='#{$navbar-light-color}' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>");
+$navbar-light-toggler-border-color: rgba($black, .1);
+$navbar-light-brand-color:    $navbar-light-active-color;
+$navbar-light-brand-hover-color: $navbar-light-active-color;
+$navbar-dark-color:           rgba($black, .55);
+$navbar-dark-hover-color:     rgba($black, .7);
+$navbar-dark-active-color:    rgba($black, .9);
+$navbar-dark-disabled-color:  rgba($black, .3);
+$navbar-dark-toggler-focus-bg: $pma-gray-950;
+$navbar-dark-toggler-icon-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path stroke='#{$navbar-dark-color}' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>");
+$navbar-dark-toggler-border-color: rgba($white, .1);
+$navbar-dark-brand-color:     $navbar-dark-active-color;
+$navbar-dark-brand-hover-color: $navbar-dark-active-color;
+// Dropdowns
+$dropdown-color:              $pma-body-color;
+$dropdown-bg:                 #161b22;
+$dropdown-border-color:       $pma-gray-700;
+$dropdown-link-color:         $dropdown-color;
+$dropdown-link-hover-color:    $white;
+$dropdown-link-hover-bg:      rgba($pma-indigo, .16);
+$dropdown-border-radius:      .625rem;
+$dropdown-box-shadow:         $box-shadow;
+// Pagination
+$pagination-bg:               $pma-gray-900;
+$pagination-border-color:     $pma-border-color;
+$pagination-focus-bg:          $pma-gray-800;
+$pagination-hover-color:      $white;
+$pagination-hover-bg:          $pma-indigo-soft;
+$pagination-hover-border-color: $pagination-hover-bg;
+$pagination-active-color:      $white;
+$pagination-active-bg:         $pma-indigo;
+$pagination-active-border-color: $pagination-active-bg;
+$pagination-disabled-color:   $pma-disable-color;
+$pagination-disabled-bg:      $pma-component-bg;
+$pagination-disabled-border-color: $pma-border-color;
+// Placeholders
+// Cards — floating surfaces with soft edges
+$card-border-color:           rgba($pma-gray-950, .6);
+$card-cap-bg:                 #1a2029;
+$card-bg:                     $pma-component-bg;
+$card-border-radius:          .75rem;
+$card-inner-border-radius:    calc(.75rem - 1px);
+$card-box-shadow:             $box-shadow-sm;
+// Accordion
+$accordion-bg:                $pma-component-bg;
+$accordion-button-bg:         #1a2029;
+$accordion-button-active-bg:  #1e2530;
+$accordion-button-active-color: $pma-body-color;
+$accordion-border-color:      $pma-form-border-color;
+// Tooltips
+// Popovers
+// Toasts
+// Badges
+// Modals
+$modal-content-bg:            #1a2029;
+$modal-content-border-color:  $pma-gray-700;
+$modal-border-radius:         .75rem;
+$modal-header-border-color:   rgba($pma-gray-950, .7);
+$modal-footer-border-color:   rgba($pma-gray-950, .7);
+// Alerts
+$alert-border-scale:          -55%;
+$alert-bg-scale:              -75%;
+$alert-color-scale:           35%;
+// Progress bars
+// List group
+$list-group-color:            $pma-body-color;
+$list-group-bg:               $pma-component-bg;
+$list-group-border-color:     rgba($pma-gray-950, .6);
+$list-group-border-radius:    .625rem;
+// Image thumbnails
+// Figures
+// Breadcrumbs
+// Carousel
+// Spinners
+// Close
+$btn-close-color:             $pma-body-color;
+// Offcanvas
+// Code
+$code-color:                  $pma-teal;
+
+// PMA variables
+// -----------------------------------------------------------------------------
+
+// Common
+$pma-ajax-color:              #a5d6ff;
+$pma-ajax-bg:                 rgba(9, 26, 43, .95);
+$pma-ajax-border-color:       rgba(88, 166, 255, .4);
+$pma-ajax-spacer:             .5rem;
+$pma-ajax-width:              350px;
+$pma-ajax-bg-zise:            1.5rem;
+$pma-ajax-shadow-color:       rgba(1, 4, 9, .6);
+$pma-confirmation-color:      $white;
+$pma-confirmation-bg:          $pma-pink;
+$selflink-border-color:       $pma-border-color;
+
+// Navigation — airy sidebar with a whisper of shadow
+$navigation-width:            250px;
+$navigation-color:            $pma-gray-300;
+$navigation-bg:               #11161d;
+$navigation-selected-bg:      $pma-selected-bg;
+$navigation-border-color:     $pma-gray-700;
+$navigation-shadow-color:     rgba(1, 4, 9, .5);
+$navigation-drop-button-bg:   $pma-gray-700;
+$navigation-resizer-hover-bg: $pma-button-color;
+
+// Breadcrumbs
+$breadcrumb-navbar-padding:       .5rem;
+$breadcrumb-navbar-padding-y:     .5rem;
+$breadcrumb-navbar-padding-x:     1.5rem;
+$breadcrumb-navbar-margin-bottom: 0;
+$breadcrumb-navbar-bg:            #11161d;
+
+// Buttons
+$btn-outline-secondary:       $pma-gray-300;
+
+// Modals
+$modal-cap-bg:                rgba($pma-gray-950, .5);
+
+// Console
+$console-color:               $pma-body-color;
+$console-toolbar-bg:          #11161d;
+$console-content-bg:          $pma-body-bg;
+$console-message-bg:          $pma-component-bg;
+$console-message-text-bg:     $pma-gray-800;
+
+// CodeMirror
+$codemirror-bg:               #0e131a;
+$codemirror-color:            $pma-gray-100;
+$codemirror-gutters:          $pma-gray-800;

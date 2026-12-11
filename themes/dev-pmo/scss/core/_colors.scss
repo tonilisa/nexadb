@@ -1,0 +1,102 @@
+// stylelint-disable scss/dollar-variable-colon-space-after
+// Colors
+// =============================================================================
+
+// PMA color system — dev-pmo (Tailwind palette)
+// Neutral gray scale + signature Tailwind blue (blue-600), as in Tailwind CSS v3.
+// -----------------------------------------------------------------------------
+$white:             #ffffff;
+$black:             #000000;
+$pma-gray-50:       #f9fafb;
+$pma-gray-100:      #f3f4f6;
+$pma-gray-200:      #e5e7eb;
+$pma-gray-300:      #d1d5db;
+$pma-gray-400:      #9ca3af;
+$pma-gray-500:      #6b7280;
+$pma-gray-600:      #4b5563;
+$pma-gray-700:      #374151;
+$pma-gray-800:      #1f2937;
+$pma-gray-900:      #111827;
+$pma-gray-950:      #030712;
+$pma-gray-100-rgb:  243, 244, 246;
+$pma-gray-200-rgb:  229, 231, 235;
+$pma-gray-300-rgb:  209, 213, 219;
+$pma-gray-400-rgb:  156, 163, 175;
+$pma-gray-500-rgb:  107, 114, 128;
+$pma-gray-600-rgb:  75, 85, 99;
+$pma-gray-700-rgb:  55, 65, 81;
+$pma-gray-800-rgb:  31, 41, 55;
+$pma-gray-900-rgb:  17, 24, 39;
+$pma-gray-950-rgb:  3, 7, 18;
+
+// Accent — Tailwind blue scale
+// -----------------------------------------------------------------------------
+$pma-blue-50:       #eff6ff;
+$pma-blue-100:      #dbeafe;
+$pma-blue-200:      #bfdbfe;
+$pma-blue-300:      #93c5fd;
+$pma-blue-400:      #60a5fa;
+$pma-blue-500:      #3b82f6;
+$pma-blue-600:      #2563eb;
+$pma-blue-700:      #1d4ed8;
+$pma-blue-800:      #1e40af;
+$pma-blue-900:      #1e3a8a;
+
+// Legacy aliases — mapped onto the blue scale (kept so the whole codebase
+// keeps compiling; on a light theme hover states get DARKER, not lighter).
+// -----------------------------------------------------------------------------
+$pma-indigo:        $pma-blue-600;
+$pma-indigo-soft:   $pma-blue-700;
+$pma-indigo-light:  $pma-blue-700;
+
+// Dark editor surfaces — slate scale (SQL console / CodeMirror)
+// -----------------------------------------------------------------------------
+$pma-slate-100:     #f1f5f9;
+$pma-slate-200:     #e2e8f0;
+$pma-slate-300:     #cbd5e1;
+$pma-slate-400:     #94a3b8;
+$pma-slate-500:     #64748b;
+$pma-slate-600:     #475569;
+$pma-slate-700:     #334155;
+$pma-slate-800:     #1e293b;
+$pma-slate-900:     #0f172a;
+
+// Theme palette
+// -----------------------------------------------------------------------------
+$pma-blue:          $pma-blue-500;
+$pma-purple:        #9333ea;
+$pma-pink:          #db2777;
+$pma-red:           #dc2626;
+$pma-orange:        #ea580c;
+$pma-yellow:        #d97706;
+$pma-green:         #16a34a;
+$pma-teal:          #0d9488;
+$pma-cyan:          #0891b2;
+
+// Theme Colors
+// -----------------------------------------------------------------------------
+$pma-theme-colors: (
+  "white":    $white,
+  "black":    $black,
+  "gray-50":  $pma-gray-50,
+  "gray-100": $pma-gray-100,
+  "gray-200": $pma-gray-200,
+  "gray-300": $pma-gray-300,
+  "gray-400": $pma-gray-400,
+  "gray-500": $pma-gray-500,
+  "gray-600": $pma-gray-600,
+  "gray-700": $pma-gray-700,
+  "gray-800": $pma-gray-800,
+  "gray-900": $pma-gray-900,
+  "gray-950": $pma-gray-950,
+  "blue":     $pma-blue,
+  "indigo":   $pma-indigo,
+  "purple":   $pma-purple,
+  "pink":     $pma-pink,
+  "red":      $pma-red,
+  "orange":   $pma-orange,
+  "yellow":   $pma-yellow,
+  "green":    $pma-green,
+  "teal":     $pma-teal,
+  "cyan":     $pma-cyan
+);

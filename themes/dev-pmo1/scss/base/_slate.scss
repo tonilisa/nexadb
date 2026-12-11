@@ -1,0 +1,182 @@
+// Slate — modern polish layer
+// Minimal surfaces, soft depth, quiet motion.
+
+// Selection
+// -----------------------------------------------------------------------------
+::selection {
+  color: $white;
+  background-color: rgba($pma-indigo, .55);
+}
+
+// Scrollbars — slim, rounded, unobtrusive
+// -----------------------------------------------------------------------------
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-color) var(--scrollbar-bg);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-color);
+  border-radius: 10px;
+  border: 2px solid var(--scrollbar-bg);
+
+  &:hover {
+    background-color: $pma-gray-500;
+  }
+}
+
+// Motion — quiet, consistent transitions
+// -----------------------------------------------------------------------------
+.btn,
+.nav-link,
+.nav-tabs .nav-link,
+.nav-pills .nav-link,
+.page-link,
+.form-control,
+.form-select,
+.dropdown-item,
+.list-group-item,
+.card,
+.alert {
+  transition:
+    color .15s ease-in-out,
+    background-color .15s ease-in-out,
+    border-color .15s ease-in-out,
+    box-shadow .15s ease-in-out;
+}
+
+// Cards — floating surfaces
+// -----------------------------------------------------------------------------
+.card {
+  border: 1px solid rgba($pma-gray-950, .6);
+  box-shadow: $box-shadow-sm;
+
+  .card-header {
+    background-color: transparent;
+    border-bottom: 1px solid rgba($pma-gray-950, .6);
+  }
+}
+
+// Buttons — outline buttons keep their color on hover
+// -----------------------------------------------------------------------------
+.btn {
+  &:focus {
+    box-shadow: 0 0 0 $focus-ring-width $focus-ring-color;
+  }
+}
+
+.btn-outline-secondary {
+  --bs-btn-hover-bg: #{$pma-indigo};
+  --bs-btn-hover-border-color: #{$pma-indigo};
+  --bs-btn-hover-color: #{$white};
+}
+
+// Nav tabs — calm, rounded tabs
+// -----------------------------------------------------------------------------
+.nav-tabs {
+  border-bottom-color: rgba($pma-gray-950, .8);
+
+  .nav-link {
+    border-radius: $nav-tabs-border-radius $nav-tabs-border-radius 0 0;
+  }
+}
+
+// Active top-menu tab — white icon + label on indigo
+// -----------------------------------------------------------------------------
+.navbar-light .navbar-nav .nav-item.active {
+  .icon {
+    filter: brightness(0) invert(1);
+  }
+
+  .nav-link {
+    font-weight: 500;
+  }
+}
+
+// Navigation tree — modern sidebar feel
+// -----------------------------------------------------------------------------
+#pma_navigation {
+  #pma_navigation_tree {
+    a {
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: none;
+      }
+    }
+
+    li {
+      &.activePointer,
+      &.selected {
+        background-color: transparent;
+
+        > a,
+        > i {
+          color: $pma-indigo-light;
+        }
+      }
+
+      &.activePointer {
+        > a {
+          background-color: $pma-selected-bg;
+          border-radius: $border-radius;
+        }
+      }
+    }
+  }
+}
+
+// Top bars — clean hairline separation
+// -----------------------------------------------------------------------------
+.navbar-light {
+  border-bottom: 1px solid rgba($pma-gray-950, .7);
+}
+
+.breadcrumb-navbar {
+  border-bottom: 1px solid rgba($pma-gray-950, .7);
+}
+
+// Tables — quiet headers
+// -----------------------------------------------------------------------------
+.table {
+  thead th {
+    color: $pma-gray-400;
+  }
+
+  > :not(caption) > * > * {
+    box-shadow: none;
+  }
+}
+
+// Dropdowns — soft elevation
+// -----------------------------------------------------------------------------
+.dropdown-menu {
+  border: 1px solid $pma-gray-700;
+  box-shadow: $box-shadow;
+}
+
+// Modal — elevated surface
+// -----------------------------------------------------------------------------
+.modal-content {
+  border: 1px solid $pma-gray-700;
+  box-shadow: $box-shadow-lg;
+}
+
+// Console — the SQL console blends into the page
+// -----------------------------------------------------------------------------
+#pma_console {
+  .content {
+    .console_message {
+      border-color: rgba($pma-gray-950, .7);
+    }
+  }
+}

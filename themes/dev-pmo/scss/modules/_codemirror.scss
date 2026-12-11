@@ -1,0 +1,113 @@
+// CodeMirror
+
+$textarea-cols: 40;
+$textarea-rows: 15;
+
+.CodeMirror {
+  height: 20rem;
+  color: $codemirror-color;
+  background-color: $codemirror-bg;
+  border: $card-border-width solid $pma-gray-200;
+  direction: ltr;
+
+  @include border-radius($card-border-radius);
+
+  &-lines { background-color: $codemirror-bg; }
+
+  &-gutters {
+    background-color: $codemirror-gutters;
+    border-right: 1px solid $codemirror-gutters;
+  }
+  &-linenumber { color: $pma-slate-500; }
+  &-guttermarker { color: white; }
+  &-guttermarker-subtle { color: $pma-slate-400; }
+
+  &-cursor { border-left: 1px solid $codemirror-color; }
+
+  &-selected { background: rgba(255, 255, 255, .1); }
+  .CodeMirror-line::selection,
+  .CodeMirror-line > span::selection,
+  .CodeMirror-line > span > span::selection {
+    background: rgba(255, 255, 255, .1);
+  }
+
+  &-hint { color: $codemirror-color; }
+
+  &-hints {
+    z-index: 1999;
+    color: $codemirror-color;
+    background: $codemirror-bg;
+  }
+
+  &-lint-tooltip {
+    z-index: 200;
+    font-family: inherit;
+
+    code {
+      font-family: monospace;
+      font-weight: bold;
+    }
+  }
+}
+
+#inline_editor_outer .CodeMirror {
+  height: ceil($textarea-rows * .4em);
+}
+
+.insertRowTable .CodeMirror {
+  min-width: ceil($textarea-cols * .6em);
+  min-height: ceil($textarea-rows * .6em);
+  border: 1px solid #a9a9a9;
+}
+
+#pma_console .CodeMirror-gutters {
+  background-color: initial;
+  border: none;
+}
+
+// Syntax palette — Tailwind-flavored colors on the dark slate editor
+.cm-s-default {
+  .cm-keyword { color: #93c5fd; }
+  .cm-atom { color: #fbbf24; }
+  .cm-number { color: #c4b5fd; }
+  .cm-def { color: #6ee7b7; }
+  .cm-variable,
+  .cm-punctuation { color: #e2e8f0; }
+  .cm-property { color: #7dd3fc; }
+  .cm-operator { color: #f472b6; }
+  .cm-variable-2 { color: #e2e8f0; }
+  .cm-variable-3,
+  .cm-type { color: #fbbf24; }
+  .cm-comment { color: #94a3b8; }
+  .cm-string { color: #86efac; }
+  .cm-string-2 { color: #fdba74; }
+  .cm-mysql-string { color: #86efac; }
+  .cm-mysql-word { color: #f9fafb; }
+  .cm-meta { color: #cbd5e1; }
+  .cm-qualifier { color: #6ee7b7; }
+  .cm-builtin { color: #5eead4; }
+  .cm-bracket { color: #94a3b8; }
+  .cm-tag { color: #f472b6; }
+  .cm-attribute { color: #6ee7b7; }
+  .cm-separator { color: #cbd5e1; }
+  .cm-hr { color: #94a3b8; }
+  .cm-link { color: #93c5fd; }
+  .cm-error { color: #f87171; }
+
+  .CodeMirror-activeline-background { background: rgba(255, 255, 255, .06); }
+  .CodeMirror-matchingbracket {
+    color: #f9fafb !important;
+    text-decoration: underline;
+  }
+}
+
+.autocomplete-column-name {
+  display: inline-block;
+}
+
+.autocomplete-column-hint {
+  float: right;
+  display: inline-block;
+  margin-left: 1em;
+  color: #94a3b8;
+}

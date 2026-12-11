@@ -1,0 +1,9 @@
+{
+    "name": "dev-pmo-dark",
+    "version": "1.0.0",
+    "description": "Clean dark theme for phpMyAdmin in the Tailwind visual language, with Lucide-style outline icons",
+    "author": "Z User",
+    "supports": [
+        "5.2"
+    ]
+}

@@ -1,0 +1,390 @@
+// stylelint-disable scss/at-extend-no-missing-placeholder
+// stylelint-disable scss/dollar-variable-colon-space-after
+// stylelint-disable @stylistic/string-quotes
+// Icons — Lucide style
+// Outline icons, 24×24 grid, 2px stroke, round caps and joins — the icon
+// language of the Tailwind ecosystem.
+
+// Icon Colors
+$svg-color:     $pma-gray-400;           // lighter gray so icons read on dark
+$disable-color: $pma-gray-600;           // muted variants (bd_*) on dark
+$ajax-color:    $pma-ajax-color;         // light strokes on the dark ajax toast
+$green-color:   $pma-green;              // add / success accents
+$notice-color:  $pma-yellow;             // warnings
+$red-color:     $pma-red;                 // destructive actions
+$success-color: $pma-green;              // success
+
+// Data SVG — stroke attributes live on the root <svg>, paths inherit them.
+$data-svg-prefix: 'data:image/svg+xml,<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#{$svg-color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">';
+
+// Standard stroke for semantic icons (drop = red, add = green…).
+$red:    'stroke="#{$red-color}"';
+$green:  'stroke="#{$green-color}"';
+$amber:  'stroke="#{$notice-color}"';
+$gray:   'stroke="#{$disable-color}"';
+
+$icons: (
+  // Spinner — SMIL animation, keep as filled rects over the dark toast
+  'ajax_spinner': '<rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.9166666666666666s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(30 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.8333333333333333s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(60 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.75s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(90 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.6666666666666666s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(120 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.5833333333333333s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(150 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.5s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(180 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.4166666666666667s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(210 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.3333333333333333s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(240 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.25s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(270 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.16666666666666666s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(300 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="-0.08333333333333333s" repeatCount="indefinite"/></rect><rect x="10.75" y="1.5" width="2.5" height="6.5" rx="1.25" fill="#{$ajax-color}" stroke="none" transform="rotate(330 12 12)"><animate attributeName="opacity" values="1;0" keyTimes="0;1" dur="1s" begin="0s" repeatCount="indefinite"/></rect>',
+  // bookmark-plus
+  'b_bookmark': '<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M12 7v5"/><path d="M9.5 9.5h5"/>',
+  // table
+  'b_browse': '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/><path d="M3 12h18"/>',
+  // bar-chart-3
+  'b_chart': '<path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>',
+  // x
+  'b_close': '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+  // message-square
+  'b_comment': '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
+  // trash-2 (red)
+  'b_deltbl': '<path #{$red} d="M3 6h18"/><path #{$red} d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path #{$red} d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path #{$red} d="M10 11v6"/><path #{$red} d="M14 11v6"/>',
+  // circle-help
+  'b_docs': '<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4.5"/><path d="M12 17.5h.01"/>',
+  // trash-2 (red)
+  'b_drop': '<path #{$red} d="M3 6h18"/><path #{$red} d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path #{$red} d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path #{$red} d="M10 11v6"/><path #{$red} d="M14 11v6"/>',
+  // pencil
+  'b_edit': '<path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/>',
+  // eraser
+  'b_empty': '<path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/>',
+  // server
+  'b_engine': '<rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01"/><path d="M6 18h.01"/>',
+  // calendar-plus
+  'b_event_add': '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path #{$green} d="M12 14v4"/><path #{$green} d="M10 16h4"/>',
+  // calendar
+  'b_events': '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
+  // download
+  'b_export': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>',
+  // star (filled)
+  'b_favorite': '<path fill="#{$svg-color}" stroke="#{$svg-color}" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/>',
+  // search + swap arrows (find & replace)
+  'b_find_replace': '<circle cx="9.5" cy="9.5" r="6"/><path d="m13.6 13.6 4.4 4.4"/><path d="M15 3.5h6"/><path d="m18.5 1 2.5 2.5-2.5 2.5"/><path d="M15 20.5h6"/><path d="m18.5 18 2.5 2.5-2.5 2.5"/>',
+  // file-text
+  'b_ftext': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/>',
+  // globe
+  'b_globe': '<circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/>',
+  // users
+  'b_group': '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  // circle-help
+  'b_help': '<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4.5"/><path d="M12 17.5h.01"/>',
+  // home
+  'b_home': '<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>',
+  // upload
+  'b_import': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/>',
+  // zap
+  'b_index': '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',
+  // list-plus
+  'b_index_add': '<path d="M11 12H3"/><path d="M16 6H3"/><path d="M16 18H3"/><path #{$green} d="M18 9v6"/><path #{$green} d="M15 12h6"/>',
+  // table header + plus (insert row)
+  'b_insrow': '<rect x="3" y="3" width="18" height="9" rx="2"/><path d="M3 7.5h18"/><path #{$green} d="M12 15v6"/><path #{$green} d="M9 18h6"/>',
+  // minus
+  'b_minus': '<path d="M5 12h14"/>',
+  // chevron-down
+  'b_more': '<path d="m6 9 6 6 6-6"/>',
+  // move
+  'b_move': '<path d="m5 9-3 3 3 3"/><path d="m9 5 3-3 3 3"/><path d="m15 19-3 3-3-3"/><path d="m19 9 3 3-3 3"/><path d="M2 12h20"/><path d="M12 2v20"/>',
+  // database + plus
+  'b_newdb': '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/><path #{$green} d="M12 16.5v4"/><path #{$green} d="M9.5 18.5h5"/>',
+  // database + minus (red)
+  'db_drop': '<ellipse #{$red} cx="12" cy="5" rx="9" ry="3"/><path #{$red} d="M3 5v14a9 3 0 0 0 18 0V5"/><path #{$red} d="M3 12a9 3 0 0 0 18 0"/><path #{$red} d="M9.5 18.5h5"/>',
+  // star (outline)
+  'b_no_favorite': '<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/>',
+  // plug
+  'b_plugin': '<path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/>',
+  // plus
+  'b_plus': '<path d="M5 12h14"/><path d="M12 5v14"/>',
+  // key
+  'b_primary': '<circle cx="7.5" cy="16.5" r="4.5"/><path d="M10.9 13.1 21 3"/><path d="m15.5 2.5 6 6"/>',
+  // printer
+  'b_print': '<path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3h12v6"/><rect x="6" y="14" width="12" height="8" rx="1"/>',
+  // settings
+  'b_props': '<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',
+  // link
+  'b_relations': '<path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><path d="M8 12h8"/>',
+  // file with bars
+  'b_report': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M9 17v-4"/><path d="M13 17v-7"/><path d="M17 17v-3"/>',
+  // ƒ + plus (green)
+  'b_routine_add': '<path d="M16 4c-2.2 0-3 1.8-3 4v4c0 2.2-.8 4-3 4"/><path d="M9.5 12h7"/><path #{$green} d="M19 15v6"/><path #{$green} d="M16 18h6"/>',
+  // ƒ
+  'b_routines': '<path d="M16 4c-2.2 0-3 1.8-3 4v4c0 2.2-.8 4-3 4"/><path d="M9.5 12h7"/>',
+  // save
+  'b_save': '<path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/><path d="M7 3v4a1 1 0 0 0 1 1h7"/>',
+  // search
+  'b_search': '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+  // list-checks
+  'b_select': '<path d="m3 17 2 2 4-4"/><path d="m3 5 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/>',
+  // map-pin
+  'b_spatial': '<path d="M20 10c0 4.99-5.54 10.19-7.4 11.79a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>',
+  // terminal
+  'b_sql': '<path d="m4 17 6-6-6-6"/><path d="M12 19h8"/>',
+  // file-question
+  'b_sqlhelp': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M9.8 10a2.3 2.3 0 1 1 3.8 1.8c-.7.6-1.3 1.1-1.3 2.2"/><path d="M12 16.5h.01"/>',
+  // table + plus
+  'b_table_add': '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/><path d="M3 12h18"/><path #{$green} d="M16.5 15.5v5"/><path #{$green} d="M14 18h5"/>',
+  // gauge
+  'b_tblanalyse': '<path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/>',
+  // sliders-horizontal
+  'b_tblops': '<path d="M21 4h-7"/><path d="M10 4H3"/><path d="M21 12h-9"/><path d="M8 12H3"/><path d="M21 20h-5"/><path d="M12 20H3"/><path d="M14 2v4"/><path d="M8 10v4"/><path d="M16 18v4"/>',
+  // sparkles
+  'b_tbloptimize': '<path d="M12 3l1.9 4.6 4.6 1.9-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/>',
+  // zap + badge plus (green)
+  'b_trigger_add': '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/><circle cx="19" cy="19" r="4.5" fill="#{$pma-icon-badge-bg}" stroke="none"/><path #{$green} d="M19 16.5v5"/><path #{$green} d="M16.5 19h5"/>',
+  // zap
+  'b_triggers': '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',
+  // asterisk (unique)
+  'b_unique': '<path d="M12 6v12"/><path d="M17.196 9 6.804 15"/><path d="m6.804 9 10.392 6"/>',
+  // user-plus (green)
+  'b_usradd': '<path d="M2 21a8 8 0 0 1 13.292-6"/><circle cx="10" cy="8" r="5"/><path #{$green} d="M19 16v6"/><path #{$green} d="M16 19h6"/>',
+  // user-minus (red)
+  'b_usrdrop': '<path d="M2 21a8 8 0 0 1 13.292-6"/><circle cx="10" cy="8" r="5"/><path #{$red} d="M16 19h6"/>',
+  // user
+  'b_usredit': '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+  // users
+  'b_usrlist': '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  // git-commit
+  'b_versions': '<circle cx="12" cy="12" r="3"/><path d="M3 12h6"/><path d="M15 12h6"/>',
+  // eye + badge plus (green)
+  'b_view_add': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/><circle cx="19" cy="19" r="4.5" fill="#{$pma-icon-badge-bg}" stroke="none"/><path #{$green} d="M19 16.5v5"/><path #{$green} d="M16.5 19h5"/>',
+  // eye
+  'b_views': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
+  // key (muted)
+  'bd_primary': '<circle #{$gray} cx="7.5" cy="16.5" r="4.5"/><path #{$gray} d="M10.9 13.1 21 3"/><path #{$gray} d="m15.5 2.5 6 6"/>',
+  // table (muted)
+  'bd_browse': '<rect #{$gray} x="3" y="3" width="18" height="18" rx="2"/><path #{$gray} d="M12 3v18"/><path #{$gray} d="M3 12h18"/>',
+  // eraser (muted)
+  'bd_empty': '<path #{$gray} d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/><path #{$gray} d="M22 21H7"/><path #{$gray} d="m5 11 9 9"/>',
+  // list-checks (muted)
+  'bd_select': '<path #{$gray} d="m3 17 2 2 4-4"/><path #{$gray} d="m3 5 2 2 4-4"/><path #{$gray} d="M13 6h8"/><path #{$gray} d="M13 12h8"/><path #{$gray} d="M13 18h8"/>',
+  // columns-2
+  'centralColumns': '<rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/>',
+  // columns-2 + plus (green)
+  'centralColumns_add': '<rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/><path #{$green} d="M16.5 9.5v5"/><path #{$green} d="M14 12h5"/>',
+  // columns-2 + minus (red)
+  'centralColumns_delete': '<rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/><path #{$red} d="M14 12h5"/>',
+  // terminal
+  'console': '<path d="m4 17 6-6-6-6"/><path d="M12 19h8"/>',
+  // database
+  'database': '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/>',
+  // eye
+  'eye': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
+  // eye-off
+  'hide': '<path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/>',
+  // arrow-up-down
+  'normalize': '<path d="m21 16-4 4-4-4"/><path d="M17 20V4"/><path d="m3 8 4-4 4 4"/><path d="M7 4v16"/>',
+  // pause
+  'pause': '<rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/>',
+  // play
+  'play': '<polygon points="6 3 20 12 6 21"/>',
+  // arrow-up
+  's_asc': '<path d="M12 19V5"/><path d="m5 12 7-7 7 7"/>',
+  // arrow-up-narrow-wide
+  's_asci': '<path d="m3 8 4-4 4 4"/><path d="M7 4v16"/><path d="M13 20h10"/><path d="M13 16h7"/><path d="M13 12h4"/>',
+  // settings
+  's_cog': '<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',
+  // chevrons-down-up
+  's_collapseall': '<path d="m7 20 5-5 5 5"/><path d="m7 4 5 5 5-5"/>',
+  // arrow-down
+  's_desc': '<path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>',
+  // circle-x (red)
+  's_error': '<circle #{$red} cx="12" cy="12" r="10"/><path #{$red} d="m15 9-6 6"/><path #{$red} d="m9 9 6 6"/>',
+  // server
+  's_host': '<rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01"/><path d="M6 18h.01"/>',
+  // languages
+  's_lang': '<path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/>',
+  // link
+  's_link': '<path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><path d="M8 12h8"/>',
+  // lock (red)
+  's_lock': '<rect #{$red} width="18" height="11" x="3" y="11" rx="2"/><path #{$red} d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+  // lock-open (green)
+  's_unlock': '<rect #{$green} width="18" height="11" x="3" y="11" rx="2"/><path #{$green} d="M7 11V7a5 5 0 0 1 9.9-1"/>',
+  // log-out
+  's_loggoff': '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/>',
+  // triangle-alert (amber)
+  's_notice': '<path #{$amber} d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3z"/><path #{$amber} d="M12 9v4"/><path #{$amber} d="M12 17h.01"/>',
+  // circle-check
+  's_okay': '<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>',
+  // key-round
+  's_passwd': '<path d="M2 18v3c0 .6.4 1 1 1h4v-3h3v-3h2l1.4-1.4a6.5 6.5 0 1 0-4-4Z"/><circle cx="16.5" cy="7.5" r=".5"/>',
+  // rotate-cw
+  's_reload': '<path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/>',
+  // copy
+  's_replication': '<rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
+  // shield-check
+  's_rights': '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
+  // activity
+  's_status': '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+  // check (green)
+  's_success': '<path stroke="#{$success-color}" d="M20 6 9 17l-5-5"/>',
+  // table
+  's_tbl': '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/><path d="M3 12h18"/>',
+  // palette
+  's_theme': '<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.998c3.051 0 5.555-2.473 5.555-5.52C21.965 6.012 17.461 2 12 2z"/>',
+  // arrow-up-to-line
+  's_top': '<path d="M5 3h14"/><path d="M12 21V7"/><path d="m7 12 5-5 5 5"/>',
+  // unlink
+  's_unlink': '<path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><path d="M8 2v4"/><path d="M2 8h4"/><path d="M16 18v4"/><path d="M22 16h-4"/>',
+  // settings-2
+  's_vars': '<path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/>',
+  // eye
+  'show': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
+  // external-link
+  'window-new': '<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',
+  // chevron-left
+  'chevron-left': '<path d="m15 18-6-6 6-6"/>',
+  // chevron-right
+  'chevron-right': '<path d="m9 18 6-6-6-6"/>',
+  // Legacy PNG icons redrawn as Lucide (pagination, disabled actions, misc)
+  'b_firstpage': '<path d="m11 17-5-5 5-5"/><path d="m18 17-5-5 5-5"/>',
+  'b_prevpage': '<path d="m15 18-6-6 6-6"/>',
+  'b_nextpage': '<path d="m9 18 6-6-6-6"/>',
+  'b_lastpage': '<path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/>',
+  'bd_firstpage': '<path #{$gray} d="m11 17-5-5 5-5"/><path #{$gray} d="m18 17-5-5 5-5"/>',
+  'bd_prevpage': '<path #{$gray} d="m15 18-6-6 6-6"/>',
+  'bd_nextpage': '<path #{$gray} d="m9 18 6-6-6-6"/>',
+  'bd_lastpage': '<path #{$gray} d="m6 17 5-5-5-5"/><path #{$gray} d="m13 17 5-5-5-5"/>',
+  'bd_deltbl': '<path #{$gray} d="M3 6h18"/><path #{$gray} d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path #{$gray} d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path #{$gray} d="M10 11v6"/><path #{$gray} d="M14 11v6"/>',
+  'bd_drop': '<path #{$gray} d="M3 6h18"/><path #{$gray} d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path #{$gray} d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path #{$gray} d="M10 11v6"/><path #{$gray} d="M14 11v6"/>',
+  'bd_edit': '<path #{$gray} d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/>',
+  'bd_export': '<path #{$gray} d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path #{$gray} d="m7 10 5 5 5-5"/><path #{$gray} d="M12 15V3"/>',
+  'bd_ftext': '<path #{$gray} d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path #{$gray} d="M14 2v5h6"/><path #{$gray} d="M16 13H8"/><path #{$gray} d="M16 17H8"/><path #{$gray} d="M10 9H8"/>',
+  'bd_index': '<path #{$gray} d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',
+  'bd_insrow': '<rect #{$gray} x="3" y="3" width="18" height="9" rx="2"/><path #{$gray} d="M3 7.5h18"/><path #{$gray} d="M12 15v6"/><path #{$gray} d="M9 18h6"/>',
+  'bd_routine_add': '<path #{$gray} d="M16 4c-2.2 0-3 1.8-3 4v4c0 2.2-.8 4-3 4"/><path #{$gray} d="M9.5 12h7"/><path #{$gray} d="M19 15v6"/><path #{$gray} d="M16 18h6"/>',
+  'bd_sbrowse': '<rect #{$gray} x="3" y="3" width="18" height="18" rx="2"/><path #{$gray} d="M12 3v18"/><path #{$gray} d="M3 12h18"/>',
+  'bd_spatial': '<path #{$gray} d="M20 10c0 4.99-5.54 10.19-7.4 11.79a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0z"/><circle #{$gray} cx="12" cy="10" r="3"/>',
+  'bd_unique': '<path #{$gray} d="M12 6v12"/><path #{$gray} d="M17.196 9 6.804 15"/><path #{$gray} d="m6.804 9 10.392 6"/>',
+  'b_calendar': '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
+  'b_view': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
+  's_partialtext': '<path d="M4 6h16"/><path d="M4 12h10"/><path d="M4 18h13"/>',
+  's_fulltext': '<path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/>',
+  'lightbulb': '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1.3.5 2.6 1.5 3.5.8.8 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
+  'lightbulb_off': '<path #{$gray} d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1.3.5 2.6 1.5 3.5.8.8 1.3 1.5 1.5 2.5"/><path #{$gray} d="M9 18h6"/><path #{$gray} d="M10 22h4"/><path #{$gray} d="m2 2 20 20"/>',
+  's_sortable': '<path d="M9 5h.01"/><path d="M9 12h.01"/><path d="M9 19h.01"/><path d="M15 5h.01"/><path d="M15 12h.01"/><path d="M15 19h.01"/>',
+  'asc_order': '<path d="m3 16 4-4 4 4"/><path d="M7 12V4"/><path d="M15 4h6"/><path d="M15 9h4"/><path d="M15 14h2"/>',
+  'b_undo': '<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11"/>',
+  's_info': '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+  's_attention': '<path #{$amber} d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3z"/><path #{$amber} d="M12 9v4"/><path #{$amber} d="M12 17h.01"/>',
+  'b_newtbl': '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/><path d="M3 12h18"/><path #{$green} d="M16.5 15.5v5"/><path #{$green} d="M14 18h5"/>',
+  'b_snewtbl': '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/><path d="M3 12h18"/><path #{$green} d="M16.5 15.5v5"/><path #{$green} d="M14 18h5"/>',
+  'b_inline_edit': '<path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/>',
+  'b_tipp': '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1.3.5 2.6 1.5 3.5.8.8 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
+  'b_docsql': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/>',
+  'b_sqldoc': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/>',
+  'b_pdfdoc': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/>',
+  'b_dbstatistics': '<path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>',
+  'eye_grey': '<path #{$gray} d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle #{$gray} cx="12" cy="12" r="3"/>',
+  'col_drop': '<path d="m6 9 6 6 6-6"/>',
+  's_cancel': '<path #{$red} d="M18 6 6 18"/><path #{$red} d="m6 6 12 12"/>',
+  's_cancel2': '<path #{$red} d="M18 6 6 18"/><path #{$red} d="m6 6 12 12"/>',
+  's_process': '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+  's_really': '<path #{$red} d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3z"/><path #{$red} d="M12 9v4"/><path #{$red} d="M12 17h.01"/>',
+  's_sync': '<path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/>',
+  's_views': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
+  'item': '<circle cx="12" cy="12" r="2"/>',
+  'b_sdb': '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/>',
+  'more': '<path d="m6 9 6 6 6-6"/>',
+  'b_left': '<path d="m15 18-6-6 6-6"/>',
+  'b_right': '<path d="m9 18 6-6-6-6"/>',
+  'new_data': '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18"/><path d="M12 12v6"/><path d="M9 15h6"/>',
+  'new_struct': '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8"/><path d="M8 12h8"/>'
+);
+
+// Icons
+.icon {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+
+.icon_fulltext {
+  width: 50px;
+  height: 19px;
+}
+
+// SVGs — the prefix opens <svg …stroke…>, each entry carries its shapes,
+// the closing tag is appended here so every data URI is well-formed XML.
+@each $name, $svg in $icons {
+  .ic_#{$name} {
+    background-image: escape-svg(url($data-svg-prefix + $svg + '</svg>'));
+  }
+}
+
+// Extended SVGs
+.ic_ajax_clock_small {
+  @extend .ic_ajax_spinner;
+  top: -.3em !important;
+}
+
+.ic_b_column_add {
+  @extend .ic_centralColumns_add;
+}
+
+.ic_s_db {
+  @extend .ic_database;
+}
+
+.ic_b_saveimage {
+  @extend .ic_b_save;
+}
+
+.ic_b_sbrowse {
+  @extend .ic_b_browse;
+}
+
+.ic_b_tblexport {
+  @extend .ic_b_export;
+}
+
+.ic_b_tblimport {
+  @extend .ic_b_import;
+}
+
+.ic_b_usrcheck {
+  @extend .ic_b_usredit;
+}
+
+// PNGs — only the PHP logo and the animated gif remain as bitmaps;
+// every other legacy PNG icon was redrawn as a Lucide data URI above.
+.ic_ajax_clock_small_gif {
+  background-image: url('../img/ajax_clock_small.gif');
+}
+
+.ic_php_sym {
+  background-image: url('../img/php_sym.png');
+}
+
+// Sizing tweaks for tiny icons
+.ic_b_sdb {
+  width: 10px;
+  height: 10px;
+}
+
+.ic_item {
+  width: 9px;
+  height: 9px;
+}
+
+.ic_more {
+  width: 13px;
+}
+
+.ic_s_really {
+  width: 11px;
+  height: 11px;
+}
+
+// State variants share the base Lucide glyph
+.ic_new_data_hovered,
+.ic_new_data_selected,
+.ic_new_data_selected_hovered {
+  @extend .ic_new_data;
+}
+
+.ic_new_struct_hovered,
+.ic_new_struct_selected,
+.ic_new_struct_selected_hovered {
+  @extend .ic_new_struct;
+}
+
+.ic_chevron {
+  @extend .ic_b_more;
+}

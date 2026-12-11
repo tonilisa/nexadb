@@ -1,0 +1,16 @@
+// Reboot
+
+body {
+  text-align: left;
+  accent-color: var(--bs-primary); // for checkboxes, radios, etc.
+  scrollbar-color: var(--scrollbar-color) var(--scrollbar-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// On a dark theme, "dark text" means light text (used on colored chips).
+.text-dark {
+  --bs-text-opacity: 1;
+  --pma-dark-color: #{$pma-gray-100-rgb};
+  color: rgba(var(--pma-dark-color), var(--bs-text-opacity)) !important;
+}

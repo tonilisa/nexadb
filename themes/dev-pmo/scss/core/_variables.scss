@@ -1,0 +1,295 @@
+// stylelint-disable scss/dollar-variable-colon-space-after
+// Variables
+// =============================================================================
+
+// Theme version
+// -----------------------------------------------------------------------------
+$pma-theme-version: "1.0.0";
+
+// Theme color scheme
+// -----------------------------------------------------------------------------
+// dev-pmo: a clean light scheme in the Tailwind CSS visual language —
+// gray-50 canvas, white surfaces, gray-200 hairlines, blue-600 accents.
+$pma-color-scheme: $pma-blue-600;
+
+// PMA Base Style
+// -----------------------------------------------------------------------------
+$pma-primary:                 $pma-color-scheme;
+$pma-primary-soft:            $pma-blue-700;
+$pma-body-color:              $pma-gray-900;
+$pma-body-bg:                 $pma-gray-50;
+$pma-component-bg:            $white;
+$pma-component-hover-bg:      $pma-gray-50;
+$pma-component-active-color:  $white;
+$pma-component-active-bg:     $pma-primary;
+$pma-table-bg:                $pma-component-bg;
+$pma-form-border-color:       $pma-gray-200;
+$pma-selected-bg:             $pma-blue-50;
+$pma-fieldset-color:          $pma-gray-700;
+$pma-fieldset-bg:             $white;
+$pma-border-color:            $pma-gray-200;
+$pma-disable-color:           $pma-gray-400;
+$pma-cond-border-color:       $pma-gray-200;
+$pma-button-color:            $pma-blue-700;
+$pma-link-color:              $pma-blue-600;
+$pma-link-hover-color:        $pma-blue-700;
+$pma-custom-color:            $pma-orange;
+
+// Bootstrap variables
+// -----------------------------------------------------------------------------
+// Color system
+$primary:                     $pma-primary;
+$secondary:                   $pma-gray-100;
+$light:                       $pma-gray-100;
+$dark:                        $pma-gray-800;
+// blue-600 (#2563eb) on white ≈ 5.2:1
+$min-contrast-ratio:          4;
+// Options
+// Gradient
+// Spacing — airy, but tighter than a dashboard UI
+$spacer: 1rem;
+$btn-padding-y:               .45rem;
+$btn-padding-x:               .9rem;
+$btn-padding-y-sm:            .3rem;
+$btn-padding-x-sm:            .75rem;
+$btn-padding-y-lg:            .55rem;
+$btn-padding-x-lg:            1.1rem;
+$input-padding-y:             .45rem;
+$input-padding-x:             .75rem;
+$form-label-margin-bottom:    .5rem;
+$nav-link-padding-y:          .5rem;
+$nav-link-padding-x:          1rem;
+$card-spacer-y:               1.25rem;
+$card-spacer-x:               1.25rem;
+$list-group-item-padding-y:   .7rem;
+$list-group-item-padding-x:   1rem;
+$dropdown-item-padding-y:     .45rem;
+$dropdown-item-padding-x:     .9rem;
+$modal-inner-padding:         1.25rem;
+$alert-padding-y:             .875rem;
+$alert-padding-x:             1.125rem;
+// Body
+$body-color:                  $pma-body-color;
+$body-bg:                     $pma-body-bg;
+// Typography — Tailwind default sans stack (Inter when available)
+$font-family-sans-serif:      Inter, ui-sans-serif, system-ui, -apple-system,
+                              "Segoe UI", Roboto, "Helvetica Neue", Arial,
+                              "Noto Sans", sans-serif;
+$font-size-base:              .9375rem; // 15px — calm, dense-friendly
+// Border radius — Tailwind rounded-md / rounded-lg / rounded-xl
+$border-radius:               .5rem;
+$border-radius-sm:            .375rem;
+$border-radius-lg:            .75rem;
+$border-radius-xl:            1rem;
+$btn-border-radius:           .375rem;
+$btn-border-radius-sm:        .3125rem;
+$btn-border-radius-lg:        .5rem;
+$card-border-radius:          .5rem;
+$dropdown-border-radius:      .5rem;
+$modal-border-radius:         .75rem;
+$alert-border-radius:         .5rem;
+$nav-item-border-radius:      .375rem;
+// Shadows — Tailwind's own shadow scale, barely-there depth
+$box-shadow:                  0 1px 3px rgba(0, 0, 0, .1), 0 1px 2px -1px rgba(0, 0, 0, .1);
+$box-shadow-sm:               0 1px 2px rgba(0, 0, 0, .05);
+$box-shadow-lg:               0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -4px rgba(0, 0, 0, .1);
+$box-shadow-inset:            inset 0 1px 2px rgba(0, 0, 0, .05);
+// Utilities maps
+// Links
+$link-color:                  $pma-link-color;
+$link-hover-color:            $pma-link-hover-color;
+$link-decoration:             none;
+$link-hover-decoration:       underline;
+// Paragraphs
+// Grid breakpoints
+// Grid containers
+// Grid columns
+// Container padding
+// Components
+$border-color:                $pma-border-color;
+$component-active-bg:         $pma-primary;
+// Focus — Tailwind ring: tight, blue, translucent
+$focus-ring-width:            .2rem;
+$focus-ring-opacity:          .35;
+$focus-ring-color:            rgba($pma-blue-500, $focus-ring-opacity);
+$focus-ring-blur:             0;
+// Typography
+$text-muted:                  $pma-gray-500;
+// Tables — white card with quiet hairlines
+$table-color:                 $pma-body-color;
+$table-bg:                    $pma-component-bg;
+$table-accent-bg:             transparent;
+$table-striped-color:         $table-color;
+$table-striped-bg:            $pma-gray-50;
+$table-active-color:          $table-color;
+$table-active-bg:             $pma-blue-50;
+$table-hover-color:           $table-color;
+$table-hover-bg:              $pma-gray-50;
+$table-border-color:           $pma-gray-200;
+$table-group-separator-color: $pma-border-color;
+// Buttons + Forms
+$btn-font-weight:             500;
+// Forms
+$input-bg:                    $white;
+$input-disabled-bg:           $pma-gray-100;
+$input-border-color:          $pma-gray-300;
+$input-border-radius:         .375rem;
+$input-placeholder-color:     $pma-gray-400;
+$input-group-addon-bg:        $pma-gray-50;
+$form-check-input-border:     1px solid $pma-gray-300;
+$form-select-indicator-color: $pma-gray-500;
+$form-switch-color:           rgba($pma-body-color, .75);
+$form-file-button-color:      $pma-gray-700;
+$form-file-button-bg:         $pma-gray-50;
+$form-file-button-hover-bg:   $pma-gray-100;
+// Form validation
+// Z-index master list
+// Nav Tabs — quiet underline tabs on white
+$nav-tabs-bg:                 transparent;
+$nav-tabs-border-color:       $pma-gray-200;
+$nav-tabs-border-width:       1px;
+$nav-tabs-border-radius:       0;
+$nav-tabs-link-hover-color:   $pma-gray-700;
+$nav-tabs-link-hover-border-color: transparent;
+$nav-tabs-link-active-color:  $pma-blue-600;
+$nav-tabs-link-active-bg:     $white;
+$nav-tabs-link-active-border-color: $pma-gray-200;
+// Nav Pills
+$nav-pills-bg:                $pma-gray-100;
+$nav-pills-link-active-color: $pma-component-active-color;
+$nav-pills-link-active-bg:    $pma-component-active-bg;
+// Navbar
+$navbar-light-color:          $pma-gray-600;
+$navbar-light-hover-color:    $pma-gray-900;
+$navbar-light-active-color:   $pma-gray-900;
+$navbar-light-disabled-color: $pma-gray-400;
+$navbar-light-toggler-focus-bg: $pma-gray-100;
+$navbar-light-toggler-icon-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path stroke='#{$navbar-light-color}' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>");
+$navbar-light-toggler-border-color: $pma-gray-200;
+$navbar-light-brand-color:    $navbar-light-active-color;
+$navbar-light-brand-hover-color: $navbar-light-active-color;
+$navbar-dark-color:           rgba($white, .7);
+$navbar-dark-hover-color:     rgba($white, .85);
+$navbar-dark-active-color:    $white;
+$navbar-dark-disabled-color:  rgba($white, .35);
+$navbar-dark-toggler-focus-bg: $pma-slate-800;
+$navbar-dark-toggler-icon-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path stroke='#{$navbar-dark-color}' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>");
+$navbar-dark-toggler-border-color: rgba($white, .15);
+$navbar-dark-brand-color:     $navbar-dark-active-color;
+$navbar-dark-brand-hover-color: $navbar-dark-active-color;
+// Dropdowns
+$dropdown-color:              $pma-body-color;
+$dropdown-bg:                 $white;
+$dropdown-border-color:       $pma-gray-200;
+$dropdown-link-color:         $dropdown-color;
+$dropdown-link-hover-color:   $pma-gray-900;
+$dropdown-link-hover-bg:      $pma-gray-50;
+$dropdown-border-radius:      .5rem;
+$dropdown-box-shadow:         $box-shadow-lg;
+// Pagination
+$pagination-bg:               $white;
+$pagination-border-color:     $pma-gray-200;
+$pagination-focus-bg:          $pma-gray-50;
+$pagination-hover-color:      $pma-blue-700;
+$pagination-hover-bg:         $pma-gray-50;
+$pagination-hover-border-color: $pagination-hover-bg;
+$pagination-active-color:      $white;
+$pagination-active-bg:         $pma-blue-600;
+$pagination-active-border-color: $pagination-active-bg;
+$pagination-disabled-color:   $pma-disable-color;
+$pagination-disabled-bg:      $white;
+$pagination-disabled-border-color: $pma-gray-200;
+// Placeholders
+// Cards — white, hairline border, whisper of shadow
+$card-border-color:           $pma-gray-200;
+$card-cap-bg:                 $pma-gray-50;
+$card-bg:                     $pma-component-bg;
+$card-border-radius:          .5rem;
+$card-inner-border-radius:    calc(.5rem - 1px);
+$card-box-shadow:             $box-shadow-sm;
+// Accordion
+$accordion-bg:                $pma-component-bg;
+$accordion-button-bg:         $white;
+$accordion-button-active-bg:  $pma-gray-50;
+$accordion-button-active-color: $pma-body-color;
+$accordion-border-color:      $pma-form-border-color;
+// Tooltips
+// Popovers
+// Toasts
+// Badges
+// Modals
+$modal-content-bg:            $white;
+$modal-content-border-color:  $pma-gray-200;
+$modal-border-radius:         .75rem;
+$modal-header-border-color:   $pma-gray-200;
+$modal-footer-border-color:   $pma-gray-200;
+// Alerts — Tailwind-tinted soft panels (50-level bg, 700/800-level text)
+$alert-border-scale:          -75%;
+$alert-bg-scale:              -84%;
+$alert-color-scale:           32%;
+// Progress bars
+// List group
+$list-group-color:            $pma-body-color;
+$list-group-bg:               $pma-component-bg;
+$list-group-border-color:     $pma-gray-200;
+$list-group-border-radius:    .5rem;
+// Image thumbnails
+// Figures
+// Breadcrumbs
+// Carousel
+// Spinners
+// Close
+$btn-close-color:             $pma-gray-600;
+// Offcanvas
+// Code
+$code-color:                  $pma-teal;
+
+// PMA variables
+// -----------------------------------------------------------------------------
+
+// Common
+$pma-ajax-color:              $pma-slate-100;
+$pma-ajax-bg:                 rgba($pma-gray-900, .97);
+$pma-ajax-border-color:       rgba($pma-blue-500, .5);
+$pma-ajax-spacer:             .5rem;
+$pma-ajax-width:              350px;
+$pma-ajax-bg-zise:            1.5rem;
+$pma-ajax-shadow-color:       rgba(0, 0, 0, .25);
+$pma-confirmation-color:      $white;
+$pma-confirmation-bg:          $pma-red;
+$selflink-border-color:       $pma-border-color;
+
+// Navigation — light sidebar, selected pill in blue-50
+$navigation-width:            250px;
+$navigation-color:            $pma-gray-600;
+$navigation-bg:               $white;
+$navigation-selected-bg:      $pma-selected-bg;
+$navigation-border-color:     $pma-gray-200;
+$navigation-shadow-color:     rgba(0, 0, 0, .06);
+$navigation-drop-button-bg:   $pma-gray-100;
+$navigation-resizer-hover-bg: $pma-blue-600;
+
+// Breadcrumbs
+$breadcrumb-navbar-padding:       .5rem;
+$breadcrumb-navbar-padding-y:     .5rem;
+$breadcrumb-navbar-padding-x:     1.5rem;
+$breadcrumb-navbar-margin-bottom: 0;
+$breadcrumb-navbar-bg:            $white;
+
+// Buttons
+$btn-outline-secondary:       $pma-gray-600;
+
+// Modals
+$modal-cap-bg:                rgba($pma-gray-900, .5);
+
+// Console — dark editor surface (Tailwind docs style: light page, dark code)
+$console-color:               $pma-slate-200;
+$console-toolbar-bg:          $pma-slate-900;
+$console-content-bg:          $pma-slate-900;
+$console-message-bg:          $pma-slate-800;
+$console-message-text-bg:     $pma-slate-800;
+
+// CodeMirror — same dark editor surface as the console
+$codemirror-bg:               $pma-slate-900;
+$codemirror-color:            $pma-slate-200;
+$codemirror-gutters:          $pma-slate-800;
