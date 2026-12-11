@@ -233,6 +233,136 @@ a:hover {
 
 /* -- body styles ----------------------------------------------------------- */
 
+.toctree-wrapper > nav[aria-label="Documentation contents"] > ul.toctree-l1 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 0.75rem;
+    margin: 1.25rem 0 2rem;
+    padding: 0;
+    list-style: none;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] > ul.toctree-l1 > li {
+    margin: 0;
+    padding: 0;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] details {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 0.625rem;
+    background: var(--surface-raised);
+    box-shadow: 0 1px 2px rgb(15 23 42 / 5%);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] details:hover {
+    border-color: var(--accent);
+    box-shadow: 0 4px 12px rgb(15 23 42 / 8%);
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] summary {
+    display: flex;
+    min-height: 3.25rem;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    font-weight: 650;
+    line-height: 1.4;
+    list-style: none;
+    transition: background-color 150ms ease, color 150ms ease;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] summary::-webkit-details-marker {
+    display: none;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] summary::before {
+    display: inline-grid;
+    width: 1.5rem;
+    height: 1.5rem;
+    flex: 0 0 1.5rem;
+    place-items: center;
+    border-radius: 0.375rem;
+    background: var(--surface-muted);
+    color: var(--accent);
+    content: "+";
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] details[open] > summary {
+    border-bottom: 1px solid var(--border);
+    background: var(--surface-muted);
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] details[open] > summary::before {
+    content: "\2212";
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] summary:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline: 2px solid var(--focus);
+    outline-offset: -2px;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] ul.toctree-l2 {
+    margin: 0;
+    padding: 0.5rem 1rem 0.875rem 3.25rem;
+    list-style: none;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] ul.toctree-l2 > li {
+    margin: 0;
+    padding: 0;
+    line-height: 1.45;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] ul.toctree-l2 > li + li {
+    margin-top: 0.125rem;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] ul.toctree-l2 a {
+    display: block;
+    padding: 0.375rem 0.5rem;
+    border-radius: 0.375rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: background-color 150ms ease, color 150ms ease;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] ul.toctree-l2 > li:first-child a {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] ul.toctree-l2 a:hover {
+    background: var(--surface-muted);
+    color: var(--accent-hover);
+    text-decoration: none;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] > ul.toctree-l1 > li > a {
+    display: block;
+    padding: 0.875rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.625rem;
+    background: var(--surface-raised);
+    color: var(--accent);
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.toctree-wrapper > nav[aria-label="Documentation contents"] > ul.toctree-l1 > li > a:hover {
+    border-color: var(--accent);
+    text-decoration: none;
+}
+
 div.body h1,
 div.body h2,
 div.body h3,
