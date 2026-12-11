@@ -304,7 +304,7 @@ final class ImportController extends AbstractController
         $maximum_time = 0;
         $maxExecutionTime = (int) ini_get('max_execution_time');
         if (isset($_POST['allow_interrupt']) && $maxExecutionTime >= 1) {
-            $maximum_time = $maxExecutionTime - 1; // Give 1 second for phpMyAdmin to exit nicely
+            $maximum_time = $maxExecutionTime - 1; // Give 1 second for dbAdmin to exit nicely
         }
 
         // set default values
@@ -462,7 +462,7 @@ final class ImportController extends AbstractController
             /*
              * Do not allow symlinks to avoid security issues
              * (user can create symlink to file they can not access,
-             * but phpMyAdmin can).
+             * but dbAdmin can).
              */
             if (@is_link($import_file)) {
                 $import_file = 'none';
@@ -663,7 +663,7 @@ final class ImportController extends AbstractController
                 $message->addText(
                     __(
                         'However on last run no data has been parsed,'
-                        . ' this usually means phpMyAdmin won\'t be able to'
+                        . ' this usually means dbAdmin won\'t be able to'
                         . ' finish this import unless you increase php time limits.'
                     )
                 );

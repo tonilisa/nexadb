@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain XML Transformations plugin for phpMyAdmin
+ * Text Plain XML Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

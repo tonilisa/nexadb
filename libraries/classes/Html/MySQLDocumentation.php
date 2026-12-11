@@ -59,7 +59,7 @@ class MySQLDocumentation
     }
 
     /**
-     * Displays a link to the phpMyAdmin documentation
+     * Displays a link to the dbAdmin documentation
      *
      * @param string $page   Page in documentation
      * @param string $anchor Optional anchor in page

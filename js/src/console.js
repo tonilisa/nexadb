@@ -1,7 +1,7 @@
 /**
  * Used in or for console
  *
- * @package phpMyAdmin-Console
+ * @package dbAdmin-Console
  */
 
 /* global debugSQLInfo */ // libraries/classes/Footer.php

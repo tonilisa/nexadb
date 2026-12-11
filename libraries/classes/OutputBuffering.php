@@ -59,7 +59,7 @@ class OutputBuffering
         if ($GLOBALS['cfg']['OBGzip'] && function_exists('ob_start')) {
             if (ini_get('output_handler') === 'ob_gzhandler') {
                 // If a user sets the output_handler in php.ini to ob_gzhandler, then
-                // any right frame file in phpMyAdmin will not be handled properly by
+                // any right frame file in dbAdmin will not be handled properly by
                 // the browser. My fix was to check the ini file within the
                 // PMA_outBufferModeGet() function.
                 $mode = 0;

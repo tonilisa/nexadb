@@ -1,29 +1,29 @@
-# dev-pmo-dark — Tema para phpMyAdmin
+# dev-pmo-dark — Tema para dbAdmin
 
 Tema escuro, limpo e minimalista na linguagem visual do **Tailwind CSS** —
 página em gray-950 (`#030712`), superfícies em gray-900 (`#111827`), hairlines
 em gray-800 (`#1f2937`), acentos em blue-500 (`#3b82f6`) — com ícones em
 estilo **Lucide** (traço 2px, cantos arredondados, sem preenchimento).
 Estrutura baseada no BooDark 1.2.0 (Bootstrap 5.3) e nas convenções oficiais
-de temas do phpMyAdmin 5.2.
+de temas do dbAdmin 5.2.
 
 É a variante dark do tema **dev-pmo** (claro): instale os dois lado a lado e
-alterne entre eles na página de aparência do phpMyAdmin.
+alterne entre eles na página de aparência do dbAdmin.
 
 ## Instalação
 
 1. Extraia o arquivo `dev-pmo-dark-1.0.0.zip`; ele cria a pasta `dev-pmo-dark/`.
 2. Copie a pasta `dev-pmo-dark/` para o diretório `themes/` da sua instalação
-   do phpMyAdmin:
+   do dbAdmin:
 
    ```
-   phpMyAdmin/themes/dev-pmo-dark/
+   dbAdmin/themes/dev-pmo-dark/
    ```
 
-3. Na página inicial do phpMyAdmin, abra **Aparência geral → Tema** e
+3. Na página inicial do dbAdmin, abra **Aparência geral → Tema** e
    selecione **dev-pmo-dark**. A escolha fica salva no seu navegador.
 
-Não remova os temas padrão (`pmahomme`): o phpMyAdmin faz fallback para
+Não remova os temas padrão (`pmahomme`): o dbAdmin faz fallback para
 eles quando um tema não inclui algum ícone ou estilo.
 
 ## Paleta (Tailwind, dark mode)
@@ -79,7 +79,7 @@ npm run build:all
 
 ## Compatibilidade
 
-- phpMyAdmin **5.2.x**
+- dbAdmin **5.2.x**
 - Bootstrap 5.3.8 (compilado dentro do tema)
 - Suporte a idiomas da direita para a esquerda via `css/theme.rtl.css`
 

@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Bool2Text Transformations plugin for phpMyAdmin
+ * Text Plain Bool2Text Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

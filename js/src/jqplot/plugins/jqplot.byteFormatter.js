@@ -1,7 +1,7 @@
 /**
  * jqplot formatter for byte values
  *
- * @package phpMyAdmin
+ * @package dbAdmin
  */
 (function ($) {
     'use strict';

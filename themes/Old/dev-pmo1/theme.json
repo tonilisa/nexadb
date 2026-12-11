@@ -1,0 +1,7 @@
+{
+    "name": "Dev-Pmo",
+    "version": "1.0.0",
+    "description": "Modern, minimalist dark theme with indigo accents for dbAdmin",
+    "author": "AC-Silva",
+    "supports": ["5.2"]
+}

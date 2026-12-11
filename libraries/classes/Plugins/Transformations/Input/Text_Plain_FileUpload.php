@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain File Upload Input Transformations plugin for phpMyAdmin
+ * Text Plain File Upload Input Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

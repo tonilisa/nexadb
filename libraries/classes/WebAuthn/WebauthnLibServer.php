@@ -40,7 +40,7 @@ final class WebauthnLibServer implements Server
     public function getCredentialCreationOptions(string $userName, string $userId, string $relyingPartyId): array
     {
         $userEntity = new PublicKeyCredentialUserEntity($userName, $userId, $userName);
-        $relyingPartyEntity = new PublicKeyCredentialRpEntity('phpMyAdmin (' . $relyingPartyId . ')', $relyingPartyId);
+        $relyingPartyEntity = new PublicKeyCredentialRpEntity('dbAdmin (' . $relyingPartyId . ')', $relyingPartyId);
         $publicKeyCredentialSourceRepository = $this->createPublicKeyCredentialSourceRepository();
         $server = new WebauthnServer($relyingPartyEntity, $publicKeyCredentialSourceRepository);
         $publicKeyCredentialCreationOptions = $server->generatePublicKeyCredentialCreationOptions(
@@ -78,7 +78,7 @@ final class WebauthnLibServer implements Server
         array $allowedCredentials
     ): array {
         $userEntity = new PublicKeyCredentialUserEntity($userName, $userId, $userName);
-        $relyingPartyEntity = new PublicKeyCredentialRpEntity('phpMyAdmin (' . $relyingPartyId . ')', $relyingPartyId);
+        $relyingPartyEntity = new PublicKeyCredentialRpEntity('dbAdmin (' . $relyingPartyId . ')', $relyingPartyId);
         $publicKeyCredentialSourceRepository = $this->createPublicKeyCredentialSourceRepository();
         $server = new WebauthnServer($relyingPartyEntity, $publicKeyCredentialSourceRepository);
         $credentialSources = $publicKeyCredentialSourceRepository->findAllForUserEntity($userEntity);
@@ -132,7 +132,7 @@ final class WebauthnLibServer implements Server
             $this->twofactor->user
         );
         $host = $request->getUri()->getHost();
-        $relyingPartyEntity = new PublicKeyCredentialRpEntity('phpMyAdmin (' . $host . ')', $host);
+        $relyingPartyEntity = new PublicKeyCredentialRpEntity('dbAdmin (' . $host . ')', $host);
         $publicKeyCredentialSourceRepository = $this->createPublicKeyCredentialSourceRepository();
         $server = new WebauthnServer($relyingPartyEntity, $publicKeyCredentialSourceRepository);
         $requestOptions = PublicKeyCredentialRequestOptions::createFromArray([
@@ -162,11 +162,11 @@ final class WebauthnLibServer implements Server
         Assert::isArray($creationOptions['user']);
         Assert::keyExists($creationOptions['user'], 'id');
         $host = $request->getUri()->getHost();
-        $relyingPartyEntity = new PublicKeyCredentialRpEntity('phpMyAdmin (' . $host . ')', $host);
+        $relyingPartyEntity = new PublicKeyCredentialRpEntity('dbAdmin (' . $host . ')', $host);
         $publicKeyCredentialSourceRepository = $this->createPublicKeyCredentialSourceRepository();
         $server = new WebauthnServer($relyingPartyEntity, $publicKeyCredentialSourceRepository);
         $creationOptionsArray = [
-            'rp' => ['name' => 'phpMyAdmin (' . $host . ')', 'id' => $host],
+            'rp' => ['name' => 'dbAdmin (' . $host . ')', 'id' => $host],
             'pubKeyCredParams' => [
                 ['alg' => -257, 'type' => 'public-key'], // RS256
                 ['alg' => -259, 'type' => 'public-key'], // RS512

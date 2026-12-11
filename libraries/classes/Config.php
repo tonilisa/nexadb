@@ -422,7 +422,7 @@ class Config
     {
         global $isMinimumCommon;
 
-        // index.php should load these settings, so that phpmyadmin.css.php
+        // index.php should load these settings, so that dbAdmin.css.php
         // will have everything available in session cache
         $server = $GLOBALS['server'] ?? (! empty($GLOBALS['cfg']['ServerDefault'])
                 ? $GLOBALS['cfg']['ServerDefault']
@@ -825,7 +825,7 @@ class Config
     }
 
     /**
-     * Get phpMyAdmin root path
+     * Get dbAdmin root path
      *
      * @staticvar string|null $cookie_path
      */
@@ -1038,7 +1038,7 @@ class Config
 
         Core::fatalError(
             sprintf(
-                'Failed to load phpMyAdmin configuration (%s:%s): %s',
+                'Failed to load dbAdmin configuration (%s:%s): %s',
                 Error::relPath($error['file']),
                 $error['line'],
                 $error['message']

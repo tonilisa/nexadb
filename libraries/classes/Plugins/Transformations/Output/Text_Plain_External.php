@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain External Transformations plugin for phpMyAdmin
+ * Text Plain External Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

@@ -1,6 +1,6 @@
 <?php
 /**
- * Application OctetStream Hex Transformations plugin for phpMyAdmin
+ * Application OctetStream Hex Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

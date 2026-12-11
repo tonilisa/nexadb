@@ -658,7 +658,7 @@ interface DbalInterface
     public function getKillQuery(int $process): string;
 
     /**
-     * Get the phpmyadmin database manager
+     * Get the dbAdmin database manager
      */
     public function getSystemDatabase(): SystemDatabase;
 

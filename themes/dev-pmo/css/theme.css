@@ -2232,7 +2232,7 @@ textarea.form-control-lg {
   display: block;
   width: 100%;
   padding: 0.45rem 2.25rem 0.45rem 0.75rem;
-  font-size: 0.9375rem;
+  font-size: 0.8175rem;
   font-weight: 400;
   line-height: 1.5;
   color: var(--bs-body-color);
@@ -12976,7 +12976,7 @@ li.fast_filter.db_fast_filter {
 
 input[type=text]:not(.form-control), input[type=password]:not(.form-control), input[type=number]:not(.form-control) {
   display: inline-block;
-  padding: 0.45rem 0.75rem;
+  padding: 0.25rem 0.75rem;
   font-weight: 400;
   line-height: 1.5;
   color: var(--bs-body-color);
@@ -12984,7 +12984,7 @@ input[type=text]:not(.form-control), input[type=password]:not(.form-control), in
   background-color: #ffffff;
   background-clip: padding-box;
   border: var(--bs-border-width) solid #d1d5db;
-  font-size: 0.9375rem;
+  font-size: 0.8175rem;
   border-radius: 0.375rem;
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
 }

@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain SQL Transformations plugin for phpMyAdmin
+ * Text Plain SQL Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

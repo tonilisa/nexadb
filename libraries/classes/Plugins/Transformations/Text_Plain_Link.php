@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Link Transformations plugin for phpMyAdmin
+ * Text Plain Link Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

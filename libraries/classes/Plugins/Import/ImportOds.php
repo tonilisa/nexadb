@@ -1,6 +1,6 @@
 <?php
 /**
- * OpenDocument Spreadsheet import plugin for phpMyAdmin
+ * OpenDocument Spreadsheet import plugin for dbAdmin
  *
  * @todo       Pretty much everything
  * @todo       Importing of accented characters seems to fail

@@ -51,20 +51,20 @@ class __TwigTemplate_0654d0f0ac1648507925f63c97b7b67ec3495487d10905152a8bd255d49
                 // line 7
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["self_url"] ?? null), "html", null, true);
                 yield "\" title=\"";
-yield _gettext("Open new phpMyAdmin window");
+yield _gettext("Open new dbAdmin window");
                 yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
         ";
                 // line 8
                 if (PhpMyAdmin\Util::showIcons("TabsMode")) {
                     // line 9
                     yield "          ";
-                    yield PhpMyAdmin\Html\Generator::getImage("window-new", _gettext("Open new phpMyAdmin window"));
+                    yield PhpMyAdmin\Html\Generator::getImage("window-new", _gettext("Open new dbAdmin window"));
                     yield "
         ";
                 } else {
                     // line 11
                     yield "          ";
-yield _gettext("Open new phpMyAdmin window");
+yield _gettext("Open new dbAdmin window");
                     // line 12
                     yield "        ";
                 }
@@ -94,12 +94,12 @@ yield _gettext("Open new phpMyAdmin window");
                 yield "    <div id=\"pma_demo\" class=\"d-print-none\">
       ";
                 // line 25
-                $___internal_parse_34_ = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
+                $___internal_parse_1_ = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
                     // line 26
                     yield "        <a href=\"";
                     yield PhpMyAdmin\Url::getFromRoute("/");
                     yield "\">";
-yield _gettext("phpMyAdmin Demo Server");
+yield _gettext("dbAdmin Demo Server");
                     yield ":</a>
         ";
                     // line 27
@@ -143,7 +143,7 @@ yield _gettext("Git information missing!");
                     return; yield '';
                 })())) ? '' : new Markup($tmp, $this->env->getCharset());
                 // line 25
-                yield $this->env->getFilter('notice')->getCallable()($___internal_parse_34_);
+                yield $this->env->getFilter('notice')->getCallable()($___internal_parse_1_);
                 // line 39
                 yield "    </div>
   ";

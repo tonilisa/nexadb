@@ -1,6 +1,6 @@
 <?php
 /**
- * HTTP Authentication plugin for phpMyAdmin.
+ * HTTP Authentication plugin for dbAdmin.
  * NOTE: Requires PHP loaded as a Apache module.
  */
 
@@ -63,7 +63,7 @@ class AuthenticationHttp extends AuthenticationPlugin
                 $server_message = $GLOBALS['cfg']['Server']['verbose'];
             }
 
-            $realm_message = 'phpMyAdmin ' . $server_message;
+            $realm_message = 'dbAdmin ' . $server_message;
         } else {
             $realm_message = $GLOBALS['cfg']['Server']['auth_http_realm'];
         }
@@ -84,7 +84,7 @@ class AuthenticationHttp extends AuthenticationPlugin
         $header->setBodyId('loginform');
 
         $response->addHTML('<h1>');
-        $response->addHTML(sprintf(__('Welcome to %s'), ' phpMyAdmin'));
+        $response->addHTML(sprintf(__('Welcome to %s'), ' dbAdmin'));
         $response->addHTML('</h1>');
         $response->addHTML('<h3>');
         $response->addHTML(

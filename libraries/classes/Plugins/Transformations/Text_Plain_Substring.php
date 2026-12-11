@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Substring Transformations plugin for phpMyAdmin
+ * Text Plain Substring Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

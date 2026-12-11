@@ -1,6 +1,6 @@
 <?php
 /**
- * Image JPEG Upload Input Transformations plugin for phpMyAdmin
+ * Image JPEG Upload Input Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

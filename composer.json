@@ -15,7 +15,7 @@
     "license": "GPL-2.0-only",
     "authors": [
         {
-            "name": "The phpMyAdmin Team",
+            "name": "The dbAdmin Team",
             "email": "developers@phpmyadmin.net",
             "homepage": "https://www.phpmyadmin.net/team/"
         }

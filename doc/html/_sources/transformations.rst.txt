@@ -16,18 +16,18 @@ Introduction
 To enable transformations, you have to set up the ``column_info``
 table and the proper directives. Please see the :ref:`config` on how to do so.
 
-phpMyAdmin has two different types of transformations: browser display
+dbAdmin has two different types of transformations: browser display
 transformations, which affect only how the data is shown when browsing
-through phpMyAdmin; and input transformations, which affect a value
-prior to being inserted through phpMyAdmin.
+through dbAdmin; and input transformations, which affect a value
+prior to being inserted through dbAdmin.
 You can apply different transformations to the contents of each
 column. Each transformation has options to define how it will affect the
 stored data.
 
 Say you have a column ``filename`` which contains a filename. Normally
-you would see in phpMyAdmin only this filename. Using display transformations
+you would see in dbAdmin only this filename. Using display transformations
 you can transform that filename into a HTML link, so you can click
-inside of the phpMyAdmin structure on the column's link and will see
+inside of the dbAdmin structure on the column's link and will see
 the file displayed in a new browser window. Using transformation
 options you can also specify strings to append/prepend to a string or
 the format you want the output stored in.
@@ -41,7 +41,7 @@ transformation that is available on your system.
 
 For a tutorial on how to effectively use transformations, see our
 `Link section <https://www.phpmyadmin.net/docs/>`_ on the
-official phpMyAdmin homepage.
+official dbAdmin homepage.
 
 .. _transformationshowto:
 
@@ -91,7 +91,7 @@ They are called ':term:`Media type`', 'Browser transformation' and
   with the instructions above for "Browser display transformation" except
   these these affect the data before insertion in to the database. These are
   most commonly used to either provide a specialized editor (for example, using
-  the phpMyAdmin SQL editor interface) or selector (such as for uploading an image).
+  the dbAdmin SQL editor interface) or selector (such as for uploading an image).
   It's also possible to manipulate the data such as converting an IPv4 address to binary
   or parsing it through a regular expression.
 * Finally, 'Input transformation options' is the equivalent of the "Browser display

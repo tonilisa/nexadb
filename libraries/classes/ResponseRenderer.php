@@ -506,7 +506,7 @@ class ResponseRenderer
         $this->getFooter()->setMinimal();
         $header = $this->getHeader();
         $header->setBodyId('loginform');
-        $header->setTitle('phpMyAdmin');
+        $header->setTitle('dbAdmin');
         $header->disableMenuAndConsole();
         $header->disableWarnings();
 

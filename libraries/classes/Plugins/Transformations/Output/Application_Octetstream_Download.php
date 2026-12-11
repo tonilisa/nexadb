@@ -1,6 +1,6 @@
 <?php
 /**
- * Application OctetStream Download Transformations plugin for phpMyAdmin
+ * Application OctetStream Download Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

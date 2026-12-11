@@ -92,7 +92,7 @@ class Logging
         $message = self::getLogMessage($user, $status);
         if ($log_file === 'syslog') {
             if (function_exists('syslog')) {
-                @openlog('phpMyAdmin', LOG_NDELAY | LOG_PID, LOG_AUTHPRIV);
+                @openlog('dbAdmin', LOG_NDELAY | LOG_PID, LOG_AUTHPRIV);
                 @syslog(LOG_WARNING, $message);
                 closelog();
             }
@@ -102,7 +102,7 @@ class Logging
             @error_log($message, 4);
         } else {
             @error_log(
-                date('M d H:i:s') . ' phpmyadmin: ' . $message . "\n",
+                date('M d H:i:s') . ' dbAdmin: ' . $message . "\n",
                 3,
                 $log_file
             );

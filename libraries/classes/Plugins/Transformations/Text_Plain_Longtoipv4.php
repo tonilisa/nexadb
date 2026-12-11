@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Long To IPv4 Transformations plugin for phpMyAdmin
+ * Text Plain Long To IPv4 Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

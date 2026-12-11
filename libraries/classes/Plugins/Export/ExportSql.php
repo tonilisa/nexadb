@@ -753,7 +753,7 @@ class ExportSql extends ExportPlugin
             unset($tmpCompat);
         }
 
-        $head = $this->exportComment('phpMyAdmin SQL Dump')
+        $head = $this->exportComment('dbAdmin SQL Dump')
             . $this->exportComment('version ' . Version::VERSION)
             . $this->exportComment('https://www.phpmyadmin.net/')
             . $this->exportComment();

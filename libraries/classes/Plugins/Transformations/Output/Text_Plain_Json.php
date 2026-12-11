@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain JSON Transformations plugin for phpMyAdmin
+ * Text Plain JSON Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

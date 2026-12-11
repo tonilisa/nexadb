@@ -1,6 +1,6 @@
 <?php
 /**
- * This class extends ShapeFile class to cater the following phpMyAdmin
+ * This class extends ShapeFile class to cater the following dbAdmin
  * specific requirements.
  */
 

@@ -1,7 +1,0 @@
-{
-    "name": "Dev-Pmo",
-    "version": "1.0.0",
-    "description": "Modern, minimalist dark theme with indigo accents for phpMyAdmin",
-    "author": "AC-Silva",
-    "supports": ["5.2"]
-}

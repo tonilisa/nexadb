@@ -1,9 +1,9 @@
 <?php
 /**
- * Single signon for phpMyAdmin
+ * Single signon for dbAdmin
  *
  * This is just example how to use script based single signon with
- * phpMyAdmin, it is not intended to be perfect code and look, only
+ * dbAdmin, it is not intended to be perfect code and look, only
  * shows how you can integrate this functionality in your application.
  */
 

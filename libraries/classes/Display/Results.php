@@ -2211,12 +2211,12 @@ class Results
 
         // Correction University of Virginia 19991216 in the while below
         // Previous code assumed that all tables have keys, specifically that
-        // the phpMyAdmin GUI should support row delete/edit only for such
+        // the dbAdmin GUI should support row delete/edit only for such
         // tables.
         // Although always using keys is arguably the prescribed way of
         // defining a relational table, it is not required. This will in
         // particular be violated by the novice.
-        // We want to encourage phpMyAdmin usage by such novices. So the code
+        // We want to encourage dbAdmin usage by such novices. So the code
         // below has been changed to conditionally work as before when the
         // table being displayed has one or more keys; but to display
         // delete/edit options correctly for tables without keys.
@@ -4060,7 +4060,7 @@ class Results
     {
         // To be able to later display a link to the related table,
         // we verify both types of relations: either those that are
-        // native foreign keys or those defined in the phpMyAdmin
+        // native foreign keys or those defined in the dbAdmin
         // configuration storage. If no PMA storage, we won't be able
         // to use the "column to display" notion (for example show
         // the name related to a numeric id).

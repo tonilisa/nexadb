@@ -44,7 +44,7 @@ class __TwigTemplate_88d9c52cb124f67c3cbdaa0f035537537e97bf409b50028b28493c05b6b
             // line 4
             yield "  <div class=\"card mb-4\">
     <div class=\"card-header\">";
-yield _gettext("phpMyAdmin Demo Server");
+yield _gettext("dbAdmin Demo Server");
             // line 5
             yield "</div>
     <div class=\"card-body\">

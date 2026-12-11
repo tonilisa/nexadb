@@ -507,7 +507,7 @@ class Error extends Message
     }
 
     /**
-     * return short relative path to phpMyAdmin basedir
+     * return short relative path to dbAdmin basedir
      *
      * prevent path disclosure in error message,
      * and make users feel safe to submit error reports

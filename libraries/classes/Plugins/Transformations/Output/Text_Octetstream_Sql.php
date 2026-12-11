@@ -1,6 +1,6 @@
 <?php
 /**
- * Blob SQL Transformations plugin for phpMyAdmin
+ * Blob SQL Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

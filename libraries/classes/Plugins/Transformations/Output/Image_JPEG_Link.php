@@ -1,6 +1,6 @@
 <?php
 /**
- * Image JPEG Link Transformations plugin for phpMyAdmin
+ * Image JPEG Link Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

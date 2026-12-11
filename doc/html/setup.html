@@ -6,7 +6,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 
-    <title>Installation &#8212; phpMyAdmin 5.2.3 documentation</title>
+    <title>Installation &#8212; dbAdmin 5.2.3 documentation</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="_static/classic.css" />
     
@@ -35,7 +35,7 @@
         <li class="right" >
           <a href="require.html" title="Requirements"
              accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">phpMyAdmin 5.2.3 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">dbAdmin 5.2.3 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Installation</a></li> 
       </ul>
     </div>  
@@ -47,23 +47,23 @@
             
   <section id="installation">
 <span id="setup"></span><h1>Installation<a class="headerlink" href="#installation" title="Permalink to this heading">¶</a></h1>
-<p>phpMyAdmin does not apply any special security methods to the MySQL
+<p>dbAdmin does not apply any special security methods to the MySQL
 database server. It is still the system administrator’s job to grant
-permissions on the MySQL databases properly. phpMyAdmin’s <span class="guilabel">Users</span>
+permissions on the MySQL databases properly. dbAdmin’s <span class="guilabel">Users</span>
 page can be used for this.</p>
 <section id="linux-distributions">
 <h2>Linux distributions<a class="headerlink" href="#linux-distributions" title="Permalink to this heading">¶</a></h2>
-<p>phpMyAdmin is included in most Linux distributions. It is recommended to use
+<p>dbAdmin is included in most Linux distributions. It is recommended to use
 distribution packages when possible - they usually provide integration to your
 distribution and you will automatically get security updates from your distribution.</p>
 <section id="debian-and-ubuntu">
 <span id="debian-package"></span><h3>Debian and Ubuntu<a class="headerlink" href="#debian-and-ubuntu" title="Permalink to this heading">¶</a></h3>
-<p>Most Debian and Ubuntu versions include a phpMyAdmin package, but be aware that
-the configuration file is maintained in <code class="docutils literal notranslate"><span class="pre">/etc/phpmyadmin</span></code> and may differ in
-some ways from the official phpMyAdmin documentation. Specifically, it does:</p>
+<p>Most Debian and Ubuntu versions include a dbAdmin package, but be aware that
+the configuration file is maintained in <code class="docutils literal notranslate"><span class="pre">/etc/dbAdmin</span></code> and may differ in
+some ways from the official dbAdmin documentation. Specifically, it does:</p>
 <ul class="simple">
 <li><p>Configuration of a web server (works for Apache and lighttpd).</p></li>
-<li><p>Creating of <a class="reference internal" href="#linked-tables"><span class="std std-ref">phpMyAdmin configuration storage</span></a> using dbconfig-common.</p></li>
+<li><p>Creating of <a class="reference internal" href="#linked-tables"><span class="std std-ref">dbAdmin configuration storage</span></a> using dbconfig-common.</p></li>
 <li><p>Securing setup script, see <a class="reference internal" href="#debian-setup"><span class="std std-ref">Setup script on Debian, Ubuntu and derivatives</span></a>.</p></li>
 </ul>
 <p>More specific details about installing Debian or Ubuntu packages are available
@@ -71,47 +71,47 @@ some ways from the official phpMyAdmin documentation. Specifically, it does:</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <p>More information can be found in <a class="reference external" href="https://salsa.debian.org/phpmyadmin-team/phpmyadmin/blob/debian/latest/debian/README.Debian">README.Debian</a>
-(it is installed as <code class="file docutils literal notranslate"><span class="pre">/usr/share/doc/phpmyadmin/README.Debian</span></code> with the package).</p>
+(it is installed as <code class="file docutils literal notranslate"><span class="pre">/usr/share/doc/dbAdmin/README.Debian</span></code> with the package).</p>
 </div>
 </section>
 <section id="opensuse">
 <h3>OpenSUSE<a class="headerlink" href="#opensuse" title="Permalink to this heading">¶</a></h3>
-<p>OpenSUSE already comes with phpMyAdmin package, just install packages from
-the <a class="reference external" href="https://software.opensuse.org/package/phpMyAdmin">openSUSE Build Service</a>.</p>
+<p>OpenSUSE already comes with dbAdmin package, just install packages from
+the <a class="reference external" href="https://software.opensuse.org/package/phpmyadmin">openSUSE Build Service</a>.</p>
 </section>
 <section id="gentoo">
 <h3>Gentoo<a class="headerlink" href="#gentoo" title="Permalink to this heading">¶</a></h3>
-<p>Gentoo ships the phpMyAdmin package, both in a near-stock configuration as well
-as in a <code class="docutils literal notranslate"><span class="pre">webapp-config</span></code> configuration. Use <code class="docutils literal notranslate"><span class="pre">emerge</span> <span class="pre">dev-db/phpmyadmin</span></code> to
+<p>Gentoo ships the dbAdmin package, both in a near-stock configuration as well
+as in a <code class="docutils literal notranslate"><span class="pre">webapp-config</span></code> configuration. Use <code class="docutils literal notranslate"><span class="pre">emerge</span> <span class="pre">dev-db/dbAdmin</span></code> to
 install.</p>
 </section>
 <section id="mandriva">
 <h3>Mandriva<a class="headerlink" href="#mandriva" title="Permalink to this heading">¶</a></h3>
-<p>Mandriva ships the phpMyAdmin package in their <code class="docutils literal notranslate"><span class="pre">contrib</span></code> branch and can be
+<p>Mandriva ships the dbAdmin package in their <code class="docutils literal notranslate"><span class="pre">contrib</span></code> branch and can be
 installed via the usual Control Center.</p>
 </section>
 <section id="fedora">
 <h3>Fedora<a class="headerlink" href="#fedora" title="Permalink to this heading">¶</a></h3>
-<p>Fedora ships the phpMyAdmin package, but be aware that the configuration file
-is maintained in <code class="docutils literal notranslate"><span class="pre">/etc/phpMyAdmin/</span></code> and may differ in some ways from the
-official phpMyAdmin documentation.</p>
+<p>Fedora ships the dbAdmin package, but be aware that the configuration file
+is maintained in <code class="docutils literal notranslate"><span class="pre">/etc/dbAdmin/</span></code> and may differ in some ways from the
+official dbAdmin documentation.</p>
 </section>
 <section id="red-hat-enterprise-linux">
 <h3>Red Hat Enterprise Linux<a class="headerlink" href="#red-hat-enterprise-linux" title="Permalink to this heading">¶</a></h3>
 <p>Red Hat Enterprise Linux itself and thus derivatives like CentOS don’t
-ship phpMyAdmin, but the Fedora-driven repository
+ship dbAdmin, but the Fedora-driven repository
 <a class="reference external" href="https://docs.fedoraproject.org/en-US/epel/">Extra Packages for Enterprise Linux (EPEL)</a>
 is doing so, if it’s
 <a class="reference external" href="https://fedoraproject.org/wiki/EPEL/FAQ#howtouse">enabled</a>.
 But be aware that the configuration file is maintained in
-<code class="docutils literal notranslate"><span class="pre">/etc/phpMyAdmin/</span></code> and may differ in some ways from the
-official phpMyAdmin documentation.</p>
+<code class="docutils literal notranslate"><span class="pre">/etc/dbAdmin/</span></code> and may differ in some ways from the
+official dbAdmin documentation.</p>
 </section>
 </section>
 <section id="installing-on-windows">
 <h2>Installing on Windows<a class="headerlink" href="#installing-on-windows" title="Permalink to this heading">¶</a></h2>
-<p>The easiest way to get phpMyAdmin on Windows is using third party products
-which include phpMyAdmin together with a database and web server such as
+<p>The easiest way to get dbAdmin on Windows is using third party products
+which include dbAdmin together with a database and web server such as
 <a class="reference external" href="https://www.apachefriends.org/index.html">XAMPP</a>.</p>
 <p>You can find more of such options at <a class="reference external" href="https://en.wikipedia.org/wiki/List_of_AMP_packages">Wikipedia</a>.</p>
 </section>
@@ -124,7 +124,7 @@ which include phpMyAdmin together with a database and web server such as
 <li><p><a class="reference external" href="https://nodejs.org/en/download/">Node.js</a> (version 12 or higher)</p></li>
 <li><p><a class="reference external" href="https://classic.yarnpkg.com/en/docs/install">Yarn</a></p></li>
 </ul>
-<p>You can clone current phpMyAdmin source from
+<p>You can clone current dbAdmin source from
 <code class="docutils literal notranslate"><span class="pre">https://github.com/phpmyadmin/phpmyadmin.git</span></code>:</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/phpmyadmin/phpmyadmin.git
 </pre></div>
@@ -145,7 +145,7 @@ by invoking:</p>
 </section>
 <section id="installing-using-composer">
 <span id="composer"></span><h2>Installing using Composer<a class="headerlink" href="#installing-using-composer" title="Permalink to this heading">¶</a></h2>
-<p>You can install phpMyAdmin using the <a class="reference external" href="https://getcomposer.org/">Composer tool</a>, since 4.7.0 the releases
+<p>You can install phpmyadmin using the <a class="reference external" href="https://getcomposer.org/">Composer tool</a>, since 4.7.0 the releases
 are automatically mirrored to the default <a class="reference external" href="https://packagist.org/">Packagist</a> repository.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -154,7 +154,7 @@ separately from the releases, so the content doesn’t have to be
 100% same as when you download the tarball. There should be no
 functional differences though.</p>
 </div>
-<p>To install phpMyAdmin simply run:</p>
+<p>To install dbAdmin simply run:</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>composer<span class="w"> </span>create-project<span class="w"> </span>phpmyadmin/phpmyadmin
 </pre></div>
 </div>
@@ -167,20 +167,20 @@ the release tarballs and is available at
 </section>
 <section id="installing-using-docker">
 <span id="docker"></span><h2>Installing using Docker<a class="headerlink" href="#installing-using-docker" title="Permalink to this heading">¶</a></h2>
-<p>phpMyAdmin comes with a <a class="reference external" href="https://hub.docker.com/_/phpmyadmin">Docker official image</a>, which you can easily deploy. You can
+<p>phpmyadmin comes with a <a class="reference external" href="https://hub.docker.com/_/phpmyadmin">Docker official image</a>, which you can easily deploy. You can
 download it using:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>pull<span class="w"> </span>phpmyadmin
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>pull<span class="w"> </span>dbAdmin
 </pre></div>
 </div>
-<p>The phpMyAdmin server will listen on port 80. It supports several ways of
+<p>The dbAdmin server will listen on port 80. It supports several ways of
 configuring the link to the database server, either by Docker’s link feature
-by linking your database container to <code class="docutils literal notranslate"><span class="pre">db</span></code> for phpMyAdmin (by specifying
+by linking your database container to <code class="docutils literal notranslate"><span class="pre">db</span></code> for dbAdmin (by specifying
 <code class="docutils literal notranslate"><span class="pre">--link</span> <span class="pre">your_db_host:db</span></code>) or by environment variables (in this case it’s up
-to you to set up networking in Docker to allow the phpMyAdmin container to access
+to you to set up networking in Docker to allow the dbAdmin container to access
 the database container over the network).</p>
 <section id="docker-environment-variables">
 <span id="docker-vars"></span><h3>Docker environment variables<a class="headerlink" href="#docker-environment-variables" title="Permalink to this heading">¶</a></h3>
-<p>You can configure several phpMyAdmin features using environment variables:</p>
+<p>You can configure several dbAdmin features using environment variables:</p>
 <dl class="std envvar">
 <dt class="sig sig-object std" id="envvar-PMA_ARBITRARY">
 <span class="sig-name descname"><span class="pre">PMA_ARBITRARY</span></span><a class="headerlink" href="#envvar-PMA_ARBITRARY" title="Permalink to this definition">¶</a></dt>
@@ -279,7 +279,7 @@ the database container over the network).</p>
 <dt class="sig sig-object std" id="envvar-PMA_ABSOLUTE_URI">
 <span class="sig-name descname"><span class="pre">PMA_ABSOLUTE_URI</span></span><a class="headerlink" href="#envvar-PMA_ABSOLUTE_URI" title="Permalink to this definition">¶</a></dt>
 <dd><p>The fully-qualified path (<code class="docutils literal notranslate"><span class="pre">https://pma.example.net/</span></code>) where the reverse
-proxy makes phpMyAdmin available.</p>
+proxy makes dbAdmin available.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <p><span class="target" id="index-7"></span><a class="reference internal" href="config.html#cfg_PmaAbsoluteUri"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['PmaAbsoluteUri']</span></code></a></p>
@@ -314,7 +314,7 @@ When <cite>false</cite>, history is stored in the browser and is cleared when lo
 <dl class="std envvar">
 <dt class="sig sig-object std" id="envvar-PMA_CONTROLHOST">
 <span class="sig-name descname"><span class="pre">PMA_CONTROLHOST</span></span><a class="headerlink" href="#envvar-PMA_CONTROLHOST" title="Permalink to this definition">¶</a></dt>
-<dd><p>When set, this points to an alternate database host used for storing the “<a class="reference internal" href="#linked-tables"><span class="std std-ref">phpMyAdmin configuration storage</span></a>” database.</p>
+<dd><p>When set, this points to an alternate database host used for storing the “<a class="reference internal" href="#linked-tables"><span class="std std-ref">dbAdmin configuration storage</span></a>” database.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <p><span class="target" id="index-12"></span><a class="reference internal" href="config.html#cfg_Servers_controlhost"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['controlhost']</span></code></a></p>
@@ -324,7 +324,7 @@ When <cite>false</cite>, history is stored in the browser and is cleared when lo
 <dl class="std envvar">
 <dt class="sig sig-object std" id="envvar-PMA_CONTROLUSER">
 <span class="sig-name descname"><span class="pre">PMA_CONTROLUSER</span></span><a class="headerlink" href="#envvar-PMA_CONTROLUSER" title="Permalink to this definition">¶</a></dt>
-<dd><p>Defines the username for phpMyAdmin to use for the “<a class="reference internal" href="#linked-tables"><span class="std std-ref">phpMyAdmin configuration storage</span></a>” database.</p>
+<dd><p>Defines the username for dbAdmin to use for the “<a class="reference internal" href="#linked-tables"><span class="std std-ref">dbAdmin configuration storage</span></a>” database.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <p><span class="target" id="index-13"></span><a class="reference internal" href="config.html#cfg_Servers_controluser"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['controluser']</span></code></a></p>
@@ -334,7 +334,7 @@ When <cite>false</cite>, history is stored in the browser and is cleared when lo
 <dl class="std envvar">
 <dt class="sig sig-object std" id="envvar-PMA_CONTROLPASS">
 <span class="sig-name descname"><span class="pre">PMA_CONTROLPASS</span></span><a class="headerlink" href="#envvar-PMA_CONTROLPASS" title="Permalink to this definition">¶</a></dt>
-<dd><p>Defines the password for phpMyAdmin to use for the “<a class="reference internal" href="#linked-tables"><span class="std std-ref">phpMyAdmin configuration storage</span></a>” database.</p>
+<dd><p>Defines the password for dbAdmin to use for the “<a class="reference internal" href="#linked-tables"><span class="std std-ref">dbAdmin configuration storage</span></a>” database.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <p><span class="target" id="index-14"></span><a class="reference internal" href="config.html#cfg_Servers_controlpass"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['controlpass']</span></code></a></p>
@@ -354,11 +354,11 @@ When <cite>false</cite>, history is stored in the browser and is cleared when lo
 <dl class="std envvar">
 <dt class="sig sig-object std" id="envvar-PMA_PMADB">
 <span class="sig-name descname"><span class="pre">PMA_PMADB</span></span><a class="headerlink" href="#envvar-PMA_PMADB" title="Permalink to this definition">¶</a></dt>
-<dd><p>When set, define the name of the database to be used for the “<a class="reference internal" href="#linked-tables"><span class="std std-ref">phpMyAdmin configuration storage</span></a>” database.
+<dd><p>When set, define the name of the database to be used for the “<a class="reference internal" href="#linked-tables"><span class="std std-ref">dbAdmin configuration storage</span></a>” database.
 When not set, the advanced features are not enabled by default: they can still potentially be enabled by the user when logging in with the <a class="reference internal" href="#zeroconf"><span class="std std-ref">Zero configuration</span></a> feature.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Suggested values: <cite>phpmyadmin</cite> or <cite>pmadb</cite></p>
+<p>Suggested values: <cite>dbAdmin</cite> or <cite>pmadb</cite></p>
 </div>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
@@ -386,7 +386,7 @@ Set to any value (such as <cite>HIDE_PHP_VERSION=true</cite>).</p>
 <dl class="std envvar">
 <dt class="sig sig-object std" id="envvar-MEMORY_LIMIT">
 <span class="sig-name descname"><span class="pre">MEMORY_LIMIT</span></span><a class="headerlink" href="#envvar-MEMORY_LIMIT" title="Permalink to this definition">¶</a></dt>
-<dd><p>If set, this option will override the phpMyAdmin memory limit <span class="target" id="index-17"></span><a class="reference internal" href="config.html#cfg_MemoryLimit"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['MemoryLimit']</span></code></a> and PHP’s <cite>memory_limit</cite>.</p>
+<dd><p>If set, this option will override the dbAdmin memory limit <span class="target" id="index-17"></span><a class="reference internal" href="config.html#cfg_MemoryLimit"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['MemoryLimit']</span></code></a> and PHP’s <cite>memory_limit</cite>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Format as <cite>[0-9+](K,M,G)</cite> where <cite>K</cite> is for Kilobytes, <cite>M</cite> for Megabytes, <cite>G</cite> for Gigabytes and <cite>1K</cite> = 1024 bytes. Default value is <cite>512M</cite>.</p>
@@ -396,7 +396,7 @@ Set to any value (such as <cite>HIDE_PHP_VERSION=true</cite>).</p>
 <dl class="std envvar">
 <dt class="sig sig-object std" id="envvar-MAX_EXECUTION_TIME">
 <span class="sig-name descname"><span class="pre">MAX_EXECUTION_TIME</span></span><a class="headerlink" href="#envvar-MAX_EXECUTION_TIME" title="Permalink to this definition">¶</a></dt>
-<dd><p>If set, this option will override the maximum execution time in seconds for phpMyAdmin <span class="target" id="index-18"></span><a class="reference internal" href="config.html#cfg_ExecTimeLimit"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['ExecTimeLimit']</span></code></a> and PHP’s <cite>max_execution_time</cite>.</p>
+<dd><p>If set, this option will override the maximum execution time in seconds for dbAdmin <span class="target" id="index-18"></span><a class="reference internal" href="config.html#cfg_ExecTimeLimit"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['ExecTimeLimit']</span></code></a> and PHP’s <cite>max_execution_time</cite>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Format as <cite>[0-9+]</cite>. Default value is <cite>600</cite>.</p>
@@ -436,7 +436,7 @@ Set to any value (such as <cite>HIDE_PHP_VERSION=true</cite>).</p>
 <dl class="std envvar">
 <dt class="sig sig-object std" id="envvar-PMA_SSL_DIR">
 <span class="sig-name descname"><span class="pre">PMA_SSL_DIR</span></span><a class="headerlink" href="#envvar-PMA_SSL_DIR" title="Permalink to this definition">¶</a></dt>
-<dd><p>Define the path used for SSL files generated from environment variables, default value is <cite>/etc/phpmyadmin/ssl</cite>.</p>
+<dd><p>Define the path used for SSL files generated from environment variables, default value is <cite>/etc/dbAdmin/ssl</cite>.</p>
 </dd></dl>
 
 <dl class="std envvar">
@@ -594,11 +594,11 @@ or <a class="reference external" href="https://hub.docker.com/_/mysql">MySQL con
 </section>
 <section id="customizing-configuration">
 <span id="docker-custom"></span><h3>Customizing configuration<a class="headerlink" href="#customizing-configuration" title="Permalink to this heading">¶</a></h3>
-<p>Additionally configuration can be tweaked by <code class="file docutils literal notranslate"><span class="pre">/etc/phpmyadmin/config.user.inc.php</span></code>. If
+<p>Additionally configuration can be tweaked by <code class="file docutils literal notranslate"><span class="pre">/etc/dbAdmin/config.user.inc.php</span></code>. If
 this file exists, it will be loaded after configuration is generated from above
 environment variables, so you can override any configuration variable. This
 configuration can be added as a volume when invoking docker using
-<cite>-v /some/local/directory/config.user.inc.php:/etc/phpmyadmin/config.user.inc.php</cite> parameters.</p>
+<cite>-v /some/local/directory/config.user.inc.php:/etc/dbAdmin/config.user.inc.php</cite> parameters.</p>
 <p>Note that the supplied configuration file is applied after <a class="reference internal" href="#docker-vars"><span class="std std-ref">Docker environment variables</span></a>,
 but you can override any of the values.</p>
 <p>For example to change the default behavior of CSV export you can use the following
@@ -635,7 +635,7 @@ environment variables listed in <a class="reference internal" href="#docker-vars
 <section id="docker-volumes">
 <h3>Docker Volumes<a class="headerlink" href="#docker-volumes" title="Permalink to this heading">¶</a></h3>
 <p>You can use the following volumes to customize image behavior:</p>
-<p><code class="file docutils literal notranslate"><span class="pre">/etc/phpmyadmin/config.user.inc.php</span></code></p>
+<p><code class="file docutils literal notranslate"><span class="pre">/etc/dbAdmin/config.user.inc.php</span></code></p>
 <blockquote>
 <div><p>Can be used for additional settings, see the previous chapter for more details.</p>
 </div></blockquote>
@@ -646,42 +646,42 @@ for example when using <a class="reference internal" href="#auth-signon"><span c
 </div></blockquote>
 <p><code class="file docutils literal notranslate"><span class="pre">/www/themes/</span></code></p>
 <blockquote>
-<div><p>Directory where phpMyAdmin looks for themes. By default only those shipped
-with phpMyAdmin are included, but you can include additional phpMyAdmin
+<div><p>Directory where dbAdmin looks for themes. By default only those shipped
+with dbAdmin are included, but you can include additional dbAdmin
 themes (see <a class="reference internal" href="themes.html#themes"><span class="std std-ref">Custom Themes</span></a>) by using Docker volumes.</p>
 </div></blockquote>
 </section>
 <section id="docker-examples">
 <h3>Docker Examples<a class="headerlink" href="#docker-examples" title="Permalink to this heading">¶</a></h3>
-<p>To connect phpMyAdmin to a given server use:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>phpmyadmin<span class="w"> </span>-d<span class="w"> </span>-e<span class="w"> </span><span class="nv">PMA_HOST</span><span class="o">=</span>dbhost<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>phpmyadmin:latest
+<p>To connect dbAdmin to a given server use:</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>dbAdmin<span class="w"> </span>-d<span class="w"> </span>-e<span class="w"> </span><span class="nv">PMA_HOST</span><span class="o">=</span>dbhost<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>dbAdmin:latest
 </pre></div>
 </div>
-<p>To connect phpMyAdmin to more servers use:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>phpmyadmin<span class="w"> </span>-d<span class="w"> </span>-e<span class="w"> </span><span class="nv">PMA_HOSTS</span><span class="o">=</span>dbhost1,dbhost2,dbhost3<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>phpmyadmin:latest
+<p>To connect dbAdmin to more servers use:</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>dbAdmin<span class="w"> </span>-d<span class="w"> </span>-e<span class="w"> </span><span class="nv">PMA_HOSTS</span><span class="o">=</span>dbhost1,dbhost2,dbhost3<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>dbAdmin:latest
 </pre></div>
 </div>
 <p>To use arbitrary server option:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>phpmyadmin<span class="w"> </span>-d<span class="w"> </span>--link<span class="w"> </span>mysql_db_server:db<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>-e<span class="w"> </span><span class="nv">PMA_ARBITRARY</span><span class="o">=</span><span class="m">1</span><span class="w"> </span>phpmyadmin:latest
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>dbAdmin<span class="w"> </span>-d<span class="w"> </span>--link<span class="w"> </span>mysql_db_server:db<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>-e<span class="w"> </span><span class="nv">PMA_ARBITRARY</span><span class="o">=</span><span class="m">1</span><span class="w"> </span>dbAdmin:latest
 </pre></div>
 </div>
 <p>You can also link the database container using Docker:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>phpmyadmin<span class="w"> </span>-d<span class="w"> </span>--link<span class="w"> </span>mysql_db_server:db<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>phpmyadmin:latest
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>dbAdmin<span class="w"> </span>-d<span class="w"> </span>--link<span class="w"> </span>mysql_db_server:db<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>dbAdmin:latest
 </pre></div>
 </div>
 <p>Running with additional configuration:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>phpmyadmin<span class="w"> </span>-d<span class="w"> </span>--link<span class="w"> </span>mysql_db_server:db<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>-v<span class="w"> </span>/some/local/directory/config.user.inc.php:/etc/phpmyadmin/config.user.inc.php<span class="w"> </span>phpmyadmin:latest
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>dbAdmin<span class="w"> </span>-d<span class="w"> </span>--link<span class="w"> </span>mysql_db_server:db<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>-v<span class="w"> </span>/some/local/directory/config.user.inc.php:/etc/dbAdmin/config.user.inc.php<span class="w"> </span>dbAdmin:latest
 </pre></div>
 </div>
 <p>Running with additional themes:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>phpmyadmin<span class="w"> </span>-d<span class="w"> </span>--link<span class="w"> </span>mysql_db_server:db<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>-v<span class="w"> </span>/some/local/directory/custom/phpmyadmin/themeName/:/var/www/html/themes/themeName/<span class="w"> </span>phpmyadmin:latest
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--name<span class="w"> </span>dbAdmin<span class="w"> </span>-d<span class="w"> </span>--link<span class="w"> </span>mysql_db_server:db<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>-v<span class="w"> </span>/some/local/directory/custom/dbAdmin/themeName/:/var/www/html/themes/themeName/<span class="w"> </span>dbAdmin:latest
 </pre></div>
 </div>
 </section>
 <section id="using-docker-compose">
 <h3>Using docker-compose<a class="headerlink" href="#using-docker-compose" title="Permalink to this heading">¶</a></h3>
 <p>Alternatively, you can also use docker-compose with the docker-compose.yml from
-&lt;<a class="reference external" href="https://github.com/phpmyadmin/docker">https://github.com/phpmyadmin/docker</a>&gt;.  This will run phpMyAdmin with an
+&lt;<a class="reference external" href="https://github.com/phpmyadmin/docker">https://github.com/phpmyadmin/docker</a>&gt;.  This will run phpmyadmin with an
 arbitrary server - allowing you to specify MySQL/MariaDB server on the login page.</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>compose<span class="w"> </span>up<span class="w"> </span>-d
 </pre></div>
@@ -689,11 +689,11 @@ arbitrary server - allowing you to specify MySQL/MariaDB server on the login pag
 </section>
 <section id="customizing-configuration-file-using-docker-compose">
 <h3>Customizing configuration file using docker-compose<a class="headerlink" href="#customizing-configuration-file-using-docker-compose" title="Permalink to this heading">¶</a></h3>
-<p>You can use an external file to customize phpMyAdmin configuration and pass it
+<p>You can use an external file to customize dbAdmin configuration and pass it
 using the volumes directive:</p>
-<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nt">phpmyadmin</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">image</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">phpmyadmin:latest</span>
-<span class="w">    </span><span class="nt">container_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">phpmyadmin</span>
+<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nt">dbAdmin</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">image</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dbAdmin:latest</span>
+<span class="w">    </span><span class="nt">container_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dbAdmin</span>
 <span class="w">    </span><span class="nt">environment</span><span class="p">:</span>
 <span class="w">     </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PMA_ARBITRARY=1</span>
 <span class="w">    </span><span class="nt">restart</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">always</span>
@@ -701,8 +701,8 @@ using the volumes directive:</p>
 <span class="w">     </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">8080:80</span>
 <span class="w">    </span><span class="nt">volumes</span><span class="p">:</span>
 <span class="w">     </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/sessions</span>
-<span class="w">     </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">~/docker/phpmyadmin/config.user.inc.php:/etc/phpmyadmin/config.user.inc.php</span>
-<span class="w">     </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/custom/phpmyadmin/theme/:/www/themes/theme/</span>
+<span class="w">     </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">~/docker/dbAdmin/config.user.inc.php:/etc/dbAdmin/config.user.inc.php</span>
+<span class="w">     </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/custom/dbAdmin/theme/:/www/themes/theme/</span>
 </pre></div>
 </div>
 <div class="admonition seealso">
@@ -712,7 +712,7 @@ using the volumes directive:</p>
 </section>
 <section id="running-behind-haproxy-in-a-subdirectory">
 <h3>Running behind haproxy in a subdirectory<a class="headerlink" href="#running-behind-haproxy-in-a-subdirectory" title="Permalink to this heading">¶</a></h3>
-<p>When you want to expose phpMyAdmin running in a Docker container in a
+<p>When you want to expose dbAdmin running in a Docker container in a
 subdirectory, you need to rewrite the request path in the server proxying the
 requests.</p>
 <p>For example, using haproxy it can be done as:</p>
@@ -724,16 +724,16 @@ requests.</p>
     ### NETWORK restriction
     acl LOCALNET  src 10.0.0.0/8 192.168.0.0/16 172.16.0.0/12
 
-    # /phpmyadmin
-    acl phpmyadmin  path_dir /phpmyadmin
-    use_backend phpmyadmin if phpmyadmin LOCALNET
+    # /dbAdmin
+    acl dbAdmin  path_dir /dbAdmin
+    use_backend dbAdmin if dbAdmin LOCALNET
 
-backend phpmyadmin
+backend dbAdmin
     mode http
 
-    reqirep  ^(GET|POST|HEAD)\ /phpmyadmin/(.*)     \1\ /\2
+    reqirep  ^(GET|POST|HEAD)\ /dbAdmin/(.*)     \1\ /\2
 
-    # phpMyAdmin container IP
+    # dbAdmin container IP
     server localhost     172.30.21.21:80
 </pre></div>
 </div>
@@ -756,7 +756,7 @@ backend phpmyadmin
    backend = &quot;myadmin&quot;
    passHostHeader = true
      [frontends.myadmin.routes.default]
-     rule=&quot;PathPrefixStrip:/phpmyadmin/;AddPrefix:/&quot;
+     rule=&quot;PathPrefixStrip:/dbAdmin/;AddPrefix:/&quot;
 </pre></div>
 </div>
 <p>You then should specify <span class="target" id="index-33"></span><a class="reference internal" href="#envvar-PMA_ABSOLUTE_URI"><code class="xref std std-envvar docutils literal notranslate"><span class="pre">PMA_ABSOLUTE_URI</span></code></a> in the docker-compose
@@ -764,11 +764,11 @@ configuration:</p>
 <div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;2&#39;</span>
 
 <span class="nt">services</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">phpmyadmin</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">dbAdmin</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">restart</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">always</span>
-<span class="w">    </span><span class="nt">image</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">phpmyadmin:latest</span>
-<span class="w">    </span><span class="nt">container_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">phpmyadmin</span>
-<span class="w">    </span><span class="nt">hostname</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">phpmyadmin</span>
+<span class="w">    </span><span class="nt">image</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dbAdmin:latest</span>
+<span class="w">    </span><span class="nt">container_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dbAdmin</span>
+<span class="w">    </span><span class="nt">hostname</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dbAdmin</span>
 <span class="w">    </span><span class="nt">domainname</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">example.com</span>
 <span class="w">    </span><span class="nt">ports</span><span class="p">:</span>
 <span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">8000:80</span>
@@ -784,27 +784,27 @@ configuration:</p>
 </section>
 <section id="ibm-cloud">
 <h2>IBM Cloud<a class="headerlink" href="#ibm-cloud" title="Permalink to this heading">¶</a></h2>
-<p>One of our users has created a helpful guide for installing phpMyAdmin on the
+<p>One of our users has created a helpful guide for installing dbAdmin on the
 <a class="reference external" href="https://github.com/KissConsult/phpmyadmin_tutorial#readme">IBM Cloud platform</a>.</p>
 </section>
 <section id="quick-install">
 <span id="id1"></span><h2>Quick Install<a class="headerlink" href="#quick-install" title="Permalink to this heading">¶</a></h2>
 <ol class="arabic simple">
-<li><p>Choose an appropriate distribution kit from the phpmyadmin.net
+<li><p>Choose an appropriate distribution kit from the dbAdmin.net
 Downloads page. Some kits contain only the English messages, others
 contain all languages. We’ll assume you chose a kit whose name
-looks like <code class="docutils literal notranslate"><span class="pre">phpMyAdmin-x.x.x-all-languages.tar.gz</span></code>.</p></li>
-<li><p>Ensure you have downloaded a genuine archive, see <a class="reference internal" href="#verify"><span class="std std-ref">Verifying phpMyAdmin releases</span></a>.</p></li>
+looks like <code class="docutils literal notranslate"><span class="pre">dbAdmin-x.x.x-all-languages.tar.gz</span></code>.</p></li>
+<li><p>Ensure you have downloaded a genuine archive, see <a class="reference internal" href="#verify"><span class="std std-ref">Verifying dbAdmin releases</span></a>.</p></li>
 <li><p>Untar or unzip the distribution (be sure to unzip the subdirectories):
-<code class="docutils literal notranslate"><span class="pre">tar</span> <span class="pre">-xzvf</span> <span class="pre">phpMyAdmin_x.x.x-all-languages.tar.gz</span></code> in your
+<code class="docutils literal notranslate"><span class="pre">tar</span> <span class="pre">-xzvf</span> <span class="pre">dbAdmin_x.x.x-all-languages.tar.gz</span></code> in your
 webserver’s document root. If you don’t have direct access to your
 document root, put the files in a directory on your local machine,
 and, after step 4, transfer the directory on your web server using,
 for example, FTP.</p></li>
 <li><p>Ensure that all the scripts have the appropriate owner (if PHP is
 running in safe mode, having some scripts with an owner different from
-the owner of other scripts will be a problem). See <a class="reference internal" href="faq.html#faq4-2"><span class="std std-ref">4.2 What’s the preferred way of making phpMyAdmin secure against evil access?</span></a> and
-<a class="reference internal" href="faq.html#faq1-26"><span class="std std-ref">1.26 I just installed phpMyAdmin in my document root of IIS but I get the error “No input file specified” when trying to run phpMyAdmin.</span></a> for suggestions.</p></li>
+the owner of other scripts will be a problem). See <a class="reference internal" href="faq.html#faq4-2"><span class="std std-ref">4.2 What’s the preferred way of making dbAdmin secure against evil access?</span></a> and
+<a class="reference internal" href="faq.html#faq1-26"><span class="std std-ref">1.26 I just installed dbAdmin in my document root of IIS but I get the error “No input file specified” when trying to run dbAdmin.</span></a> for suggestions.</p></li>
 <li><p>Now you must configure your installation. There are two methods that
 can be used. Traditionally, users have hand-edited a copy of
 <code class="file docutils literal notranslate"><span class="pre">config.inc.php</span></code>, but now a wizard-style setup script is provided
@@ -816,8 +816,8 @@ some advanced features.</p></li>
 <h3>Manually creating the file<a class="headerlink" href="#manually-creating-the-file" title="Permalink to this heading">¶</a></h3>
 <p>To manually create the file, simply use your text editor to create the
 file <code class="file docutils literal notranslate"><span class="pre">config.inc.php</span></code> (you can copy <code class="file docutils literal notranslate"><span class="pre">config.sample.inc.php</span></code> to get
-a minimal configuration file) in the main (top-level) phpMyAdmin
-directory (the one that contains <code class="file docutils literal notranslate"><span class="pre">index.php</span></code>). phpMyAdmin first
+a minimal configuration file) in the main (top-level) dbAdmin
+directory (the one that contains <code class="file docutils literal notranslate"><span class="pre">index.php</span></code>). dbAdmin first
 loads the default configuration values and then overrides those values
 with anything found in <code class="file docutils literal notranslate"><span class="pre">config.inc.php</span></code>. If the default value is
 okay for a particular setting, there is no need to include it in
@@ -854,10 +854,10 @@ manipulate your database.</p>
 </section>
 <section id="using-the-setup-script">
 <span id="setup-script"></span><span id="index-34"></span><h3>Using the Setup script<a class="headerlink" href="#using-the-setup-script" title="Permalink to this heading">¶</a></h3>
-<p>Instead of manually editing <code class="file docutils literal notranslate"><span class="pre">config.inc.php</span></code>, you can use phpMyAdmin’s
+<p>Instead of manually editing <code class="file docutils literal notranslate"><span class="pre">config.inc.php</span></code>, you can use dbAdmin’s
 setup feature. The file can be generated using the setup and you can download it
 for upload to the server.</p>
-<p>Next, open your browser and visit the location where you installed phpMyAdmin,
+<p>Next, open your browser and visit the location where you installed dbAdmin,
 with the <code class="docutils literal notranslate"><span class="pre">/setup</span></code> suffix. The changes are not saved to the server, you need to
 use the <span class="guilabel">Download</span> button to save them to your computer and then upload
 to the server.</p>
@@ -866,14 +866,14 @@ file with your favorite editor, if you prefer to set some advanced
 options that the setup script does not provide.</p>
 <ol class="arabic simple">
 <li><p>If you are using the <code class="docutils literal notranslate"><span class="pre">auth_type</span></code> “config”, it is suggested that you
-protect the phpMyAdmin installation directory because using config
-does not require a user to enter a password to access the phpMyAdmin
+protect the dbAdmin installation directory because using config
+does not require a user to enter a password to access the dbAdmin
 installation. Use of an alternate authentication method is
 recommended, for example with HTTP–AUTH in a <a class="reference internal" href="glossary.html#term-.htaccess"><span class="xref std std-term">.htaccess</span></a> file or switch to using
 <code class="docutils literal notranslate"><span class="pre">auth_type</span></code> cookie or http. See the <a class="reference internal" href="faq.html#faqmultiuser"><span class="std std-ref">ISPs, multi-user installations</span></a>
-for additional information, especially <a class="reference internal" href="faq.html#faq4-4"><span class="std std-ref">4.4 phpMyAdmin always gives “Access denied” when using HTTP authentication.</span></a>.</p></li>
-<li><p>Open the main phpMyAdmin directory in your browser.
-phpMyAdmin should now display a welcome screen and your databases, or
+for additional information, especially <a class="reference internal" href="faq.html#faq4-4"><span class="std std-ref">4.4 dbAdmin always gives “Access denied” when using HTTP authentication.</span></a>.</p></li>
+<li><p>Open the main dbAdmin directory in your browser.
+dbAdmin should now display a welcome screen and your databases, or
 a login dialog if using <a class="reference internal" href="glossary.html#term-HTTP"><span class="xref std std-term">HTTP</span></a> or
 cookie authentication mode.</p></li>
 </ol>
@@ -899,9 +899,9 @@ server: &lt;<a class="reference external" href="https://demo.phpmyadmin.net/mast
 </section>
 </section>
 </section>
-<section id="verifying-phpmyadmin-releases">
-<span id="verify"></span><h2>Verifying phpMyAdmin releases<a class="headerlink" href="#verifying-phpmyadmin-releases" title="Permalink to this heading">¶</a></h2>
-<p>Since July 2015 all phpMyAdmin releases are cryptographically signed by the
+<section id="verifying-dbAdmin-releases">
+<span id="verify"></span><h2>Verifying dbAdmin releases<a class="headerlink" href="#verifying-dbAdmin-releases" title="Permalink to this heading">¶</a></h2>
+<p>Since July 2015 all dbAdmin releases are cryptographically signed by the
 releasing developer, who through January 2016 was Marc Delisle. His key id is
 0xFEFC65D181AF644A, his PGP fingerprint is:</p>
 <div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="go">436F F188 4B1A 0C3F DCBF 0D79 FEFC 65D1 81AF 644A</span>
@@ -926,7 +926,7 @@ You should also verify the date of the signature to make sure that you
 downloaded the latest version.</p>
 <p>Each archive is accompanied by <code class="docutils literal notranslate"><span class="pre">.asc</span></code> files which contain the PGP signature
 for it. Once you have both of them in the same folder, you can verify the signature:</p>
-<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--verify<span class="w"> </span>phpMyAdmin-4.5.4.1-all-languages.zip.asc
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--verify<span class="w"> </span>dbAdmin-4.5.4.1-all-languages.zip.asc
 <span class="go">gpg: Signature made Fri 29 Jan 2016 08:59:37 AM EST using RSA key ID 8259BD92</span>
 <span class="go">gpg: Can&#39;t check signature: public key not found</span>
 </pre></div>
@@ -936,7 +936,7 @@ point, you should do one of the following steps:</p>
 <ul class="simple">
 <li><p>Download the keyring from <a class="reference external" href="https://files.phpmyadmin.net/phpmyadmin.keyring">our download server</a>, then import it with:</p></li>
 </ul>
-<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--import<span class="w"> </span>phpmyadmin.keyring
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--import<span class="w"> </span>dbAdmin.keyring
 </pre></div>
 </div>
 <ul class="simple">
@@ -953,7 +953,7 @@ point, you should do one of the following steps:</p>
 <p>This will improve the situation a bit - at this point, you can verify that the
 signature from the given key is correct but you still can not trust the name used
 in the key:</p>
-<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--verify<span class="w"> </span>phpMyAdmin-4.5.4.1-all-languages.zip.asc
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--verify<span class="w"> </span>dbAdmin-4.5.4.1-all-languages.zip.asc
 <span class="go">gpg: Signature made Fri 29 Jan 2016 08:59:37 AM EST using RSA key ID 8259BD92</span>
 <span class="go">gpg: Good signature from &quot;Isaac Bennetch &lt;bennetch@gmail.com&gt;&quot;</span>
 <span class="go">gpg:                 aka &quot;Isaac Bennetch &lt;isaac@bennetch.org&gt;&quot;</span>
@@ -970,23 +970,23 @@ exchange key fingerprints, however, you can also rely on the web of trust. This 
 you can trust the key transitively though signatures of others, who have met
 the developer in person.</p>
 <p>Once the key is trusted, the warning will not occur:</p>
-<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--verify<span class="w"> </span>phpMyAdmin-4.5.4.1-all-languages.zip.asc
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--verify<span class="w"> </span>dbAdmin-4.5.4.1-all-languages.zip.asc
 <span class="go">gpg: Signature made Fri 29 Jan 2016 08:59:37 AM EST using RSA key ID 8259BD92</span>
 <span class="go">gpg: Good signature from &quot;Isaac Bennetch &lt;bennetch@gmail.com&gt;&quot; [full]</span>
 </pre></div>
 </div>
 <p>Should the signature be invalid (the archive has been changed), you would get a
 clear error regardless of the fact that the key is trusted or not:</p>
-<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--verify<span class="w"> </span>phpMyAdmin-4.5.4.1-all-languages.zip.asc
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--verify<span class="w"> </span>dbAdmin-4.5.4.1-all-languages.zip.asc
 <span class="go">gpg: Signature made Fri 29 Jan 2016 08:59:37 AM EST using RSA key ID 8259BD92</span>
 <span class="go">gpg: BAD signature from &quot;Isaac Bennetch &lt;bennetch@gmail.com&gt;&quot; [unknown]</span>
 </pre></div>
 </div>
 </section>
-<section id="phpmyadmin-configuration-storage">
-<span id="linked-tables"></span><span id="index-35"></span><h2>phpMyAdmin configuration storage<a class="headerlink" href="#phpmyadmin-configuration-storage" title="Permalink to this heading">¶</a></h2>
+<section id="dbAdmin-configuration-storage">
+<span id="linked-tables"></span><span id="index-35"></span><h2>dbAdmin configuration storage<a class="headerlink" href="#dbAdmin-configuration-storage" title="Permalink to this heading">¶</a></h2>
 <div class="versionchanged">
-<p><span class="versionmodified changed">Changed in version 3.4.0: </span>Prior to phpMyAdmin 3.4.0 this was called Linked Tables Infrastructure, but
+<p><span class="versionmodified changed">Changed in version 3.4.0: </span>Prior to dbAdmin 3.4.0 this was called Linked Tables Infrastructure, but
 the name was changed due to the extended scope of the storage.</p>
 </div>
 <p>For a whole set of additional features (<a class="reference internal" href="bookmarks.html#bookmarks"><span class="std std-ref">Bookmarks</span></a>, comments, <a class="reference internal" href="glossary.html#term-SQL"><span class="xref std std-term">SQL</span></a>-history,
@@ -1004,7 +1004,7 @@ disable set <span class="target" id="index-36"></span><a class="reference intern
 <p>The following three scenarios are covered by the Zero Configuration mode:</p>
 <ul class="simple">
 <li><p>When entering a database where the configuration storage tables are not
-present, phpMyAdmin offers to create them from the Operations tab.</p></li>
+present, dbAdmin offers to create them from the Operations tab.</p></li>
 <li><p>When entering a database where the tables do already exist, the software
 automatically detects this and begins using them. This is the most common
 situation; after the tables are initially created automatically they are
@@ -1014,7 +1014,7 @@ usually the user only has access to one database.</p></li>
 <li><p>When having access to multiple databases, if the user first enters the
 database containing the configuration storage tables then switches to
 another database,
-phpMyAdmin continues to use the tables from the first database; the user is
+dbAdmin continues to use the tables from the first database; the user is
 not prompted to create more tables in the new database.</p></li>
 </ul>
 </section>
@@ -1027,13 +1027,13 @@ pay special attention to <a class="reference internal" href="faq.html#faq1-23"><
 <ul class="simple">
 <li><p>upgraded to MySQL 4.1.2 or newer, please use
 <code class="file docutils literal notranslate"><span class="pre">sql/upgrade_tables_mysql_4_1_2+.sql</span></code>.</p></li>
-<li><p>upgraded to phpMyAdmin 4.3.0 or newer from 2.5.0 or newer (&lt;= 4.2.x),
+<li><p>upgraded to dbAdmin 4.3.0 or newer from 2.5.0 or newer (&lt;= 4.2.x),
 please use <code class="file docutils literal notranslate"><span class="pre">sql/upgrade_column_info_4_3_0+.sql</span></code>.</p></li>
-<li><p>upgraded to phpMyAdmin 4.7.0 or newer from 4.3.0 or newer,
+<li><p>upgraded to dbAdmin 4.7.0 or newer from 4.3.0 or newer,
 please use <code class="file docutils literal notranslate"><span class="pre">sql/upgrade_tables_4_7_0+.sql</span></code>.</p></li>
 </ul>
 <p>and then create new tables by importing <code class="file docutils literal notranslate"><span class="pre">sql/create_tables.sql</span></code>.</p>
-<p>You can use your phpMyAdmin to create the tables for you. Please be
+<p>You can use your dbAdmin to create the tables for you. Please be
 aware that you may need special (administrator) privileges to create
 the database and tables, and that the script may need some tuning,
 depending on the database name.</p>
@@ -1070,7 +1070,7 @@ using the mysql_native_password authentication as a workaround, see
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p><strong>Never</strong> extract the new version over an existing installation of
-phpMyAdmin, always first remove the old files keeping just the
+dbAdmin, always first remove the old files keeping just the
 configuration.</p>
 <p>This way, you will not leave any old or outdated files in the directory,
 which can have severe security implications or can cause various breakages.</p>
@@ -1083,19 +1083,19 @@ For compatibility with PHP 5.3 and later, remove a
 the end of your configuration file.</p>
 <p>The complete upgrade can be performed in a few simple steps:</p>
 <ol class="arabic simple">
-<li><p>Download the latest phpMyAdmin version from &lt;<a class="reference external" href="https://www.phpmyadmin.net/downloads/">https://www.phpmyadmin.net/downloads/</a>&gt;.</p></li>
-<li><p>Rename existing phpMyAdmin folder (for example to <code class="docutils literal notranslate"><span class="pre">phpmyadmin-old</span></code>).</p></li>
-<li><p>Unpack freshly downloaded phpMyAdmin to the desired location (for example <code class="docutils literal notranslate"><span class="pre">phpmyadmin</span></code>).</p></li>
-<li><p>Copy <code class="file docutils literal notranslate"><span class="pre">config.inc.php`</span></code> from old location (<code class="docutils literal notranslate"><span class="pre">phpmyadmin-old</span></code>) to the new one (<code class="docutils literal notranslate"><span class="pre">phpmyadmin</span></code>).</p></li>
+<li><p>Download the latest phpmyadmin version from &lt;<a class="reference external" href="https://www.phpmyadmin.net/downloads/">https://www.phpmyadmin.net/downloads/</a>&gt;.</p></li>
+<li><p>Rename existing dbAdmin folder (for example to <code class="docutils literal notranslate"><span class="pre">dbAdmin-old</span></code>).</p></li>
+<li><p>Unpack freshly downloaded dbAdmin to the desired location (for example <code class="docutils literal notranslate"><span class="pre">dbAdmin</span></code>).</p></li>
+<li><p>Copy <code class="file docutils literal notranslate"><span class="pre">config.inc.php`</span></code> from old location (<code class="docutils literal notranslate"><span class="pre">dbAdmin-old</span></code>) to the new one (<code class="docutils literal notranslate"><span class="pre">dbAdmin</span></code>).</p></li>
 <li><p>Test that everything works properly.</p></li>
-<li><p>Remove backup of a previous version (<code class="docutils literal notranslate"><span class="pre">phpmyadmin-old</span></code>).</p></li>
+<li><p>Remove backup of a previous version (<code class="docutils literal notranslate"><span class="pre">dbAdmin-old</span></code>).</p></li>
 </ol>
 <p>If you have upgraded your MySQL server from a version previous to 4.1.2 to
-version 5.x or newer and if you use the phpMyAdmin configuration storage, you
+version 5.x or newer and if you use the dbAdmin configuration storage, you
 should run the <a class="reference internal" href="glossary.html#term-SQL"><span class="xref std std-term">SQL</span></a> script found in
 <code class="file docutils literal notranslate"><span class="pre">sql/upgrade_tables_mysql_4_1_2+.sql</span></code>.</p>
-<p>If you have upgraded your phpMyAdmin to 4.3.0 or newer from 2.5.0 or
-newer (&lt;= 4.2.x) and if you use the phpMyAdmin configuration storage, you
+<p>If you have upgraded your dbAdmin to 4.3.0 or newer from 2.5.0 or
+newer (&lt;= 4.2.x) and if you use the dbAdmin configuration storage, you
 should run the <a class="reference internal" href="glossary.html#term-SQL"><span class="xref std std-term">SQL</span></a> script found in
 <code class="file docutils literal notranslate"><span class="pre">sql/upgrade_column_info_4_3_0+.sql</span></code>.</p>
 <p>Do not forget to clear the browser cache and to empty the old session by
@@ -1112,7 +1112,7 @@ or cookie mode so that your user/password pair are not in clear in the
 configuration file.</p>
 <p><a class="reference internal" href="glossary.html#term-HTTP"><span class="xref std std-term">HTTP</span></a> and cookie authentication
 modes are more secure: the MySQL login information does not need to be
-set in the phpMyAdmin configuration file (except possibly for the
+set in the dbAdmin configuration file (except possibly for the
 <span class="target" id="index-40"></span><a class="reference internal" href="config.html#cfg_Servers_controluser"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['controluser']</span></code></a>).
 However, keep in mind that the password travels in plain text unless
 you are using the HTTPS protocol. In cookie mode, the password is
@@ -1133,8 +1133,8 @@ user/password fields inside the <span class="target" id="index-41"></span><a cla
 <p class="admonition-title">See also</p>
 <p><a class="reference internal" href="faq.html#faq1-32"><span class="std std-ref">1.32 Can I use HTTP authentication with IIS?</span></a>,
 <a class="reference internal" href="faq.html#faq1-35"><span class="std std-ref">1.35 Can I use HTTP authentication with Apache CGI?</span></a>,
-<a class="reference internal" href="faq.html#faq4-1"><span class="std std-ref">4.1 I’m an ISP. Can I setup one central copy of phpMyAdmin or do I need to install it for each customer?</span></a>,
-<a class="reference internal" href="faq.html#faq4-2"><span class="std std-ref">4.2 What’s the preferred way of making phpMyAdmin secure against evil access?</span></a>,
+<a class="reference internal" href="faq.html#faq4-1"><span class="std std-ref">4.1 I’m an ISP. Can I setup one central copy of dbAdmin or do I need to install it for each customer?</span></a>,
+<a class="reference internal" href="faq.html#faq4-2"><span class="std std-ref">4.2 What’s the preferred way of making dbAdmin secure against evil access?</span></a>,
 <a class="reference internal" href="faq.html#faq4-3"><span class="std std-ref">4.3 I get errors about not being able to include a file in /lang or in /libraries.</span></a></p>
 </div>
 <section id="http-authentication-mode">
@@ -1153,7 +1153,7 @@ add the following configuration directive:</p>
 </pre></div>
 </div>
 </li>
-<li><p>See also <a class="reference internal" href="faq.html#faq4-4"><span class="std std-ref">4.4 phpMyAdmin always gives “Access denied” when using HTTP authentication.</span></a> about not using the <a class="reference internal" href="glossary.html#term-.htaccess"><span class="xref std std-term">.htaccess</span></a> mechanism along with
+<li><p>See also <a class="reference internal" href="faq.html#faq4-4"><span class="std std-ref">4.4 dbAdmin always gives “Access denied” when using HTTP authentication.</span></a> about not using the <a class="reference internal" href="glossary.html#term-.htaccess"><span class="xref std std-term">.htaccess</span></a> mechanism along with
 ‘<a class="reference internal" href="glossary.html#term-HTTP"><span class="xref std std-term">HTTP</span></a>’ authentication mode.</p></li>
 </ul>
 <div class="admonition note">
@@ -1169,7 +1169,7 @@ login with the same user after logout.</p>
 <ul class="simple">
 <li><p>Username and password are stored in cookies during the session and password
 is deleted when it ends.</p></li>
-<li><p>With this mode, the user can truly log out of phpMyAdmin and log
+<li><p>With this mode, the user can truly log out of dbAdmin and log
 back in with the same username (this is not possible with <a class="reference internal" href="#auth-http"><span class="std std-ref">HTTP authentication mode</span></a>).</p></li>
 <li><p>If you want to allow users to enter any hostname to connect (rather than only
 servers that are configured in <code class="file docutils literal notranslate"><span class="pre">config.inc.php</span></code>),
@@ -1182,7 +1182,7 @@ will speed up access considerably, but is not required.</p></li>
 <span id="auth-signon"></span><span id="index-45"></span><h3>Signon authentication mode<a class="headerlink" href="#signon-authentication-mode" title="Permalink to this heading">¶</a></h3>
 <ul class="simple">
 <li><p>This mode is a convenient way of using credentials from another
-application to authenticate to phpMyAdmin to implement a single signon
+application to authenticate to dbAdmin to implement a single signon
 solution.</p></li>
 <li><p>The other application has to store login information into session
 data (see <span class="target" id="index-46"></span><a class="reference internal" href="config.html#cfg_Servers_SignonSession"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['SignonSession']</span></code></a> and
@@ -1197,10 +1197,10 @@ the login process.</p></li>
 <code class="file docutils literal notranslate"><span class="pre">examples/signon.php</span></code>:</p>
 <div class="highlight-php notranslate"><div class="highlight"><pre><span></span><span class="o">&lt;?</span><span class="nx">php</span>
 <span class="sd">/**</span>
-<span class="sd"> * Single signon for phpMyAdmin</span>
+<span class="sd"> * Single signon for dbAdmin</span>
 <span class="sd"> *</span>
 <span class="sd"> * This is just example how to use session based single signon with</span>
-<span class="sd"> * phpMyAdmin, it is not intended to be perfect code and look, only</span>
+<span class="sd"> * dbAdmin, it is not intended to be perfect code and look, only</span>
 <span class="sd"> * shows how you can integrate this functionality in your application.</span>
 <span class="sd"> */</span>
 
@@ -1208,7 +1208,7 @@ the login process.</p></li>
 
 <span class="cm">/* Use cookies for session */</span>
 <span class="nb">ini_set</span><span class="p">(</span><span class="s1">&#39;session.use_cookies&#39;</span><span class="p">,</span> <span class="s1">&#39;true&#39;</span><span class="p">);</span>
-<span class="cm">/* Change this to true if using phpMyAdmin over https */</span>
+<span class="cm">/* Change this to true if using dbAdmin over https */</span>
 <span class="nv">$secure_cookie</span> <span class="o">=</span> <span class="k">false</span><span class="p">;</span>
 <span class="cm">/* Need to have cookie visible from parent directory */</span>
 <span class="nb">session_set_cookie_params</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s1">&#39;/&#39;</span><span class="p">,</span> <span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="nv">$secure_cookie</span><span class="p">,</span> <span class="k">true</span><span class="p">);</span>
@@ -1232,7 +1232,7 @@ the login process.</p></li>
     <span class="nv">$id</span> <span class="o">=</span> <span class="nb">session_id</span><span class="p">();</span>
     <span class="cm">/* Close that session */</span>
     <span class="o">@</span><span class="nb">session_write_close</span><span class="p">();</span>
-    <span class="cm">/* Redirect to phpMyAdmin (should use absolute URL here!) */</span>
+    <span class="cm">/* Redirect to dbAdmin (should use absolute URL here!) */</span>
     <span class="nb">header</span><span class="p">(</span><span class="s1">&#39;Location: ../index.php&#39;</span><span class="p">);</span>
 <span class="p">}</span> <span class="k">else</span> <span class="p">{</span>
     <span class="cm">/* Show simple form */</span>
@@ -1245,7 +1245,7 @@ the login process.</p></li>
 <span class="s1">&lt;link rel=&quot;icon&quot; href=&quot;../favicon.ico&quot; type=&quot;image/x-icon&quot;&gt;</span>
 <span class="s1">&lt;link rel=&quot;shortcut icon&quot; href=&quot;../favicon.ico&quot; type=&quot;image/x-icon&quot;&gt;</span>
 <span class="s1">&lt;meta charset=&quot;utf-8&quot;&gt;</span>
-<span class="s1">&lt;title&gt;phpMyAdmin single signon example&lt;/title&gt;</span>
+<span class="s1">&lt;title&gt;dbAdmin single signon example&lt;/title&gt;</span>
 <span class="s1">&lt;/head&gt;</span>
 <span class="s1">&lt;body&gt;&#39;</span><span class="p">;</span>
 
@@ -1273,16 +1273,16 @@ the login process.</p></li>
 in <code class="file docutils literal notranslate"><span class="pre">examples/openid.php</span></code>:</p>
 <div class="highlight-php notranslate"><div class="highlight"><pre><span></span><span class="o">&lt;?</span><span class="nx">php</span>
 <span class="sd">/**</span>
-<span class="sd"> * Single signon for phpMyAdmin using OpenID</span>
+<span class="sd"> * Single signon for dbAdmin using OpenID</span>
 <span class="sd"> *</span>
-<span class="sd"> * This is just example how to use single signon with phpMyAdmin, it is</span>
+<span class="sd"> * This is just example how to use single signon with dbAdmin, it is</span>
 <span class="sd"> * not intended to be perfect code and look, only shows how you can</span>
 <span class="sd"> * integrate this functionality in your application.</span>
 <span class="sd"> *</span>
 <span class="sd"> * It uses OpenID pear package, see https://pear.php.net/package/OpenID</span>
 <span class="sd"> *</span>
 <span class="sd"> * User first authenticates using OpenID and based on content of $AUTH_MAP</span>
-<span class="sd"> * the login information is passed to phpMyAdmin in session data.</span>
+<span class="sd"> * the login information is passed to dbAdmin in session data.</span>
 <span class="sd"> */</span>
 
 <span class="k">declare</span><span class="p">(</span><span class="nx">strict_types</span><span class="o">=</span><span class="mi">1</span><span class="p">);</span>
@@ -1291,7 +1291,7 @@ in <code class="file docutils literal notranslate"><span class="pre">examples/op
     <span class="k">exit</span><span class="p">;</span>
 <span class="p">}</span>
 
-<span class="cm">/* Change this to true if using phpMyAdmin over https */</span>
+<span class="cm">/* Change this to true if using dbAdmin over https */</span>
 <span class="nv">$secure_cookie</span> <span class="o">=</span> <span class="k">false</span><span class="p">;</span>
 
 <span class="sd">/**</span>
@@ -1322,7 +1322,7 @@ in <code class="file docutils literal notranslate"><span class="pre">examples/op
 <span class="s1">&lt;link rel=&quot;icon&quot; href=&quot;../favicon.ico&quot; type=&quot;image/x-icon&quot;&gt;</span>
 <span class="s1">&lt;link rel=&quot;shortcut icon&quot; href=&quot;../favicon.ico&quot; type=&quot;image/x-icon&quot;&gt;</span>
 <span class="s1">&lt;meta charset=&quot;utf-8&quot;&gt;</span>
-<span class="s1">&lt;title&gt;phpMyAdmin OpenID signon example&lt;/title&gt;</span>
+<span class="s1">&lt;title&gt;dbAdmin OpenID signon example&lt;/title&gt;</span>
 <span class="s1">&lt;/head&gt;</span>
 <span class="s1">&lt;body&gt;&#39;</span><span class="p">;</span>
 
@@ -1375,7 +1375,7 @@ in <code class="file docutils literal notranslate"><span class="pre">examples/op
 <span class="nv">$returnTo</span> <span class="o">.=</span> <span class="s1">&#39;openid.php&#39;</span><span class="p">;</span>
 
 <span class="cm">/* Display form */</span>
-<span class="k">if</span> <span class="p">((</span><span class="o">!</span> <span class="nb">count</span><span class="p">(</span><span class="nv">$_GET</span><span class="p">)</span> <span class="o">&amp;&amp;</span> <span class="o">!</span> <span class="nb">count</span><span class="p">(</span><span class="nv">$_POST</span><span class="p">))</span> <span class="o">||</span> <span class="nb">isset</span><span class="p">(</span><span class="nv">$_GET</span><span class="p">[</span><span class="s1">&#39;phpMyAdmin&#39;</span><span class="p">]))</span> <span class="p">{</span>
+<span class="k">if</span> <span class="p">((</span><span class="o">!</span> <span class="nb">count</span><span class="p">(</span><span class="nv">$_GET</span><span class="p">)</span> <span class="o">&amp;&amp;</span> <span class="o">!</span> <span class="nb">count</span><span class="p">(</span><span class="nv">$_POST</span><span class="p">))</span> <span class="o">||</span> <span class="nb">isset</span><span class="p">(</span><span class="nv">$_GET</span><span class="p">[</span><span class="s1">&#39;dbAdmin&#39;</span><span class="p">]))</span> <span class="p">{</span>
     <span class="cm">/* Show simple form */</span>
     <span class="nv">$content</span> <span class="o">=</span> <span class="s1">&#39;&lt;form action=&quot;openid.php&quot; method=&quot;post&quot;&gt;</span>
 <span class="s1">OpenID: &lt;input type=&quot;text&quot; name=&quot;identifier&quot;&gt;&lt;br&gt;</span>
@@ -1440,7 +1440,7 @@ in <code class="file docutils literal notranslate"><span class="pre">examples/op
 <span class="nv">$_SESSION</span><span class="p">[</span><span class="s1">&#39;PMA_single_signon_password&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="nv">$AUTH_MAP</span><span class="p">[</span><span class="nv">$id</span><span class="p">][</span><span class="s1">&#39;password&#39;</span><span class="p">];</span>
 <span class="nv">$_SESSION</span><span class="p">[</span><span class="s1">&#39;PMA_single_signon_HMAC_secret&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="nb">hash</span><span class="p">(</span><span class="s1">&#39;sha1&#39;</span><span class="p">,</span> <span class="nb">uniqid</span><span class="p">(</span><span class="nb">strval</span><span class="p">(</span><span class="nb">random_int</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">mt_getrandmax</span><span class="p">())),</span> <span class="k">true</span><span class="p">));</span>
 <span class="nb">session_write_close</span><span class="p">();</span>
-<span class="cm">/* Redirect to phpMyAdmin (should use absolute URL here!) */</span>
+<span class="cm">/* Redirect to dbAdmin (should use absolute URL here!) */</span>
 <span class="nb">header</span><span class="p">(</span><span class="s1">&#39;Location: ../index.php&#39;</span><span class="p">);</span>
 </pre></div>
 </div>
@@ -1450,10 +1450,10 @@ implement wrapper in PHP to get that data and set it to
 in <code class="file docutils literal notranslate"><span class="pre">examples/signon-script.php</span></code>:</p>
 <div class="highlight-php notranslate"><div class="highlight"><pre><span></span><span class="o">&lt;?</span><span class="nx">php</span>
 <span class="sd">/**</span>
-<span class="sd"> * Single signon for phpMyAdmin</span>
+<span class="sd"> * Single signon for dbAdmin</span>
 <span class="sd"> *</span>
 <span class="sd"> * This is just example how to use script based single signon with</span>
-<span class="sd"> * phpMyAdmin, it is not intended to be perfect code and look, only</span>
+<span class="sd"> * dbAdmin, it is not intended to be perfect code and look, only</span>
 <span class="sd"> * shows how you can integrate this functionality in your application.</span>
 <span class="sd"> */</span>
 
@@ -1512,7 +1512,7 @@ to protect your configuration file.</p></li>
 Host authentication <span class="target" id="index-59"></span><a class="reference internal" href="config.html#cfg_Servers_AllowDeny_order"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['AllowDeny']['order']</span></code></a>
 and <span class="target" id="index-60"></span><a class="reference internal" href="config.html#cfg_Servers_AllowDeny_rules"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['AllowDeny']['rules']</span></code></a> configuration directives.</p></li>
 <li><p>Unlike cookie and http, does not require a user to log in when first
-loading the phpMyAdmin site. This is by design but could allow any
+loading the dbAdmin site. This is by design but could allow any
 user to access your installation. Use of some restriction method is
 suggested, perhaps a <a class="reference internal" href="glossary.html#term-.htaccess"><span class="xref std std-term">.htaccess</span></a> file with the HTTP-AUTH directive or disallowing
 incoming HTTP requests at one’s router or firewall will suffice (both
@@ -1521,20 +1521,20 @@ with Google).</p></li>
 </ul>
 </section>
 </section>
-<section id="securing-your-phpmyadmin-installation">
-<span id="securing"></span><h2>Securing your phpMyAdmin installation<a class="headerlink" href="#securing-your-phpmyadmin-installation" title="Permalink to this heading">¶</a></h2>
-<p>The phpMyAdmin team tries hard to make the application secure, however there
+<section id="securing-your-dbAdmin-installation">
+<span id="securing"></span><h2>Securing your dbAdmin installation<a class="headerlink" href="#securing-your-dbAdmin-installation" title="Permalink to this heading">¶</a></h2>
+<p>The dbAdmin team tries hard to make the application secure, however there
 are always ways to make your installation more secure:</p>
 <ul>
 <li><p>Follow our <a class="reference external" href="https://www.phpmyadmin.net/security/">Security announcements</a> and upgrade
-phpMyAdmin whenever new vulnerability is published.</p></li>
-<li><p>Serve phpMyAdmin on HTTPS only. Preferably, you should use HSTS as well, so that
+dbAdmin whenever new vulnerability is published.</p></li>
+<li><p>Serve dbAdmin on HTTPS only. Preferably, you should use HSTS as well, so that
 you’re protected from protocol downgrade attacks.</p></li>
 <li><p>Ensure your PHP setup follows recommendations for production sites, for example
 <a class="reference external" href="https://www.php.net/manual/en/errorfunc.configuration.php#ini.display-errors">display_errors</a>
 should be disabled.</p></li>
-<li><p>Remove the <code class="docutils literal notranslate"><span class="pre">test</span></code> directory from phpMyAdmin, unless you are developing and need a test suite.</p></li>
-<li><p>Remove the <code class="docutils literal notranslate"><span class="pre">setup</span></code> directory from phpMyAdmin, you will probably not
+<li><p>Remove the <code class="docutils literal notranslate"><span class="pre">test</span></code> directory from dbAdmin, unless you are developing and need a test suite.</p></li>
+<li><p>Remove the <code class="docutils literal notranslate"><span class="pre">setup</span></code> directory from dbAdmin, you will probably not
 use it after the initial setup.</p></li>
 <li><p>Properly choose an authentication method - <a class="reference internal" href="#cookie"><span class="std std-ref">Cookie authentication mode</span></a>
 is probably the best choice for shared hosting.</p></li>
@@ -1546,27 +1546,27 @@ Apache webserver, this is often accomplished with a <a class="reference internal
 those directories.</p></li>
 <li><p>Deny access to temporary files, see <span class="target" id="index-61"></span><a class="reference internal" href="config.html#cfg_TempDir"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['TempDir']</span></code></a> (if that
 is placed inside your web root, see also <a class="reference internal" href="config.html#web-dirs"><span class="std std-ref">Web server upload/save/import directories</span></a>.</p></li>
-<li><p>It is generally a good idea to protect a public phpMyAdmin installation
+<li><p>It is generally a good idea to protect a public dbAdmin installation
 against access by robots as they usually can not do anything good there. You
 can do this using <code class="docutils literal notranslate"><span class="pre">robots.txt</span></code> file in the root of your webserver or limit
-access by web server configuration, see <a class="reference internal" href="faq.html#faq1-42"><span class="std std-ref">1.42 How can I prevent robots from accessing phpMyAdmin?</span></a>.</p></li>
+access by web server configuration, see <a class="reference internal" href="faq.html#faq1-42"><span class="std std-ref">1.42 How can I prevent robots from accessing dbAdmin?</span></a>.</p></li>
 <li><p>In case you don’t want all MySQL users to be able to access
-phpMyAdmin, you can use <span class="target" id="index-62"></span><a class="reference internal" href="config.html#cfg_Servers_AllowDeny_rules"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['AllowDeny']['rules']</span></code></a> to limit them
+dbAdmin, you can use <span class="target" id="index-62"></span><a class="reference internal" href="config.html#cfg_Servers_AllowDeny_rules"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['AllowDeny']['rules']</span></code></a> to limit them
 or <span class="target" id="index-63"></span><a class="reference internal" href="config.html#cfg_Servers_AllowRoot"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['AllowRoot']</span></code></a> to deny root user access.</p></li>
 <li><p>Enable <a class="reference internal" href="two_factor.html#fa"><span class="std std-ref">Two-factor authentication</span></a> for your account.</p></li>
-<li><p>Consider hiding phpMyAdmin behind an authentication proxy, so that
+<li><p>Consider hiding dbAdmin behind an authentication proxy, so that
 users need to authenticate prior to providing MySQL credentials
-to phpMyAdmin. You can achieve this by configuring your web server to request
+to dbAdmin. You can achieve this by configuring your web server to request
 HTTP authentication. For example in Apache this can be done with:</p>
 <div class="highlight-apache notranslate"><div class="highlight"><pre><span></span><span class="nb">AuthType</span><span class="w"> </span>Basic
 <span class="nb">AuthName</span><span class="w"> </span><span class="s2">&quot;Restricted Access&quot;</span>
-<span class="nb">AuthUserFile</span><span class="w"> </span><span class="sx">/usr/share/phpmyadmin/passwd</span>
+<span class="nb">AuthUserFile</span><span class="w"> </span><span class="sx">/usr/share/dbAdmin/passwd</span>
 <span class="nb">Require</span><span class="w"> </span>valid-user
 </pre></div>
 </div>
 <p>Once you have changed the configuration, you need to create a list of users which
 can authenticate. This can be done using the <strong class="program">htpasswd</strong> utility:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>htpasswd<span class="w"> </span>-c<span class="w"> </span>/usr/share/phpmyadmin/passwd<span class="w"> </span>username
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>htpasswd<span class="w"> </span>-c<span class="w"> </span>/usr/share/dbAdmin/passwd<span class="w"> </span>username
 </pre></div>
 </div>
 </li>
@@ -1577,8 +1577,8 @@ can authenticate. This can be done using the <strong class="program">htpasswd</s
 <span class="target" id="index-66"></span><a class="reference internal" href="config.html#cfg_AuthLog"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['AuthLog']</span></code></a>). This can allow using a tool such as
 fail2ban to block brute-force attempts. Note that the log file used by syslog
 is not the same as the Apache error or access log files.</p></li>
-<li><p>In case you’re running phpMyAdmin together with other PHP applications, it is
-generally advised to use separate session storage for phpMyAdmin to avoid
+<li><p>In case you’re running dbAdmin together with other PHP applications, it is
+generally advised to use separate session storage for dbAdmin to avoid
 possible session-based attacks against it. You can use
 <span class="target" id="index-67"></span><a class="reference internal" href="config.html#cfg_SessionSavePath"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['SessionSavePath']</span></code></a> to achieve this.</p></li>
 </ul>
@@ -1676,8 +1676,8 @@ manually or after a period of inactivity). <a class="reference external" href="h
 </li>
 </ul>
 </li>
-<li><a class="reference internal" href="#verifying-phpmyadmin-releases">Verifying phpMyAdmin releases</a></li>
-<li><a class="reference internal" href="#phpmyadmin-configuration-storage">phpMyAdmin configuration storage</a><ul>
+<li><a class="reference internal" href="#verifying-dbAdmin-releases">Verifying dbAdmin releases</a></li>
+<li><a class="reference internal" href="#dbAdmin-configuration-storage">dbAdmin configuration storage</a><ul>
 <li><a class="reference internal" href="#zero-configuration">Zero configuration</a></li>
 <li><a class="reference internal" href="#manual-configuration">Manual configuration</a></li>
 </ul>
@@ -1690,7 +1690,7 @@ manually or after a period of inactivity). <a class="reference external" href="h
 <li><a class="reference internal" href="#config-authentication-mode">Config authentication mode</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#securing-your-phpmyadmin-installation">Securing your phpMyAdmin installation</a></li>
+<li><a class="reference internal" href="#securing-your-dbAdmin-installation">Securing your dbAdmin installation</a></li>
 <li><a class="reference internal" href="#using-ssl-for-connection-to-database-server">Using SSL for connection to database server</a></li>
 <li><a class="reference internal" href="#known-issues">Known issues</a><ul>
 <li><a class="reference internal" href="#users-with-column-specific-privileges-are-unable-to-browse">Users with column-specific privileges are unable to “Browse”</a></li>
@@ -1745,12 +1745,12 @@ manually or after a period of inactivity). <a class="reference external" href="h
         <li class="right" >
           <a href="require.html" title="Requirements"
              >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">phpMyAdmin 5.2.3 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">dbAdmin 5.2.3 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Installation</a></li> 
       </ul>
     </div>
     <div class="footer" role="contentinfo">
-        &#169; <a href="copyright.html">Copyright</a> 2012 - 2025, The phpMyAdmin devel team.
+        &#169; <a href="copyright.html">Copyright</a> 2012 - 2025, The dbAdmin devel team.
       Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
     </div>
   </body>

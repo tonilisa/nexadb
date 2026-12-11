@@ -1,6 +1,6 @@
 <?php
 /**
- * MediaWiki import plugin for phpMyAdmin
+ * MediaWiki import plugin for dbAdmin
  */
 
 declare(strict_types=1);

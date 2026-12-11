@@ -203,7 +203,7 @@ class ExportLatex extends ExportPlugin
     {
         global $crlf, $cfg, $dbi;
 
-        $head = '% phpMyAdmin LaTeX Dump' . $crlf
+        $head = '% dbAdmin LaTeX Dump' . $crlf
             . '% version ' . Version::VERSION . $crlf
             . '% https://www.phpmyadmin.net/' . $crlf
             . '%' . $crlf

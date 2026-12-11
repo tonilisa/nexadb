@@ -3,15 +3,15 @@
 Installation
 ============
 
-phpMyAdmin does not apply any special security methods to the MySQL
+dbAdmin does not apply any special security methods to the MySQL
 database server. It is still the system administrator's job to grant
-permissions on the MySQL databases properly. phpMyAdmin's :guilabel:`Users`
+permissions on the MySQL databases properly. dbAdmin's :guilabel:`Users`
 page can be used for this.
 
 Linux distributions
 +++++++++++++++++++
 
-phpMyAdmin is included in most Linux distributions. It is recommended to use
+dbAdmin is included in most Linux distributions. It is recommended to use
 distribution packages when possible - they usually provide integration to your
 distribution and you will automatically get security updates from your distribution.
 
@@ -20,9 +20,9 @@ distribution and you will automatically get security updates from your distribut
 Debian and Ubuntu
 -----------------
 
-Most Debian and Ubuntu versions include a phpMyAdmin package, but be aware that
-the configuration file is maintained in ``/etc/phpmyadmin`` and may differ in
-some ways from the official phpMyAdmin documentation. Specifically, it does:
+Most Debian and Ubuntu versions include a dbAdmin package, but be aware that
+the configuration file is maintained in ``/etc/dbAdmin`` and may differ in
+some ways from the official dbAdmin documentation. Specifically, it does:
 
 * Configuration of a web server (works for Apache and lighttpd).
 * Creating of :ref:`linked-tables` using dbconfig-common.
@@ -34,51 +34,51 @@ More specific details about installing Debian or Ubuntu packages are available
 .. seealso::
 
     More information can be found in `README.Debian <https://salsa.debian.org/phpmyadmin-team/phpmyadmin/blob/debian/latest/debian/README.Debian>`_
-    (it is installed as :file:`/usr/share/doc/phpmyadmin/README.Debian` with the package).
+    (it is installed as :file:`/usr/share/doc/dbAdmin/README.Debian` with the package).
 
 OpenSUSE
 --------
 
-OpenSUSE already comes with phpMyAdmin package, just install packages from
-the `openSUSE Build Service <https://software.opensuse.org/package/phpMyAdmin>`_.
+OpenSUSE already comes with dbAdmin package, just install packages from
+the `openSUSE Build Service <https://software.opensuse.org/package/phpmyadmin>`_.
 
 Gentoo
 ------
 
-Gentoo ships the phpMyAdmin package, both in a near-stock configuration as well
-as in a ``webapp-config`` configuration. Use ``emerge dev-db/phpmyadmin`` to
+Gentoo ships the dbAdmin package, both in a near-stock configuration as well
+as in a ``webapp-config`` configuration. Use ``emerge dev-db/dbAdmin`` to
 install.
 
 Mandriva
 --------
 
-Mandriva ships the phpMyAdmin package in their ``contrib`` branch and can be
+Mandriva ships the dbAdmin package in their ``contrib`` branch and can be
 installed via the usual Control Center.
 
 Fedora
 ------
 
-Fedora ships the phpMyAdmin package, but be aware that the configuration file
-is maintained in ``/etc/phpMyAdmin/`` and may differ in some ways from the
-official phpMyAdmin documentation.
+Fedora ships the dbAdmin package, but be aware that the configuration file
+is maintained in ``/etc/dbAdmin/`` and may differ in some ways from the
+official dbAdmin documentation.
 
 Red Hat Enterprise Linux
 ------------------------
 
 Red Hat Enterprise Linux itself and thus derivatives like CentOS don't
-ship phpMyAdmin, but the Fedora-driven repository
+ship dbAdmin, but the Fedora-driven repository
 `Extra Packages for Enterprise Linux (EPEL) <https://docs.fedoraproject.org/en-US/epel/>`_
 is doing so, if it's
 `enabled <https://fedoraproject.org/wiki/EPEL/FAQ#howtouse>`_.
 But be aware that the configuration file is maintained in
-``/etc/phpMyAdmin/`` and may differ in some ways from the
-official phpMyAdmin documentation.
+``/etc/dbAdmin/`` and may differ in some ways from the
+official dbAdmin documentation.
 
 Installing on Windows
 +++++++++++++++++++++
 
-The easiest way to get phpMyAdmin on Windows is using third party products
-which include phpMyAdmin together with a database and web server such as
+The easiest way to get dbAdmin on Windows is using third party products
+which include dbAdmin together with a database and web server such as
 `XAMPP <https://www.apachefriends.org/index.html>`_.
 
 You can find more of such options at `Wikipedia <https://en.wikipedia.org/wiki/List_of_AMP_packages>`_.
@@ -93,7 +93,7 @@ In order to install from Git, you'll need a few supporting applications:
 * `Node.js <https://nodejs.org/en/download/>`_ (version 12 or higher)
 * `Yarn <https://classic.yarnpkg.com/en/docs/install>`_
 
-You can clone current phpMyAdmin source from
+You can clone current dbAdmin source from
 ``https://github.com/phpmyadmin/phpmyadmin.git``:
 
 .. code-block:: sh
@@ -124,7 +124,7 @@ Finally, you'll need to use `Yarn`_ to install some JavaScript dependencies:
 Installing using Composer
 +++++++++++++++++++++++++
 
-You can install phpMyAdmin using the `Composer tool`_, since 4.7.0 the releases
+You can install dbAdmin using the `Composer tool`_, since 4.7.0 the releases
 are automatically mirrored to the default `Packagist`_ repository.
 
 .. note::
@@ -134,7 +134,7 @@ are automatically mirrored to the default `Packagist`_ repository.
     100% same as when you download the tarball. There should be no
     functional differences though.
 
-To install phpMyAdmin simply run:
+To install dbAdmin simply run:
 
 .. code-block:: sh
 
@@ -153,18 +153,18 @@ the release tarballs and is available at
 Installing using Docker
 +++++++++++++++++++++++
 
-phpMyAdmin comes with a `Docker official image`_, which you can easily deploy. You can
+dbAdmin comes with a `Docker official image`_, which you can easily deploy. You can
 download it using:
 
 .. code-block:: sh
 
-    docker pull phpmyadmin
+    docker pull dbAdmin
 
-The phpMyAdmin server will listen on port 80. It supports several ways of
+The dbAdmin server will listen on port 80. It supports several ways of
 configuring the link to the database server, either by Docker's link feature
-by linking your database container to ``db`` for phpMyAdmin (by specifying
+by linking your database container to ``db`` for dbAdmin (by specifying
 ``--link your_db_host:db``) or by environment variables (in this case it's up
-to you to set up networking in Docker to allow the phpMyAdmin container to access
+to you to set up networking in Docker to allow the dbAdmin container to access
 the database container over the network).
 
 .. _docker-vars:
@@ -172,7 +172,7 @@ the database container over the network).
 Docker environment variables
 ----------------------------
 
-You can configure several phpMyAdmin features using environment variables:
+You can configure several dbAdmin features using environment variables:
 
 .. envvar:: PMA_ARBITRARY
 
@@ -235,7 +235,7 @@ You can configure several phpMyAdmin features using environment variables:
 .. envvar:: PMA_ABSOLUTE_URI
 
     The fully-qualified path (``https://pma.example.net/``) where the reverse
-    proxy makes phpMyAdmin available.
+    proxy makes dbAdmin available.
 
     .. seealso:: :config:option:`$cfg['PmaAbsoluteUri']`
 
@@ -261,13 +261,13 @@ You can configure several phpMyAdmin features using environment variables:
 
 .. envvar:: PMA_CONTROLUSER
 
-    Defines the username for phpMyAdmin to use for the ":ref:`linked-tables`" database.
+    Defines the username for dbAdmin to use for the ":ref:`linked-tables`" database.
 
     .. seealso:: :config:option:`$cfg['Servers'][$i]['controluser']`
 
 .. envvar:: PMA_CONTROLPASS
 
-    Defines the password for phpMyAdmin to use for the ":ref:`linked-tables`" database.
+    Defines the password for dbAdmin to use for the ":ref:`linked-tables`" database.
 
     .. seealso:: :config:option:`$cfg['Servers'][$i]['controlpass']`
 
@@ -282,7 +282,7 @@ You can configure several phpMyAdmin features using environment variables:
     When set, define the name of the database to be used for the ":ref:`linked-tables`" database.
     When not set, the advanced features are not enabled by default: they can still potentially be enabled by the user when logging in with the :ref:`zeroconf` feature.
 
-    .. note:: Suggested values: `phpmyadmin` or `pmadb`
+    .. note:: Suggested values: `dbAdmin` or `pmadb`
 
     .. seealso:: :config:option:`$cfg['Servers'][$i]['pmadb']`
 
@@ -299,13 +299,13 @@ You can configure several phpMyAdmin features using environment variables:
 
 .. envvar:: MEMORY_LIMIT
 
-    If set, this option will override the phpMyAdmin memory limit :config:option:`$cfg['MemoryLimit']` and PHP's `memory_limit`.
+    If set, this option will override the dbAdmin memory limit :config:option:`$cfg['MemoryLimit']` and PHP's `memory_limit`.
 
     .. note:: Format as `[0-9+](K,M,G)` where `K` is for Kilobytes, `M` for Megabytes, `G` for Gigabytes and `1K` = 1024 bytes. Default value is `512M`.
 
 .. envvar:: MAX_EXECUTION_TIME
 
-    If set, this option will override the maximum execution time in seconds for phpMyAdmin :config:option:`$cfg['ExecTimeLimit']` and PHP's `max_execution_time`.
+    If set, this option will override the maximum execution time in seconds for dbAdmin :config:option:`$cfg['ExecTimeLimit']` and PHP's `max_execution_time`.
 
     .. note:: Format as `[0-9+]`. Default value is `600`.
 
@@ -331,7 +331,7 @@ You can configure several phpMyAdmin features using environment variables:
 
 .. envvar:: PMA_SSL_DIR
 
-    Define the path used for SSL files generated from environment variables, default value is `/etc/phpmyadmin/ssl`.
+    Define the path used for SSL files generated from environment variables, default value is `/etc/dbAdmin/ssl`.
 
 .. envvar:: PMA_SSL
 
@@ -437,11 +437,11 @@ By default, :ref:`cookie` is used, but if :envvar:`PMA_USER` and
 Customizing configuration
 -------------------------
 
-Additionally configuration can be tweaked by :file:`/etc/phpmyadmin/config.user.inc.php`. If
+Additionally configuration can be tweaked by :file:`/etc/dbAdmin/config.user.inc.php`. If
 this file exists, it will be loaded after configuration is generated from above
 environment variables, so you can override any configuration variable. This
 configuration can be added as a volume when invoking docker using
-`-v /some/local/directory/config.user.inc.php:/etc/phpmyadmin/config.user.inc.php` parameters.
+`-v /some/local/directory/config.user.inc.php:/etc/dbAdmin/config.user.inc.php` parameters.
 
 Note that the supplied configuration file is applied after :ref:`docker-vars`,
 but you can override any of the values.
@@ -485,7 +485,7 @@ Docker Volumes
 
 You can use the following volumes to customize image behavior:
 
-:file:`/etc/phpmyadmin/config.user.inc.php`
+:file:`/etc/dbAdmin/config.user.inc.php`
 
     Can be used for additional settings, see the previous chapter for more details.
 
@@ -496,54 +496,54 @@ You can use the following volumes to customize image behavior:
 
 :file:`/www/themes/`
 
-    Directory where phpMyAdmin looks for themes. By default only those shipped
-    with phpMyAdmin are included, but you can include additional phpMyAdmin
+    Directory where dbAdmin looks for themes. By default only those shipped
+    with dbAdmin are included, but you can include additional dbAdmin
     themes (see :ref:`themes`) by using Docker volumes.
 
 Docker Examples
 ---------------
 
-To connect phpMyAdmin to a given server use:
+To connect dbAdmin to a given server use:
 
 .. code-block:: sh
 
-    docker run --name phpmyadmin -d -e PMA_HOST=dbhost -p 8080:80 phpmyadmin:latest
+    docker run --name dbAdmin -d -e PMA_HOST=dbhost -p 8080:80 dbAdmin:latest
 
-To connect phpMyAdmin to more servers use:
+To connect dbAdmin to more servers use:
 
 .. code-block:: sh
 
-    docker run --name phpmyadmin -d -e PMA_HOSTS=dbhost1,dbhost2,dbhost3 -p 8080:80 phpmyadmin:latest
+    docker run --name dbAdmin -d -e PMA_HOSTS=dbhost1,dbhost2,dbhost3 -p 8080:80 dbAdmin:latest
 
 To use arbitrary server option:
 
 .. code-block:: sh
 
-    docker run --name phpmyadmin -d --link mysql_db_server:db -p 8080:80 -e PMA_ARBITRARY=1 phpmyadmin:latest
+    docker run --name dbAdmin -d --link mysql_db_server:db -p 8080:80 -e PMA_ARBITRARY=1 dbAdmin:latest
 
 You can also link the database container using Docker:
 
 .. code-block:: sh
 
-    docker run --name phpmyadmin -d --link mysql_db_server:db -p 8080:80 phpmyadmin:latest
+    docker run --name dbAdmin -d --link mysql_db_server:db -p 8080:80 dbAdmin:latest
 
 Running with additional configuration:
 
 .. code-block:: sh
 
-    docker run --name phpmyadmin -d --link mysql_db_server:db -p 8080:80 -v /some/local/directory/config.user.inc.php:/etc/phpmyadmin/config.user.inc.php phpmyadmin:latest
+    docker run --name dbAdmin -d --link mysql_db_server:db -p 8080:80 -v /some/local/directory/config.user.inc.php:/etc/dbAdmin/config.user.inc.php dbAdmin:latest
 
 Running with additional themes:
 
 .. code-block:: sh
 
-    docker run --name phpmyadmin -d --link mysql_db_server:db -p 8080:80 -v /some/local/directory/custom/phpmyadmin/themeName/:/var/www/html/themes/themeName/ phpmyadmin:latest
+    docker run --name dbAdmin -d --link mysql_db_server:db -p 8080:80 -v /some/local/directory/custom/dbAdmin/themeName/:/var/www/html/themes/themeName/ dbAdmin:latest
 
 Using docker-compose
 --------------------
 
 Alternatively, you can also use docker-compose with the docker-compose.yml from
-<https://github.com/phpmyadmin/docker>.  This will run phpMyAdmin with an
+<https://github.com/phpmyadmin/docker>.  This will run phpmyadmin with an
 arbitrary server - allowing you to specify MySQL/MariaDB server on the login page.
 
 .. code-block:: sh
@@ -553,14 +553,14 @@ arbitrary server - allowing you to specify MySQL/MariaDB server on the login pag
 Customizing configuration file using docker-compose
 ---------------------------------------------------
 
-You can use an external file to customize phpMyAdmin configuration and pass it
+You can use an external file to customize dbAdmin configuration and pass it
 using the volumes directive:
 
 .. code-block:: yaml
 
-    phpmyadmin:
-        image: phpmyadmin:latest
-        container_name: phpmyadmin
+    dbAdmin:
+        image: dbAdmin:latest
+        container_name: dbAdmin
         environment:
          - PMA_ARBITRARY=1
         restart: always
@@ -568,15 +568,15 @@ using the volumes directive:
          - 8080:80
         volumes:
          - /sessions
-         - ~/docker/phpmyadmin/config.user.inc.php:/etc/phpmyadmin/config.user.inc.php
-         - /custom/phpmyadmin/theme/:/www/themes/theme/
+         - ~/docker/dbAdmin/config.user.inc.php:/etc/dbAdmin/config.user.inc.php
+         - /custom/dbAdmin/theme/:/www/themes/theme/
 
 .. seealso:: :ref:`docker-custom`
 
 Running behind haproxy in a subdirectory
 ----------------------------------------
 
-When you want to expose phpMyAdmin running in a Docker container in a
+When you want to expose dbAdmin running in a Docker container in a
 subdirectory, you need to rewrite the request path in the server proxying the
 requests.
 
@@ -592,16 +592,16 @@ For example, using haproxy it can be done as:
         ### NETWORK restriction
         acl LOCALNET  src 10.0.0.0/8 192.168.0.0/16 172.16.0.0/12
 
-        # /phpmyadmin
-        acl phpmyadmin  path_dir /phpmyadmin
-        use_backend phpmyadmin if phpmyadmin LOCALNET
+        # /dbAdmin
+        acl dbAdmin  path_dir /dbAdmin
+        use_backend dbAdmin if dbAdmin LOCALNET
 
-    backend phpmyadmin
+    backend dbAdmin
         mode http
 
-        reqirep  ^(GET|POST|HEAD)\ /phpmyadmin/(.*)     \1\ /\2
+        reqirep  ^(GET|POST|HEAD)\ /dbAdmin/(.*)     \1\ /\2
 
-        # phpMyAdmin container IP
+        # dbAdmin container IP
         server localhost     172.30.21.21:80
 
 When using traefik, something like following should work:
@@ -626,7 +626,7 @@ When using traefik, something like following should work:
        backend = "myadmin"
        passHostHeader = true
          [frontends.myadmin.routes.default]
-         rule="PathPrefixStrip:/phpmyadmin/;AddPrefix:/"
+         rule="PathPrefixStrip:/dbAdmin/;AddPrefix:/"
 
 You then should specify :envvar:`PMA_ABSOLUTE_URI` in the docker-compose
 configuration:
@@ -636,11 +636,11 @@ configuration:
     version: '2'
 
     services:
-      phpmyadmin:
+      dbAdmin:
         restart: always
-        image: phpmyadmin:latest
-        container_name: phpmyadmin
-        hostname: phpmyadmin
+        image: dbAdmin:latest
+        container_name: dbAdmin
+        hostname: dbAdmin
         domainname: example.com
         ports:
           - 8000:80
@@ -654,7 +654,7 @@ configuration:
 IBM Cloud
 +++++++++
 
-One of our users has created a helpful guide for installing phpMyAdmin on the
+One of our users has created a helpful guide for installing dbAdmin on the
 `IBM Cloud platform <https://github.com/KissConsult/phpmyadmin_tutorial#readme>`_.
 
 .. _quick_install:
@@ -662,13 +662,13 @@ One of our users has created a helpful guide for installing phpMyAdmin on the
 Quick Install
 +++++++++++++
 
-#. Choose an appropriate distribution kit from the phpmyadmin.net
+#. Choose an appropriate distribution kit from the dbAdmin.net
    Downloads page. Some kits contain only the English messages, others
    contain all languages. We'll assume you chose a kit whose name
-   looks like ``phpMyAdmin-x.x.x-all-languages.tar.gz``.
+   looks like ``dbAdmin-x.x.x-all-languages.tar.gz``.
 #. Ensure you have downloaded a genuine archive, see :ref:`verify`.
 #. Untar or unzip the distribution (be sure to unzip the subdirectories):
-   ``tar -xzvf phpMyAdmin_x.x.x-all-languages.tar.gz`` in your
+   ``tar -xzvf dbAdmin_x.x.x-all-languages.tar.gz`` in your
    webserver's document root. If you don't have direct access to your
    document root, put the files in a directory on your local machine,
    and, after step 4, transfer the directory on your web server using,
@@ -689,8 +689,8 @@ Manually creating the file
 
 To manually create the file, simply use your text editor to create the
 file :file:`config.inc.php` (you can copy :file:`config.sample.inc.php` to get
-a minimal configuration file) in the main (top-level) phpMyAdmin
-directory (the one that contains :file:`index.php`). phpMyAdmin first
+a minimal configuration file) in the main (top-level) dbAdmin
+directory (the one that contains :file:`index.php`). dbAdmin first
 loads the default configuration values and then overrides those values
 with anything found in :file:`config.inc.php`. If the default value is
 okay for a particular setting, there is no need to include it in
@@ -736,11 +736,11 @@ For a full explanation of possible configuration values, see the
 Using the Setup script
 ----------------------
 
-Instead of manually editing :file:`config.inc.php`, you can use phpMyAdmin's
+Instead of manually editing :file:`config.inc.php`, you can use dbAdmin's
 setup feature. The file can be generated using the setup and you can download it
 for upload to the server.
 
-Next, open your browser and visit the location where you installed phpMyAdmin,
+Next, open your browser and visit the location where you installed dbAdmin,
 with the ``/setup`` suffix. The changes are not saved to the server, you need to
 use the :guilabel:`Download` button to save them to your computer and then upload
 to the server.
@@ -750,14 +750,14 @@ file with your favorite editor, if you prefer to set some advanced
 options that the setup script does not provide.
 
 #. If you are using the ``auth_type`` "config", it is suggested that you
-   protect the phpMyAdmin installation directory because using config
-   does not require a user to enter a password to access the phpMyAdmin
+   protect the dbAdmin installation directory because using config
+   does not require a user to enter a password to access the dbAdmin
    installation. Use of an alternate authentication method is
    recommended, for example with HTTP–AUTH in a :term:`.htaccess` file or switch to using
    ``auth_type`` cookie or http. See the :ref:`faqmultiuser`
    for additional information, especially :ref:`faq4_4`.
-#. Open the main phpMyAdmin directory in your browser.
-   phpMyAdmin should now display a welcome screen and your databases, or
+#. Open the main dbAdmin directory in your browser.
+   dbAdmin should now display a welcome screen and your databases, or
    a login dialog if using :term:`HTTP` or
    cookie authentication mode.
 
@@ -791,10 +791,10 @@ server: <https://demo.phpmyadmin.net/master/setup/>.
 
 .. _verify:
 
-Verifying phpMyAdmin releases
+Verifying dbAdmin releases
 +++++++++++++++++++++++++++++
 
-Since July 2015 all phpMyAdmin releases are cryptographically signed by the
+Since July 2015 all dbAdmin releases are cryptographically signed by the
 releasing developer, who through January 2016 was Marc Delisle. His key id is
 0xFEFC65D181AF644A, his PGP fingerprint is:
 
@@ -832,7 +832,7 @@ for it. Once you have both of them in the same folder, you can verify the signat
 
 .. code-block:: console
 
-    $ gpg --verify phpMyAdmin-4.5.4.1-all-languages.zip.asc
+    $ gpg --verify dbAdmin-4.5.4.1-all-languages.zip.asc
     gpg: Signature made Fri 29 Jan 2016 08:59:37 AM EST using RSA key ID 8259BD92
     gpg: Can't check signature: public key not found
 
@@ -843,7 +843,7 @@ point, you should do one of the following steps:
 
 .. code-block:: console
 
-   $ gpg --import phpmyadmin.keyring
+   $ gpg --import dbAdmin.keyring
 
 * Download and import the key from one of the key servers:
 
@@ -862,7 +862,7 @@ in the key:
 
 .. code-block:: console
 
-    $ gpg --verify phpMyAdmin-4.5.4.1-all-languages.zip.asc
+    $ gpg --verify dbAdmin-4.5.4.1-all-languages.zip.asc
     gpg: Signature made Fri 29 Jan 2016 08:59:37 AM EST using RSA key ID 8259BD92
     gpg: Good signature from "Isaac Bennetch <bennetch@gmail.com>"
     gpg:                 aka "Isaac Bennetch <isaac@bennetch.org>"
@@ -882,7 +882,7 @@ Once the key is trusted, the warning will not occur:
 
 .. code-block:: console
 
-    $ gpg --verify phpMyAdmin-4.5.4.1-all-languages.zip.asc
+    $ gpg --verify dbAdmin-4.5.4.1-all-languages.zip.asc
     gpg: Signature made Fri 29 Jan 2016 08:59:37 AM EST using RSA key ID 8259BD92
     gpg: Good signature from "Isaac Bennetch <bennetch@gmail.com>" [full]
 
@@ -891,7 +891,7 @@ clear error regardless of the fact that the key is trusted or not:
 
 .. code-block:: console
 
-    $ gpg --verify phpMyAdmin-4.5.4.1-all-languages.zip.asc
+    $ gpg --verify dbAdmin-4.5.4.1-all-languages.zip.asc
     gpg: Signature made Fri 29 Jan 2016 08:59:37 AM EST using RSA key ID 8259BD92
     gpg: BAD signature from "Isaac Bennetch <bennetch@gmail.com>" [unknown]
 
@@ -899,17 +899,17 @@ clear error regardless of the fact that the key is trusted or not:
 
 .. index::
     single: Configuration storage
-    single: phpMyAdmin configuration storage
+    single: dbAdmin configuration storage
     single: pmadb
 
 .. _linked-tables:
 
-phpMyAdmin configuration storage
+dbAdmin configuration storage
 ++++++++++++++++++++++++++++++++
 
 .. versionchanged:: 3.4.0
 
-   Prior to phpMyAdmin 3.4.0 this was called Linked Tables Infrastructure, but
+   Prior to dbAdmin 3.4.0 this was called Linked Tables Infrastructure, but
    the name was changed due to the extended scope of the storage.
 
 For a whole set of additional features (:ref:`bookmarks`, comments, :term:`SQL`-history,
@@ -932,7 +932,7 @@ disable set :config:option:`$cfg['ZeroConf']` to false.
 The following three scenarios are covered by the Zero Configuration mode:
 
 * When entering a database where the configuration storage tables are not
-  present, phpMyAdmin offers to create them from the Operations tab.
+  present, dbAdmin offers to create them from the Operations tab.
 * When entering a database where the tables do already exist, the software
   automatically detects this and begins using them. This is the most common
   situation; after the tables are initially created automatically they are
@@ -942,7 +942,7 @@ The following three scenarios are covered by the Zero Configuration mode:
 * When having access to multiple databases, if the user first enters the
   database containing the configuration storage tables then switches to
   another database,
-  phpMyAdmin continues to use the tables from the first database; the user is
+  dbAdmin continues to use the tables from the first database; the user is
   not prompted to create more tables in the new database.
 
 Manual configuration
@@ -956,14 +956,14 @@ If you already had this infrastructure and:
 
 * upgraded to MySQL 4.1.2 or newer, please use
   :file:`sql/upgrade_tables_mysql_4_1_2+.sql`.
-* upgraded to phpMyAdmin 4.3.0 or newer from 2.5.0 or newer (<= 4.2.x),
+* upgraded to dbAdmin 4.3.0 or newer from 2.5.0 or newer (<= 4.2.x),
   please use :file:`sql/upgrade_column_info_4_3_0+.sql`.
-* upgraded to phpMyAdmin 4.7.0 or newer from 4.3.0 or newer,
+* upgraded to dbAdmin 4.7.0 or newer from 4.3.0 or newer,
   please use :file:`sql/upgrade_tables_4_7_0+.sql`.
 
 and then create new tables by importing :file:`sql/create_tables.sql`.
 
-You can use your phpMyAdmin to create the tables for you. Please be
+You can use your dbAdmin to create the tables for you. Please be
 aware that you may need special (administrator) privileges to create
 the database and tables, and that the script may need some tuning,
 depending on the database name.
@@ -1011,7 +1011,7 @@ Upgrading from an older version
 .. warning::
 
     **Never** extract the new version over an existing installation of
-    phpMyAdmin, always first remove the old files keeping just the
+    dbAdmin, always first remove the old files keeping just the
     configuration.
 
     This way, you will not leave any old or outdated files in the directory,
@@ -1026,20 +1026,20 @@ the end of your configuration file.
 
 The complete upgrade can be performed in a few simple steps:
 
-1. Download the latest phpMyAdmin version from <https://www.phpmyadmin.net/downloads/>.
-2. Rename existing phpMyAdmin folder (for example to ``phpmyadmin-old``).
-3. Unpack freshly downloaded phpMyAdmin to the desired location (for example ``phpmyadmin``).
-4. Copy :file:`config.inc.php`` from old location (``phpmyadmin-old``) to the new one (``phpmyadmin``).
+1. Download the latest phpmyadmin version from <https://www.phpmyadmin.net/downloads/>.
+2. Rename existing dbAdmin folder (for example to ``dbAdmin-old``).
+3. Unpack freshly downloaded dbAdmin to the desired location (for example ``dbAdmin``).
+4. Copy :file:`config.inc.php`` from old location (``dbAdmin-old``) to the new one (``dbAdmin``).
 5. Test that everything works properly.
-6. Remove backup of a previous version (``phpmyadmin-old``).
+6. Remove backup of a previous version (``dbAdmin-old``).
 
 If you have upgraded your MySQL server from a version previous to 4.1.2 to
-version 5.x or newer and if you use the phpMyAdmin configuration storage, you
+version 5.x or newer and if you use the dbAdmin configuration storage, you
 should run the :term:`SQL` script found in
 :file:`sql/upgrade_tables_mysql_4_1_2+.sql`.
 
-If you have upgraded your phpMyAdmin to 4.3.0 or newer from 2.5.0 or
-newer (<= 4.2.x) and if you use the phpMyAdmin configuration storage, you
+If you have upgraded your dbAdmin to 4.3.0 or newer from 2.5.0 or
+newer (<= 4.2.x) and if you use the dbAdmin configuration storage, you
 should run the :term:`SQL` script found in
 :file:`sql/upgrade_column_info_4_3_0+.sql`.
 
@@ -1063,7 +1063,7 @@ configuration file.
 
 :term:`HTTP` and cookie authentication
 modes are more secure: the MySQL login information does not need to be
-set in the phpMyAdmin configuration file (except possibly for the
+set in the dbAdmin configuration file (except possibly for the
 :config:option:`$cfg['Servers'][$i]['controluser']`).
 However, keep in mind that the password travels in plain text unless
 you are using the HTTPS protocol. In cookie mode, the password is
@@ -1132,7 +1132,7 @@ Cookie authentication mode
 
 * Username and password are stored in cookies during the session and password
   is deleted when it ends.
-* With this mode, the user can truly log out of phpMyAdmin and log
+* With this mode, the user can truly log out of dbAdmin and log
   back in with the same username (this is not possible with :ref:`auth_http`).
 * If you want to allow users to enter any hostname to connect (rather than only
   servers that are configured in :file:`config.inc.php`),
@@ -1148,7 +1148,7 @@ Signon authentication mode
 --------------------------
 
 * This mode is a convenient way of using credentials from another
-  application to authenticate to phpMyAdmin to implement a single signon
+  application to authenticate to dbAdmin to implement a single signon
   solution.
 * The other application has to store login information into session
   data (see :config:option:`$cfg['Servers'][$i]['SignonSession']` and
@@ -1205,7 +1205,7 @@ Config authentication mode
   Host authentication :config:option:`$cfg['Servers'][$i]['AllowDeny']['order']`
   and :config:option:`$cfg['Servers'][$i]['AllowDeny']['rules']` configuration directives.
 * Unlike cookie and http, does not require a user to log in when first
-  loading the phpMyAdmin site. This is by design but could allow any
+  loading the dbAdmin site. This is by design but could allow any
   user to access your installation. Use of some restriction method is
   suggested, perhaps a :term:`.htaccess` file with the HTTP-AUTH directive or disallowing
   incoming HTTP requests at one’s router or firewall will suffice (both
@@ -1214,21 +1214,21 @@ Config authentication mode
 
 .. _securing:
 
-Securing your phpMyAdmin installation
+Securing your dbAdmin installation
 +++++++++++++++++++++++++++++++++++++
 
-The phpMyAdmin team tries hard to make the application secure, however there
+The dbAdmin team tries hard to make the application secure, however there
 are always ways to make your installation more secure:
 
 * Follow our `Security announcements <https://www.phpmyadmin.net/security/>`_ and upgrade
-  phpMyAdmin whenever new vulnerability is published.
-* Serve phpMyAdmin on HTTPS only. Preferably, you should use HSTS as well, so that
+  dbAdmin whenever new vulnerability is published.
+* Serve dbAdmin on HTTPS only. Preferably, you should use HSTS as well, so that
   you're protected from protocol downgrade attacks.
 * Ensure your PHP setup follows recommendations for production sites, for example
   `display_errors <https://www.php.net/manual/en/errorfunc.configuration.php#ini.display-errors>`_
   should be disabled.
-* Remove the ``test`` directory from phpMyAdmin, unless you are developing and need a test suite.
-* Remove the ``setup`` directory from phpMyAdmin, you will probably not
+* Remove the ``test`` directory from dbAdmin, unless you are developing and need a test suite.
+* Remove the ``setup`` directory from dbAdmin, you will probably not
   use it after the initial setup.
 * Properly choose an authentication method - :ref:`cookie`
   is probably the best choice for shared hosting.
@@ -1240,24 +1240,24 @@ are always ways to make your installation more secure:
   those directories.
 * Deny access to temporary files, see :config:option:`$cfg['TempDir']` (if that
   is placed inside your web root, see also :ref:`web-dirs`.
-* It is generally a good idea to protect a public phpMyAdmin installation
+* It is generally a good idea to protect a public dbAdmin installation
   against access by robots as they usually can not do anything good there. You
   can do this using ``robots.txt`` file in the root of your webserver or limit
   access by web server configuration, see :ref:`faq1_42`.
 * In case you don't want all MySQL users to be able to access
-  phpMyAdmin, you can use :config:option:`$cfg['Servers'][$i]['AllowDeny']['rules']` to limit them
+  dbAdmin, you can use :config:option:`$cfg['Servers'][$i]['AllowDeny']['rules']` to limit them
   or :config:option:`$cfg['Servers'][$i]['AllowRoot']` to deny root user access.
 * Enable :ref:`2fa` for your account.
-* Consider hiding phpMyAdmin behind an authentication proxy, so that
+* Consider hiding dbAdmin behind an authentication proxy, so that
   users need to authenticate prior to providing MySQL credentials
-  to phpMyAdmin. You can achieve this by configuring your web server to request
+  to dbAdmin. You can achieve this by configuring your web server to request
   HTTP authentication. For example in Apache this can be done with:
 
   .. code-block:: apache
 
      AuthType Basic
      AuthName "Restricted Access"
-     AuthUserFile /usr/share/phpmyadmin/passwd
+     AuthUserFile /usr/share/dbAdmin/passwd
      Require valid-user
 
   Once you have changed the configuration, you need to create a list of users which
@@ -1265,7 +1265,7 @@ are always ways to make your installation more secure:
 
   .. code-block:: sh
 
-     htpasswd -c /usr/share/phpmyadmin/passwd username
+     htpasswd -c /usr/share/dbAdmin/passwd username
 
 * If you are afraid of automated attacks, enabling Captcha by
   :config:option:`$cfg['CaptchaLoginPublicKey']` and
@@ -1274,8 +1274,8 @@ are always ways to make your installation more secure:
   :config:option:`$cfg['AuthLog']`). This can allow using a tool such as
   fail2ban to block brute-force attempts. Note that the log file used by syslog
   is not the same as the Apache error or access log files.
-* In case you're running phpMyAdmin together with other PHP applications, it is
-  generally advised to use separate session storage for phpMyAdmin to avoid
+* In case you're running dbAdmin together with other PHP applications, it is
+  generally advised to use separate session storage for dbAdmin to avoid
   possible session-based attacks against it. You can use
   :config:option:`$cfg['SessionSavePath']` to achieve this.
 

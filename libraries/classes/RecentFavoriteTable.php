@@ -114,7 +114,7 @@ class RecentFavoriteTable
     }
 
     /**
-     * Returns recently used tables or favorite from phpMyAdmin database.
+     * Returns recently used tables or favorite from dbAdmin database.
      *
      * @return array
      */
@@ -122,7 +122,7 @@ class RecentFavoriteTable
     {
         global $dbi;
 
-        // Read from phpMyAdmin database, if recent tables is not in session
+        // Read from dbAdmin database, if recent tables is not in session
         $sql_query = ' SELECT `tables` FROM ' . $this->getPmaTable() .
             " WHERE `username` = '" . $dbi->escapeString($GLOBALS['cfg']['Server']['user']) . "'";
 
@@ -138,7 +138,7 @@ class RecentFavoriteTable
     }
 
     /**
-     * Save recent/favorite tables into phpMyAdmin database.
+     * Save recent/favorite tables into dbAdmin database.
      *
      * @return true|Message
      */

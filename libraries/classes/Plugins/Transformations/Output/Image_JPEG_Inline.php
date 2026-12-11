@@ -1,6 +1,6 @@
 <?php
 /**
- * Image JPEG Inline Transformations plugin for phpMyAdmin
+ * Image JPEG Inline Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

@@ -182,14 +182,14 @@ class UserPreferences
             $message->addMessage(Message::error($dbi->getError(DatabaseInterface::CONNECT_CONTROL)), '<br><br>');
             if (! $this->hasAccessToDatabase($relationParameters->db)) {
                 /**
-                 * When phpMyAdmin cached the configuration storage parameters, it checked if the database can be
+                 * When dbAdmin cached the configuration storage parameters, it checked if the database can be
                  * accessed, so if it could not be accessed anymore, then the cache must be cleared as it's out of date.
                  *
                  * @psalm-suppress MixedArrayAssignment
                  */
                 $_SESSION['relation'][$GLOBALS['server']] = [];
                 $message->addMessage(Message::error(htmlspecialchars(
-                    __('The phpMyAdmin configuration storage database could not be accessed.')
+                    __('The dbAdmin configuration storage database could not be accessed.')
                 )), '<br><br>');
             }
 

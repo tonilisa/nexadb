@@ -1,6 +1,6 @@
 <?php
 /**
- * ESRI Shape file import plugin for phpMyAdmin
+ * ESRI Shape file import plugin for dbAdmin
  */
 
 declare(strict_types=1);

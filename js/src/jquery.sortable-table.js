@@ -1,6 +1,6 @@
 /**
- * This file is internal to phpMyAdmin.
- * @license see the main phpMyAdmin license.
+ * This file is internal to dbAdmin.
+ * @license see the main dbAdmin license.
  *
  * @fileoverview    A jquery plugin that allows drag&drop sorting in tables.
  *                  Coded because JQuery UI sortable doesn't support tables. Also it has no animation

@@ -10,7 +10,7 @@ if (PHP_VERSION_ID < 70205) {
     die('<p>PHP 7.2.5+ is required.</p><p>Currently installed version is: ' . PHP_VERSION . '</p>');
 }
 
-if (! defined('PHPMYADMIN')) {
+if (! defined('dbAdmin')) {
     exit;
 }
 

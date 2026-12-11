@@ -23,7 +23,7 @@ use function preg_replace;
 class ConfigFile
 {
     /**
-     * Stores default phpMyAdmin config
+     * Stores default dbAdmin config
      *
      * @see Settings
      *

@@ -1,6 +1,6 @@
 <?php
 /**
- * XML import plugin for phpMyAdmin
+ * XML import plugin for dbAdmin
  *
  * @todo       Improve efficiency
  */

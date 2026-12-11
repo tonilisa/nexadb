@@ -15,7 +15,7 @@ if (! defined('ROOT_PATH')) {
 }
 
 // phpcs:disable PSR1.Files.SideEffects
-define('PHPMYADMIN', true);
+define('dbAdmin', true);
 // phpcs:enable
 
 require ROOT_PATH . 'setup/lib/common.inc.php';

@@ -53,12 +53,12 @@ A more complex example, say you have stored this query:
 
     SELECT Name, Address FROM addresses WHERE 1 /* AND Name LIKE '%[VARIABLE1]%' */
 
-If you wish to enter "phpMyAdmin" as the variable for the stored query, the full
+If you wish to enter "dbAdmin" as the variable for the stored query, the full
 query will be:
 
 .. code-block:: mysql
 
-    SELECT Name, Address FROM addresses WHERE 1 AND Name LIKE '%phpMyAdmin%'
+    SELECT Name, Address FROM addresses WHERE 1 AND Name LIKE '%dbAdmin%'
 
 **NOTE THE ABSENCE OF SPACES** inside the ``/**/`` construct. Any spaces
 inserted there will be later also inserted as spaces in your query and may lead

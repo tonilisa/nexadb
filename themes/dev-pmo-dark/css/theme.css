@@ -2231,8 +2231,8 @@ textarea.form-control-lg {
   --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%239ca3af' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
   display: block;
   width: 100%;
-  padding: 0.45rem 2.25rem 0.45rem 0.75rem;
-  font-size: 0.9375rem;
+  padding: 0.25rem 2.25rem 0.25rem 0.75rem;
+  font-size: 0.8175rem;
   font-weight: 400;
   line-height: 1.5;
   color: var(--bs-body-color);
@@ -2254,7 +2254,8 @@ textarea.form-control-lg {
 .form-select:focus, select:focus:not(.form-select) {
   border-color: rgb(61.568627451%, 75.4901960784%, 98.2352941176%);
   outline: 0;
-  box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.4);
+  /*box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.4);*/
+  box-shadow: 0px 0px 7px 0rem rgb(254 255 255 / 82%);
 }
 .form-select[multiple], select[multiple]:not(.form-select), .form-select[size]:not([size="1"]), select[size]:not([size="1"]):not(.form-select) {
   padding-right: 0.75rem;
@@ -2882,7 +2883,7 @@ textarea.form-control-lg {
 
 .btn, .ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset button {
   --bs-btn-padding-x: 0.9rem;
-  --bs-btn-padding-y: 0.45rem;
+  --bs-btn-padding-y: 0.25rem;
   --bs-btn-font-family: ;
   --bs-btn-font-size: 0.9375rem;
   --bs-btn-font-weight: 500;
@@ -3776,6 +3777,7 @@ textarea.form-control-lg {
 .nav-link:hover, .nav-link:focus {
   color: var(--bs-nav-link-hover-color);
   text-decoration: none;
+  box-shadow: 0px 0px 5px 0rem rgb(255 255 255 / 60%);
 }
 .nav-link:focus-visible {
   outline: 0;
@@ -12513,8 +12515,9 @@ select:not(.form-select),
 .form-control:focus, .prefsmanage_opts input:focus, .cEdit input:focus,
 .form-select:focus,
 select:focus:not(.form-select) {
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+  /*border-color: #3b82f6;
+  /*box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);*/
+  box-shadow: 0px 0px 7px 0rem rgb(254 255 255 / 82%);
 }
 
 .alert {
@@ -13005,7 +13008,7 @@ li.fast_filter.db_fast_filter {
 
 input[type=text]:not(.form-control), input[type=password]:not(.form-control), input[type=number]:not(.form-control) {
   display: inline-block;
-  padding: 0.45rem 0.75rem;
+  padding: 0.25rem 0.75rem;
   font-weight: 400;
   line-height: 1.5;
   color: var(--bs-body-color);
@@ -13013,7 +13016,7 @@ input[type=text]:not(.form-control), input[type=password]:not(.form-control), in
   background-color: #030712;
   background-clip: padding-box;
   border: var(--bs-border-width) solid #374151;
-  font-size: 0.9375rem;
+  font-size: 0.8175rem;
   border-radius: 0.375rem;
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
 }
@@ -13027,7 +13030,8 @@ input[type=text]:not(.form-control):focus, input[type=password]:not(.form-contro
   outline: 0;
   background-color: #030712;
   border-color: rgb(61.568627451%, 75.4901960784%, 98.2352941176%);
-  box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.4);
+  /*box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.4);*/
+  box-shadow: 0px 0px 7px 0rem rgb(254 255 255 / 82%);
 }
 input[type=checkbox]:not(.form-check-input), input[type=radio]:not(.form-check-input) {
   width: 1em;

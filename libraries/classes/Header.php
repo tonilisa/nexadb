@@ -559,7 +559,7 @@ class Header
                     Util::expandUserString($tempTitle)
                 );
             } else {
-                $this->title = 'phpMyAdmin';
+                $this->title = 'dbAdmin';
             }
         }
 
@@ -655,7 +655,7 @@ class Header
     }
 
     /**
-     * Returns the phpMyAdmin version to be appended to the url to avoid caching
+     * Returns the dbAdmin version to be appended to the url to avoid caching
      * between versions
      *
      * @return string urlencoded pma version as a parameter

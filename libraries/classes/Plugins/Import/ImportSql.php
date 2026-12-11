@@ -1,6 +1,6 @@
 <?php
 /**
- * SQL import plugin for phpMyAdmin
+ * SQL import plugin for dbAdmin
  */
 
 declare(strict_types=1);

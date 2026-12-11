@@ -110,7 +110,7 @@ class Relation
         if (isset($relationParams['column_info'])) {
             if ($this->canAccessStorageTable((string) $relationParams['column_info'])) {
                 $relationParams['commwork'] = true;
-                // phpMyAdmin 4.3+
+                // dbAdmin 4.3+
                 // Check for input transformations upgrade.
                 $relationParams['mimework'] = $this->tryUpgradeTransformations();
             }
@@ -381,7 +381,7 @@ class Relation
             // to with set in config.inc.php
             $query = str_replace(
                 [
-                    '`phpmyadmin`',
+                    '`dbAdmin`',
                     '`pma__column_info`',
                 ],
                 [
@@ -1566,7 +1566,7 @@ class Relation
                 __(
                     'You do not have necessary privileges to create a database named'
                     . ' \'%s\'. You may go to \'Operations\' tab of any'
-                    . ' database to set up the phpMyAdmin configuration storage there.'
+                    . ' database to set up the dbAdmin configuration storage there.'
                 ),
                 $configurationStorageDbName
             );
@@ -1802,22 +1802,22 @@ class Relation
 
         $cfgStorageDbName = $cfg['Server']['pmadb'] ?? '';
 
-        // Use "phpmyadmin" as a default database name to check to keep the behavior consistent
-        return empty($cfgStorageDbName) ? 'phpmyadmin' : $cfgStorageDbName;
+        // Use "dbAdmin" as a default database name to check to keep the behavior consistent
+        return empty($cfgStorageDbName) ? 'dbAdmin' : $cfgStorageDbName;
     }
 
     /**
-     * This function checks and initializes the phpMyAdmin configuration
+     * This function checks and initializes the dbAdmin configuration
      * storage state before it is used into session cache.
      */
     public function initRelationParamsCache(): void
     {
         $storageDbName = $GLOBALS['cfg']['Server']['pmadb'] ?? '';
-        // Use "phpmyadmin" as a default database name to check to keep the behavior consistent
-        $storageDbName = is_string($storageDbName) && $storageDbName !== '' ? $storageDbName : 'phpmyadmin';
+        // Use "dbAdmin" as a default database name to check to keep the behavior consistent
+        $storageDbName = is_string($storageDbName) && $storageDbName !== '' ? $storageDbName : 'dbAdmin';
 
         // This will make users not having explicitly listed databases
-        // have config values filled by the default phpMyAdmin storage table name values
+        // have config values filled by the default dbAdmin storage table name values
         $this->fixPmaTables($storageDbName, false);
 
         // This global will be changed if fixPmaTables did find one valid table

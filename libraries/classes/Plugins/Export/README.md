@@ -1,6 +1,6 @@
 # Export plugin creation
 
-This directory holds export plugins for phpMyAdmin. Any new plugin should
+This directory holds export plugins for dbAdmin. Any new plugin should
 basically follow the structure presented here. Official plugins need to
 have str* messages with their definition in language files, but if you build
 some plugins for your use, you can directly use texts in plugin.
@@ -8,7 +8,7 @@ some plugins for your use, you can directly use texts in plugin.
 ```php
 <?php
 /**
- * [Name] export plugin for phpMyAdmin
+ * [Name] export plugin for dbAdmin
  */
 
 declare(strict_types=1);

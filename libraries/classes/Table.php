@@ -1748,7 +1748,7 @@ class Table implements Stringable
     }
 
     /**
-     * Return UI preferences for this table from phpMyAdmin database.
+     * Return UI preferences for this table from dbAdmin database.
      *
      * @return array
      */
@@ -1758,7 +1758,7 @@ class Table implements Stringable
             return [];
         }
 
-        // Read from phpMyAdmin database
+        // Read from dbAdmin database
         $sqlQuery = sprintf(
             'SELECT `prefs` FROM %s.%s WHERE `username` = \'%s\' AND `db_name` = \'%s\' AND `table_name` = \'%s\'',
             Util::backquote($uiPreferencesFeature->database),
@@ -1777,7 +1777,7 @@ class Table implements Stringable
     }
 
     /**
-     * Save this table's UI preferences into phpMyAdmin database.
+     * Save this table's UI preferences into dbAdmin database.
      *
      * @return true|Message
      */
@@ -1845,7 +1845,7 @@ class Table implements Stringable
     /**
      * Loads the UI preferences for this table.
      * If pmadb and table_uiprefs is set, it will load the UI preferences from
-     * phpMyAdmin database.
+     * dbAdmin database.
      */
     protected function loadUiPrefs(): void
     {
@@ -1932,7 +1932,7 @@ class Table implements Stringable
     /**
      * Set a property from UI preferences.
      * If pmadb and table_uiprefs is set, it will save the UI preferences to
-     * phpMyAdmin database.
+     * dbAdmin database.
      * Available property:
      * - PROP_SORTED_COLUMN
      * - PROP_COLUMN_ORDER

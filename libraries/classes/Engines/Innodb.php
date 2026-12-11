@@ -296,7 +296,7 @@ class Innodb extends StorageEngine
     /**
      * Gets the InnoDB file format
      *
-     * (do not confuse this with phpMyAdmin's storage engine plugins!)
+     * (do not confuse this with dbAdmin's storage engine plugins!)
      *
      * @return string|null the InnoDB file format
      */
@@ -318,7 +318,7 @@ class Innodb extends StorageEngine
     /**
      * Verifies if this server supports the innodb_file_per_table feature
      *
-     * (do not confuse this with phpMyAdmin's storage engine plugins!)
+     * (do not confuse this with dbAdmin's storage engine plugins!)
      */
     public function supportsFilePerTable(): bool
     {

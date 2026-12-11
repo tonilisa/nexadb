@@ -348,14 +348,14 @@ class Validator
         $result = [];
         if (empty($values['Servers/1/controluser'])) {
             $result['Servers/1/controluser'] = __(
-                'Empty phpMyAdmin control user while using phpMyAdmin configuration storage!'
+                'Empty dbAdmin control user while using dbAdmin configuration storage!'
             );
             $error = true;
         }
 
         if (empty($values['Servers/1/controlpass'])) {
             $result['Servers/1/controlpass'] = __(
-                'Empty phpMyAdmin control user password while using phpMyAdmin configuration storage!'
+                'Empty dbAdmin control user password while using dbAdmin configuration storage!'
             );
             $error = true;
         }

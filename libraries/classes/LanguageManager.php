@@ -768,7 +768,7 @@ class LanguageManager
         while (($file = readdir($handle)) !== false) {
             $path = LOCALE_PATH
                 . '/' . $file
-                . '/LC_MESSAGES/phpmyadmin.mo';
+                . '/LC_MESSAGES/dbAdmin.mo';
             if ($file === '.' || $file === '..' || ! @file_exists($path)) {
                 continue;
             }

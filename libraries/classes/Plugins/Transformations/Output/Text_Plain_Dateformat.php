@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Date Format Transformations plugin for phpMyAdmin
+ * Text Plain Date Format Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

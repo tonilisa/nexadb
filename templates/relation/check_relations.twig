@@ -1,14 +1,14 @@
 <div class="container">
   <h1 class="my-3">
-    {% trans 'phpMyAdmin configuration storage' %}
-    {{ show_docu('setup', 'phpmyadmin-configuration-storage') }}
+    {% trans 'dbAdmin configuration storage' %}
+    {{ show_docu('setup', 'dbAdmin-configuration-storage') }}
   </h1>
 
   {% if relation_parameters.db is null %}
     <p>
       {% trans 'Configuration of pmadb…' %}
       <span class="text-danger"><strong>{% trans 'not OK' %}</strong></span>
-      {{ show_docu('setup', 'phpmyadmin-configuration-storage') }}
+      {{ show_docu('setup', 'dbAdmin-configuration-storage') }}
     </p>
     <p>
       {% trans 'General relation features' %}
@@ -17,18 +17,18 @@
     {% if zero_conf %}
       {% if db == '' %}
         {% apply format('<a href="' ~ url('/check-relations') ~ '" data-post="' ~ get_common({'db': db, 'create_pmadb': true, 'goto': url('/database/operations')}) ~ '">', '</a>', config_storage_database_name)|notice %}
-          {% trans '%sCreate%s a database named \'%s\' and setup the phpMyAdmin configuration storage there.' %}
+          {% trans '%sCreate%s a database named \'%s\' and setup the dbAdmin configuration storage there.' %}
         {% endapply %}
       {% else %}
         {% apply format('<a href="' ~ url('/check-relations') ~ '" data-post="' ~ get_common({'db': db, 'fixall_pmadb': true, 'goto': url('/database/operations')}) ~ '">', '</a>')|notice %}
-          {% trans '%sCreate%s the phpMyAdmin configuration storage in the current database.' %}
+          {% trans '%sCreate%s the dbAdmin configuration storage in the current database.' %}
         {% endapply %}
       {% endif %}
     {% endif %}
   {% else %}
     {% if not relation_parameters.allworks and zero_conf and are_config_storage_tables_defined %}
       {% apply format('<a href="' ~ url('/check-relations') ~ '" data-post="' ~ get_common({'db': db, 'fix_pmadb': true, 'goto': url('/database/operations')}) ~ '">', '</a>')|notice %}
-        {% trans '%sCreate%s missing phpMyAdmin configuration storage tables.' %}
+        {% trans '%sCreate%s missing dbAdmin configuration storage tables.' %}
       {% endapply %}
     {% endif %}
 
@@ -532,7 +532,7 @@
           {{ show_docu('setup', 'quick-install') }}
         </li>
         <li>
-          {% trans 'Re-login to phpMyAdmin to load the updated configuration file.' %}
+          {% trans 'Re-login to dbAdmin to load the updated configuration file.' %}
         </li>
       </ul>
     {% endif %}

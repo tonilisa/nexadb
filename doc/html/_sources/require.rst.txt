@@ -6,8 +6,8 @@ Requirements
 Web server
 ----------
 
-Since phpMyAdmin's interface is based entirely in your browser, you'll need a
-web server (such as Apache, nginx, :term:`IIS`) to install phpMyAdmin's files into.
+Since dbAdmin's interface is based entirely in your browser, you'll need a
+web server (such as Apache, nginx, :term:`IIS`) to install dbAdmin's files into.
 
 PHP
 ---
@@ -34,7 +34,7 @@ PHP
 * To support reCAPTCHA on the login page, you need the
   `openssl <https://www.php.net/openssl>`_ extension.
 
-* To support displaying phpMyAdmin's latest version, you need to enable
+* To support displaying dbAdmin's latest version, you need to enable
   ``allow_url_open`` in your :file:`php.ini` or to have the
   `curl <https://www.php.net/curl>`_ extension.
 
@@ -43,7 +43,7 @@ PHP
 Database
 --------
 
-phpMyAdmin supports MySQL-compatible databases.
+dbAdmin supports MySQL-compatible databases.
 
 * MySQL 5.5 or newer
 * MariaDB 5.5 or newer
@@ -53,7 +53,7 @@ phpMyAdmin supports MySQL-compatible databases.
 Web browser
 -----------
 
-To access phpMyAdmin you need a web browser with cookies and JavaScript
+To access dbAdmin you need a web browser with cookies and JavaScript
 enabled.
 
 You need a browser which is supported by Bootstrap 4.5, see

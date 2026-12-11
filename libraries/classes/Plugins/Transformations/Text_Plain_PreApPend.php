@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Prepend/Append Transformations plugin for phpMyAdmin
+ * Text Plain Prepend/Append Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

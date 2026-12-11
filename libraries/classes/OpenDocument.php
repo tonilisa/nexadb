@@ -47,8 +47,8 @@ EOT;
             . 'xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" '
             . 'office:version="1.0">'
             . '<office:meta>'
-            . '<meta:generator>phpMyAdmin ' . Version::VERSION . '</meta:generator>'
-            . '<meta:initial-creator>phpMyAdmin ' . Version::VERSION
+            . '<meta:generator>dbAdmin ' . Version::VERSION . '</meta:generator>'
+            . '<meta:initial-creator>dbAdmin ' . Version::VERSION
             . '</meta:initial-creator>'
             . '<meta:creation-date>' . $dateTimeCreation
             . '</meta:creation-date>'

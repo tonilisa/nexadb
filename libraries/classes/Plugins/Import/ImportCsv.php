@@ -1,6 +1,6 @@
 <?php
 /**
- * CSV import plugin for phpMyAdmin
+ * CSV import plugin for dbAdmin
  *
  * @todo       add an option for handling NULL values
  */

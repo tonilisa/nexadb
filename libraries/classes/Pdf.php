@@ -55,7 +55,7 @@ class Pdf extends TCPDF
         $pdfa = false
     ) {
         parent::__construct($orientation, $unit, $format, $unicode, $encoding, $diskcache, $pdfa);
-        $this->setAuthor('phpMyAdmin ' . Version::VERSION);
+        $this->setAuthor('dbAdmin ' . Version::VERSION);
         $this->AddFont('DejaVuSans', '', 'dejavusans.php');
         $this->AddFont('DejaVuSans', 'B', 'dejavusansb.php');
         $this->setFont(self::PMA_PDF_FONT, '', 14);

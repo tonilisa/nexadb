@@ -1,6 +1,6 @@
 <?php
 /**
- * Cookie Authentication plugin for phpMyAdmin
+ * Cookie Authentication plugin for dbAdmin
  */
 
 declare(strict_types=1);
@@ -295,7 +295,7 @@ class AuthenticationCookie extends AuthenticationPlugin
             $password = $_POST['pma_password'] ?? '';
             if (strlen($password) >= 2000) {
                 $conn_error = __('Your password is too long. To prevent denial-of-service attacks, ' .
-                    'phpMyAdmin restricts passwords to less than 2000 characters.');
+                    'dbAdmin restricts passwords to less than 2000 characters.');
 
                 return false;
             }

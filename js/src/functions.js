@@ -509,7 +509,7 @@ Functions.prepareForAjaxRequest = function ($form) {
 Functions.checkPasswordStrength = function (value, meterObject, meterObjectLabel, username) {
     // List of words we don't want to appear in the password
     var customDict = [
-        'phpmyadmin',
+        'dbAdmin',
         'mariadb',
         'mysql',
         'php',

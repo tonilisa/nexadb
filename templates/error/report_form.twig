@@ -1,7 +1,7 @@
 {% if allowed_to_send_error_reports %}
 <p>
   {% trans %}
-    This report automatically includes data about the error and information about relevant configuration settings. It will be sent to the phpMyAdmin team for debugging the error.
+    This report automatically includes data about the error and information about relevant configuration settings. It will be sent to the dbAdmin team for debugging the error.
   {% endtrans %}
 </p>
 <form action="{{ url('/error-report') }}" method="post" id="errorReportForm" class="ajax">

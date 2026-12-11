@@ -9,7 +9,7 @@
 
 declare(strict_types=1);
 
-if (! defined('PHPMYADMIN')) {
+if (! defined('dbAdmin')) {
     exit;
 }
 
@@ -71,7 +71,7 @@ return [
     'cacheDir' => ROOT_PATH . 'libraries' . DIRECTORY_SEPARATOR . 'cache' . DIRECTORY_SEPARATOR,
 
     /**
-     * Suffix to add to the phpMyAdmin version
+     * Suffix to add to the dbAdmin version
      */
     'versionSuffix' => '',
 ];

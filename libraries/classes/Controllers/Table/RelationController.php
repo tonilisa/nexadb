@@ -30,7 +30,7 @@ use function usort;
 /**
  * Display table relations for viewing and editing.
  *
- * Includes phpMyAdmin relations and InnoDB relations.
+ * Includes dbAdmin relations and InnoDB relations.
  */
 final class RelationController extends AbstractController
 {

@@ -1,7 +1,7 @@
 /**
  * function used in or for navigation panel
  *
- * @package phpMyAdmin-Navigation
+ * @package dbAdmin-Navigation
  */
 
 /* global isStorageSupported, setupRestoreField, setupValidation */ // js/config.js

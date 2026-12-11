@@ -54,7 +54,7 @@ class StorageEngine
     public $title = 'PMA Dummy Engine Class';
 
     /** @var string engine lang description */
-    public $comment = 'If you read this text inside phpMyAdmin, something went wrong...';
+    public $comment = 'If you read this text inside dbAdmin, something went wrong...';
 
     /**
      * Engine supported by current server.

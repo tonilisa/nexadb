@@ -1,14 +1,14 @@
-# Contributing to phpMyAdmin
+# Contributing to dbAdmin
 
-As an open-source project, phpMyAdmin welcomes contributions of many forms.
+As an open-source project, dbAdmin welcomes contributions of many forms.
 
 ## Bug reporting
 
-We appreciate your effort to improve phpMyAdmin by submitting a bug report. Before doing so, please check the following things:
+We appreciate your effort to improve dbAdmin by submitting a bug report. Before doing so, please check the following things:
 
 1. Check whether the bug you face **hasn't been already reported**. Duplicate reports take us time, that we could be used to fix other bugs or make improvements.
 
-2. Specify the phpMyAdmin, server, PHP, MySQL and browser information that may be helpful to fix the problem, especially exact **version numbers**.
+2. Specify the dbAdmin, server, PHP, MySQL and browser information that may be helpful to fix the problem, especially exact **version numbers**.
 
 3. If you got some error, please **describe what happened** and add an error message. Reports like "I get an error when I clicked on some link" are useless.
 
@@ -43,7 +43,7 @@ permission to license the patch as GPLv2-or-later. See [the DCO file][3] for det
 
 ## Triage issues [![Open Source Helpers](https://www.codetriage.com/phpmyadmin/phpmyadmin/badges/users.svg)](https://www.codetriage.com/phpmyadmin/phpmyadmin)
 
-You can triage issues, which may include reproducing bug reports or asking for vital information, such as version numbers or reproduction instructions. If you would like to start triaging issues, one easy way to get started is to [subscribe to phpMyAdmin on CodeTriage](https://www.codetriage.com/phpmyadmin/phpmyadmin).
+You can triage issues, which may include reproducing bug reports or asking for vital information, such as version numbers or reproduction instructions. If you would like to start triaging issues, one easy way to get started is to [subscribe to phpmyadmin on CodeTriage](https://www.codetriage.com/phpmyadmin/phpmyadmin).
 
 ## More information
 

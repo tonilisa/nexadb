@@ -170,7 +170,7 @@ class HttpRequest
             }
         }
 
-        $curlStatus &= (int) curl_setopt($curlHandle, CURLOPT_USERAGENT, 'phpMyAdmin');
+        $curlStatus &= (int) curl_setopt($curlHandle, CURLOPT_USERAGENT, 'dbAdmin');
 
         if ($method !== 'GET') {
             $curlStatus &= (int) curl_setopt($curlHandle, CURLOPT_CUSTOMREQUEST, $method);
@@ -237,7 +237,7 @@ class HttpRequest
                 'method' => $method,
                 'request_fulluri' => true,
                 'timeout' => 10,
-                'user_agent' => 'phpMyAdmin',
+                'user_agent' => 'dbAdmin',
                 'header' => 'Accept: */*',
             ],
             'ssl' => [

@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Regex Validation Input Transformations plugin for phpMyAdmin
+ * Text Plain Regex Validation Input Transformations plugin for dbAdmin
  */
 
 declare(strict_types=1);

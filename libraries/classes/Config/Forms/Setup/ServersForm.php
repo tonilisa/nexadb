@@ -67,7 +67,7 @@ class ServersForm extends BaseForm
             'Server_pmadb' => [
                 'Servers' => [
                     1 => [
-                        'pmadb' => 'phpmyadmin',
+                        'pmadb' => 'dbAdmin',
                         'controlhost',
                         'controlport',
                         'controluser',

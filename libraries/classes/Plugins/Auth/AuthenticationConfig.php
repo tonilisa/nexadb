@@ -1,6 +1,6 @@
 <?php
 /**
- * Config Authentication plugin for phpMyAdmin
+ * Config Authentication plugin for dbAdmin
  */
 
 declare(strict_types=1);
@@ -92,7 +92,7 @@ class AuthenticationConfig extends AuthenticationPlugin
         echo '<br><br>
     <div class="text-center">
         <h1>';
-        echo sprintf(__('Welcome to %s'), ' phpMyAdmin ');
+        echo sprintf(__('Welcome to %s'), ' dbAdmin ');
         echo '</h1>
     </div>
     <br>
@@ -127,7 +127,7 @@ class AuthenticationConfig extends AuthenticationPlugin
                 // 2003 is the error given by mysql
                 trigger_error(
                     __(
-                        'phpMyAdmin tried to connect to the MySQL server, and the'
+                        'dbAdmin tried to connect to the MySQL server, and the'
                         . ' server rejected the connection. You should check the'
                         . ' host, username and password in your configuration and'
                         . ' make sure that they correspond to the information given'

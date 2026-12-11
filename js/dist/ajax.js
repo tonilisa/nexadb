@@ -599,7 +599,7 @@ var AJAX = {
      */
     scripts: [],
     /**
-     * @var {string} scriptsVersion version of phpMyAdmin from which the
+     * @var {string} scriptsVersion version of dbAdmin from which the
      *                              scripts have been loaded
      */
     scriptsVersion: null,
@@ -643,7 +643,7 @@ var AJAX = {
     load: function (files, callback) {
       var self = this;
       var i;
-      // Clear loaded scripts if they are from another version of phpMyAdmin.
+      // Clear loaded scripts if they are from another version of dbAdmin.
       // Depends on common params being set before loading scripts in responseHandler
       if (self.scriptsVersion === null) {
         self.scriptsVersion = CommonParams.get('version');

@@ -53,11 +53,11 @@ class __TwigTemplate_ffd5d32ddd70be58b15db8d8ebcead473d37b4446dcd36f5bb229c35a37
 <img src=\"";
         // line 8
         yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['PhpMyAdmin\Twig\AssetExtension']->getImagePath("logo_right.png", "pma_logo.png"), "html", null, true);
-        yield "\" id=\"imLogo\" name=\"imLogo\" alt=\"phpMyAdmin\" border=\"0\">
+        yield "\" id=\"imLogo\" name=\"imLogo\" alt=\"dbAdmin\" border=\"0\">
 </a>
 <h1>";
         // line 10
-        yield Twig\Extension\CoreExtension::sprintf(_gettext("Welcome to %s"), "<bdo dir=\"ltr\" lang=\"en\">NexaDB</bdo>");
+        yield Twig\Extension\CoreExtension::sprintf(_gettext("Welcome to %s"), "<bdo dir=\"ltr\" lang=\"en\">dbAdmin</bdo>");
         yield "</h1>
 
 <noscript>
@@ -70,7 +70,7 @@ class __TwigTemplate_ffd5d32ddd70be58b15db8d8ebcead473d37b4446dcd36f5bb229c35a37
 <div class=\"hide\" id=\"js-https-mismatch\">
 ";
         // line 17
-        yield $this->env->getFilter('error')->getCallable()(_gettext("There is a mismatch between HTTPS indicated on the server and client. This can lead to a non working phpMyAdmin or a security risk. Please fix your server configuration to indicate HTTPS properly."));
+        yield $this->env->getFilter('error')->getCallable()(_gettext("There is a mismatch between HTTPS indicated on the server and client. This can lead to a non working dbAdmin or a security risk. Please fix your server configuration to indicate HTTPS properly."));
         yield "
 </div>
 ";

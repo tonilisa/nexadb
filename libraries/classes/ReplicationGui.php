@@ -461,7 +461,7 @@ class ReplicationGui
             $_SESSION['replication']['sr_action_status'] = 'error';
             $_SESSION['replication']['sr_action_info'] = __(
                 'Connection to server is disabled, please enable'
-                . ' $cfg[\'AllowArbitraryServer\'] in phpMyAdmin configuration.'
+                . ' $cfg[\'AllowArbitraryServer\'] in dbAdmin configuration.'
             );
         } elseif (isset($_POST['replica_changeprimary'])) {
             $result = $this->handleRequestForReplicaChangePrimary();
