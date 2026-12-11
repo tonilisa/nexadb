@@ -15877,3 +15877,60 @@ canvas {
     background-color: #f3f4f6;
   }
 }
+
+/* Database tree */
+#pma_navigation_tree_content {
+  box-sizing: border-box;
+  padding: .5rem .375rem .75rem;
+  scrollbar-color: #9ca3af transparent;
+  scrollbar-width: thin;
+}
+
+#pma_navigation_tree > ul > li.database {
+  padding: .125rem;
+  margin-block: .125rem .375rem;
+  border: 1px solid transparent;
+  border-radius: .5rem;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+
+#pma_navigation_tree > ul > li.database:hover {
+  background-color: #f9fafb;
+  border-color: #e5e7eb;
+}
+
+#pma_navigation_tree > ul > li.database > a.hover_show_full {
+  padding: .3rem .4rem;
+  font-weight: 600;
+  border-radius: .375rem;
+  transition: background-color .15s ease, color .15s ease;
+}
+
+#pma_navigation_tree > ul > li.database > .list_container {
+  padding-inline-start: .55rem;
+  margin-inline-start: .85rem;
+}
+
+#pma_navigation_tree .list_container li:not(.fast_filter) {
+  border-radius: .375rem;
+  transition: background-color .15s ease;
+}
+
+#pma_navigation_tree .list_container a.hover_show_full {
+  padding: .1rem .35rem;
+  border-radius: .375rem;
+  transition: background-color .15s ease, color .15s ease;
+}
+
+#pma_navigation_tree .list_container a.hover_show_full:hover {
+  color: #1d4ed8;
+  background-color: rgba(59, 130, 246, .08);
+  text-decoration: none;
+}
+
+#pma_navigation #pma_navigation_tree li.activePointer > a.hover_show_full,
+#pma_navigation #pma_navigation_tree li.selected > a.hover_show_full {
+  color: #1d4ed8;
+  background-color: #eff6ff;
+  font-weight: 600;
+}
