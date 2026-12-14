@@ -1131,6 +1131,7 @@ Navigation.ResizeHandler = function () {
             $('body').css('margin-' + this.left, '0px');
             $('#pma_navigation_resizer').css({ 'width': '0px' });
         }
+        $collapser.toggleClass('collapsed', pos === 0);
         setTimeout(function () {
             $(window).trigger('resize');
         }, 4);

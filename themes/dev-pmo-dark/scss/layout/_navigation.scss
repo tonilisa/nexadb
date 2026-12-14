@@ -336,6 +336,80 @@ select {
   }
 }
 
+#pma_navigation_tree_content {
+  box-sizing: border-box;
+  padding: .5rem .375rem .75rem;
+  scrollbar-color: $pma-gray-600 transparent;
+  scrollbar-width: thin;
+
+  > ul {
+    padding: .35rem .5rem 1rem .25rem;
+  }
+}
+
+#pma_navigation_tree > ul > li.database {
+  padding: .15rem;
+  margin-block: .25rem .45rem;
+  background-color: $navigation-bg;
+  border: 1px solid $navigation-border-color;
+  border-radius: .5rem;
+  box-shadow: $box-shadow-sm;
+  transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+
+  &:hover {
+    background-color: $pma-component-hover-bg;
+    border-color: $pma-primary;
+    box-shadow: $box-shadow;
+  }
+
+  &.activePointer,
+  &.selected {
+    background-color: $navigation-selected-bg;
+    border-color: $pma-primary;
+  }
+
+  > a.hover_show_full,
+  > .fst-italic > a.hover_show_full {
+    padding: .3rem .4rem;
+    font-weight: 600;
+    border-radius: .375rem;
+  }
+
+  > .list_container {
+    padding-inline-start: .55rem;
+    margin-inline-start: .85rem;
+    border-left-color: $navigation-border-color;
+  }
+}
+
+#pma_navigation_tree .list_container li:not(.fast_filter) {
+  border-radius: .375rem;
+  transition: background-color 150ms ease;
+}
+
+#pma_navigation_tree .list_container a.hover_show_full {
+  display: inline-block;
+  max-width: calc(100% - 2.5em);
+  padding: .1rem .35rem;
+  border-radius: .375rem;
+  color: $link-color;
+  text-decoration: none;
+  transition: background-color 150ms ease, color 150ms ease;
+
+  &:hover {
+    color: $link-hover-color;
+    text-decoration: none;
+    background-color: $pma-component-hover-bg;
+  }
+}
+
+#pma_navigation #pma_navigation_tree li.activePointer > a.hover_show_full,
+#pma_navigation #pma_navigation_tree li.selected > a.hover_show_full {
+  color: $pma-primary-soft;
+  font-weight: 600;
+  background-color: $navigation-selected-bg;
+}
+
 // Fast filter
 li.fast_filter {
   padding-right: 35px;
@@ -406,7 +480,7 @@ li.fast_filter {
   background-size: 50%;
   @extend .ic_chevron-left;
 
-  &[title="Show panel"] {
+  &.collapsed {
     @extend .ic_chevron-right;
   }
 }
@@ -469,62 +543,4 @@ li.fast_filter {
   .drop_button {
     @include button-variant($secondary, $secondary);
   }
-}
-
-// Database tree — compact rows with clear hover and selection states
-// -----------------------------------------------------------------------------
-#pma_navigation_tree_content {
-  box-sizing: border-box;
-  padding: .5rem .375rem .75rem;
-  scrollbar-color: $pma-gray-600 transparent;
-  scrollbar-width: thin;
-}
-
-#pma_navigation_tree > ul > li.database {
-  padding: .125rem;
-  margin-block: .125rem .375rem;
-  border: 1px solid transparent;
-  border-radius: .5rem;
-  transition: background-color .15s ease, border-color .15s ease;
-
-  &:hover {
-    background-color: rgba($pma-gray-100, .04);
-    border-color: $pma-gray-800;
-  }
-
-  > a.hover_show_full {
-    padding: .3rem .4rem;
-    font-weight: 600;
-    border-radius: .375rem;
-    transition: background-color .15s ease, color .15s ease;
-  }
-
-  > .list_container {
-    padding-inline-start: .55rem;
-    margin-inline-start: .85rem;
-  }
-}
-
-#pma_navigation_tree .list_container li:not(.fast_filter) {
-  border-radius: .375rem;
-  transition: background-color .15s ease;
-}
-
-#pma_navigation_tree .list_container a.hover_show_full {
-  padding: .1rem .35rem;
-  border-radius: .375rem;
-  transition: background-color .15s ease, color .15s ease;
-
-  &:hover {
-    color: $pma-blue-300;
-    background-color: rgba($pma-blue-400, .14);
-    text-decoration: none;
-  }
-}
-
-#pma_navigation #pma_navigation_tree li.activePointer > a.hover_show_full,
-#pma_navigation #pma_navigation_tree li.selected > a.hover_show_full {
-  color: $pma-blue-300;
-  background-color: rgba($pma-blue-400, .16);
-  font-weight: 600;
 }

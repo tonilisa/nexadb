@@ -1,0 +1,16 @@
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{REQUEST_FILENAME} !-d
+	RewriteRule ^(.*)$ index.php/?route=$1 [L]
+	RewriteCond %{REQUEST_METHOD} ^TRACE
+	RewriteRule .* - [F]
+	RewriteRule ^app[^/]*(?:/|$) - [R=404,L]
+	RewriteRule ^system[^/]*(?:/|$) - [R=404,L]
+
+</IfModule>
+
+
+<IfModule mod_headers.c>
+    Header always edit Set-Cookie "(^ci_session=.*)$" "$1; SameSite=Lax"
+</IfModule>
