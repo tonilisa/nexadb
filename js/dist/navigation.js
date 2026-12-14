@@ -9,6 +9,41 @@
 var Navigation = {};
 
 /**
+ * Creates compact sidebar buttons from the current top menu items.
+ *
+ * @return {void}
+ */
+Navigation.updateTopMenuButtons = function () {
+  var $destination = $('#pma_navigation_topmenu_items');
+  var $topmenu = $('#topmenu');
+  if (!$destination.length || !$topmenu.length) {
+    return;
+  }
+  $destination.empty();
+  $topmenu.find('a[data-menu-icon]').each(function () {
+    var $sourceLink = $(this);
+    var $button = $sourceLink.clone();
+    $button.find('.visually-hidden').remove();
+    var label = $button.attr('data-menu-label') || $.trim($button.text().replace(/\s+/g, ' '));
+    if (!label) {
+      label = $button.find('img').first().attr('alt') || $button.find('img').first().attr('title') || '';
+    }
+    var icon = $button.attr('data-menu-icon');
+    if (icon && !$button.find('img').length) {
+      $button.prepend(Functions.getImage(icon, label).toString());
+    }
+    $button.removeClass('nav-link text-nowrap').addClass('pma_navigation_menu_button').attr({
+      'title': label,
+      'aria-label': label
+    }).removeAttr('data-menu-icon data-menu-label');
+    if ($sourceLink.closest('li').hasClass('active')) {
+      $button.addClass('active').attr('aria-current', 'page');
+    }
+    $destination.append($button);
+  });
+};
+
+/**
  * updates the tree state in sessionStorage
  *
  * @return {void}
@@ -254,6 +289,9 @@ $(function () {
   $(document).on('submit', '.fast_filter', function (event) {
     event.preventDefault();
   });
+
+  Navigation.updateTopMenuButtons();
+  $(document).on('topmenu:updated', Navigation.updateTopMenuButtons);
 
   // Fire up the resize handlers
   new Navigation.ResizeHandler();
@@ -1003,6 +1041,7 @@ Navigation.ResizeHandler = function () {
       });
     }
     $('#pma_navigation').toggleClass('mini', pos === this.miniWidth && windowWidth > 768);
+    $('body').toggleClass('navigation-mini', pos === this.miniWidth && windowWidth > 768);
     $collapser.toggleClass('collapsed', pos === 0 || (pos === this.miniWidth && windowWidth > 768));
     setTimeout(function () {
       $(window).trigger('resize');

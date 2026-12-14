@@ -49,6 +49,8 @@
           </a>
         </div>
 
+        <nav id="pma_navigation_topmenu_items" aria-label="{% trans 'Main menu' %}"></nav>
+
         {% if is_servers_displayed and servers|length > 1 %}
           <div id="serverChoice">
             {{ server_select|raw }}

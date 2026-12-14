@@ -159,87 +159,92 @@ yield _gettext("Reload navigation panel");
             yield "</a>
         </div>
 
-        ";
+        <nav id=\"pma_navigation_topmenu_items\" aria-label=\"";
+yield _gettext("Main menu");
             // line 52
+            yield "\"></nav>
+
+        ";
+            // line 54
             if ((($context["is_servers_displayed"] ?? null) && (Twig\Extension\CoreExtension::length($this->env->getCharset(), ($context["servers"] ?? null)) > 1))) {
-                // line 53
+                // line 55
                 yield "          <div id=\"serverChoice\">
             ";
-                // line 54
+                // line 56
                 yield ($context["server_select"] ?? null);
                 yield "
           </div>
         ";
             }
-            // line 57
+            // line 59
             yield "
         ";
-            // line 58
+            // line 60
             yield nexadb\Html\Generator::getImage("ajax_clock_small", _gettext("Loading…"), ["style" => "visibility: hidden; display:none", "class" => "throbber"]);
-            // line 61
+            // line 63
             yield "
       </div>
       <div id=\"pma_navigation_tree\" class=\"list_container";
-            // line 63
+            // line 65
             yield ((($context["is_synced"] ?? null)) ? (" synced") : (""));
             yield ((($context["is_highlighted"] ?? null)) ? (" highlight") : (""));
             yield ((($context["is_autoexpanded"] ?? null)) ? (" autoexpand") : (""));
             yield "\">
 ";
         }
-        // line 65
+        // line 67
         yield "
 ";
-        // line 66
+        // line 68
         if ( !($context["navigation_tree"] ?? null)) {
-            // line 67
+            // line 69
             yield "  ";
             yield $this->env->getFilter('error')->getCallable()(_gettext("An error has occurred while loading the navigation display"));
             yield "
 ";
         } else {
-            // line 69
+            // line 71
             yield "  ";
             yield ($context["navigation_tree"] ?? null);
             yield "
 ";
         }
-        // line 71
+        // line 73
         yield "
 ";
-        // line 72
+        // line 74
         if ( !($context["is_ajax"] ?? null)) {
-            // line 73
+            // line 75
             yield "      </div>
 
       <div id=\"pma_navi_settings_container\">
         ";
-            // line 76
+            // line 78
             if (($context["is_navigation_settings_enabled"] ?? null)) {
-                // line 77
+                // line 79
                 yield "          ";
                 yield ($context["navigation_settings"] ?? null);
                 yield "
         ";
             }
-            // line 79
+            // line 81
             yield "      </div>
     </div>
 
     ";
-            // line 82
+            // line 84
             if (($context["is_drag_drop_import_enabled"] ?? null)) {
-                // line 83
+                // line 85
                 yield "      <div class=\"pma_drop_handler\">
         ";
 yield _gettext("Drop files here");
-                // line 85
+                // line 87
                 yield "      </div>
       <div class=\"pma_sql_import_status\">
         <h2>
           ";
 yield _gettext("SQL upload");
-                // line 89
+                // line 91
                 yield "          ( <span class=\"pma_import_count\">0</span> )
           <span class=\"close\">x</span>
           <span class=\"minimize\">-</span>
@@ -248,14 +253,14 @@ yield _gettext("SQL upload");
       </div>
     ";
             }
-            // line 96
+            // line 98
             yield "  </div>
   ";
-            // line 97
+            // line 99
             yield Twig\Extension\CoreExtension::include($this->env, $context, "modals/unhide_nav_item.twig");
             yield "
   ";
-            // line 98
+            // line 100
             yield Twig\Extension\CoreExtension::include($this->env, $context, "modals/create_view.twig");
             yield "
 ";
@@ -284,7 +289,7 @@ yield _gettext("SQL upload");
      */
     public function getDebugInfo()
     {
-        return array (  259 => 98,  255 => 97,  252 => 96,  243 => 89,  237 => 85,  233 => 83,  231 => 82,  226 => 79,  220 => 77,  218 => 76,  213 => 73,  211 => 72,  208 => 71,  202 => 69,  196 => 67,  194 => 66,  191 => 65,  184 => 63,  180 => 61,  178 => 58,  175 => 57,  169 => 54,  166 => 53,  164 => 52,  159 => 49,  157 => 48,  155 => 47,  150 => 45,  148 => 44,  143 => 43,  139 => 41,  137 => 40,  132 => 39,  128 => 37,  126 => 36,  121 => 35,  118 => 34,  114 => 32,  112 => 31,  106 => 30,  104 => 29,  100 => 27,  98 => 26,  93 => 25,  89 => 23,  85 => 21,  81 => 19,  78 => 18,  74 => 16,  68 => 14,  65 => 13,  57 => 11,  55 => 10,  52 => 9,  50 => 8,  40 => 2,  38 => 1,);
+        return array (  264 => 100,  260 => 99,  257 => 98,  248 => 91,  242 => 87,  238 => 85,  236 => 84,  231 => 81,  225 => 79,  223 => 78,  218 => 75,  216 => 74,  213 => 73,  207 => 71,  201 => 69,  199 => 68,  196 => 67,  189 => 65,  185 => 63,  183 => 60,  180 => 59,  174 => 56,  171 => 55,  169 => 54,  165 => 52,  159 => 49,  157 => 48,  155 => 47,  150 => 45,  148 => 44,  143 => 43,  139 => 41,  137 => 40,  132 => 39,  128 => 37,  126 => 36,  121 => 35,  118 => 34,  114 => 32,  112 => 31,  106 => 30,  104 => 29,  100 => 27,  98 => 26,  93 => 25,  89 => 23,  85 => 21,  81 => 19,  78 => 18,  74 => 16,  68 => 14,  65 => 13,  57 => 11,  55 => 10,  52 => 9,  50 => 8,  40 => 2,  38 => 1,);
     }
 
     public function getSourceContext()

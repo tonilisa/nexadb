@@ -210,6 +210,7 @@ var AJAX = {
       // TODO: don't send it in the response
       .children().first().remove();
       $('#topmenu').menuResizer(Functions.mainMenuResizerCallback);
+      $(document).trigger('topmenu:updated');
     }
   },
   /**

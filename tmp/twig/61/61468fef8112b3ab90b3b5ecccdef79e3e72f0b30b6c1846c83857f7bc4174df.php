@@ -58,22 +58,28 @@ yield _gettext("Toggle navigation");
             <a class=\"nav-link text-nowrap disableAjax\" href=\"";
             // line 11
             yield nexadb\Url::getFromRoute(CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "route", [], "any", false, false, false, 11), Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), (((CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "args", [], "any", true, true, false, 11) &&  !(null === CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "args", [], "any", false, false, false, 11)))) ? (CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "args", [], "any", false, false, false, 11)) : ([]))));
+            yield "\"
+              data-menu-icon=\"";
+            // line 12
+            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "icon", [], "any", false, false, false, 12), "html", null, true);
+            yield "\" data-menu-label=\"";
+            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "text", [], "any", false, false, false, 12), "html", null, true);
             yield "\">
               ";
-            // line 12
-            yield nexadb\Html\Generator::getIcon(CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "icon", [], "any", false, false, false, 12), CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "text", [], "any", false, false, false, 12), false, true, "TabsMode");
+            // line 13
+            yield nexadb\Html\Generator::getIcon(CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "icon", [], "any", false, false, false, 13), CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "text", [], "any", false, false, false, 13), false, true, "TabsMode");
             yield "
               ";
-            // line 13
-            if (CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "active", [], "any", false, false, false, 13)) {
-                // line 14
+            // line 14
+            if (CoreExtension::getAttribute($this->env, $this->source, $context["tab"], "active", [], "any", false, false, false, 14)) {
+                // line 15
                 yield "                <span class=\"visually-hidden\">";
 // l10n: Current page
 yield _gettext("(current)");
                 yield "</span>
               ";
             }
-            // line 16
+            // line 17
             yield "            </a>
           </li>
         ";
@@ -81,7 +87,7 @@ yield _gettext("(current)");
         $_parent = $context['_parent'];
         unset($context['_seq'], $context['_iterated'], $context['_key'], $context['tab'], $context['_parent'], $context['loop']);
         $context = array_intersect_key($context, $_parent) + $_parent;
-        // line 19
+        // line 20
         yield "      </ul>
     </div>
   </nav>
@@ -111,7 +117,7 @@ yield _gettext("(current)");
      */
     public function getDebugInfo()
     {
-        return array (  85 => 19,  77 => 16,  70 => 14,  68 => 13,  64 => 12,  60 => 11,  55 => 10,  51 => 9,  44 => 4,  38 => 1,);
+        return array (  91 => 20,  83 => 17,  76 => 15,  74 => 14,  70 => 13,  64 => 12,  60 => 11,  55 => 10,  51 => 9,  44 => 4,  38 => 1,);
     }
 
     public function getSourceContext()
