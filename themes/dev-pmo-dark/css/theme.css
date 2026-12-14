@@ -12936,6 +12936,7 @@ select.pageselector {
   height: auto;
 }
 #pma_navigation.mini #pmalogo img {
+  max-width: 360px;
   height: auto;
   clip-path: inset(0 95px 0 0);
 }
@@ -13009,6 +13010,7 @@ body.navigation-mini #topmenucontainer {
 }
 #pma_navigation.mini #pma_navigation_tree_content {
   padding: 0.5rem 0.25rem;
+  display:none;
 }
 #pma_navigation.mini #pma_navigation_tree_content > ul {
   padding: 0.25rem 0;

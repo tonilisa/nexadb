@@ -364,6 +364,172 @@ li.fast_filter {
   padding-right: 23px;
 }
 
+#pma_navigation.mini {
+  #pma_navigation_header {
+    display: block;
+    max-height: 55vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  #pmalogo {
+    height: auto;
+    padding: .35rem 0;
+
+    img {
+      max-width: 36px;
+      height: auto;
+    }
+
+    h1 {
+      margin: 0;
+      overflow: hidden;
+      font-size: .75rem;
+    }
+  }
+
+  #navipanellinks {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: .25rem 0;
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      padding: 0;
+    }
+  }
+
+  #serverChoice {
+    display: none;
+  }
+
+  #pma_navigation_topmenu_items {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: .25rem 0;
+    border-top: 1px solid $gray-300;
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      padding: 0;
+      margin: .125rem 0;
+      font-size: 0;
+      color: $link-color;
+      border-radius: .375rem;
+
+      &:hover,
+      &.active {
+        color: $primary;
+        background-color: $gray-200;
+      }
+
+      img {
+        width: 20px;
+        height: 20px;
+        margin: 0;
+      }
+    }
+  }
+
+  .drop_list {
+    display: none;
+  }
+
+  #pma_navigation_tree {
+    height: 100%;
+    margin-inline-start: 0;
+  }
+
+  #pma_navigation_tree_content {
+    padding: .5rem .25rem;
+
+    > ul {
+      padding: .25rem 0;
+    }
+  }
+
+  #pma_navigation_tree > ul > li.database {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    margin: .25rem auto;
+    background-color: $gray-100;
+    border: 1px solid $gray-300;
+    border-radius: .5rem;
+
+    > .block:not(.second) {
+      display: none;
+    }
+
+    > .fst-italic {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      font-size: 0;
+
+      > .block.second {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        float: none;
+        width: 100%;
+        height: 100%;
+        min-width: 0;
+
+        > a {
+          position: static;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      > a.hover_show_full,
+      > .dbItemControls {
+        display: none;
+      }
+
+      .block img {
+        position: static;
+        width: 20px;
+        height: 20px;
+        margin: 0;
+      }
+    }
+
+    > .clearfloat,
+    > .list_container {
+      display: none;
+    }
+  }
+}
+
+#pma_navigation_topmenu_items {
+  display: none;
+}
+
+body.navigation-mini #topmenucontainer {
+  display: none !important;
+}
+
 // Resize handler
 #pma_navigation_resizer {
   width: 1px !important;
