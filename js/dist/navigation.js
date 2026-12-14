@@ -934,7 +934,7 @@ Navigation.ResizeHandler = function () {
    *                      back to when uncollapsing the panel
    */
   this.panelWidth = 0;
-  this.miniWidth = 60;
+  this.miniWidth = 65;
   /**
    * @var {string} left Used to provide support for RTL languages
    */

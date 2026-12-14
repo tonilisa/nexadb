@@ -12909,6 +12909,39 @@ select.pageselector {
 }
 
 #pma_navigation.mini #pma_navigation_header {
+  display: block;
+}
+#pma_navigation.mini #pmalogo {
+  height: auto;
+  padding: 0.35rem 0;
+}
+#pma_navigation.mini #pmalogo img {
+  max-width: 36px;
+  height: auto;
+}
+#pma_navigation.mini #pmalogo h1 {
+  margin: 0;
+  overflow: hidden;
+  font-size: 0.75rem;
+}
+#pma_navigation.mini #navipanellinks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.25rem 0;
+}
+#pma_navigation.mini #navipanellinks a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+}
+#pma_navigation.mini #serverChoice {
+  display: none;
+}
+#pma_navigation.mini .drop_list {
   display: none;
 }
 #pma_navigation.mini #pma_navigation_tree {

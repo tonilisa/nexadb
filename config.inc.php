@@ -80,7 +80,7 @@ $cfg['SaveDir'] = '';
  * action segment. Value can be either of 'icons', 'text' or 'both'.
  * default = 'both'
  */
-//$cfg['RowActionType'] = 'icons';
+$cfg['RowActionType'] = 'icons';
 
 /**
  * Defines whether a user should be displayed a "show all (records)"

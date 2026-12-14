@@ -11157,8 +11157,8 @@ div#tablestatistics table {
   top: 0;
   right: 0;
   z-index: 99;
-  height: 2.5rem;
-  padding: 0.5rem;
+  /*height: 2.5rem; */
+  padding: 0.35rem;
   background-color: #030712;
 }
 #page_nav_icons .icon {
@@ -12650,6 +12650,8 @@ select:focus:not(.form-select) {
   text-align: center;
   border: 0;
 }
+
+
 #pma_navigation #pmalogo {
   height: 40px;
   padding: 6px 10px;
@@ -12663,6 +12665,12 @@ select:focus:not(.form-select) {
   display: inline-block;
   padding: 8px;
 }
+
+#pma_navigation #navipanellinks a:hover{
+  background: #ffffff2e;
+  border-radius: 10px;
+}
+
 #pma_navigation #serverChoice #list_server li {
   display: flex;
   flex-direction: column;
@@ -12919,11 +12927,47 @@ select.pageselector {
 }
 
 #pma_navigation.mini #pma_navigation_header {
+  display: block;
+}
+#pma_navigation.mini #pmalogo {
+  height: auto;
+  padding: 0.35rem 0;
+}
+#pma_navigation.mini #pmalogo img {
+  max-width: 36px;
+  height: auto;
+}
+#pma_navigation.mini #pmalogo h1 {
+  margin: 0;
+  overflow: hidden;
+  font-size: 0.75rem;
+}
+#pma_navigation.mini #navipanellinks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.25rem 0;
+}
+#pma_navigation.mini #navipanellinks a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+}
+#pma_navigation.mini #serverChoice {
   display: none;
 }
+#pma_navigation.mini .drop_list .list_container #pma_navigation_tree {
+  display: none;
+}
+
+
 #pma_navigation.mini #pma_navigation_tree {
   height: 100%;
   margin-left: 0;
+  display: none
 }
 #pma_navigation.mini #pma_navigation_tree_content {
   padding: 0.5rem 0.25rem;
