@@ -8,7 +8,7 @@ Credits, in chronological order
 
 * Tobias Ratschiller <tobias\_at\_ratschiller.com>
 
-  * creator of the dbAdmin project
+  * creator of the nexadb project
 
   * maintainer from 1998 to summer 2000
 
@@ -24,7 +24,7 @@ Credits, in chronological order
 
 * Olivier Müller <om\_at\_omnis.ch>
 
-  * started SourceForge dbAdmin project in March 2001
+  * started SourceForge nexadb project in March 2001
 
   * sync'ed different existing CVS trees with new features and bugfixes
 
@@ -73,7 +73,7 @@ Credits, in chronological order
 
   * various fixes
 
-  * moderator of the dbAdmin former users forum at phpwizard.net
+  * moderator of the nexadb former users forum at phpwizard.net
 
 * Korakot Chaovavanich <korakot\_at\_iname.com>
 
@@ -133,9 +133,9 @@ Credits, in chronological order
 
   * Czech language file updates
 
-  * created current website for dbAdmin
+  * created current website for nexadb
 
-* Christophe Gesché from the "MySQL Form Generator for dbAdmin"
+* Christophe Gesché from the "MySQL Form Generator for nexadb"
   (https://sourceforge.net/projects/phpmysqlformgen/)
 
   * suggested the patch for multiple table printviews
@@ -188,7 +188,7 @@ Credits, in chronological order
 
 * Ivan R. Lanin <ivanlanin\_at\_users.sourceforge.net>
 
-  * dbAdmin logo (until June 2004)
+  * nexadb logo (until June 2004)
 
 * Mike Cochrane <mike\_at\_graftonhall.co.nz>
 
@@ -208,7 +208,7 @@ Credits, in chronological order
 
   * redesign for 2.6.0
 
-  * dbAdmin sailboat logo (June 2004)
+  * nexadb sailboat logo (June 2004)
 
 * Mathias Landhäußer
 
@@ -494,7 +494,7 @@ Winningham, Vilius Zigmantas, "Manuzhai".
 Translators
 +++++++++++
 
-Following people have contributed to translation of dbAdmin:
+Following people have contributed to translation of nexadb:
 
 * Albanian
 
@@ -621,7 +621,7 @@ Following people have contributed to translation of dbAdmin:
     * Lasse Goericke <lasse\_at\_mydom.de>
     * Matthias Bluthardt <matthias\_at\_bluthardt.org>
     * Michael Koch <michael.koch\_at\_enough.de>
-    * Ann + J.M. <dbAdmin\_at\_ZweiSteinSoft.de>
+    * Ann + J.M. <nexadb\_at\_ZweiSteinSoft.de>
     *  <pma\_at\_sebastianmendel.de>
     * Phillip Rohmberger <rohmberger\_at\_hotmail.de>
     * Hauke Henningsen <sqrt\_at\_entless.org>
@@ -872,7 +872,7 @@ Following people have contributed to translation of dbAdmin:
 Documentation translators
 +++++++++++++++++++++++++
 
-Following people have contributed to translation of dbAdmin documentation:
+Following people have contributed to translation of nexadb documentation:
 
 * Albanian
 
@@ -965,7 +965,7 @@ Following people have contributed to translation of dbAdmin documentation:
     * JH M <janhenrikm\_at\_yahoo.de>
     * Lasse Goericke <lasse\_at\_mydom.de>
     * Michael Koch <michael.koch\_at\_enough.de>
-    * Ann + J.M. <dbAdmin\_at\_ZweiSteinSoft.de>
+    * Ann + J.M. <nexadb\_at\_ZweiSteinSoft.de>
     * Niemand Jedermann <predatorix\_at\_web.de>
     * Phillip Rohmberger <rohmberger\_at\_hotmail.de>
     * Hauke Henningsen <sqrt\_at\_entless.org>
@@ -1040,7 +1040,7 @@ Original Credits of Version 2.1.0
 This work is based on Peter Kuppelwieser's MySQL-Webadmin. It was his
 idea to create a web-based interface to MySQL using PHP3. Although I
 have not used any of his source-code, there are some concepts I've
-borrowed from him. dbAdmin was created because Peter told me he
+borrowed from him. nexadb was created because Peter told me he
 wasn't going to further develop his (great) tool.
 
 Thanks go to
@@ -1055,7 +1055,7 @@ Thanks go to
   were introduced in 1.3.0 (including quite significant ones like the
   authentication). For 1.4.1 he enhanced the table-dump feature. Plus
   bug-fixes and help.
-* Marc Delisle <DelislMa\_at\_CollegeSherbrooke.qc.ca> made dbAdmin
+* Marc Delisle <DelislMa\_at\_CollegeSherbrooke.qc.ca> made nexadb
   language-independent by outsourcing the strings to a separate file. He
   also contributed the French translation.
 * Alexandr Bravo <abravo\_at\_hq.admiral.ru> who contributed

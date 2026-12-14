@@ -38,10 +38,10 @@ class __TwigTemplate_42a505decd639902b6ddfa1ea9cf04f064216e43fe20a76cc39567ea747
         yield "<div class=\"container\">
   <h1 class=\"my-3\">
     ";
-yield _gettext("dbAdmin configuration storage");
+yield _gettext("nexadb configuration storage");
         // line 4
         yield "    ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("setup", "dbAdmin-configuration-storage");
+        yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("setup", "nexadb-configuration-storage");
         yield "
   </h1>
 
@@ -58,7 +58,7 @@ yield _gettext("not OK");
             yield "</strong></span>
       ";
             // line 11
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("setup", "dbAdmin-configuration-storage");
+            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("setup", "nexadb-configuration-storage");
             yield "
     </p>
     <p>
@@ -80,7 +80,7 @@ yield _gettext("Disabled");
                     $___internal_parse_0_ = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
                         // line 20
                         yield "          ";
-yield _gettext("%sCreate%s a database named '%s' and setup the dbAdmin configuration storage there.");
+yield _gettext("%sCreate%s a database named '%s' and setup the nexadb configuration storage there.");
                         // line 21
                         yield "        ";
                         return; yield '';
@@ -95,7 +95,7 @@ yield _gettext("%sCreate%s a database named '%s' and setup the dbAdmin configura
                     $___internal_parse_1_ = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
                         // line 24
                         yield "          ";
-yield _gettext("%sCreate%s the dbAdmin configuration storage in the current database.");
+yield _gettext("%sCreate%s the nexadb configuration storage in the current database.");
                         // line 25
                         yield "        ";
                         return; yield '';
@@ -119,7 +119,7 @@ yield _gettext("%sCreate%s the dbAdmin configuration storage in the current data
                 $___internal_parse_2_ = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
                     // line 31
                     yield "        ";
-yield _gettext("%sCreate%s missing dbAdmin configuration storage tables.");
+yield _gettext("%sCreate%s missing nexadb configuration storage tables.");
                     // line 32
                     yield "      ";
                     return; yield '';
@@ -1148,7 +1148,7 @@ yield _gettext("Enable advanced features in configuration file (<code>config.inc
         </li>
         <li>
           ";
-yield _gettext("Re-login to dbAdmin to load the updated configuration file.");
+yield _gettext("Re-login to nexadb to load the updated configuration file.");
                 // line 536
                 yield "        </li>
       </ul>

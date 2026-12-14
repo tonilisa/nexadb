@@ -1,9 +1,9 @@
 <?php
 /**
- * Single signon for dbAdmin
+ * Single signon for nexadb
  *
  * This is just example how to use session based single signon with
- * dbAdmin, it is not intended to be perfect code and look, only
+ * nexadb, it is not intended to be perfect code and look, only
  * shows how you can integrate this functionality in your application.
  */
 
@@ -11,7 +11,7 @@ declare(strict_types=1);
 
 /* Use cookies for session */
 ini_set('session.use_cookies', 'true');
-/* Change this to true if using dbAdmin over https */
+/* Change this to true if using nexadb over https */
 $secure_cookie = false;
 /* Need to have cookie visible from parent directory */
 session_set_cookie_params(0, '/', '', $secure_cookie, true);
@@ -35,7 +35,7 @@ if (isset($_POST['user'])) {
     $id = session_id();
     /* Close that session */
     @session_write_close();
-    /* Redirect to dbAdmin (should use absolute URL here!) */
+    /* Redirect to nexadb (should use absolute URL here!) */
     header('Location: ../index.php');
 } else {
     /* Show simple form */
@@ -48,7 +48,7 @@ if (isset($_POST['user'])) {
 <link rel="icon" href="../favicon.ico" type="image/x-icon">
 <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
-<title>dbAdmin single signon example</title>
+<title>nexadb single signon example</title>
 </head>
 <body>';
 

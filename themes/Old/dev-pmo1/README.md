@@ -1,23 +1,23 @@
-# Slate — Tema para dbAdmin
+# Slate — Tema para nexadb
 
 Tema escuro, moderno e minimalista com acentos índigo, inspirado na estrutura
 do BooDark 1.2.0 (Bootstrap 5.3) e nas convenções oficiais de temas do
-dbAdmin 5.2.
+nexadb 5.2.
 
 ## Instalação
 
 1. Extraia o arquivo `slate-1.0.0.zip`; ele cria a pasta `slate/`.
 2. Copie a pasta `slate/` para o diretório `themes/` da sua instalação do
-   dbAdmin:
+   nexadb:
 
    ```
-   dbAdmin/themes/slate/
+   nexadb/themes/slate/
    ```
 
-3. Na página inicial do dbAdmin, abra **Aparência geral → Tema** e
+3. Na página inicial do nexadb, abra **Aparência geral → Tema** e
    selecione **Slate**. A escolha fica salva no seu navegador.
 
-Não remova os temas padrão (`pmahomme`): o dbAdmin faz fallback para
+Não remova os temas padrão (`pmahomme`): o nexadb faz fallback para
 eles quando um tema não inclui algum ícone ou estilo.
 
 ## Paleta
@@ -55,7 +55,7 @@ npx rtlcss css/theme.css css/theme.rtl.css
 
 ## Compatibilidade
 
-- dbAdmin **5.2.x**
+- nexadb **5.2.x**
 - Bootstrap 5.3.8 (compilado dentro do tema)
 - Suporte a idiomas da direita para a esquerda via `css/theme.rtl.css`
 

@@ -126,7 +126,7 @@ class Session
         // verify if PHP supports session, die if it does not
         if (! function_exists('session_name')) {
             Core::warnMissingExtension('session', true);
-        } elseif (! empty(ini_get('session.auto_start')) && session_name() !== 'dbAdmin' && ! empty(session_id())) {
+        } elseif (! empty(ini_get('session.auto_start')) && session_name() !== 'nexadb' && ! empty(session_id())) {
             // Do not delete the existing non empty session, it might be used by
             // other applications; instead just close it.
             if (empty($_SESSION)) {
@@ -189,12 +189,12 @@ class Session
         // proxy servers
         session_cache_limiter('private');
 
-        $httpCookieName = $config->getCookieName('dbAdmin');
+        $httpCookieName = $config->getCookieName('nexadb');
         @session_name($httpCookieName);
 
         // Restore correct session ID (it might have been reset by auto started session
-        if ($config->issetCookie('dbAdmin')) {
-            session_id($config->getCookie('dbAdmin'));
+        if ($config->issetCookie('nexadb')) {
+            session_id($config->getCookie('nexadb'));
         }
 
         // on first start of session we check for errors

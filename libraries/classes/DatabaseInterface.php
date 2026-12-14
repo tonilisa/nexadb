@@ -245,7 +245,7 @@ class DatabaseInterface implements DbalInterface
                     $warningsCount = $this->links[$link]->warning_count;
                 }
 
-                openlog('dbAdmin', LOG_NDELAY | LOG_PID, LOG_USER);
+                openlog('nexadb', LOG_NDELAY | LOG_PID, LOG_USER);
 
                 syslog(
                     LOG_INFO,
@@ -1141,7 +1141,7 @@ class DatabaseInterface implements DbalInterface
                         'Unable to use timezone "%1$s" for server %2$d. '
                         . 'Please check your configuration setting for '
                         . '[em]$cfg[\'Servers\'][%3$d][\'SessionTimeZone\'][/em]. '
-                        . 'dbAdmin is currently using the default time zone '
+                        . 'nexadb is currently using the default time zone '
                         . 'of the database server.'
                     ),
                     $GLOBALS['cfg']['Server']['SessionTimeZone'],
@@ -2276,7 +2276,7 @@ class DatabaseInterface implements DbalInterface
     }
 
     /**
-     * Get the dbAdmin database manager
+     * Get the nexadb database manager
      */
     public function getSystemDatabase(): SystemDatabase
     {

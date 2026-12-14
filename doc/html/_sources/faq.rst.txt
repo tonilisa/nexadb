@@ -5,7 +5,7 @@ FAQ - Frequently Asked Questions
 
 Please have a look at our `Link section
 <https://www.phpmyadmin.net/docs/>`_ on the official
-dbAdmin homepage for in-depth coverage of dbAdmin's features and
+nexadb homepage for in-depth coverage of nexadb's features and
 or interface.
 
 .. _faqserver:
@@ -15,7 +15,7 @@ Server
 
 .. _faq1_1:
 
-1.1 My server is crashing each time a specific action is required or dbAdmin sends a blank page or a page full of cryptic characters to my browser, what can I do?
+1.1 My server is crashing each time a specific action is required or nexadb sends a blank page or a page full of cryptic characters to my browser, what can I do?
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Try to set the :config:option:`$cfg['OBGzip']` directive to ``false`` in your
@@ -24,7 +24,7 @@ Try to set the :config:option:`$cfg['OBGzip']` directive to ``false`` in your
 
 .. _faq1_2:
 
-1.2 My Apache server crashes when using dbAdmin.
+1.2 My Apache server crashes when using nexadb.
 ---------------------------------------------------
 
 You should first try the latest versions of Apache (and possibly MySQL). If
@@ -40,7 +40,7 @@ groups.
 
 .. _faq1_4:
 
-1.4 Using dbAdmin on IIS, I'm displayed the error message: "The specified CGI application misbehaved by not returning a complete set of HTTP headers ...".
+1.4 Using nexadb on IIS, I'm displayed the error message: "The specified CGI application misbehaved by not returning a complete set of HTTP headers ...".
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 You just forgot to read the *install.txt* file from the PHP
@@ -50,7 +50,7 @@ database.
 
 .. _faq1_5:
 
-1.5 Using dbAdmin on IIS, I'm facing crashes and/or many error messages with the HTTP.
+1.5 Using nexadb on IIS, I'm facing crashes and/or many error messages with the HTTP.
 -----------------------------------------------------------------------------------------
 
 This is a known problem with the PHP :term:`ISAPI` filter: it's not so stable.
@@ -58,7 +58,7 @@ Please use instead the cookie authentication mode.
 
 .. _faq1_6:
 
-1.6 I can't use dbAdmin on PWS: nothing is displayed!
+1.6 I can't use nexadb on PWS: nothing is displayed!
 --------------------------------------------------------
 
 This seems to be a PWS bug. Filippo Simoncini found a workaround (at
@@ -101,7 +101,7 @@ reasonably secure:
 
 .. _faq1_10:
 
-1.10 I'm having troubles when uploading files with dbAdmin running on a secure server. My browser is Internet Explorer and I'm using the Apache server.
+1.10 I'm having troubles when uploading files with nexadb running on a secure server. My browser is Internet Explorer and I'm using the Apache server.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 As suggested by "Rob M" in the phpWizard forum, add this line to your
@@ -118,7 +118,7 @@ It seems to clear up many problems between Internet Explorer and SSL.
 1.11 I get an 'open\_basedir restriction' while uploading a file from the import tab.
 -------------------------------------------------------------------------------------
 
-Since version 2.2.4, dbAdmin supports servers with open\_basedir
+Since version 2.2.4, nexadb supports servers with open\_basedir
 restrictions. However you need to create temporary directory and configure it
 as :config:option:`$cfg['TempDir']`. The uploaded files will be moved there,
 and after execution of your :term:`SQL` commands, removed.
@@ -128,8 +128,8 @@ and after execution of your :term:`SQL` commands, removed.
 1.12 I have lost my MySQL root password, what can I do?
 -------------------------------------------------------
 
-dbAdmin does authenticate against MySQL server you're using, so to recover
-from dbAdmin password loss, you need to recover at MySQL level.
+nexadb does authenticate against MySQL server you're using, so to recover
+from nexadb password loss, you need to recover at MySQL level.
 
 The MySQL manual explains how to `reset the permissions
 <https://dev.mysql.com/doc/refman/5.7/en/resetting-permissions.html>`_.
@@ -162,7 +162,7 @@ align with current standards.
 -----------------------------------------------------------------------
 
 Starting with version 2.7.0, the import engine has been re–written and
-these problems should not occur. If possible, upgrade your dbAdmin
+these problems should not occur. If possible, upgrade your nexadb
 to the latest version to take advantage of the new import features.
 
 The first things to check (or ask your host provider to check) are the values
@@ -191,7 +191,7 @@ big or your hosting provider is unwilling to change the settings:
 
 .. _faq1_17:
 
-1.17 Which Database versions does dbAdmin support?
+1.17 Which Database versions does nexadb support?
 -----------------------------------------------------
 
 For `MySQL <https://www.mysql.com/>`_, versions 5.5 and newer are supported.
@@ -240,7 +240,7 @@ To connect to a MySQL server, PHP needs a set of MySQL functions
 called "MySQL extension". This extension may be part of the PHP
 distribution (compiled-in), otherwise it needs to be loaded
 dynamically. Its name is probably *mysqli.so* or *php\_mysqli.dll*.
-dbAdmin tried to load the extension but failed. Usually, the
+nexadb tried to load the extension but failed. Usually, the
 problem is solved by installing a software package called "PHP-MySQL"
 or something similar.
 
@@ -349,10 +349,10 @@ PHP scripts. Of course you have to restart Apache.
 
 .. _faq1_26:
 
-1.26 I just installed dbAdmin in my document root of IIS but I get the error "No input file specified" when trying to run dbAdmin.
+1.26 I just installed nexadb in my document root of IIS but I get the error "No input file specified" when trying to run nexadb.
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-This is a permission problem. Right-click on the dbAdmin folder and
+This is a permission problem. Right-click on the nexadb folder and
 choose properties. Under the tab Security, click on "Add" and select
 the user "IUSR\_machine" from the list. Now set their permissions and it
 should work.
@@ -422,27 +422,27 @@ MMCache but upgrading MMCache to version 2.3.21 solves the problem.
 
 .. _faq1_31:
 
-1.31 Which PHP versions does dbAdmin support?
+1.31 Which PHP versions does nexadb support?
 ------------------------------------------------
 
-Since release 4.5, dbAdmin supports only PHP 5.5 and newer. Since release
-4.1 dbAdmin supports only PHP 5.3 and newer. For PHP 5.2 you can use 4.0.x
+Since release 4.5, nexadb supports only PHP 5.5 and newer. Since release
+4.1 nexadb supports only PHP 5.3 and newer. For PHP 5.2 you can use 4.0.x
 releases.
 
-PHP 7 is supported since dbAdmin 4.6, PHP 7.1 is supported since 4.6.5,
+PHP 7 is supported since nexadb 4.6, PHP 7.1 is supported since 4.6.5,
 PHP 7.2 is supported since 4.7.4.
 
-HHVM is supported up to dbAdmin 4.8.
+HHVM is supported up to nexadb 4.8.
 
-Since release 5.0, dbAdmin supports only PHP 7.1 and newer.
-Since release 5.2, dbAdmin supports only PHP 7.2 and newer.
+Since release 5.0, nexadb supports only PHP 7.1 and newer.
+Since release 5.2, nexadb supports only PHP 7.2 and newer.
 
 .. _faq1_32:
 
 1.32 Can I use HTTP authentication with IIS?
 --------------------------------------------
 
-Yes. This procedure was tested with dbAdmin 2.6.1, PHP 4.3.9 in
+Yes. This procedure was tested with nexadb 2.6.1, PHP 4.3.9 in
 :term:`ISAPI` mode under :term:`IIS` 5.1.
 
 #. In your :file:`php.ini` file, set ``cgi.rfc2616_headers = 0``
@@ -477,15 +477,15 @@ If you want a URL like
 lines apply only for the `Apache <https://httpd.apache.org>`_ web server.
 First, make sure that you have enabled some features within the Apache global
 configuration. You need ``Options SymLinksIfOwnerMatch`` and ``AllowOverride
-FileInfo`` enabled for directory where dbAdmin is installed and you
+FileInfo`` enabled for directory where nexadb is installed and you
 need mod\_rewrite to be enabled. Then you just need to create the
-following :term:`.htaccess` file in root folder of dbAdmin installation (don't
+following :term:`.htaccess` file in root folder of nexadb installation (don't
 forget to change directory name inside of it):
 
 .. code-block:: apache
 
     RewriteEngine On
-    RewriteBase /path_to_dbAdmin
+    RewriteBase /path_to_nexadb
     RewriteRule ^([a-zA-Z0-9_]+)/([a-zA-Z0-9_]+)/([a-z_]+\.php)$ index.php?db=$1&table=$2&target=$3 [R]
     RewriteRule ^([a-zA-Z0-9_]+)/([a-z_]+\.php)$ index.php?db=$1&target=$2 [R]
     RewriteRule ^([a-zA-Z0-9_]+)/([a-zA-Z0-9_]+)$ index.php?db=$1&table=$2 [R]
@@ -495,7 +495,7 @@ forget to change directory name inside of it):
 
 .. versionchanged:: 5.1.0
 
-    Support for using the ``target`` parameter was removed in dbAdmin 5.1.0.
+    Support for using the ``target`` parameter was removed in nexadb 5.1.0.
     Use the ``route`` parameter instead.
 
 .. _faq1_35:
@@ -521,7 +521,7 @@ error log file might give a clue.
 
 .. _faq1_37:
 
-1.37 I run dbAdmin on cluster of different machines and password encryption in cookie auth doesn't work.
+1.37 I run nexadb on cluster of different machines and password encryption in cookie auth doesn't work.
 -----------------------------------------------------------------------------------------------------------
 
 If your cluster consist of different architectures, PHP code used for
@@ -531,7 +531,7 @@ extension which works fine in this case.
 
 .. _faq1_38:
 
-1.38 Can I use dbAdmin on a server on which Suhosin is enabled?
+1.38 Can I use nexadb on a server on which Suhosin is enabled?
 ------------------------------------------------------------------
 
 Yes but the default configuration values of Suhosin are known to cause
@@ -539,11 +539,11 @@ problems with some operations, for example editing a table with many
 columns and no :term:`primary key` or with textual :term:`primary key`.
 
 Suhosin configuration might lead to malfunction in some cases and it
-can not be fully avoided as dbAdmin is kind of application which
+can not be fully avoided as nexadb is kind of application which
 needs to transfer big amounts of columns in single HTTP request, what
 is something what Suhosin tries to prevent. Generally all
 ``suhosin.request.*``, ``suhosin.post.*`` and ``suhosin.get.*``
-directives can have negative effect on dbAdmin usability. You can
+directives can have negative effect on nexadb usability. You can
 always find in your error logs which limit did cause dropping of
 variable, so you can diagnose the problem and adjust matching
 configuration variable.
@@ -607,7 +607,7 @@ For example in Apache ensure that you have enabled ``SSLOptions`` and
 
 .. _faq1_40:
 
-1.40 When accessing dbAdmin via an Apache reverse proxy, cookie login does not work.
+1.40 When accessing nexadb via an Apache reverse proxy, cookie login does not work.
 ---------------------------------------------------------------------------------------
 
 To be able to use cookie auth Apache must know that it has to rewrite
@@ -622,13 +622,13 @@ the set-cookie headers. Example from the Apache 2.2 documentation:
 
 Note: if the backend url looks like ``http://server/~user/phpmyadmin``, the
 tilde (~) must be url encoded as %7E in the ProxyPassReverse\* lines.
-This is not specific to dbAdmin, it's just the behavior of Apache.
+This is not specific to nexadb, it's just the behavior of Apache.
 
 .. code-block:: apache
 
     ProxyPass /mirror/foo/ http://backend.example.com/~user/phpmyadmin
     ProxyPassReverse /mirror/foo/ http://backend.example.com/%7Euser/phpmyadmin
-    ProxyPassReverseCookiePath /%7Euser/dbAdmin /mirror/foo
+    ProxyPassReverseCookiePath /%7Euser/nexadb /mirror/foo
 
 .. seealso:: <https://httpd.apache.org/docs/2.2/mod/mod_proxy.html>, :config:option:`$cfg['PmaAbsoluteUri']`
 
@@ -642,7 +642,7 @@ run the :command:`mysql_upgrade` command on the server.
 
 .. _faq1_42:
 
-1.42 How can I prevent robots from accessing dbAdmin?
+1.42 How can I prevent robots from accessing nexadb?
 --------------------------------------------------------
 
 You can add various rules to :term:`.htaccess` to filter access based on user agent
@@ -666,7 +666,7 @@ some robots accessing your installation.
     # No reasons to access from bots
     # Ultimately Better than the useless robots.txt
     # Did google respect robots.txt?
-    # Try google: intitle:dbAdmin intext:"Welcome to dbAdmin *.*.*" intext:"Log in" -wiki -forum -forums -questions intext:"Cookies must be enabled"
+    # Try google: intitle:nexadb intext:"Welcome to nexadb *.*.*" intext:"Log in" -wiki -forum -forums -questions intext:"Cookies must be enabled"
     RewriteCond %{HTTP_USER_AGENT} ^.*(AdsBot-Google|ia_archiver|Scooter|Ask.Jeeves|Baiduspider|Exabot|FAST.Enterprise.Crawler|FAST-WebCrawler|www\.neomo\.de|Gigabot|Mediapartners-Google|Google.Desktop|Feedfetcher-Google|Googlebot|heise-IT-Markt-Crawler|heritrix|ibm.com\cs/crawler|ICCrawler|ichiro|MJ12bot|MetagerBot|msnbot-NewsBlogs|msnbot|msnbot-media|NG-Search|lucene.apache.org|NutchCVS|OmniExplorer_Bot|online.link.validator|psbot0|Seekbot|Sensis.Web.Crawler|SEO.search.Crawler|Seoma.\[SEO.Crawler\]|SEOsearch|Snappy|www.urltrends.com|www.tkl.iis.u-tokyo.ac.jp/~crawler|SynooBot|crawleradmin.t-info@telekom.de|TurnitinBot|voyager|W3.SiteSearch.Crawler|W3C-checklink|W3C_Validator|www.WISEnutbot.com|yacybot|Yahoo-MMCrawler|Yahoo\!.DE.Slurp|Yahoo\!.Slurp|YahooSeeker).* [NC]
     RewriteRule .* - [F]
 
@@ -679,10 +679,10 @@ Because your PHP's ``memory_limit`` is too low; adjust it in :file:`php.ini`.
 
 .. _faq1:44:
 
-1.44 How can I reduce the installed size of dbAdmin on disk?
+1.44 How can I reduce the installed size of nexadb on disk?
 ---------------------------------------------------------------
 
-Some users have requested to be able to reduce the size of the dbAdmin installation.
+Some users have requested to be able to reduce the size of the nexadb installation.
 This is not recommended and could lead to confusion over missing features, but can be done.
 A list of files and corresponding functionality which degrade gracefully when removed include:
 
@@ -730,10 +730,10 @@ can be set to use the older authentication with a command such as
 1.46 Missing ``HTTP_HOST`` variable when using nginx with HTTP/3
 -----------------------------------------------------------------------------------------------------------
 
-When using dbAdmin with nginx and HTTP/3 enabled, the ``HTTP_HOST`` variable may be missing due to a known issue with nginx's HTTP/3 implementation, which can cause several issues:
+When using nexadb with nginx and HTTP/3 enabled, the ``HTTP_HOST`` variable may be missing due to a known issue with nginx's HTTP/3 implementation, which can cause several issues:
 
 - Two-factor authentication won't work
-- Exported settings have no hostname in the filename (e.g., ``dbAdmin-config-.json``)
+- Exported settings have no hostname in the filename (e.g., ``nexadb-config-.json``)
 - The hostname is missing from the page title (empty ``@HTTP_HOST@``)
 
 To fix this issue, add the following line to your nginx configuration:
@@ -762,7 +762,7 @@ the beginning, neither after the ``?>`` tag at the end.
 
 .. _faq2_2:
 
-2.2 dbAdmin can't connect to MySQL. What's wrong?
+2.2 nexadb can't connect to MySQL. What's wrong?
 ----------------------------------------------------
 
 Either there is an error with your PHP setup or your username/password
@@ -788,7 +788,7 @@ command-line client and type 'status' to get the connection type and socket or
 port number.
 
 Then, you need to tell PHP to use this socket. You can do this for all PHP in
-the :file:`php.ini` or for dbAdmin only in the :file:`config.inc.php`. For
+the :file:`php.ini` or for nexadb only in the :file:`config.inc.php`. For
 example: :config:option:`$cfg['Servers'][$i]['socket']`  Please also make sure
 that the permissions of this file allow to be readable by your webserver.
 
@@ -812,10 +812,10 @@ documentation <https://dev.mysql.com/doc/refman/5.7/en/can-not-connect-to-server
 
 .. _faq2_4:
 
-2.4 Nothing is displayed by my browser when I try to run dbAdmin, what can I do?
+2.4 Nothing is displayed by my browser when I try to run nexadb, what can I do?
 -----------------------------------------------------------------------------------
 
-Try to set the :config:option:`$cfg['OBGzip']` directive to ``false`` in the dbAdmin configuration
+Try to set the :config:option:`$cfg['OBGzip']` directive to ``false`` in the nexadb configuration
 file. It helps sometime. Also have a look at your PHP version number:
 if it contains "b" or "alpha" it means you're running a testing
 version of PHP. That's not a so good idea, please upgrade to a plain
@@ -828,8 +828,8 @@ revision.
 
 Check your webserver setup if it correctly fills in either PHP_SELF or REQUEST_URI variables.
 
-If you are running dbAdmin behind reverse proxy, please set the
-:config:option:`$cfg['PmaAbsoluteUri']` directive in the dbAdmin
+If you are running nexadb behind reverse proxy, please set the
+:config:option:`$cfg['PmaAbsoluteUri']` directive in the nexadb
 configuration file to match your setup.
 
 .. _faq2_6:
@@ -889,7 +889,7 @@ has to be enabled in your PHP.
 
 If using PHP 5.4.0 or higher, you must set
 ``session.upload_progress.enabled`` to ``1`` in your :file:`php.ini`. However,
-starting from dbAdmin version 4.0.4, session-based upload progress has
+starting from nexadb version 4.0.4, session-based upload progress has
 been temporarily deactivated due to its problematic behavior.
 
 .. _faq2_10:
@@ -934,8 +934,8 @@ Known limitations
 -----------------------------------------------------------------------------------------------------
 
 This is related to the authentication mechanism (protocol) used by
-dbAdmin. To bypass this problem: just close all the opened browser
-windows and then go back to dbAdmin. You should be able to log in
+nexadb. To bypass this problem: just close all the opened browser
+windows and then go back to nexadb. You should be able to log in
 again.
 
 .. _faq3_2:
@@ -1012,7 +1012,7 @@ or :term:`unique key`.
 ------------------------------------------------------------------------------------------
 
 Due to a surrounding form-container (for multi-row delete checkboxes),
-no nested forms can be put inside the table where dbAdmin displays
+no nested forms can be put inside the table where nexadb displays
 the results. You can, however, use any form inside of a table if keep
 the parent form-container with the target to tbl\_row\_delete.php and
 just put your own input-elements inside. If you use a custom submit
@@ -1020,7 +1020,7 @@ input field, the form will submit itself to the displaying page again,
 where you can validate the $HTTP\_POST\_VARS in a transformation. For
 a tutorial on how to effectively use transformations, see our `Link
 section <https://www.phpmyadmin.net/docs/>`_ on the
-official dbAdmin-homepage.
+official nexadb-homepage.
 
 .. _faq3_9:
 
@@ -1031,7 +1031,7 @@ When MySQL is running in ANSI-compatibility mode, there are some major
 differences in how :term:`SQL` is structured (see
 <https://dev.mysql.com/doc/refman/5.7/en/sql-mode.html>). Most important of all, the
 quote-character (") is interpreted as an identifier quote character and not as
-a string quote character, which makes many internal dbAdmin operations into
+a string quote character, which makes many internal nexadb operations into
 invalid :term:`SQL` statements. There is no
 workaround to this behaviour.  News to this item will be posted in `issue
 #7383 <https://github.com/phpmyadmin/phpmyadmin/issues/7383>`_.
@@ -1041,7 +1041,7 @@ workaround to this behaviour.  News to this item will be posted in `issue
 3.10 Homonyms and no primary key: When the results of a SELECT display more that one column with the same value (for example ``SELECT lastname from employees where firstname like 'A%'`` and two "Smith" values are displayed), if I click Edit I cannot be sure that I am editing the intended row.
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Please make sure that your table has a :term:`primary key`, so that dbAdmin
+Please make sure that your table has a :term:`primary key`, so that nexadb
 can use it for the Edit and Delete links.
 
 .. _faq3_11:
@@ -1049,7 +1049,7 @@ can use it for the Edit and Delete links.
 3.11 The number of rows for InnoDB tables is not correct.
 ---------------------------------------------------------
 
-dbAdmin uses a quick method to get the row count, and this method only
+nexadb uses a quick method to get the row count, and this method only
 returns an approximate count in the case of InnoDB tables. See
 :config:option:`$cfg['MaxExactCount']` for a way to modify those results, but
 this could have a serious impact on performance.
@@ -1077,7 +1077,7 @@ accept this syntax for the USE command.
 3.14 I am not able to browse a table when I don't have the right to SELECT one of the columns.
 ----------------------------------------------------------------------------------------------
 
-This has been a known limitation of dbAdmin since the beginning and
+This has been a known limitation of nexadb since the beginning and
 it's not likely to be solved in the future.
 
 .. _faq3_15:
@@ -1106,13 +1106,13 @@ tables.
 
 .. _faq3_19:
 
-3.19 When I import a file and have dbAdmin determine the appropriate data structure it only uses int, decimal, and varchar types.
+3.19 When I import a file and have nexadb determine the appropriate data structure it only uses int, decimal, and varchar types.
 ------------------------------------------------------------------------------------------------------------------------------------
 
 Currently, the import type-detection system can only assign these
 MySQL types to columns. In future, more will likely be added but for
 the time being you will have to edit the structure to your liking
-post-import.  Also, you should note the fact that dbAdmin will use
+post-import.  Also, you should note the fact that nexadb will use
 the size of the largest item in any given column as the column size
 for the appropriate type. If you know you will be adding larger items
 to that column then you should manually adjust the column sizes
@@ -1124,7 +1124,7 @@ accordingly. This is done for the sake of efficiency.
 -------------------------------------------------------------------------------
 
 At some point, the character set used to store bookmark content has changed.
-It's better to recreate your bookmark from the newer dbAdmin version.
+It's better to recreate your bookmark from the newer nexadb version.
 
 .. _faq3_21:
 
@@ -1147,31 +1147,31 @@ ISPs, multi-user installations
 
 .. _faq4_1:
 
-4.1 I'm an ISP. Can I setup one central copy of dbAdmin or do I need to install it for each customer?
+4.1 I'm an ISP. Can I setup one central copy of nexadb or do I need to install it for each customer?
 --------------------------------------------------------------------------------------------------------
 
-Since version 2.0.3, you can setup a central copy of dbAdmin for all your
+Since version 2.0.3, you can setup a central copy of nexadb for all your
 users. The development of this feature was kindly sponsored by NetCologne GmbH.
-This requires a properly setup MySQL user management and dbAdmin
+This requires a properly setup MySQL user management and nexadb
 :term:`HTTP` or cookie authentication.
 
 .. seealso:: :ref:`authentication_modes`
 
 .. _faq4_2:
 
-4.2 What's the preferred way of making dbAdmin secure against evil access?
+4.2 What's the preferred way of making nexadb secure against evil access?
 -----------------------------------------------------------------------------
 
 This depends on your system. If you're running a server which cannot be
 accessed by other people, it's sufficient to use the directory protection
 bundled with your webserver (with Apache you can use :term:`.htaccess` files,
 for example). If other people have telnet access to your server, you should use
-dbAdmin's :term:`HTTP` or cookie authentication features.
+nexadb's :term:`HTTP` or cookie authentication features.
 
 Suggestions:
 
 * Your :file:`config.inc.php` file should be ``chmod 660``.
-* All your dbAdmin files should be chown -R phpmy.apache, where phpmy
+* All your nexadb files should be chown -R phpmy.apache, where phpmy
   is a user whose password is only known to you, and apache is the group
   under which Apache runs.
 * Follow security recommendations for PHP and your webserver.
@@ -1184,19 +1184,19 @@ Suggestions:
 Check :file:`php.ini`, or ask your sysadmin to check it. The
 ``include_path`` must contain "." somewhere in it, and
 ``open_basedir``, if used, must contain "." and "./lang" to allow
-normal operation of dbAdmin.
+normal operation of nexadb.
 
 .. _faq4_4:
 
-4.4 dbAdmin always gives "Access denied" when using HTTP authentication.
+4.4 nexadb always gives "Access denied" when using HTTP authentication.
 ---------------------------------------------------------------------------
 
 This could happen for several reasons:
 
 * :config:option:`$cfg['Servers'][$i]['controluser']` and/or :config:option:`$cfg['Servers'][$i]['controlpass']`  are wrong.
 * The username/password you specify in the login dialog are invalid.
-* You have already setup a security mechanism for the dbAdmin-
-  directory, eg. a :term:`.htaccess` file. This would interfere with dbAdmin's
+* You have already setup a security mechanism for the nexadb-
+  directory, eg. a :term:`.htaccess` file. This would interfere with nexadb's
   authentication, so remove it.
 
 .. _faq4_5:
@@ -1243,17 +1243,17 @@ network :term:`IP` blocks.
 4.7 Authentication window is displayed more than once, why?
 -----------------------------------------------------------
 
-This happens if you are using a :term:`URL` to start dbAdmin which is
+This happens if you are using a :term:`URL` to start nexadb which is
 different than the one set in your :config:option:`$cfg['PmaAbsoluteUri']`. For
 example, a missing "www", or entering with an :term:`IP` address while a domain
 name is defined in the config file.
 
 .. _faq4_8:
 
-4.8 Which parameters can I use in the URL that starts dbAdmin?
+4.8 Which parameters can I use in the URL that starts nexadb?
 -----------------------------------------------------------------
 
-When starting dbAdmin, you can use the ``db``
+When starting nexadb, you can use the ``db``
 and ``server`` parameters. This last one can contain
 either the numeric host index (from ``$i`` of the configuration file)
 or one of the host names present in the configuration file.
@@ -1285,16 +1285,16 @@ your table properties and add the other columns.
 
 .. _faq5_2:
 
-5.2 With Xitami 2.5b4, dbAdmin won't process form fields.
+5.2 With Xitami 2.5b4, nexadb won't process form fields.
 ------------------------------------------------------------
 
-This is not a dbAdmin problem but a Xitami known bug: you'll face
+This is not a nexadb problem but a Xitami known bug: you'll face
 it with each script/website that use forms. Upgrade or downgrade your
 Xitami server.
 
 .. _faq5_3:
 
-5.3 I have problems dumping tables with Konqueror (dbAdmin 2.2.2).
+5.3 I have problems dumping tables with Konqueror (nexadb 2.2.2).
 ---------------------------------------------------------------------
 
 With Konqueror 2.1.1: plain dumps, zip and gzip dumps work ok, except
@@ -1358,7 +1358,7 @@ This is a Mozilla bug (see bug #26882 at `BugZilla
 -----------------------------------------------------------------------
 
 Please ensure that you have set your browser's character set to the
-one of the language file you have selected on dbAdmin's start page.
+one of the language file you have selected on nexadb's start page.
 Alternatively, you can try the auto detection mode that is supported
 by the recent versions of the most browsers.
 
@@ -1387,13 +1387,13 @@ Netscape and Mozilla do not have this problem.
 
 .. _faq5_16:
 
-5.16 With Internet Explorer, I get "Access is denied" Javascript errors. Or I cannot make dbAdmin work under Windows.
+5.16 With Internet Explorer, I get "Access is denied" Javascript errors. Or I cannot make nexadb work under Windows.
 ------------------------------------------------------------------------------------------------------------------------
 
 Please check the following points:
 
 * Maybe you have defined your :config:option:`$cfg['PmaAbsoluteUri']` setting in
-  :file:`config.inc.php` to an :term:`IP` address and you are starting dbAdmin
+  :file:`config.inc.php` to an :term:`IP` address and you are starting nexadb
   with a :term:`URL` containing a domain name, or the reverse situation.
 * Security settings in IE and/or Microsoft Security Center are too high,
   thus blocking scripts execution.
@@ -1444,7 +1444,7 @@ help, try disabling browser extensions.
 
 Alternatively it can be also server configuration issue (if the webserver is
 configured to emit :mailheader:`Content Security Policy` headers, they can
-override the ones from dbAdmin).
+override the ones from nexadb).
 
 Programs known to cause these kind of errors:
 
@@ -1462,11 +1462,11 @@ If you see errors like:
     A potentially unsafe operation has been detected in your request to this site.
 
 This is usually caused by web application firewall doing requests filtering. It
-tries to prevent SQL injection, however dbAdmin is tool designed to execute
+tries to prevent SQL injection, however nexadb is tool designed to execute
 SQL queries, thus it makes it unusable.
 
-Please allow dbAdmin scripts from the web application firewall settings
-or disable it completely for dbAdmin path.
+Please allow nexadb scripts from the web application firewall settings
+or disable it completely for nexadb path.
 
 Programs known to cause these kind of errors:
 
@@ -1474,7 +1474,7 @@ Programs known to cause these kind of errors:
 
 .. _faqusing:
 
-Using dbAdmin
+Using nexadb
 ++++++++++++++++
 
 .. _faq6_1:
@@ -1494,7 +1494,7 @@ your syntax is correct.
 
 .. _faq6_2:
 
-6.2 When I create a table, I set an index for two columns and dbAdmin generates only one index with those two columns.
+6.2 When I create a table, I set an index for two columns and nexadb generates only one index with those two columns.
 -------------------------------------------------------------------------------------------------------------------------
 
 This is the way to create a multi-columns index. If you want two
@@ -1522,7 +1522,7 @@ Click on a database or table name in the navigation panel, the properties will
 be displayed. Then on the menu, click "Export", you can dump the structure, the
 data, or both. This will generate standard :term:`SQL` statements that can be
 used to recreate your database/table.  You will need to choose "Save as file",
-so that dbAdmin can transmit the resulting dump to your station.  Depending
+so that nexadb can transmit the resulting dump to your station.  Depending
 on your PHP configuration, you will see options to compress the dump. See also
 the :config:option:`$cfg['ExecTimeLimit']` configuration variable. For
 additional help on this subject, look for the word "dump" in this document.
@@ -1534,7 +1534,7 @@ additional help on this subject, look for the word "dump" in this document.
 
 Click on a database name in the navigation panel, the properties will
 be displayed. Select "Import" from the list of tabs in the right–hand
-frame (or ":term:`SQL`" if your dbAdmin
+frame (or ":term:`SQL`" if your nexadb
 version is previous to 2.7.0). In the "Location of the text file"
 section, type in the path to your dump filename, or use the Browse
 button. Then click Go.  With version 2.7.0, the import engine has been
@@ -1643,7 +1643,7 @@ First the configuration variables "relation", "table\_coords" and
 
 .. _faq6_9:
 
-6.9 dbAdmin is changing the type of one of my columns!
+6.9 nexadb is changing the type of one of my columns!
 ---------------------------------------------------------
 
 No, it's MySQL that is doing `silent column type changing
@@ -1820,19 +1820,19 @@ public bookmark, it will be executed.
 
 .. _faq6_23:
 
-6.23 Export: I heard dbAdmin can export Microsoft Excel files?
+6.23 Export: I heard nexadb can export Microsoft Excel files?
 -----------------------------------------------------------------
 
 You can use :term:`CSV` for Microsoft Excel,
 which works out of the box.
 
 .. versionchanged:: 3.4.5
-    Since dbAdmin 3.4.5 support for direct export to Microsoft Excel version
+    Since nexadb 3.4.5 support for direct export to Microsoft Excel version
     97 and newer was dropped.
 
 .. _faq6_24:
 
-6.24 Now that dbAdmin supports native MySQL 4.1.x column comments, what happens to my column comments stored in pmadb?
+6.24 Now that nexadb supports native MySQL 4.1.x column comments, what happens to my column comments stored in pmadb?
 -------------------------------------------------------------------------------------------------------------------------
 
 Automatic migration of a table's pmadb-style column comments to the
@@ -1857,14 +1857,14 @@ in Browse mode or on the Structure page.
 6.27 What format strings can I use?
 -----------------------------------
 
-In all places where dbAdmin accepts format strings, you can use
+In all places where nexadb accepts format strings, you can use
 ``@VARIABLE@`` expansion and `strftime <https://www.php.net/strftime>`_
 format strings. The expanded variables depend on a context (for
 example, if you haven't chosen a table, you can not get the table
 name), but the following variables can be used:
 
 ``@HTTP_HOST@``
-    HTTP host that runs dbAdmin
+    HTTP host that runs nexadb
 ``@SERVER@``
     MySQL server name
 ``@VERBOSE@``
@@ -1877,8 +1877,8 @@ name), but the following variables can be used:
     Currently opened table
 ``@COLUMNS@``
     Columns of the currently opened table
-``@dbAdmin@``
-    dbAdmin with version
+``@nexadb@``
+    nexadb with version
 
 .. _faq6_28:
 
@@ -1920,7 +1920,7 @@ To create the temporary directory on a UNIX-based system, you can do:
 
 .. code-block:: sh
 
-    cd dbAdmin
+    cd nexadb
     mkdir tmp
     chmod o+rwx tmp
 
@@ -1993,10 +1993,10 @@ It allows you to add a shortcut for the frequently used tables of any
 database in the navigation panel . You can easily navigate to any table
 in the list by simply choosing it from the list. These tables are stored
 in your browser's local storage if you have not configured your
-`dbAdmin Configuration Storage`. Otherwise these entries are stored in
-`dbAdmin Configuration Storage`.
+`nexadb Configuration Storage`. Otherwise these entries are stored in
+`nexadb Configuration Storage`.
 
-IMPORTANT: In absence of `dbAdmin Configuration Storage`, your Favorite
+IMPORTANT: In absence of `nexadb Configuration Storage`, your Favorite
 tables may be different in different browsers based on your different
 selections in them.
 
@@ -2131,13 +2131,13 @@ involve a manual verification at one point.
 
 When renaming/copying/moving a database/table/column/procedure,
 MySQL does not adjust the original privileges relating to these objects
-on its own. By selecting this option, dbAdmin will adjust the privilege
+on its own. By selecting this option, nexadb will adjust the privilege
 table so that users have the same privileges on the new items.
 
 For example: A user 'bob'@'localhost' has a 'SELECT' privilege on a
 column named 'id'. Now, if this column is renamed to 'id_new', MySQL,
 on its own, would **not** adjust the column privileges to the new column name.
-dbAdmin can make this adjustment for you automatically.
+nexadb can make this adjustment for you automatically.
 
 Notes:
 
@@ -2163,7 +2163,7 @@ while renaming/copying/moving these objects, make sure you have checked this opt
 6.40 I see "Bind parameters" checkbox in the "SQL" page. How do I write parameterized SQL queries?
 --------------------------------------------------------------------------------------------------
 
-From version 4.5, dbAdmin allows users to execute parameterized queries in the "SQL" page.
+From version 4.5, nexadb allows users to execute parameterized queries in the "SQL" page.
 Parameters should be prefixed with a colon(:) and when the "Bind parameters" checkbox is checked
 these parameters will be identified and input fields for these parameters will be presented.
 Values entered in these field will be substituted in the query before being executed.
@@ -2195,7 +2195,7 @@ original value.
 
 .. _faqproject:
 
-dbAdmin project
+nexadb project
 ++++++++++++++++++
 
 .. _faq7_1:
@@ -2220,10 +2220,10 @@ our website <https://www.phpmyadmin.net/translate/>`_.
 
 .. _faq7_3:
 
-7.3 I would like to help out with the development of dbAdmin. How should I proceed?
+7.3 I would like to help out with the development of nexadb. How should I proceed?
 --------------------------------------------------------------------------------------
 
-We welcome every contribution to the development of dbAdmin. You
+We welcome every contribution to the development of nexadb. You
 can check out all the possibilities to contribute in the `contribute
 section on our website
 <https://www.phpmyadmin.net/contribute/>`_.
@@ -2237,17 +2237,17 @@ Security
 
 .. _faq8_1:
 
-8.1 Where can I get information about the security alerts issued for dbAdmin?
+8.1 Where can I get information about the security alerts issued for nexadb?
 --------------------------------------------------------------------------------
 
 Please refer to <https://www.phpmyadmin.net/security/>.
 
 .. _faq8_2:
 
-8.2 How can I protect dbAdmin against brute force attacks?
+8.2 How can I protect nexadb against brute force attacks?
 -------------------------------------------------------------
 
-If you use Apache web server, dbAdmin exports information about
+If you use Apache web server, nexadb exports information about
 authentication to the Apache environment and it can be used in Apache
 logs. Currently there are two variables available:
 
@@ -2277,13 +2277,13 @@ This is a server configuration problem. Never enable ``display_errors`` on a pro
 
 .. _faq8_4:
 
-8.4 CSV files exported from dbAdmin could allow a formula injection attack.
+8.4 CSV files exported from nexadb could allow a formula injection attack.
 ------------------------------------------------------------------------------
 
 It is possible to generate a :term:`CSV` file that, when imported to a spreadsheet program such as Microsoft Excel,
 could potentially allow the execution of arbitrary commands.
 
-The CSV files generated by dbAdmin could potentially contain text that would be interpreted by a spreadsheet program as
+The CSV files generated by nexadb could potentially contain text that would be interpreted by a spreadsheet program as
 a formula, but we do not believe escaping those fields is the proper behavior. There is no means to properly escape and
 differentiate between a desired text output and a formula that should be escaped, and CSV is a text format where function
 definitions should not be interpreted anyway. We have discussed this at length and feel it is the responsibility of the

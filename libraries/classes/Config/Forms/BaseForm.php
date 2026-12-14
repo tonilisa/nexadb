@@ -37,7 +37,7 @@ abstract class BaseForm extends FormDisplay
      * $forms['Form group']['Form name'] = array('Option/path');
      *
      * You can assign default values set by special button ("set value: ..."), eg.:
-     * 'Servers/1/pmadb' => 'dbAdmin'
+     * 'Servers/1/pmadb' => 'nexadb'
      *
      * To group options, use:
      * ':group:' . __('group name') // just define a group

@@ -1,7 +1,7 @@
 /**
  * jqplot formatter for byte values
  *
- * @package dbAdmin
+ * @package nexadb
  */
 (function ($) {
   'use strict';

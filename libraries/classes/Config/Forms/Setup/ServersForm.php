@@ -67,7 +67,7 @@ class ServersForm extends BaseForm
             'Server_pmadb' => [
                 'Servers' => [
                     1 => [
-                        'pmadb' => 'dbAdmin',
+                        'pmadb' => 'nexadb',
                         'controlhost',
                         'controlport',
                         'controluser',

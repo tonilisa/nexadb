@@ -39,7 +39,7 @@ final class CustomServer implements Server
     {
         return [
             'challenge' => $this->generateChallenge(),
-            'rp' => ['name' => 'dbAdmin (' . $relyingPartyId . ')', 'id' => $relyingPartyId],
+            'rp' => ['name' => 'nexadb (' . $relyingPartyId . ')', 'id' => $relyingPartyId],
             'user' => ['id' => $userId, 'name' => $userName, 'displayName' => $userName],
             'pubKeyCredParams' => $this->getCredentialParameters(),
             'authenticatorSelection' => [

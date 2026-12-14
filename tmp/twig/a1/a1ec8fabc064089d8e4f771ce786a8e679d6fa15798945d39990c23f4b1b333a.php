@@ -44,7 +44,7 @@ class __TwigTemplate_88d9c52cb124f67c3cbdaa0f035537537e97bf409b50028b28493c05b6b
             // line 4
             yield "  <div class=\"card mb-4\">
     <div class=\"card-header\">";
-yield _gettext("dbAdmin Demo Server");
+yield _gettext("nexadb Demo Server");
             // line 5
             yield "</div>
     <div class=\"card-body\">
@@ -363,6 +363,6 @@ yield _gettext("Log in");
 
     public function getSourceContext()
     {
-        return new Source("", "login/form.twig", "C:\\xampp\\phpMyAdmin\\templates\\login\\form.twig");
+        return new Source("", "login/form.twig", "C:\\xampp\\nexadb\\templates\\login\\form.twig");
     }
 }

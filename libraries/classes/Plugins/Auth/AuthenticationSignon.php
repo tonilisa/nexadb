@@ -1,6 +1,6 @@
 <?php
 /**
- * SignOn Authentication plugin for dbAdmin
+ * SignOn Authentication plugin for nexadb
  */
 
 declare(strict_types=1);
@@ -211,7 +211,7 @@ class AuthenticationSignon extends AuthenticationPlugin
                 session_write_close();
             }
 
-            /* Restart dbAdmin session */
+            /* Restart nexadb session */
             if (! defined('TESTSUITE')) {
                 $this->setCookieParams($oldCookieParams);
                 if ($old_session !== false) {

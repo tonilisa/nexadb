@@ -109,7 +109,7 @@ class Index
     }
 
     /**
-     * Checks for newest dbAdmin version and sets result as a new notice
+     * Checks for newest nexadb version and sets result as a new notice
      */
     public static function versionCheck(): void
     {
@@ -174,7 +174,7 @@ class Index
                 'notice',
                 $message_id,
                 __('Version check'),
-                sprintf(__('A newer version of dbAdmin is available and you should consider upgrading.'
+                sprintf(__('A newer version of nexadb is available and you should consider upgrading.'
                     . ' The newest version is %s, released on %s.'), $version, $date)
             );
         } else {

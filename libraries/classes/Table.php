@@ -1748,7 +1748,7 @@ class Table implements Stringable
     }
 
     /**
-     * Return UI preferences for this table from dbAdmin database.
+     * Return UI preferences for this table from nexadb database.
      *
      * @return array
      */
@@ -1758,7 +1758,7 @@ class Table implements Stringable
             return [];
         }
 
-        // Read from dbAdmin database
+        // Read from nexadb database
         $sqlQuery = sprintf(
             'SELECT `prefs` FROM %s.%s WHERE `username` = \'%s\' AND `db_name` = \'%s\' AND `table_name` = \'%s\'',
             Util::backquote($uiPreferencesFeature->database),
@@ -1777,7 +1777,7 @@ class Table implements Stringable
     }
 
     /**
-     * Save this table's UI preferences into dbAdmin database.
+     * Save this table's UI preferences into nexadb database.
      *
      * @return true|Message
      */
@@ -1845,7 +1845,7 @@ class Table implements Stringable
     /**
      * Loads the UI preferences for this table.
      * If pmadb and table_uiprefs is set, it will load the UI preferences from
-     * dbAdmin database.
+     * nexadb database.
      */
     protected function loadUiPrefs(): void
     {
@@ -1932,7 +1932,7 @@ class Table implements Stringable
     /**
      * Set a property from UI preferences.
      * If pmadb and table_uiprefs is set, it will save the UI preferences to
-     * dbAdmin database.
+     * nexadb database.
      * Available property:
      * - PROP_SORTED_COLUMN
      * - PROP_COLUMN_ORDER

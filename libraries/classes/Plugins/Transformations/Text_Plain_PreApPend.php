@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Prepend/Append Transformations plugin for dbAdmin
+ * Text Plain Prepend/Append Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

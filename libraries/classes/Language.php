@@ -177,8 +177,8 @@ class Language
 
         // Set locale
         _setlocale(0, $this->code);
-        _bindtextdomain('dbAdmin', LOCALE_PATH);
-        _textdomain('dbAdmin');
+        _bindtextdomain('nexadb', LOCALE_PATH);
+        _textdomain('nexadb');
         // Set PHP locale as well
         if (function_exists('setlocale')) {
             setlocale(0, $this->code);

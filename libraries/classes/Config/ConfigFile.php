@@ -23,7 +23,7 @@ use function preg_replace;
 class ConfigFile
 {
     /**
-     * Stores default dbAdmin config
+     * Stores default nexadb config
      *
      * @see Settings
      *

@@ -22,7 +22,7 @@ use function strtolower;
 use function urldecode;
 
 /**
- * Set of functions with the operations section in dbAdmin
+ * Set of functions with the operations section in nexadb
  */
 class Operations
 {

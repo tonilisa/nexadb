@@ -1,6 +1,6 @@
 <?php
 /**
- * Cookie Authentication plugin for dbAdmin
+ * Cookie Authentication plugin for nexadb
  */
 
 declare(strict_types=1);
@@ -295,7 +295,7 @@ class AuthenticationCookie extends AuthenticationPlugin
             $password = $_POST['pma_password'] ?? '';
             if (strlen($password) >= 2000) {
                 $conn_error = __('Your password is too long. To prevent denial-of-service attacks, ' .
-                    'dbAdmin restricts passwords to less than 2000 characters.');
+                    'nexadb restricts passwords to less than 2000 characters.');
 
                 return false;
             }

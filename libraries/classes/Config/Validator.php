@@ -348,14 +348,14 @@ class Validator
         $result = [];
         if (empty($values['Servers/1/controluser'])) {
             $result['Servers/1/controluser'] = __(
-                'Empty dbAdmin control user while using dbAdmin configuration storage!'
+                'Empty nexadb control user while using nexadb configuration storage!'
             );
             $error = true;
         }
 
         if (empty($values['Servers/1/controlpass'])) {
             $result['Servers/1/controlpass'] = __(
-                'Empty dbAdmin control user password while using dbAdmin configuration storage!'
+                'Empty nexadb control user password while using nexadb configuration storage!'
             );
             $error = true;
         }

@@ -6,7 +6,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 
-    <title>Transformations &#8212; dbAdmin 5.2.3 documentation</title>
+    <title>Transformations &#8212; nexadb 5.2.3 documentation</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="_static/classic.css" />
     
@@ -35,7 +35,7 @@
         <li class="right" >
           <a href="two_factor.html" title="Two-factor authentication"
              accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">dbAdmin 5.2.3 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">nexadb 5.2.3 documentation</a> &#187;</li>
           <li class="nav-item nav-item-1"><a href="user.html" accesskey="U">User Guide</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Transformations</a></li> 
       </ul>
@@ -50,24 +50,24 @@
 <span id="id1"></span><h1>Transformations<a class="headerlink" href="#transformations" title="Permalink to this heading">¶</a></h1>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>You need to have configured the <a class="reference internal" href="setup.html#linked-tables"><span class="std std-ref">dbAdmin configuration storage</span></a> to use the transformations
+<p>You need to have configured the <a class="reference internal" href="setup.html#linked-tables"><span class="std std-ref">nexadb configuration storage</span></a> to use the transformations
 feature.</p>
 </div>
 <section id="introduction">
 <span id="transformationsintro"></span><h2>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h2>
 <p>To enable transformations, you have to set up the <code class="docutils literal notranslate"><span class="pre">column_info</span></code>
 table and the proper directives. Please see the <a class="reference internal" href="config.html#config"><span class="std std-ref">Configuration</span></a> on how to do so.</p>
-<p>dbAdmin has two different types of transformations: browser display
+<p>nexadb has two different types of transformations: browser display
 transformations, which affect only how the data is shown when browsing
-through dbAdmin; and input transformations, which affect a value
-prior to being inserted through dbAdmin.
+through nexadb; and input transformations, which affect a value
+prior to being inserted through nexadb.
 You can apply different transformations to the contents of each
 column. Each transformation has options to define how it will affect the
 stored data.</p>
 <p>Say you have a column <code class="docutils literal notranslate"><span class="pre">filename</span></code> which contains a filename. Normally
-you would see in dbAdmin only this filename. Using display transformations
+you would see in nexadb only this filename. Using display transformations
 you can transform that filename into a HTML link, so you can click
-inside of the dbAdmin structure on the column’s link and will see
+inside of the nexadb structure on the column’s link and will see
 the file displayed in a new browser window. Using transformation
 options you can also specify strings to append/prepend to a string or
 the format you want the output stored in.</p>
@@ -79,7 +79,7 @@ on that column structure page for “Browser display transformation” and
 transformation that is available on your system.</p>
 <p>For a tutorial on how to effectively use transformations, see our
 <a class="reference external" href="https://www.phpmyadmin.net/docs/">Link section</a> on the
-official dbAdmin homepage.</p>
+official nexadb homepage.</p>
 </section>
 <section id="usage">
 <span id="transformationshowto"></span><h2>Usage<a class="headerlink" href="#usage" title="Permalink to this heading">¶</a></h2>
@@ -126,7 +126,7 @@ You can, however use the defaults for the parameters: “’’,’’,’charse
 with the instructions above for “Browser display transformation” except
 these these affect the data before insertion in to the database. These are
 most commonly used to either provide a specialized editor (for example, using
-the dbAdmin SQL editor interface) or selector (such as for uploading an image).
+the nexadb SQL editor interface) or selector (such as for uploading an image).
 It’s also possible to manipulate the data such as converting an IPv4 address to binary
 or parsing it through a regular expression.</p></li>
 <li><p>Finally, ‘Input transformation options’ is the equivalent of the “Browser display
@@ -247,13 +247,13 @@ variable contains the original <a class="reference internal" href="glossary.html
         <li class="right" >
           <a href="two_factor.html" title="Two-factor authentication"
              >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">dbAdmin 5.2.3 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">nexadb 5.2.3 documentation</a> &#187;</li>
           <li class="nav-item nav-item-1"><a href="user.html" >User Guide</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Transformations</a></li> 
       </ul>
     </div>
     <div class="footer" role="contentinfo">
-        &#169; <a href="copyright.html">Copyright</a> 2012 - 2025, The dbAdmin devel team.
+        &#169; <a href="copyright.html">Copyright</a> 2012 - 2025, The nexadb devel team.
       Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
     </div>
   </body>

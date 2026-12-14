@@ -30,7 +30,7 @@ use function usort;
 /**
  * Display table relations for viewing and editing.
  *
- * Includes dbAdmin relations and InnoDB relations.
+ * Includes nexadb relations and InnoDB relations.
  */
 final class RelationController extends AbstractController
 {

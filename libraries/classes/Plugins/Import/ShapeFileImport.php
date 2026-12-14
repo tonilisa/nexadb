@@ -1,6 +1,6 @@
 <?php
 /**
- * This class extends ShapeFile class to cater the following dbAdmin
+ * This class extends ShapeFile class to cater the following nexadb
  * specific requirements.
  */
 

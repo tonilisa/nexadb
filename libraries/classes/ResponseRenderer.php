@@ -506,7 +506,7 @@ class ResponseRenderer
         $this->getFooter()->setMinimal();
         $header = $this->getHeader();
         $header->setBodyId('loginform');
-        $header->setTitle('dbAdmin');
+        $header->setTitle('nexadb');
         $header->disableMenuAndConsole();
         $header->disableWarnings();
 

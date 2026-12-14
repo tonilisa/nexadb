@@ -25,7 +25,7 @@ header('Last-Modified: ' . gmdate(DATE_RFC1123));
 header('Content-Type: text/html; charset=utf-8');
 
 // phpcs:disable PSR1.Files.SideEffects
-define('dbAdmin', true);
+define('nexadb', true);
 // phpcs:enable
 
 require ROOT_PATH . 'libraries/constants.php';

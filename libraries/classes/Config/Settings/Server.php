@@ -99,7 +99,7 @@ final class Server
 
     /**
      * MySQL control host. This permits to use a host different than the
-     * main host, for the dbAdmin configuration storage. If left empty,
+     * main host, for the nexadb configuration storage. If left empty,
      * $cfg['Servers'][$i]['host'] is used instead.
      *
      * @var string
@@ -108,7 +108,7 @@ final class Server
 
     /**
      * MySQL control port. This permits to use a port different than the
-     * main port, for the dbAdmin configuration storage. If left empty,
+     * main port, for the nexadb configuration storage. If left empty,
      * $cfg['Servers'][$i]['port'] is used instead.
      *
      * @var string
@@ -228,7 +228,7 @@ final class Server
      * Database used for Relation, Bookmark and PDF Features
      * (see sql/create_tables.sql)
      *   - leave blank for no support
-     *     SUGGESTED: 'dbAdmin'
+     *     SUGGESTED: 'nexadb'
      *
      * @var string
      */
@@ -420,7 +420,7 @@ final class Server
     public $MaxTableUiprefs;
 
     /**
-     * Sets the time zone used by dbAdmin. Possible values are explained at
+     * Sets the time zone used by nexadb. Possible values are explained at
      * https://dev.mysql.com/doc/refman/5.7/en/time-zone-support.html
      *
      * @var string

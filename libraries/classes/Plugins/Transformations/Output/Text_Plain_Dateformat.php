@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Date Format Transformations plugin for dbAdmin
+ * Text Plain Date Format Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

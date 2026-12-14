@@ -80,7 +80,7 @@ class SvgRelationSchema extends ExportRelationSchema
                 $this->pageNumber
             )
         );
-        $this->diagram->setAuthor('dbAdmin ' . Version::VERSION);
+        $this->diagram->setAuthor('nexadb ' . Version::VERSION);
         $this->diagram->setFont('Arial');
         $this->diagram->setFontSize(16);
 

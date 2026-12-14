@@ -37,7 +37,7 @@ use PhpMyAdmin\Controllers\UserPasswordController;
 use PhpMyAdmin\Controllers\VersionCheckController;
 use PhpMyAdmin\Controllers\View;
 
-if (! defined('dbAdmin')) {
+if (! defined('nexadb')) {
     exit;
 }
 

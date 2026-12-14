@@ -28,7 +28,7 @@ class Svg extends XMLWriter
     public $title = '';
 
     /** @var string */
-    public $author = 'dbAdmin';
+    public $author = 'nexadb';
 
     /** @var string */
     public $font = 'Arial';

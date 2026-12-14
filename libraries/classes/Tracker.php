@@ -45,7 +45,7 @@ use function trim;
  */
 class Tracker
 {
-    public const TRACKER_ENABLED_CACHE_KEY = 'dbAdmin.tracker.enabled';
+    public const TRACKER_ENABLED_CACHE_KEY = 'nexadb.tracker.enabled';
 
     /**
      * Cache to avoid quering tracking status multiple times.

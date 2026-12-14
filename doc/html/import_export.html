@@ -6,7 +6,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 
-    <title>Import and export &#8212; dbAdmin 5.2.3 documentation</title>
+    <title>Import and export &#8212; nexadb 5.2.3 documentation</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="_static/classic.css" />
     
@@ -35,7 +35,7 @@
         <li class="right" >
           <a href="charts.html" title="Charts"
              accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">dbAdmin 5.2.3 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">nexadb 5.2.3 documentation</a> &#187;</li>
           <li class="nav-item nav-item-1"><a href="user.html" accesskey="U">User Guide</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Import and export</a></li> 
       </ul>
@@ -50,12 +50,12 @@
 <h1>Import and export<a class="headerlink" href="#import-and-export" title="Permalink to this heading">¶</a></h1>
 <section id="import">
 <h2>Import<a class="headerlink" href="#import" title="Permalink to this heading">¶</a></h2>
-<p>To import data, go to the “Import” tab in dbAdmin. To import data into a
+<p>To import data, go to the “Import” tab in nexadb. To import data into a
 specific database or table, open the database or table before going to the
 “Import” tab.</p>
 <p>In addition to the standard Import and Export tab, you can also import an SQL
 file directly by dragging and dropping it from your local file manager to the
-dbAdmin interface in your web browser.</p>
+nexadb interface in your web browser.</p>
 <p>If you are having troubles importing big files, please consult <a class="reference internal" href="faq.html#faq1-16"><span class="std std-ref">1.16 I cannot upload big dump files (memory, HTTP or timeout problems).</span></a>.</p>
 <p>You can import using following methods:</p>
 <p>Form based upload</p>
@@ -68,9 +68,9 @@ dbAdmin interface in your web browser.</p>
 </div></blockquote>
 <p>Using upload directory</p>
 <blockquote>
-<div><p>You can specify an upload directory on your web server where dbAdmin is installed, after uploading your file into this directory you can select this file in the import dialog of dbAdmin, see <span class="target" id="index-0"></span><a class="reference internal" href="config.html#cfg_UploadDir"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['UploadDir']</span></code></a>.</p>
+<div><p>You can specify an upload directory on your web server where nexadb is installed, after uploading your file into this directory you can select this file in the import dialog of nexadb, see <span class="target" id="index-0"></span><a class="reference internal" href="config.html#cfg_UploadDir"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['UploadDir']</span></code></a>.</p>
 </div></blockquote>
-<p>dbAdmin can import from several various commonly used formats.</p>
+<p>nexadb can import from several various commonly used formats.</p>
 <section id="csv">
 <h3>CSV<a class="headerlink" href="#csv" title="Permalink to this heading">¶</a></h3>
 <p>Comma separated values format which is often used by spreadsheets or various other programs for export/import.</p>
@@ -88,7 +88,7 @@ All other features, requirements, and limitations are as before.</p>
 </section>
 <section id="csv-using-load-data">
 <h3>CSV using LOAD DATA<a class="headerlink" href="#csv-using-load-data" title="Permalink to this heading">¶</a></h3>
-<p>Similar to CSV, only using the internal MySQL parser and not the dbAdmin one.</p>
+<p>Similar to CSV, only using the internal MySQL parser and not the nexadb one.</p>
 </section>
 <section id="esri-shape-file">
 <h3>ESRI Shape File<a class="headerlink" href="#esri-shape-file" title="Permalink to this heading">¶</a></h3>
@@ -99,7 +99,7 @@ among Esri and other software products.</p>
 </section>
 <section id="mediawiki">
 <h3>MediaWiki<a class="headerlink" href="#mediawiki" title="Permalink to this heading">¶</a></h3>
-<p>MediaWiki files, which can be exported by dbAdmin (version 4.0 or later),
+<p>MediaWiki files, which can be exported by nexadb (version 4.0 or later),
 can now also be imported. This is the format used by Wikipedia to display
 tables.</p>
 </section>
@@ -110,7 +110,7 @@ tables.</p>
 import as simple as possible.</p>
 <section id="table-name">
 <h4>Table name<a class="headerlink" href="#table-name" title="Permalink to this heading">¶</a></h4>
-<p>During import, dbAdmin uses the sheet name as the table name; you should rename the
+<p>During import, nexadb uses the sheet name as the table name; you should rename the
 sheet in your spreadsheet program in order to match your existing table name (or the table you wish to create,
 though this is less of a concern since you could quickly rename the new table from the Operations tab).</p>
 </section>
@@ -134,7 +134,7 @@ spreadsheet are as needed before importing it.</p>
 </section>
 <section id="xml">
 <h3>XML<a class="headerlink" href="#xml" title="Permalink to this heading">¶</a></h3>
-<p>XML files exported by dbAdmin (version 3.3.0 or later) can now be imported.
+<p>XML files exported by nexadb (version 3.3.0 or later) can now be imported.
 Structures (databases, tables, views, triggers, etc.) and/or data will be
 created depending on the contents of the file.</p>
 <p>The supported xml schemas are not yet documented in this wiki.</p>
@@ -142,7 +142,7 @@ created depending on the contents of the file.</p>
 </section>
 <section id="export">
 <h2>Export<a class="headerlink" href="#export" title="Permalink to this heading">¶</a></h2>
-<p>dbAdmin can export into text files (even compressed) on your local disk (or
+<p>nexadb can export into text files (even compressed) on your local disk (or
 a special the webserver <span class="target" id="index-1"></span><a class="reference internal" href="config.html#cfg_SaveDir"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['SaveDir']</span></code></a> folder) in various
 commonly used formats:</p>
 <section id="codegen">
@@ -173,7 +173,7 @@ OpenOffice.org), you can use this export.</p>
 is easy for humans to read and write and it is easy for machines to parse and
 generate.</p>
 <div class="versionchanged">
-<p><span class="versionmodified changed">Changed in version 4.7.0: </span>The generated JSON structure has been changed in dbAdmin 4.7.0 to
+<p><span class="versionmodified changed">Changed in version 4.7.0: </span>The generated JSON structure has been changed in nexadb 4.7.0 to
 produce valid JSON data.</p>
 </div>
 <p>The generated JSON is list of objects with following attributes:</p>
@@ -182,7 +182,7 @@ produce valid JSON data.</p>
 <span class="sig-name descname"><span class="n"><span class="pre">type</span></span></span><a class="headerlink" href="#type" title="Permalink to this definition">¶</a></dt>
 <dd><p>Type of given object, can be one of:</p>
 <dl class="simple">
-<dt><code class="docutils literal notranslate"><span class="pre">header</span></code></dt><dd><p>Export header containing comment and dbAdmin version.</p>
+<dt><code class="docutils literal notranslate"><span class="pre">header</span></code></dt><dd><p>Export header containing comment and nexadb version.</p>
 </dd>
 <dt><code class="docutils literal notranslate"><span class="pre">database</span></code></dt><dd><p>Start of a database marker, containing name of database.</p>
 </dd>
@@ -194,7 +194,7 @@ produce valid JSON data.</p>
 <dl class="js data">
 <dt class="sig sig-object js" id="version">
 <span class="sig-name descname"><span class="n"><span class="pre">version</span></span></span><a class="headerlink" href="#version" title="Permalink to this definition">¶</a></dt>
-<dd><p>Used in <code class="docutils literal notranslate"><span class="pre">header</span></code> <a class="reference internal" href="#type" title="type"><code class="xref js js-data docutils literal notranslate"><span class="pre">type</span></code></a> and indicates dbAdmin version.</p>
+<dd><p>Used in <code class="docutils literal notranslate"><span class="pre">header</span></code> <a class="reference internal" href="#type" title="type"><code class="xref js js-data docutils literal notranslate"><span class="pre">type</span></code></a> and indicates nexadb version.</p>
 </dd></dl>
 
 <dl class="js data">
@@ -224,7 +224,7 @@ produce valid JSON data.</p>
 <p>Sample output:</p>
 <div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="p">[</span>
 <span class="w">    </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;comment&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Export to JSON plugin for dbAdmin&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">&quot;comment&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Export to JSON plugin for nexadb&quot;</span><span class="p">,</span>
 <span class="w">        </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;header&quot;</span><span class="p">,</span>
 <span class="w">        </span><span class="nt">&quot;version&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;4.7.0-dev&quot;</span>
 <span class="w">    </span><span class="p">},</span>
@@ -275,7 +275,7 @@ also see the <a class="reference external" href="https://www.ctan.org/tex/">shor
 <p>The output needs to be embedded into a LaTeX document before it can be
 rendered, for example in following document:</p>
 <div class="highlight-latex notranslate"><div class="highlight"><pre><span></span><span class="k">\documentclass</span><span class="nb">{</span>article<span class="nb">}</span>
-<span class="k">\title</span><span class="nb">{</span>dbAdmin SQL output<span class="nb">}</span>
+<span class="k">\title</span><span class="nb">{</span>nexadb SQL output<span class="nb">}</span>
 <span class="k">\author</span><span class="nb">{}</span>
 <span class="k">\usepackage</span><span class="nb">{</span>longtable,lscape<span class="nb">}</span>
 <span class="k">\date</span><span class="nb">{}</span>
@@ -286,7 +286,7 @@ rendered, for example in following document:</p>
 <span class="k">\begin</span><span class="nb">{</span>document<span class="nb">}</span>
 <span class="k">\maketitle</span>
 
-<span class="c">% insert dbAdmin LaTeX Dump here</span>
+<span class="c">% insert nexadb LaTeX Dump here</span>
 
 <span class="k">\end</span><span class="nb">{</span>document<span class="nb">}</span>
 </pre></div>
@@ -464,13 +464,13 @@ computationally powerful ( &lt;<a class="reference external" href="https://yaml.
         <li class="right" >
           <a href="charts.html" title="Charts"
              >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">dbAdmin 5.2.3 documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">nexadb 5.2.3 documentation</a> &#187;</li>
           <li class="nav-item nav-item-1"><a href="user.html" >User Guide</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Import and export</a></li> 
       </ul>
     </div>
     <div class="footer" role="contentinfo">
-        &#169; <a href="copyright.html">Copyright</a> 2012 - 2025, The dbAdmin devel team.
+        &#169; <a href="copyright.html">Copyright</a> 2012 - 2025, The nexadb devel team.
       Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 5.3.0.
     </div>
   </body>

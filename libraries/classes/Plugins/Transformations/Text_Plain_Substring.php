@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Substring Transformations plugin for dbAdmin
+ * Text Plain Substring Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

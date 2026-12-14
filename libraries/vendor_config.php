@@ -9,7 +9,7 @@
 
 declare(strict_types=1);
 
-if (! defined('dbAdmin')) {
+if (! defined('nexadb')) {
     exit;
 }
 
@@ -71,7 +71,7 @@ return [
     'cacheDir' => ROOT_PATH . 'libraries' . DIRECTORY_SEPARATOR . 'cache' . DIRECTORY_SEPARATOR,
 
     /**
-     * Suffix to add to the dbAdmin version
+     * Suffix to add to the nexadb version
      */
     'versionSuffix' => '',
 ];

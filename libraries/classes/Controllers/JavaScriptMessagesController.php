@@ -604,10 +604,10 @@ final class JavaScriptMessagesController
 
             /* update */
             'strNewerVersion' => __(
-                'A newer version of dbAdmin is available and you should consider upgrading. '
+                'A newer version of nexadb is available and you should consider upgrading. '
                 . 'The newest version is %s, released on %s.'
             ),
-            /* l10n: Latest available dbAdmin version */
+            /* l10n: Latest available nexadb version */
             'strLatestAvailable' => __(', latest stable version:'),
             'strUpToDate' => __('up to date'),
             'errorLoadingGitInformation' => __('There was an error in loading the Git information.'),
@@ -701,7 +701,7 @@ final class JavaScriptMessagesController
             /* Designer */
             'strIndexedDBNotWorking' => __(
                 'You can not open, save or delete your page layout, as IndexedDB is not working'
-                . ' in your browser and your dbAdmin configuration storage is not configured for this.'
+                . ' in your browser and your nexadb configuration storage is not configured for this.'
             ),
             'strTableAlreadyExists' => _pgettext(
                 'The table already exists in the designer and can not be added once more.',

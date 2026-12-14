@@ -1,5 +1,5 @@
 {
-  "name": "dbAdmin",
+  "name": "nexadb",
   "version": "5.2.3",
   "description": "A web interface for MySQL and MariaDB",
   "repository": "https://github.com/phpmyadmin/phpmyadmin.git",

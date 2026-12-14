@@ -1,7 +1,7 @@
 /**
  * Used in or for console
  *
- * @package dbAdmin-Console
+ * @package nexadb-Console
  */
 
 /* global debugSQLInfo */ // libraries/classes/Footer.php

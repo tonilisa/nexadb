@@ -21,7 +21,7 @@ use const E_USER_WARNING;
 use const PHP_VERSION_ID;
 
 /**
- * dbAdmin theme manager
+ * nexadb theme manager
  */
 class ThemeManager
 {
@@ -204,7 +204,7 @@ class ThemeManager
             $this->themeDefault
         );
         // force a change of a dummy session variable to avoid problems
-        // with the caching of dbAdmin.css.php
+        // with the caching of nexadb.css.php
         $GLOBALS['config']->set('theme-update', $themeId);
 
         return true;

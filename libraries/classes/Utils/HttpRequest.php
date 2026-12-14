@@ -170,7 +170,7 @@ class HttpRequest
             }
         }
 
-        $curlStatus &= (int) curl_setopt($curlHandle, CURLOPT_USERAGENT, 'dbAdmin');
+        $curlStatus &= (int) curl_setopt($curlHandle, CURLOPT_USERAGENT, 'nexadb');
 
         if ($method !== 'GET') {
             $curlStatus &= (int) curl_setopt($curlHandle, CURLOPT_CUSTOMREQUEST, $method);
@@ -237,7 +237,7 @@ class HttpRequest
                 'method' => $method,
                 'request_fulluri' => true,
                 'timeout' => 10,
-                'user_agent' => 'dbAdmin',
+                'user_agent' => 'nexadb',
                 'header' => 'Accept: */*',
             ],
             'ssl' => [

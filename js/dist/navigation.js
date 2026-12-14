@@ -1,7 +1,7 @@
 /**
  * function used in or for navigation panel
  *
- * @package dbAdmin-Navigation
+ * @package nexadb-Navigation
  */
 
 /* global isStorageSupported, setupRestoreField, setupValidation */ // js/config.js

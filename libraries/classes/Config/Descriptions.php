@@ -94,7 +94,7 @@ class Descriptions
                 'to the given regular expression.'
             ),
             'AllowThirdPartyFraming_desc' => __(
-                'Enabling this allows a page located on a different domain to call dbAdmin '
+                'Enabling this allows a page located on a different domain to call nexadb '
                 . 'inside a frame, and is a potential [strong]security hole[/strong] allowing '
                 . 'cross-frame scripting (XSS) attacks.'
             ),
@@ -192,24 +192,24 @@ class Descriptions
                 . 'to get special values.'
             ),
             'Form_Security_desc' => __(
-                'Please note that dbAdmin is just a user interface and its features do not limit MySQL.'
+                'Please note that nexadb is just a user interface and its features do not limit MySQL.'
             ),
             'Form_Server_config_desc' => __(
                 'Advanced server configuration, do not change these options unless you know what they are for.'
             ),
             'Form_Server_pmadb_desc' => __(
-                'Configure dbAdmin configuration storage to gain access to additional '
-                . 'features, see [doc@linked-tables]dbAdmin configuration storage[/doc] in '
+                'Configure nexadb configuration storage to gain access to additional '
+                . 'features, see [doc@linked-tables]nexadb configuration storage[/doc] in '
                 . 'documentation.'
             ),
             'Form_Server_tracking_desc' => __(
-                'Tracking of changes made in database. Requires the dbAdmin configuration storage.'
+                'Tracking of changes made in database. Requires the nexadb configuration storage.'
             ),
             'Form_DisplayRelationalSchema_desc' => '',
             'Form_Browse_desc' => __('Customize browse mode.'),
             'Form_CodeGen_desc' => __('Customize default options.'),
             'Form_Csv_desc' => __('Customize default options.'),
-            'Form_Developer_desc' => __('Settings for dbAdmin developers.'),
+            'Form_Developer_desc' => __('Settings for nexadb developers.'),
             'Form_Edit_desc' => __('Customize edit mode.'),
             'Form_Export_defaults_desc' => __('Customize default export options.'),
             'Form_General_desc' => __('Set some commonly used options.'),
@@ -235,11 +235,11 @@ class Descriptions
             'Form_Tabs_desc' => __('Choose how you want tabs to work.'),
             'Form_Text_fields_desc' => __('Customize text input fields.'),
             'Form_Texy_desc' => __('Customize default options'),
-            'Form_Warnings_desc' => __('Disable some of the warnings shown by dbAdmin.'),
+            'Form_Warnings_desc' => __('Disable some of the warnings shown by nexadb.'),
             'PDFDefaultPageSize_desc' => '',
             'GZipDump_desc' => __('Enable gzip compression for import and export operations.'),
             'IgnoreMultiSubmitErrors_desc' => __(
-                'If enabled, dbAdmin continues computing multiple-statement queries even if '
+                'If enabled, nexadb continues computing multiple-statement queries even if '
                 . 'one of the queries failed.'
             ),
             'Import_allow_interrupt_desc' => __(
@@ -329,7 +329,7 @@ class Descriptions
             ),
             'PmaNoRelation_DisableWarning_desc' => __(
                 'Disable the default warning that is displayed on the database details '
-                . 'Structure page if any of the required tables for the dbAdmin '
+                . 'Structure page if any of the required tables for the nexadb '
                 . 'configuration storage could not be found.'
             ),
             'ReservedWordDisableWarning_desc' => __(
@@ -337,7 +337,7 @@ class Descriptions
                 . 'names in a table are reserved MySQL words.'
             ),
             'QueryHistoryDB_desc' => __(
-                'Enable if you want DB-based query history (requires dbAdmin configuration '
+                'Enable if you want DB-based query history (requires nexadb configuration '
                 . 'storage). If disabled, this utilizes JS-routines to display query history '
                 . '(lost by window close).'
             ),
@@ -393,7 +393,7 @@ class Descriptions
             'Servers_pmadb_desc' => __(
                 'Database used for relations, bookmarks, and PDF features. See '
                 . '[doc@linked-tables]pmadb[/doc] for complete information. '
-                . 'Leave blank for no support. Suggested: [kbd]dbAdmin[/kbd].'
+                . 'Leave blank for no support. Suggested: [kbd]nexadb[/kbd].'
             ),
             'Servers_recent_desc' => __(
                 'Leave blank for no "persistent" recently used tables across sessions, '
@@ -500,7 +500,7 @@ class Descriptions
             'ShowDbStructureCharset_desc' => __('Show or hide a column displaying the charset for all tables.'),
             'ShowFunctionFields_desc' => __('Display the function fields in edit/insert mode.'),
             'ShowHint_desc' => __('Whether to show hint or not.'),
-            'ShowSQL_desc' => __('Defines whether SQL queries generated by dbAdmin should be displayed.'),
+            'ShowSQL_desc' => __('Defines whether SQL queries generated by nexadb should be displayed.'),
             'ShowStats_desc' => __('Allow to display database and table statistics (e.g. space usage).'),
             'SkipLockedTables_desc' => __(
                 'Mark used tables and make it possible to show databases with locked tables.'
@@ -521,7 +521,7 @@ class Descriptions
             ),
             'TrustedProxies_desc' => __(
                 'Input proxies as [kbd]IP: trusted HTTP header[/kbd]. The following example ' .
-                'specifies that dbAdmin should trust a HTTP_X_FORWARDED_FOR ' .
+                'specifies that nexadb should trust a HTTP_X_FORWARDED_FOR ' .
                 '(X-Forwarded-For) header coming from the proxy 1.2.3.4:[br][kbd]1.2.3.4: ' .
                 'HTTP_X_FORWARDED_FOR[/kbd].'
             ),
@@ -530,8 +530,8 @@ class Descriptions
             ),
             'ProxyUrl_desc' => __(
                 'The URL of the proxy to be used when retrieving the information about the ' .
-                'latest version of dbAdmin, or when submitting error reports. You need this ' .
-                'if the server where dbAdmin is installed does not have direct access to ' .
+                'latest version of nexadb, or when submitting error reports. You need this ' .
+                'if the server where nexadb is installed does not have direct access to ' .
                 'the Internet. The format is: "hostname:portnumber".'
             ),
             'ProxyUser_desc' => __(
@@ -545,7 +545,7 @@ class Descriptions
                 'will be inserted with Shift+Enter.'
             ),
             'ZeroConf_desc' => __(
-                'Enable Zero Configuration mode which lets you set up dbAdmin '
+                'Enable Zero Configuration mode which lets you set up nexadb '
                 . 'configuration storage tables automatically.'
             ),
             'BrowseMarkerEnable_desc' => __('Highlight selected rows.'),
@@ -594,7 +594,7 @@ class Descriptions
             'TitleTable_desc' => __('Title of browser window when a table is selected.'),
             'UploadDir_desc' => __('Directory on server where you can upload files for import.'),
             'UseDbSearch_desc' => __('Allow for searching inside the entire database.'),
-            'VersionCheck_desc' => __('Enables check for latest version on main dbAdmin page.'),
+            'VersionCheck_desc' => __('Enables check for latest version on main nexadb page.'),
             'ProxyPass_desc' => __('The password for authenticating with the proxy.'),
             'ZipDump_desc' => __('Enable ZIP compression for import and export operations.'),
             'SendErrorReports_desc' => __('Choose the default action when sending error reports.'),
@@ -711,7 +711,7 @@ class Descriptions
             'Export_sql_delayed_name' => __('Use delayed inserts'),
             'Export_sql_disable_fk_name' => __('Disable foreign key checks'),
             'Export_sql_views_as_tables_name' => __('Export views as tables'),
-            'Export_sql_metadata_name' => __('Export related metadata from dbAdmin configuration storage'),
+            'Export_sql_metadata_name' => __('Export related metadata from nexadb configuration storage'),
             'Export_sql_create_database_name' => sprintf(__('Add %s'), 'CREATE DATABASE / USE'),
             'Export_sql_drop_database_name' => sprintf(__('Add %s'), 'DROP DATABASE'),
             'Export_sql_drop_table_name' => sprintf(
@@ -861,7 +861,7 @@ class Descriptions
             'OBGzip_name' => __('GZip output buffering'),
             'Order_name' => __('Default sorting order'),
             'PersistentConnections_name' => __('Persistent connections'),
-            'PmaNoRelation_DisableWarning_name' => __('Missing dbAdmin configuration storage tables'),
+            'PmaNoRelation_DisableWarning_name' => __('Missing nexadb configuration storage tables'),
             'ReservedWordDisableWarning_name' => __('MySQL reserved word warning'),
             'TabsMode_name' => __('How to display the menu tabs'),
             'ActionLinksMode_name' => __('How to display various action links'),

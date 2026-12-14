@@ -1,6 +1,6 @@
 <?php
 /**
- * XML import plugin for dbAdmin
+ * XML import plugin for nexadb
  *
  * @todo       Improve efficiency
  */

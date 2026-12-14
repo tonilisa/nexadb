@@ -203,7 +203,7 @@ class ExportLatex extends ExportPlugin
     {
         global $crlf, $cfg, $dbi;
 
-        $head = '% dbAdmin LaTeX Dump' . $crlf
+        $head = '% nexadb LaTeX Dump' . $crlf
             . '% version ' . Version::VERSION . $crlf
             . '% https://www.phpmyadmin.net/' . $crlf
             . '%' . $crlf

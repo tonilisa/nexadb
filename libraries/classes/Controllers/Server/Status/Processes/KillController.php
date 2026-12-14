@@ -45,7 +45,7 @@ final class KillController extends AbstractController
         } else {
             $message = Message::error(
                 __(
-                    'dbAdmin was unable to kill thread %s. It probably has already been closed.'
+                    'nexadb was unable to kill thread %s. It probably has already been closed.'
                 )
             );
             $this->response->setRequestStatus(false);

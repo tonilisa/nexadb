@@ -8,7 +8,7 @@ use PhpMyAdmin\DatabaseInterface;
 use PhpMyAdmin\Util;
 
 /**
- * Set of functions used for cleaning up dbAdmin tables
+ * Set of functions used for cleaning up nexadb tables
  */
 class RelationCleanup
 {

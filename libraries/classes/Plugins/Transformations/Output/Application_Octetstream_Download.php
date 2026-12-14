@@ -1,6 +1,6 @@
 <?php
 /**
- * Application OctetStream Download Transformations plugin for dbAdmin
+ * Application OctetStream Download Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

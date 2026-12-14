@@ -57,6 +57,6 @@
 
   {% if not has_config_storage %}
     {% apply format('<a href="' ~ get_docu_link('setup', 'linked-tables') ~ '" target="_blank" rel="noopener noreferrer">', '</a>')|notice %}
-      {% trans 'Your preferences will be saved for current session only. Storing them permanently requires %sdbAdmin configuration storage%s.' %}
+      {% trans 'Your preferences will be saved for current session only. Storing them permanently requires %snexadb configuration storage%s.' %}
     {% endapply %}
   {% endif %}

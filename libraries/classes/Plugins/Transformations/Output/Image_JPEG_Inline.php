@@ -1,6 +1,6 @@
 <?php
 /**
- * Image JPEG Inline Transformations plugin for dbAdmin
+ * Image JPEG Inline Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

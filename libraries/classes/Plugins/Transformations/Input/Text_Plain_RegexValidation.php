@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Regex Validation Input Transformations plugin for dbAdmin
+ * Text Plain Regex Validation Input Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

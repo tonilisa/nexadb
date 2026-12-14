@@ -225,7 +225,7 @@ class ExportXml extends ExportPlugin
 
         $head = '<?xml version="1.0" encoding="' . $charset . '"?>' . $crlf
             . '<!--' . $crlf
-            . '- dbAdmin XML Dump' . $crlf
+            . '- nexadb XML Dump' . $crlf
             . '- version ' . Version::VERSION . $crlf
             . '- https://www.phpmyadmin.net' . $crlf
             . '-' . $crlf

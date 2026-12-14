@@ -90,7 +90,7 @@ class Application extends TwoFactorPlugin
     {
         $secret = $this->twofactor->config['settings']['secret'];
         $inlineUrl = $this->google2fa->getQRCodeInline(
-            'dbAdmin (' . $this->getAppId(false) . ')',
+            'nexadb (' . $this->getAppId(false) . ')',
             $this->twofactor->user,
             $secret
         );

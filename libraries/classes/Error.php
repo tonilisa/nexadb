@@ -507,7 +507,7 @@ class Error extends Message
     }
 
     /**
-     * return short relative path to dbAdmin basedir
+     * return short relative path to nexadb basedir
      *
      * prevent path disclosure in error message,
      * and make users feel safe to submit error reports

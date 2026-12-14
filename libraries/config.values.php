@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-if (! defined('dbAdmin')) {
+if (! defined('nexadb')) {
     exit;
 }
 

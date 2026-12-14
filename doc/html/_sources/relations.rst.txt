@@ -3,24 +3,24 @@
 Relations
 =========
 
-dbAdmin allows relationships (similar to foreign keys) using MySQL-native
-(InnoDB) methods when available and falling back on special dbAdmin-only
+nexadb allows relationships (similar to foreign keys) using MySQL-native
+(InnoDB) methods when available and falling back on special nexadb-only
 features when needed. There are two ways of editing these relations, with the
 *relation view* and the drag-and-drop *designer* -- both of which are explained
 on this page.
 
 .. note::
 
-    You need to have configured the :ref:`linked-tables` for using dbAdmin
+    You need to have configured the :ref:`linked-tables` for using nexadb
     only relations.
 
 Technical info
 --------------
 
 Currently the only MySQL table type that natively supports relationships is
-InnoDB. When using an InnoDB table, dbAdmin will create real InnoDB
+InnoDB. When using an InnoDB table, nexadb will create real InnoDB
 relations which will be enforced by MySQL no matter which application accesses
-the database. In the case of any other table type, dbAdmin enforces the
+the database. In the case of any other table type, nexadb enforces the
 relations internally and those relations are not applied to any other
 application.
 
@@ -65,8 +65,8 @@ Designer
 --------
 
 The Designer feature is a graphical way of creating, editing, and displaying
-dbAdmin relations. These relations are compatible with those created in
-dbAdmin's relation view.
+nexadb relations. These relations are compatible with those created in
+nexadb's relation view.
 
 To use this feature, you need a properly configured :ref:`linked-tables` and
 must have the :config:option:`$cfg['Servers'][$i]['table_coords']` configured.

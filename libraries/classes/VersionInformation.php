@@ -31,7 +31,7 @@ use const PHP_VERSION;
 class VersionInformation
 {
     /**
-     * Returns information with latest version from dbAdmin.net
+     * Returns information with latest version from nexadb.net
      *
      * @return stdClass|null JSON decoded object with the data
      */
@@ -41,7 +41,7 @@ class VersionInformation
             return null;
         }
 
-        // Get response text from dbAdmin.net or from the session
+        // Get response text from nexadb.net or from the session
         // Update cache every 6 hours
         if (
             isset($_SESSION['cache']['version_check'])
@@ -76,7 +76,7 @@ class VersionInformation
     }
 
     /**
-     * Calculates numerical equivalent of dbAdmin version string
+     * Calculates numerical equivalent of nexadb version string
      *
      * @param string $version version
      *
@@ -143,7 +143,7 @@ class VersionInformation
     }
 
     /**
-     * Returns the version and date of the latest dbAdmin version compatible
+     * Returns the version and date of the latest nexadb version compatible
      * with the available PHP and MySQL versions
      *
      * @param array $releases array of information related to each version

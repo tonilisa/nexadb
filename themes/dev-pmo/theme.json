@@ -1,7 +1,7 @@
 {
     "name": "dev-pmo",
     "version": "1.0.0",
-    "description": "Clean light theme for dbAdmin in the Tailwind visual language, with Lucide-style outline icons",
+    "description": "Clean light theme for nexadb in the Tailwind visual language, with Lucide-style outline icons",
     "author": "Z User",
     "supports": ["5.2"]
 }

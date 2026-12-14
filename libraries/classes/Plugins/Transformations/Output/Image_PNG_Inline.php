@@ -1,6 +1,6 @@
 <?php
 /**
- * Image PNG Inline Transformations plugin for dbAdmin
+ * Image PNG Inline Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

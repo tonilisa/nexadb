@@ -1,6 +1,6 @@
 <?php
 /**
- * ESRI Shape file import plugin for dbAdmin
+ * ESRI Shape file import plugin for nexadb
  */
 
 declare(strict_types=1);

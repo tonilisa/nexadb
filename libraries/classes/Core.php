@@ -78,7 +78,7 @@ class Core
     }
 
     /**
-     * displays the given error message on dbAdmin error page in foreign language,
+     * displays the given error message on nexadb error page in foreign language,
      * ends script execution and closes session
      *
      * loads language file if not loaded already
@@ -366,7 +366,7 @@ class Core
 
         /*
          * Avoid relative path redirect problems in case user entered URL
-         * like /dbAdmin/index.php/ which some web servers happily accept.
+         * like /nexadb/index.php/ which some web servers happily accept.
          */
         if ($uri[0] === '.') {
             $uri = $GLOBALS['config']->getRootPath() . substr($uri, 2);
@@ -685,12 +685,12 @@ class Core
         $domainAllowList = [
             /* Include current domain */
             $_SERVER['SERVER_NAME'],
-            /* dbAdmin domains */
-            'wiki.dbAdmin.net',
-            'www.dbAdmin.net',
-            'dbAdmin.net',
-            'demo.dbAdmin.net',
-            'docs.dbAdmin.net',
+            /* nexadb domains */
+            'wiki.nexadb.net',
+            'www.nexadb.net',
+            'nexadb.net',
+            'demo.nexadb.net',
+            'docs.nexadb.net',
             /* mysql.com domains */
             'dev.mysql.com',
             'bugs.mysql.com',

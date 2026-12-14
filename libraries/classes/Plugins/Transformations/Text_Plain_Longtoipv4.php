@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Long To IPv4 Transformations plugin for dbAdmin
+ * Text Plain Long To IPv4 Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

@@ -51,7 +51,7 @@ class __TwigTemplate_b6ab3faf3536a70da0f4d814c1cbba3ff27fe59dd407eed4ec38c5a24f0
         yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["return_url"] ?? null), "html", null, true);
         yield "\">
         ";
-yield _gettext("Your browser has dbAdmin configuration for this domain. Would you like to import it for current session?");
+yield _gettext("Your browser has nexadb configuration for this domain. Would you like to import it for current session?");
         // line 10
         yield "        <br>
         <a href=\"#yes\">";
@@ -98,6 +98,6 @@ yield _gettext("Delete settings");
 
     public function getSourceContext()
     {
-        return new Source("", "preferences/autoload.twig", "C:\\xampp\\phpMyAdmin\\templates\\preferences\\autoload.twig");
+        return new Source("", "preferences/autoload.twig", "C:\\xampp\\nexadb\\templates\\preferences\\autoload.twig");
     }
 }

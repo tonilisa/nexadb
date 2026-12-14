@@ -110,7 +110,7 @@ class Relation
         if (isset($relationParams['column_info'])) {
             if ($this->canAccessStorageTable((string) $relationParams['column_info'])) {
                 $relationParams['commwork'] = true;
-                // dbAdmin 4.3+
+                // nexadb 4.3+
                 // Check for input transformations upgrade.
                 $relationParams['mimework'] = $this->tryUpgradeTransformations();
             }
@@ -381,7 +381,7 @@ class Relation
             // to with set in config.inc.php
             $query = str_replace(
                 [
-                    '`dbAdmin`',
+                    '`nexadb`',
                     '`pma__column_info`',
                 ],
                 [
@@ -1566,7 +1566,7 @@ class Relation
                 __(
                     'You do not have necessary privileges to create a database named'
                     . ' \'%s\'. You may go to \'Operations\' tab of any'
-                    . ' database to set up the dbAdmin configuration storage there.'
+                    . ' database to set up the nexadb configuration storage there.'
                 ),
                 $configurationStorageDbName
             );
@@ -1802,22 +1802,22 @@ class Relation
 
         $cfgStorageDbName = $cfg['Server']['pmadb'] ?? '';
 
-        // Use "dbAdmin" as a default database name to check to keep the behavior consistent
-        return empty($cfgStorageDbName) ? 'dbAdmin' : $cfgStorageDbName;
+        // Use "nexadb" as a default database name to check to keep the behavior consistent
+        return empty($cfgStorageDbName) ? 'nexadb' : $cfgStorageDbName;
     }
 
     /**
-     * This function checks and initializes the dbAdmin configuration
+     * This function checks and initializes the nexadb configuration
      * storage state before it is used into session cache.
      */
     public function initRelationParamsCache(): void
     {
         $storageDbName = $GLOBALS['cfg']['Server']['pmadb'] ?? '';
-        // Use "dbAdmin" as a default database name to check to keep the behavior consistent
-        $storageDbName = is_string($storageDbName) && $storageDbName !== '' ? $storageDbName : 'dbAdmin';
+        // Use "nexadb" as a default database name to check to keep the behavior consistent
+        $storageDbName = is_string($storageDbName) && $storageDbName !== '' ? $storageDbName : 'nexadb';
 
         // This will make users not having explicitly listed databases
-        // have config values filled by the default dbAdmin storage table name values
+        // have config values filled by the default nexadb storage table name values
         $this->fixPmaTables($storageDbName, false);
 
         // This global will be changed if fixPmaTables did find one valid table

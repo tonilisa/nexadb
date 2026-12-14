@@ -22,7 +22,7 @@ use function trim;
 use const PHP_EOL;
 
 /**
- * CSV import plugin for dbAdmin using LOAD DATA
+ * CSV import plugin for nexadb using LOAD DATA
  */
 class ImportLdi extends AbstractImportCsv
 {

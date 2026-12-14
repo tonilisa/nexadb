@@ -24,7 +24,7 @@ if (! defined('ROOT_PATH')) {
 global $cfg;
 
 // phpcs:disable PSR1.Files.SideEffects
-define('dbAdmin', true);
+define('nexadb', true);
 // phpcs:enable
 
 require ROOT_PATH . 'setup/lib/common.inc.php';

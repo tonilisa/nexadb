@@ -768,7 +768,7 @@ class LanguageManager
         while (($file = readdir($handle)) !== false) {
             $path = LOCALE_PATH
                 . '/' . $file
-                . '/LC_MESSAGES/dbAdmin.mo';
+                . '/LC_MESSAGES/nexadb.mo';
             if ($file === '.' || $file === '..' || ! @file_exists($path)) {
                 continue;
             }

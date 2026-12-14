@@ -1,14 +1,14 @@
-# Contributing to dbAdmin
+# Contributing to nexadb
 
-As an open-source project, dbAdmin welcomes contributions of many forms.
+As an open-source project, nexadb welcomes contributions of many forms.
 
 ## Bug reporting
 
-We appreciate your effort to improve dbAdmin by submitting a bug report. Before doing so, please check the following things:
+We appreciate your effort to improve nexadb by submitting a bug report. Before doing so, please check the following things:
 
 1. Check whether the bug you face **hasn't been already reported**. Duplicate reports take us time, that we could be used to fix other bugs or make improvements.
 
-2. Specify the dbAdmin, server, PHP, MySQL and browser information that may be helpful to fix the problem, especially exact **version numbers**.
+2. Specify the nexadb, server, PHP, MySQL and browser information that may be helpful to fix the problem, especially exact **version numbers**.
 
 3. If you got some error, please **describe what happened** and add an error message. Reports like "I get an error when I clicked on some link" are useless.
 

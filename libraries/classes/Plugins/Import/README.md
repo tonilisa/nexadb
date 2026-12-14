@@ -1,13 +1,13 @@
 # Import plugin creation
 
-This directory holds import plugins for dbAdmin. Any new plugin should
+This directory holds import plugins for nexadb. Any new plugin should
 basically follow the structure presented here. The messages must use our
 gettext mechanism, see https://wiki.phpmyadmin.net/pma/Gettext_for_developers.
 
 ```php
 <?php
 /**
- * [Name] import plugin for dbAdmin
+ * [Name] import plugin for nexadb
  */
 
 declare(strict_types=1);

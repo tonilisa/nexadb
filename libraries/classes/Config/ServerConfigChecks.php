@@ -194,8 +194,8 @@ class ServerConfigChecks
                         __(
                             'You set the [kbd]config[/kbd] authentication type and included '
                             . 'username and password for auto-login, which is not a desirable '
-                            . 'option for live hosts. Anyone who knows or guesses your dbAdmin '
-                            . 'URL can directly access your dbAdmin panel. Set %1$sauthentication '
+                            . 'option for live hosts. Anyone who knows or guesses your nexadb '
+                            . 'URL can directly access your nexadb panel. Set %1$sauthentication '
                             . 'type%2$s to [kbd]cookie[/kbd] or [kbd]http[/kbd].'
                         ),
                         '[a@' . Url::getCommon(['page' => 'servers', 'mode' => 'edit', 'id' => $i]) . '#tab_Server]',

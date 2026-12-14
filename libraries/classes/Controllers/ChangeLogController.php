@@ -42,7 +42,7 @@ class ChangeLogController extends AbstractController
                 ),
                 basename($filename),
                 '<a href="' . Core::linkURL('https://www.phpmyadmin.net/')
-                . '" rel="noopener noreferrer" target="_blank">dbAdmin.net</a>'
+                . '" rel="noopener noreferrer" target="_blank">nexadb.net</a>'
             );
 
             return;

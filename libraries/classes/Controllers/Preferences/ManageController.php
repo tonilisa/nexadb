@@ -77,7 +77,7 @@ class ManageController extends AbstractController
         if (isset($_POST['submit_export'], $_POST['export_type']) && $_POST['export_type'] === 'text_file') {
             // export to JSON file
             $this->response->disable();
-            $filename = 'dbAdmin-config-' . urlencode(Core::getenv('HTTP_HOST')) . '.json';
+            $filename = 'nexadb-config-' . urlencode(Core::getenv('HTTP_HOST')) . '.json';
             Core::downloadHeader($filename, 'application/json');
             $settings = $this->userPreferences->load();
             echo json_encode($settings['config_data'], JSON_PRETTY_PRINT);
@@ -88,10 +88,10 @@ class ManageController extends AbstractController
         if (isset($_POST['submit_export'], $_POST['export_type']) && $_POST['export_type'] === 'php_file') {
             // export to JSON file
             $this->response->disable();
-            $filename = 'dbAdmin-config-' . urlencode(Core::getenv('HTTP_HOST')) . '.php';
+            $filename = 'nexadb-config-' . urlencode(Core::getenv('HTTP_HOST')) . '.php';
             Core::downloadHeader($filename, 'application/php');
             $settings = $this->userPreferences->load();
-            echo '/* ' . __('dbAdmin configuration snippet') . " */\n\n";
+            echo '/* ' . __('nexadb configuration snippet') . " */\n\n";
             echo '/* ' . __('Paste it to your config.inc.php') . " */\n\n";
             foreach ($settings['config_data'] as $key => $val) {
                 echo '$cfg[\'' . str_replace('/', '\'][\'', $key) . '\'] = ';

@@ -1,6 +1,6 @@
 <?php
 /**
- * Blob SQL Transformations plugin for dbAdmin
+ * Blob SQL Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

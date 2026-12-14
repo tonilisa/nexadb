@@ -1,11 +1,11 @@
 Security policy
 ===============
 
-The dbAdmin developer team is putting lot of effort to make dbAdmin as
-secure as possible. But still web application like dbAdmin can be vulnerable
+The nexadb developer team is putting lot of effort to make nexadb as
+secure as possible. But still web application like nexadb can be vulnerable
 to a number of attacks and new ways to exploit are still being explored.
 
-For every reported vulnerability we issue a dbAdmin Security Announcement
+For every reported vulnerability we issue a nexadb Security Announcement
 (PMASA) and it get's assigned a CVE ID as well. We might group similar
 vulnerabilities to one PMASA (eg. multiple XSS vulnerabilities can be announced
 under one PMASA).
@@ -22,14 +22,14 @@ typical attack surface.
 Cross-site scripting (XSS)
 ++++++++++++++++++++++++++
 
-When dbAdmin shows a piece of user data, e.g. something inside a user's
+When nexadb shows a piece of user data, e.g. something inside a user's
 database, all html special chars have to be escaped. When this escaping is
 missing somewhere a malicious user might fill a database with specially crafted
 content to trick an other user of that database into executing something. This
 could for example be a piece of JavaScript code that would do any number of
 nasty things.
 
-dbAdmin tries to escape all userdata before it is rendered into html for the
+nexadb tries to escape all userdata before it is rendered into html for the
 browser.
 
 .. seealso::
@@ -39,12 +39,12 @@ browser.
 Cross-site request forgery (CSRF)
 +++++++++++++++++++++++++++++++++
 
-An attacker would trick a dbAdmin user into clicking on a link to provoke
-some action in dbAdmin. This link could either be sent via email or some
+An attacker would trick a nexadb user into clicking on a link to provoke
+some action in nexadb. This link could either be sent via email or some
 random website. If successful this the attacker would be able to perform some
 action with the users privileges.
 
-To mitigate this dbAdmin requires a token to be sent on sensitive requests.
+To mitigate this nexadb requires a token to be sent on sensitive requests.
 The idea is that an attacker does not poses the currently valid token to
 include in the presented link.
 
@@ -58,7 +58,7 @@ limited time, what makes it harder for attacker to obtain valid one.
 SQL injection
 +++++++++++++
 
-As the whole purpose of dbAdmin is to preform sql queries, this is not our
+As the whole purpose of nexadb is to preform sql queries, this is not our
 first concern. SQL injection is sensitive to us though when it concerns the
 mysql control connection. This controlconnection can have additional privileges
 which the logged in user does not poses. E.g. access the :ref:`linked-tables`.
@@ -73,7 +73,7 @@ through DatabaseInterface::escapeString().
 Brute force attack
 ++++++++++++++++++
 
-dbAdmin on its own does not rate limit authentication attempts in any way.
+nexadb on its own does not rate limit authentication attempts in any way.
 This is caused by need to work in stateless environment, where there is no way
 to protect against such kind of things.
 
@@ -89,8 +89,8 @@ fail2ban, this is more details described in :ref:`securing`.
 Reporting security issues
 -------------------------
 
-Should you find a security issue in the dbAdmin programming code, please
-contact the `dbAdmin security team <mailto:security@dbAdmin.net>`_ in
+Should you find a security issue in the nexadb programming code, please
+contact the `nexadb security team <mailto:security@nexadb.net>`_ in
 advance before publishing it. This way we can prepare a fix and release the fix together with your
 announcement. You will be also given credit in our security announcement.
 You can optionally encrypt your report with PGP key ID
@@ -100,14 +100,14 @@ You can optionally encrypt your report with PGP key ID
 
     pub   4096R/DA68AB39218AB947 2016-08-02
           Key fingerprint = 5BAD 38CF B980 50B9 4BD7  FB5B DA68 AB39 218A B947
-    uid                          dbAdmin Security Team <security@dbAdmin.net>
+    uid                          nexadb Security Team <security@nexadb.net>
     sub   4096R/5E4176FB497A31F7 2016-08-02
 
 The key can be either obtained from the keyserver or is available in
 `phpmyadmin keyring <https://files.phpmyadmin.net/phpmyadmin.keyring>`_
 available on our download server or using `Keybase <https://keybase.io/phpmyadmin_sec>`_.
 
-Should you have suggestion on improving dbAdmin to make it more secure, please
+Should you have suggestion on improving nexadb to make it more secure, please
 report that to our `issue tracker <https://github.com/phpmyadmin/phpmyadmin/issues>`_.
 Existing improvement suggestions can be found by
 `hardening label <https://github.com/phpmyadmin/phpmyadmin/labels/hardening>`_.

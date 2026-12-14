@@ -15,7 +15,7 @@
           {% if is_demo %}
             <div class="card mt-4">
               <div class="card-header">
-                {% trans 'dbAdmin Demo Server' %}
+                {% trans 'nexadb Demo Server' %}
               </div>
               <div class="card-body">
                 {% apply format('<a href="url.php?url=https://demo.phpmyadmin.net/" target="_blank" rel="noopener noreferrer">demo.phpmyadmin.net</a>')|raw %}
@@ -234,12 +234,12 @@
 
           <div class="card mt-4">
             <div class="card-header">
-              dbAdmin
+              nexadb
             </div>
             <ul class="list-group list-group-flush">
               <li id="li_pma_version" class="list-group-item{{ is_version_checked ? ' jsversioncheck' }}">
                 {% trans 'Version information:' %}
-                <span class="version">{{ dbAdmin_version }}</span>
+                <span class="version">{{ nexadb_version }}</span>
               </li>
               <li class="list-group-item">
                 <a href="{{ get_docu_link('index') }}" target="_blank" rel="noopener noreferrer">
@@ -294,7 +294,7 @@
     <div class="modal-dialog modal-xl">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title" id="themesModalLabel">{% trans 'dbAdmin Themes' %}</h5>
+          <h5 class="modal-title" id="themesModalLabel">{% trans 'nexadb Themes' %}</h5>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="{% trans 'Close' %}"></button>
         </div>
         <div class="modal-body">

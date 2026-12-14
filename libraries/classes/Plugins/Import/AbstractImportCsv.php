@@ -1,6 +1,6 @@
 <?php
 /**
- * Super class of CSV import plugins for dbAdmin
+ * Super class of CSV import plugins for nexadb
  */
 
 declare(strict_types=1);

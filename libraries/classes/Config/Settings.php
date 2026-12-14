@@ -37,7 +37,7 @@ use const VERSION_CHECK_DEFAULT;
 final class Settings
 {
     /**
-     * Your dbAdmin URL.
+     * Your nexadb URL.
      *
      * Complete the variable below with the full URL ie
      *    https://example.com/path_to_your_phpmyadmin_directory/
@@ -49,7 +49,7 @@ final class Settings
      * will be detected automatically. However, we recommend that you do
      * test to see that the auto-detection code works in your system. A good
      * test is to browse a table, then edit a row and save it.  There will be
-     * an error message if dbAdmin cannot auto-detect the correct value.
+     * an error message if nexadb cannot auto-detect the correct value.
      *
      * @var string
      */
@@ -107,9 +107,9 @@ final class Settings
     public $TranslationWarningThreshold;
 
     /**
-     * Allows dbAdmin to be included from a other document in a frame;
+     * Allows nexadb to be included from a other document in a frame;
      * setting this to true is a potential security hole. Setting this to
-     * 'sameorigin' prevents dbAdmin to be included from another document
+     * 'sameorigin' prevents nexadb to be included from another document
      * in a frame, unless that document belongs to the same domain.
      *
      * @var bool|string
@@ -144,7 +144,7 @@ final class Settings
      * Default server (0 = no default server)
      *
      * If you have more than one server configured, you can set $cfg['ServerDefault']
-     * to any one of them to auto-connect to that server when dbAdmin is started,
+     * to any one of them to auto-connect to that server when nexadb is started,
      * or set it to 0 to be given a list of servers without logging in
      * If you have only one server configured, $cfg['ServerDefault'] *MUST* be
      * set to that server.
@@ -163,8 +163,8 @@ final class Settings
 
     /**
      * The url of the proxy to be used when retrieving the information about
-     * the latest version of dbAdmin or error reporting. You need this if
-     * the server where dbAdmin is installed does not have direct access to
+     * the latest version of nexadb or error reporting. You need this if
+     * the server where nexadb is installed does not have direct access to
      * the internet.
      * The format is: "hostname:portnumber"
      *
@@ -370,7 +370,7 @@ final class Settings
     public $IgnoreMultiSubmitErrors;
 
     /**
-     * Define whether dbAdmin will encrypt sensitive data from the URL query string.
+     * Define whether nexadb will encrypt sensitive data from the URL query string.
      *
      * @var bool
      */
@@ -1384,7 +1384,7 @@ final class Settings
     public $EnableAutocompleteForTablesAndColumns;
 
     /**
-     * Directory for uploaded files that can be executed by dbAdmin.
+     * Directory for uploaded files that can be executed by nexadb.
      * For example './upload'. Leave empty for no upload directory support.
      * Use %u for username inclusion.
      *
@@ -1393,7 +1393,7 @@ final class Settings
     public $UploadDir;
 
     /**
-     * Directory where dbAdmin can save exported data on server.
+     * Directory where nexadb can save exported data on server.
      * For example './save'. Leave empty for no save directory support.
      * Use %u for username inclusion.
      *
@@ -1402,7 +1402,7 @@ final class Settings
     public $SaveDir;
 
     /**
-     * Directory where dbAdmin can save temporary files.
+     * Directory where nexadb can save temporary files.
      *
      * @var string
      */
@@ -1426,7 +1426,7 @@ final class Settings
 
     /**
      * We normally check the permissions on the configuration file to ensure
-     * it's not world writable. However, dbAdmin could be installed on
+     * it's not world writable. However, nexadb could be installed on
      * a NTFS filesystem mounted on a non-Windows server, in which case the
      * permissions seems wrong but in fact cannot be detected. In this case
      * a sysadmin would set the following to false.
@@ -1466,7 +1466,7 @@ final class Settings
 
     /**
      * Whether or not to query the user before sending the error report to
-     * the dbAdmin team when a JavaScript error occurs
+     * the nexadb team when a JavaScript error occurs
      *
      * Available options
      * (ask | always | never)
@@ -1500,7 +1500,7 @@ final class Settings
     /**
      * Sets the working environment
      *
-     * This only needs to be changed when you are developing dbAdmin itself.
+     * This only needs to be changed when you are developing nexadb itself.
      * The development mode may display debug information in some places.
      *
      * Possible values are 'production' or 'development'
@@ -4127,7 +4127,7 @@ final class Settings
     private function setTitleTable(array $settings): string
     {
         if (! isset($settings['TitleTable'])) {
-            return '@HTTP_HOST@ / @VSERVER@ / @DATABASE@ / @TABLE@ | @dbAdmin@';
+            return '@HTTP_HOST@ / @VSERVER@ / @DATABASE@ / @TABLE@ | @nexadb@';
         }
 
         return (string) $settings['TitleTable'];
@@ -4139,7 +4139,7 @@ final class Settings
     private function setTitleDatabase(array $settings): string
     {
         if (! isset($settings['TitleDatabase'])) {
-            return '@HTTP_HOST@ / @VSERVER@ / @DATABASE@ | @dbAdmin@';
+            return '@HTTP_HOST@ / @VSERVER@ / @DATABASE@ | @nexadb@';
         }
 
         return (string) $settings['TitleDatabase'];
@@ -4151,7 +4151,7 @@ final class Settings
     private function setTitleServer(array $settings): string
     {
         if (! isset($settings['TitleServer'])) {
-            return '@HTTP_HOST@ / @VSERVER@ | @dbAdmin@';
+            return '@HTTP_HOST@ / @VSERVER@ | @nexadb@';
         }
 
         return (string) $settings['TitleServer'];
@@ -4163,7 +4163,7 @@ final class Settings
     private function setTitleDefault(array $settings): string
     {
         if (! isset($settings['TitleDefault'])) {
-            return '@HTTP_HOST@ | @dbAdmin@';
+            return '@HTTP_HOST@ | @nexadb@';
         }
 
         return (string) $settings['TitleDefault'];

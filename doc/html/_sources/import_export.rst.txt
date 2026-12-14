@@ -4,13 +4,13 @@ Import and export
 Import
 ++++++
 
-To import data, go to the "Import" tab in dbAdmin. To import data into a
+To import data, go to the "Import" tab in nexadb. To import data into a
 specific database or table, open the database or table before going to the
 "Import" tab.
 
 In addition to the standard Import and Export tab, you can also import an SQL
 file directly by dragging and dropping it from your local file manager to the
-dbAdmin interface in your web browser.
+nexadb interface in your web browser.
 
 If you are having troubles importing big files, please consult :ref:`faq1_16`.
 
@@ -26,9 +26,9 @@ Form based SQL Query
 
 Using upload directory
 
-    You can specify an upload directory on your web server where dbAdmin is installed, after uploading your file into this directory you can select this file in the import dialog of dbAdmin, see :config:option:`$cfg['UploadDir']`.
+    You can specify an upload directory on your web server where nexadb is installed, after uploading your file into this directory you can select this file in the import dialog of nexadb, see :config:option:`$cfg['UploadDir']`.
 
-dbAdmin can import from several various commonly used formats.
+nexadb can import from several various commonly used formats.
 
 CSV
 ---
@@ -50,7 +50,7 @@ All other features, requirements, and limitations are as before.
 CSV using LOAD DATA
 -------------------
 
-Similar to CSV, only using the internal MySQL parser and not the dbAdmin one.
+Similar to CSV, only using the internal MySQL parser and not the nexadb one.
 
 ESRI Shape File
 ---------------
@@ -63,7 +63,7 @@ among Esri and other software products.
 MediaWiki
 ---------
 
-MediaWiki files, which can be exported by dbAdmin (version 4.0 or later),
+MediaWiki files, which can be exported by nexadb (version 4.0 or later),
 can now also be imported. This is the format used by Wikipedia to display
 tables.
 
@@ -78,7 +78,7 @@ import as simple as possible.
 Table name
 ~~~~~~~~~~
 
-During import, dbAdmin uses the sheet name as the table name; you should rename the
+During import, nexadb uses the sheet name as the table name; you should rename the
 sheet in your spreadsheet program in order to match your existing table name (or the table you wish to create,
 though this is less of a concern since you could quickly rename the new table from the Operations tab).
 
@@ -104,7 +104,7 @@ SQL can be used to make any manipulation on data, it is also useful for restorin
 XML
 ---
 
-XML files exported by dbAdmin (version 3.3.0 or later) can now be imported.
+XML files exported by nexadb (version 3.3.0 or later) can now be imported.
 Structures (databases, tables, views, triggers, etc.) and/or data will be
 created depending on the contents of the file.
 
@@ -113,7 +113,7 @@ The supported xml schemas are not yet documented in this wiki.
 Export
 ++++++
 
-dbAdmin can export into text files (even compressed) on your local disk (or
+nexadb can export into text files (even compressed) on your local disk (or
 a special the webserver :config:option:`$cfg['SaveDir']` folder) in various
 commonly used formats:
 
@@ -152,7 +152,7 @@ generate.
 
 .. versionchanged:: 4.7.0
 
-    The generated JSON structure has been changed in dbAdmin 4.7.0 to
+    The generated JSON structure has been changed in nexadb 4.7.0 to
     produce valid JSON data.
 
 The generated JSON is list of objects with following attributes:
@@ -162,7 +162,7 @@ The generated JSON is list of objects with following attributes:
     Type of given object, can be one of:
 
     ``header``
-        Export header containing comment and dbAdmin version.
+        Export header containing comment and nexadb version.
     ``database``
         Start of a database marker, containing name of database.
     ``table``
@@ -170,7 +170,7 @@ The generated JSON is list of objects with following attributes:
 
 .. js:data:: version
 
-    Used in ``header`` :js:data:`type` and indicates dbAdmin version.
+    Used in ``header`` :js:data:`type` and indicates nexadb version.
 
 .. js:data:: comment
 
@@ -194,7 +194,7 @@ Sample output:
 
     [
         {
-            "comment": "Export to JSON plugin for dbAdmin",
+            "comment": "Export to JSON plugin for nexadb",
             "type": "header",
             "version": "4.7.0-dev"
         },
@@ -249,7 +249,7 @@ rendered, for example in following document:
 .. code-block:: latex
 
     \documentclass{article}
-    \title{dbAdmin SQL output}
+    \title{nexadb SQL output}
     \author{}
     \usepackage{longtable,lscape}
     \date{}
@@ -260,7 +260,7 @@ rendered, for example in following document:
     \begin{document}
     \maketitle
 
-    % insert dbAdmin LaTeX Dump here
+    % insert nexadb LaTeX Dump here
 
     \end{document}
 

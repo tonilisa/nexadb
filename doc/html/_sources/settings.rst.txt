@@ -1,4 +1,4 @@
-Configuring dbAdmin
+Configuring nexadb
 ----------------------
 
 There are many configuration settings that can be used to customize the
@@ -18,4 +18,4 @@ logout.
 You can also save the user configuration for further use, either download them
 as a file or to the browser local storage. You can find both those options in
 the :guilabel:`Settings` tab. The settings stored in browser local storage will
-be automatically offered for loading upon your login to dbAdmin.
+be automatically offered for loading upon your login to nexadb.

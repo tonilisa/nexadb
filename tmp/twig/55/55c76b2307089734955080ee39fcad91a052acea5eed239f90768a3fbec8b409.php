@@ -67,11 +67,11 @@ class __TwigTemplate_28524e0899276a51586c57539004eac6017cd48ade195ac6cdd9b6a392f
                     // line 14
                     yield "              <img id=\"imgpmalogo\" src=\"";
                     yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["logo"] ?? null), "source", [], "any", false, false, false, 14), "html", null, true);
-                    yield "\" alt=\"dbAdmin\">
+                    yield "\" alt=\"nexadb\">
             ";
                 } else {
                     // line 16
-                    yield "              <h1>dbAdmin</h1>
+                    yield "              <h1>nexadb</h1>
             ";
                 }
                 // line 18
@@ -120,10 +120,10 @@ yield _gettext("Home");
             // line 35
             yield PhpMyAdmin\Html\MySQLDocumentation::getDocumentationLink("index");
             yield "\" title=\"";
-yield _gettext("dbAdmin documentation");
+yield _gettext("nexadb documentation");
             yield "\" target=\"_blank\" rel=\"noopener noreferrer\">";
             // line 36
-            yield PhpMyAdmin\Html\Generator::getImage("b_docs", _gettext("dbAdmin documentation"));
+            yield PhpMyAdmin\Html\Generator::getImage("b_docs", _gettext("nexadb documentation"));
             // line 37
             yield "</a>
 
@@ -289,6 +289,6 @@ yield _gettext("SQL upload");
 
     public function getSourceContext()
     {
-        return new Source("", "navigation/main.twig", "C:\\xampp\\phpMyAdmin\\templates\\navigation\\main.twig");
+        return new Source("", "navigation/main.twig", "C:\\xampp\\nexadb\\templates\\navigation\\main.twig");
     }
 }

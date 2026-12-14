@@ -16,7 +16,7 @@ if (PHP_VERSION_ID < 70205) {
 }
 
 // phpcs:disable PSR1.Files.SideEffects
-define('dbAdmin', true);
+define('nexadb', true);
 // phpcs:enable
 
 require_once ROOT_PATH . 'libraries/constants.php';
@@ -28,7 +28,7 @@ if (! @is_readable(AUTOLOAD_FILE)) {
     die(
         '<p>File <samp>' . AUTOLOAD_FILE . '</samp> missing or not readable.</p>'
         . '<p>Most likely you did not run Composer to '
-        . '<a href="https://docs.dbadmin.net/en/latest/setup.html#installing-from-git">'
+        . '<a href="https://docs.nexadb.net/en/latest/setup.html#installing-from-git">'
         . 'install library files</a>.</p>'
     );
 }

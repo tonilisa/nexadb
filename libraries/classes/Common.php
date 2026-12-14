@@ -497,7 +497,7 @@ final class Common
         if (isset($_POST['set_session']) && $_POST['set_session'] !== session_id()) {
             trigger_error(
                 __(
-                    'Failed to set session cookie. Maybe you are using HTTP instead of HTTPS to access dbAdmin.'
+                    'Failed to set session cookie. Maybe you are using HTTP instead of HTTPS to access nexadb.'
                 ),
                 PHP_VERSION_ID < 80400 ? E_USER_ERROR : E_USER_WARNING
             );
@@ -559,7 +559,7 @@ final class Common
             Core::fatalError(
                 __(
                     'You have enabled mbstring.func_overload in your PHP '
-                    . 'configuration. This option is incompatible with dbAdmin '
+                    . 'configuration. This option is incompatible with nexadb '
                     . 'and might cause some data to be corrupted!'
                 )
             );
@@ -575,7 +575,7 @@ final class Common
 
         Core::fatalError(
             __(
-                'The ini_get and/or ini_set functions are disabled in php.ini. dbAdmin requires these functions!'
+                'The ini_get and/or ini_set functions are disabled in php.ini. nexadb requires these functions!'
             )
         );
     }
@@ -625,7 +625,7 @@ final class Common
 
         /**
          * Open separate connection for control queries, this is needed to avoid problems with table locking used in
-         * main connection and dbAdmin issuing queries to configuration storage, which is not locked by that time.
+         * main connection and nexadb issuing queries to configuration storage, which is not locked by that time.
          */
         $dbi->connect(DatabaseInterface::CONNECT_USER, null, DatabaseInterface::CONNECT_CONTROL);
     }

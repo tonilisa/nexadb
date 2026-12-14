@@ -523,9 +523,9 @@ class Common
             return [
                 false,
                 _pgettext(
-                    'dbAdmin configuration storage is not configured for'
+                    'nexadb configuration storage is not configured for'
                         . ' "Display Features" on designer when user tries to set a display field.',
-                    'dbAdmin configuration storage is not configured for "Display Features".'
+                    'nexadb configuration storage is not configured for "Display Features".'
                 ),
             ];
         }

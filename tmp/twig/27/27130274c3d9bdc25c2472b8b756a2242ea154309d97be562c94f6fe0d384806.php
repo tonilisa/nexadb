@@ -51,20 +51,20 @@ class __TwigTemplate_0654d0f0ac1648507925f63c97b7b67ec3495487d10905152a8bd255d49
                 // line 7
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["self_url"] ?? null), "html", null, true);
                 yield "\" title=\"";
-yield _gettext("Open new dbAdmin window");
+yield _gettext("Open new nexadb window");
                 yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
         ";
                 // line 8
                 if (PhpMyAdmin\Util::showIcons("TabsMode")) {
                     // line 9
                     yield "          ";
-                    yield PhpMyAdmin\Html\Generator::getImage("window-new", _gettext("Open new dbAdmin window"));
+                    yield PhpMyAdmin\Html\Generator::getImage("window-new", _gettext("Open new nexadb window"));
                     yield "
         ";
                 } else {
                     // line 11
                     yield "          ";
-yield _gettext("Open new dbAdmin window");
+yield _gettext("Open new nexadb window");
                     // line 12
                     yield "        ";
                 }
@@ -99,7 +99,7 @@ yield _gettext("Open new dbAdmin window");
                     yield "        <a href=\"";
                     yield PhpMyAdmin\Url::getFromRoute("/");
                     yield "\">";
-yield _gettext("dbAdmin Demo Server");
+yield _gettext("nexadb Demo Server");
                     yield ":</a>
         ";
                     // line 27
@@ -192,6 +192,6 @@ yield _gettext("Git information missing!");
 
     public function getSourceContext()
     {
-        return new Source("", "footer.twig", "C:\\xampp\\phpMyAdmin\\templates\\footer.twig");
+        return new Source("", "footer.twig", "C:\\xampp\\nexadb\\templates\\footer.twig");
     }
 }

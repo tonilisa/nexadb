@@ -600,7 +600,7 @@ class Privileges
      *
      * @return string html snippet
      *
-     * @global array     $cfg         the dbAdmin configuration
+     * @global array     $cfg         the nexadb configuration
      * @global resource  $user_link   the database connection
      */
     public function getHtmlToDisplayPrivilegesTable(
@@ -2551,7 +2551,7 @@ class Privileges
             ];
         }
 
-        // Some reports where sent to the error reporting server with dbAdmin 5.1.0
+        // Some reports where sent to the error reporting server with nexadb 5.1.0
         // pred_username was reported to be not defined
         $predUsername = $_POST['pred_username'] ?? '';
         if ($predUsername === 'any') {
@@ -3012,7 +3012,7 @@ class Privileges
                 if ($GLOBALS['is_reload_priv']) {
                     $flushnote = new Message(
                         __(
-                            'Note: dbAdmin gets the users’ privileges directly '
+                            'Note: nexadb gets the users’ privileges directly '
                             . 'from MySQL’s privilege tables. The content of these '
                             . 'tables may differ from the privileges the server uses, '
                             . 'if they have been changed manually. In this case, '
@@ -3028,7 +3028,7 @@ class Privileges
                 } else {
                     $flushnote = new Message(
                         __(
-                            'Note: dbAdmin gets the users’ privileges directly '
+                            'Note: nexadb gets the users’ privileges directly '
                             . 'from MySQL’s privilege tables. The content of these '
                             . 'tables may differ from the privileges the server uses, '
                             . 'if they have been changed manually. In this case, '

@@ -1,26 +1,26 @@
-# dev-pmo — Tema para dbAdmin
+# dev-pmo — Tema para nexadb
 
 Tema claro, limpo e minimalista na linguagem visual do **Tailwind CSS** —
 página em gray-50, superfícies brancas, hairlines em gray-200, acentos em
 blue-600 (`#2563eb`) — com ícones redesenhados em estilo **Lucide**
 (traço 2px, cantos arredondados, sem preenchimento). Estrutura baseada no
 BooDark 1.2.0 (Bootstrap 5.3) e nas convenções oficiais de temas do
-dbAdmin 5.2.
+nexadb 5.2.
 
 ## Instalação
 
 1. Extraia o arquivo `dev-pmo-1.0.0.zip`; ele cria a pasta `dev-pmo/`.
 2. Copie a pasta `dev-pmo/` para o diretório `themes/` da sua instalação do
-   dbAdmin:
+   nexadb:
 
    ```
-   dbAdmin/themes/dev-pmo/
+   nexadb/themes/dev-pmo/
    ```
 
-3. Na página inicial do dbAdmin, abra **Aparência geral → Tema** e
+3. Na página inicial do nexadb, abra **Aparência geral → Tema** e
    selecione **dev-pmo**. A escolha fica salva no seu navegador.
 
-Não remova os temas padrão (`pmahomme`): o dbAdmin faz fallback para
+Não remova os temas padrão (`pmahomme`): o nexadb faz fallback para
 eles quando um tema não inclui algum ícone ou estilo.
 
 ## Paleta (Tailwind)
@@ -69,7 +69,7 @@ npm run build:all
 
 ## Compatibilidade
 
-- dbAdmin **5.2.x**
+- nexadb **5.2.x**
 - Bootstrap 5.3.8 (compilado dentro do tema)
 - Suporte a idiomas da direita para a esquerda via `css/theme.rtl.css`
 

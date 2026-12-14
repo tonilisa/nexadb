@@ -1,6 +1,6 @@
 <?php
 /**
- * CSV import plugin for dbAdmin
+ * CSV import plugin for nexadb
  *
  * @todo       add an option for handling NULL values
  */

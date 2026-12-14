@@ -1,6 +1,6 @@
 <?php
 /**
- * Contract for every database extension supported by dbAdmin
+ * Contract for every database extension supported by nexadb
  */
 
 declare(strict_types=1);
@@ -8,7 +8,7 @@ declare(strict_types=1);
 namespace PhpMyAdmin\Dbal;
 
 /**
- * Contract for every database extension supported by dbAdmin
+ * Contract for every database extension supported by nexadb
  */
 interface DbiExtension
 {

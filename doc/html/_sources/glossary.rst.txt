@@ -305,12 +305,12 @@ From Wikipedia, the free encyclopedia
       **PRIMARY**. If no primary key is defined MySQL will use first *unique
       key* as primary key if there is one.
 
-      You can create the primary key when creating the table (in dbAdmin
+      You can create the primary key when creating the table (in nexadb
       just check the primary key radio buttons for each field you wish to be
       part of the primary key).
 
       You can also add a primary key to an existing table with `ALTER` `TABLE`
-      or `CREATE` `INDEX` (in dbAdmin you can just click on 'add index' on
+      or `CREATE` `INDEX` (in nexadb you can just click on 'add index' on
       the table structure page below the listed fields).
 
     RFC
@@ -342,7 +342,7 @@ From Wikipedia, the free encyclopedia
 
     Storage Engines
       MySQL can use several different formats for storing data on disk, these
-      are called storage engines or table types. dbAdmin allows a user to
+      are called storage engines or table types. nexadb allows a user to
       change their storage engine for a particular table through the operations
       tab.
 

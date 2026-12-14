@@ -5,7 +5,7 @@
 Configuration
 =============
 
-All configurable data is placed in :file:`config.inc.php` in dbAdmin's
+All configurable data is placed in :file:`config.inc.php` in nexadb's
 toplevel directory.  If this file does not exist, please refer to the
 :ref:`setup` section to create one. This file only needs to contain the
 parameters you want to change from their corresponding default value in
@@ -27,7 +27,7 @@ your site specific code to be included on start and end of each page.
 .. note::
 
     Some distributions (eg. Debian or Ubuntu) store :file:`config.inc.php` in
-    ``/etc/dbAdmin`` instead of within dbAdmin sources.
+    ``/etc/nexadb`` instead of within nexadb sources.
 
 Basic settings
 --------------
@@ -39,20 +39,20 @@ Basic settings
 
     .. versionchanged:: 4.6.5
 
-        This setting was not available in dbAdmin 4.6.0 - 4.6.4.
+        This setting was not available in nexadb 4.6.0 - 4.6.4.
 
-    Sets here the complete :term:`URL` (with full path) to your dbAdmin
+    Sets here the complete :term:`URL` (with full path) to your nexadb
     installation's directory. E.g.
     ``https://www.example.net/path_to_your_phpmyadmin_directory/``. Note also
     that the :term:`URL` on most of web servers are case sensitive (even on
     Windows). Don’t forget the trailing slash at the end.
 
     Starting with version 2.3.0, it is advisable to try leaving this blank. In
-    most cases dbAdmin automatically detects the proper setting. Users of
+    most cases nexadb automatically detects the proper setting. Users of
     port forwarding or complex reverse proxy setup might need to set this.
 
     A good test is to browse a table, edit a row and save it. There should be
-    an error message if dbAdmin is having trouble auto–detecting the correct
+    an error message if nexadb is having trouble auto–detecting the correct
     value. If you get an error that this must be set or if the autodetect code
     fails to detect your path, please post a bug report on our bug tracker so
     we can improve the code.
@@ -64,7 +64,7 @@ Basic settings
     :type: boolean
     :default: false
 
-    Starting with version 2.3.0 dbAdmin offers a lot of features to
+    Starting with version 2.3.0 nexadb offers a lot of features to
     work with master / foreign – tables (see :config:option:`$cfg['Servers'][$i]['pmadb']`).
 
     If you tried to set this
@@ -82,14 +82,14 @@ Basic settings
 
     .. versionadded:: 4.8.0
 
-        This is supported since dbAdmin 4.8.0.
+        This is supported since nexadb 4.8.0.
 
     Configure authentication logging destination. Failed (or all, depending on
     :config:option:`$cfg['AuthLogSuccess']`) authentication attempts will be
     logged according to this directive:
 
     ``auto``
-        Let dbAdmin automatically choose between ``syslog`` and ``php``.
+        Let nexadb automatically choose between ``syslog`` and ``php``.
     ``syslog``
         Log using syslog, using AUTH facility, on most systems this ends up
         in :file:`/var/log/auth.log`.
@@ -113,7 +113,7 @@ Basic settings
 
     .. versionadded:: 4.8.0
 
-        This is supported since dbAdmin 4.8.0.
+        This is supported since nexadb 4.8.0.
 
     Whether to log successful authentication attempts into
     :config:option:`$cfg['AuthLog']`.
@@ -133,7 +133,7 @@ Basic settings
     :default: false
 
     A warning is displayed on the main page if the PHP parameter
-    ``session.gc_maxlifetime`` is lower than cookie validity configured in dbAdmin.
+    ``session.gc_maxlifetime`` is lower than cookie validity configured in nexadb.
 
     You can set this parameter to ``true`` to stop this message from appearing.
 
@@ -183,7 +183,7 @@ Basic settings
     Sets the default behavior for JavaScript error reporting.
 
     Whenever an error is detected in the JavaScript execution, an error report
-    may be sent to the dbAdmin team if the user agrees.
+    may be sent to the nexadb team if the user agrees.
 
     The default setting of ``'ask'`` will ask the user everytime there is a new
     error report. However you can set this parameter to ``'always'`` to send error
@@ -212,9 +212,9 @@ Basic settings
     :type: boolean|string
     :default: false
 
-    Setting this to ``true`` allows dbAdmin to be included inside a frame,
+    Setting this to ``true`` allows nexadb to be included inside a frame,
     and is a potential security hole allowing cross-frame scripting attacks or
-    clickjacking. Setting this to 'sameorigin' prevents dbAdmin to be
+    clickjacking. Setting this to 'sameorigin' prevents nexadb to be
     included from another document in a frame, unless that document belongs
     to the same domain.
 
@@ -226,7 +226,7 @@ Server connection settings
     :type: array
     :default: one server array with settings listed below
 
-    Since version 1.4.2, dbAdmin supports the administration of multiple
+    Since version 1.4.2, nexadb supports the administration of multiple
     MySQL servers. Therefore, a :config:option:`$cfg['Servers']`-array has been
     added which contains the login information for the different servers. The
     first :config:option:`$cfg['Servers'][$i]['host']` contains the hostname of
@@ -319,7 +319,7 @@ Server connection settings
     :type: boolean
     :default: false
 
-    Whether to enable SSL for the connection between dbAdmin and the MySQL
+    Whether to enable SSL for the connection between nexadb and the MySQL
     server to secure the connection.
 
     When using the ``'mysql'`` extension,
@@ -449,7 +449,7 @@ Server connection settings
 
     .. versionadded:: 4.6.0
 
-        This is supported since dbAdmin 4.6.0.
+        This is supported since nexadb 4.6.0.
 
     If your PHP install uses the MySQL Native Driver (mysqlnd), your
     MySQL server is 5.6 or later, and your SSL certificate is self-signed,
@@ -546,9 +546,9 @@ Server connection settings
     :default: ``''``
 
     This special account is used to access :ref:`linked-tables`.
-    You don't need it in single user case, but if dbAdmin is shared it
+    You don't need it in single user case, but if nexadb is shared it
     is recommended to give access to :ref:`linked-tables` only to this user
-    and configure dbAdmin to use it. All users will then be able to use
+    and configure nexadb to use it. All users will then be able to use
     the features without need to have direct access to :ref:`linked-tables`.
 
     .. versionchanged:: 2.2.5
@@ -627,7 +627,7 @@ Server connection settings
     When using ``'http'`` for :config:option:`$cfg['Servers'][$i]['auth_type']`, this field allows to define a custom
     :term:`HTTP` Basic Auth Realm which will be displayed to the user. If not
     explicitly specified in your configuration, a string combined of
-    "dbAdmin " and either :config:option:`$cfg['Servers'][$i]['verbose']` or
+    "nexadb " and either :config:option:`$cfg['Servers'][$i]['verbose']` or
     :config:option:`$cfg['Servers'][$i]['host']` will be used.
 
 .. _servers_auth_swekey_config:
@@ -663,7 +663,7 @@ Server connection settings
     :default: ``''``
 
     When using :config:option:`$cfg['Servers'][$i]['auth_type']` set to
-    ``'config'``, this is the user/password-pair which dbAdmin will use to
+    ``'config'``, this is the user/password-pair which nexadb will use to
     connect to the MySQL server. This user/password pair is not needed when
     :term:`HTTP` or cookie authentication is used
     and should be empty.
@@ -680,7 +680,7 @@ Server connection settings
 
     Allow attempt to log in without password when a login with password
     fails. This can be used together with http authentication, when
-    authentication is done some other way and dbAdmin gets user name
+    authentication is done some other way and nexadb gets user name
     from auth and uses empty password for connecting to MySQL. Password
     login is still tried first, but as fallback, no password method is
     tried.
@@ -697,7 +697,7 @@ Server connection settings
     :default: ``''``
 
     If set to a (an array of) database name(s), only this (these)
-    database(s) will be shown to the user. Since dbAdmin 2.2.1,
+    database(s) will be shown to the user. Since nexadb 2.2.1,
     this/these database(s) name(s) may contain MySQL wildcards characters
     ("\_" and "%"): if you want to use literal instances of these
     characters, escape them (I.E. use ``'my\_db'`` and not ``'my_db'``).
@@ -749,7 +749,7 @@ Server connection settings
     :type: string
     :default: ``''``
 
-    Only useful when using dbAdmin with multiple server entries. If
+    Only useful when using nexadb with multiple server entries. If
     set, this string will be displayed instead of the hostname in the
     pull-down menu on the main page. This can be useful if you want to
     show only certain databases on your system, for example. For HTTP
@@ -775,18 +775,18 @@ Server connection settings
     :type: string
     :default: ``''``
 
-    The name of the database containing the dbAdmin configuration
+    The name of the database containing the nexadb configuration
     storage.
 
     See the :ref:`linked-tables`  section in this document to see the benefits of
     this feature, and for a quick way of creating this database and the needed
     tables.
 
-    If you are the only user of this dbAdmin installation, you can use your
+    If you are the only user of this nexadb installation, you can use your
     current database to store those special tables; in this case, just put your
     current database name in :config:option:`$cfg['Servers'][$i]['pmadb']`. For a
     multi-user installation, set this parameter to the name of your central
-    database containing the dbAdmin configuration storage.
+    database containing the nexadb configuration storage.
 
 .. _bookmark:
 .. config:option:: $cfg['Servers'][$i]['bookmarktable']
@@ -796,11 +796,11 @@ Server connection settings
 
     .. versionadded:: 2.2.0
 
-    Since release 2.2.0 dbAdmin allows users to bookmark queries. This
+    Since release 2.2.0 nexadb allows users to bookmark queries. This
     can be useful for queries you often run. To allow the usage of this
     functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * enter the table name in :config:option:`$cfg['Servers'][$i]['bookmarktable']`
 
     This feature can be disabled by setting the configuration to ``false``.
@@ -814,7 +814,7 @@ Server connection settings
     .. versionadded:: 2.2.4
 
     Since release 2.2.4 you can describe, in a special 'relation' table,
-    which column is a key in another table (a foreign key). dbAdmin
+    which column is a key in another table (a foreign key). nexadb
     currently uses this to:
 
     * make clickable, when you browse the master table, the data values that
@@ -834,9 +834,9 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the relation table name in :config:option:`$cfg['Servers'][$i]['relation']`
-    * now as normal user open dbAdmin and for each one of your tables
+    * now as normal user open nexadb and for each one of your tables
       where you want to use this feature, click :guilabel:`Structure/Relation view/`
       and choose foreign columns.
 
@@ -862,7 +862,7 @@ Server connection settings
     hold the name of this special table. To allow the usage of this
     functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['table\_info']` (e.g.
       ``pma__table_info``)
     * then for each table where you want to use this feature, click
@@ -892,7 +892,7 @@ Server connection settings
 
     .. versionadded:: 2.3.0
 
-    Since release 2.3.0 you can have dbAdmin create :term:`PDF` pages
+    Since release 2.3.0 you can have nexadb create :term:`PDF` pages
     showing the relations between your tables. Further, the designer interface
     permits visually managing the relations. To do this it needs two tables
     "``pdf_pages``" (storing information about the available :term:`PDF` pages)
@@ -901,7 +901,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the correct table names in
       :config:option:`$cfg['Servers'][$i]['table\_coords']` and
       :config:option:`$cfg['Servers'][$i]['pdf\_pages']`
@@ -926,7 +926,7 @@ Server connection settings
         This setting was removed and the Designer table positioning data is now stored into :config:option:`$cfg['Servers'][$i]['table\_coords']`.
 
     .. note::
-        You can now delete the table `pma__designer_coords` from your dbAdmin configuration storage database and remove :config:option:`$cfg['Servers'][$i]['designer\_coords']` from your configuration file.
+        You can now delete the table `pma__designer_coords` from your nexadb configuration storage database and remove :config:option:`$cfg['Servers'][$i]['designer\_coords']` from your configuration file.
 
 .. _col_com:
 .. config:option:: $cfg['Servers'][$i]['column_info']
@@ -956,7 +956,7 @@ Server connection settings
     has been introduced. Also, backward compatibility code used in the old
     transformations system was removed. As a result, an update to ``column_info``
     table is necessary for previous transformations and the new input-oriented
-    transformation system to work. dbAdmin will upgrade it automatically
+    transformation system to work. nexadb will upgrade it automatically
     for you by analyzing your current ``column_info`` table structure.
     However, if something goes wrong with the auto-upgrade then you can
     use the SQL script found in ``./sql/upgrade_column_info_4_3_0+.sql``
@@ -964,7 +964,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['column\_info']` (e.g.
       ``pma__column_info``)
     * to update your PRE-2.5.0 ``column_comments`` table use this:  and
@@ -987,7 +987,7 @@ Server connection settings
 
         For auto-upgrade functionality to work, your
         :config:option:`$cfg['Servers'][$i]['controluser']` must have ALTER privilege on
-        ``dbAdmin`` database. See the `MySQL documentation for GRANT
+        ``nexadb`` database. See the `MySQL documentation for GRANT
         <https://dev.mysql.com/doc/refman/8.0/en/grant.html>`_ on how to
         ``GRANT`` privileges to a user.
 
@@ -1000,7 +1000,7 @@ Server connection settings
     .. versionadded:: 2.5.0
 
     Since release 2.5.0 you can store your :term:`SQL` history, which means all
-    queries you entered manually into the dbAdmin interface. If you don't
+    queries you entered manually into the nexadb interface. If you don't
     want to use a table-based history, you can use the JavaScript-based
     history.
 
@@ -1014,7 +1014,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['history']` (e.g.
       ``pma__history``)
 
@@ -1040,7 +1040,7 @@ Server connection settings
 
     To allow the usage of this functionality persistently:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['recent']` (e.g.
       ``pma__recent``)
 
@@ -1070,7 +1070,7 @@ Server connection settings
 
     To allow the usage of this functionality persistently:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['favorite']` (e.g.
       ``pma__favorite``)
 
@@ -1084,7 +1084,7 @@ Server connection settings
 
     .. versionadded:: 3.5.0
 
-    Since release 3.5.0 dbAdmin can be configured to remember several
+    Since release 3.5.0 nexadb can be configured to remember several
     things (sorted column :config:option:`$cfg['RememberSorting']`, column order,
     and column visibility from a database table) for browsing tables. Without
     configuring the storage, these features still can be used, but the values will
@@ -1092,7 +1092,7 @@ Server connection settings
 
     To allow the usage of these functionality persistently:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['table\_uiprefs']` (e.g.
       ``pma__table_uiprefs``)
 
@@ -1103,7 +1103,7 @@ Server connection settings
     :type: string or false
     :default: ``''``
 
-    The table used by dbAdmin to store user name information for associating with user groups.
+    The table used by nexadb to store user name information for associating with user groups.
     See the next entry on :config:option:`$cfg['Servers'][$i]['usergroups']` for more details
     and the suggested settings.
 
@@ -1122,7 +1122,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the correct table names in
       :config:option:`$cfg['Servers'][$i]['users']` (e.g. ``pma__users``) and
       :config:option:`$cfg['Servers'][$i]['usergroups']` (e.g. ``pma__usergroups``)
@@ -1143,7 +1143,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['navigationhiding']` (e.g.
       ``pma__navigationhiding``)
 
@@ -1166,7 +1166,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['central_columns']` (e.g.
       ``pma__central_columns``)
 
@@ -1186,7 +1186,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['designer_settings']` (e.g.
       ``pma__designer_settings``)
 
@@ -1204,7 +1204,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['savedsearches']` (e.g.
       ``pma__savedsearches``)
 
@@ -1222,7 +1222,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['export_templates']` (e.g.
       ``pma__export_templates``)
 
@@ -1238,15 +1238,15 @@ Server connection settings
 
     Since release 3.3.x a tracking mechanism is available. It helps you to
     track every :term:`SQL` command which is
-    executed by dbAdmin. The mechanism supports logging of data
+    executed by nexadb. The mechanism supports logging of data
     manipulation and data definition statements. After enabling it you can
     create versions of tables.
 
     The creation of a version has two effects:
 
-    * dbAdmin saves a snapshot of the table, including structure and
+    * nexadb saves a snapshot of the table, including structure and
       indexes.
-    * dbAdmin logs all commands which change the structure and/or data of
+    * nexadb logs all commands which change the structure and/or data of
       the table and links these commands with the version number.
 
     Of course you can view the tracked changes. On the :guilabel:`Tracking`
@@ -1258,7 +1258,7 @@ Server connection settings
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['tracking']` (e.g.
       ``pma__tracking``)
 
@@ -1325,17 +1325,17 @@ Server connection settings
 
     .. versionadded:: 3.4.x
 
-    Since release 3.4.x dbAdmin allows users to set most preferences by
+    Since release 3.4.x nexadb allows users to set most preferences by
     themselves and store them in the database.
 
     If you don't allow for storing preferences in
     :config:option:`$cfg['Servers'][$i]['pmadb']`, users can still personalize
-    dbAdmin, but settings will be saved in browser's local storage, or, it
+    nexadb, but settings will be saved in browser's local storage, or, it
     is is unavailable, until the end of session.
 
     To allow the usage of this functionality:
 
-    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the dbAdmin configuration storage
+    * set up :config:option:`$cfg['Servers'][$i]['pmadb']` and the nexadb configuration storage
     * put the table name in :config:option:`$cfg['Servers'][$i]['userconfig']`
 
     This feature can be disabled by setting the configuration to ``false``.
@@ -1359,12 +1359,12 @@ Server connection settings
     :type: string
     :default: ``''``
 
-    Sets the time zone used by dbAdmin. Leave blank to use the time zone of your
+    Sets the time zone used by nexadb. Leave blank to use the time zone of your
     database server. Possible values are explained at
     https://dev.mysql.com/doc/refman/8.0/en/time-zone-support.html
 
     This is useful when your database server uses a time zone which is different from the
-    time zone you want to use in dbAdmin.
+    time zone you want to use in nexadb.
 
 .. config:option:: $cfg['Servers'][$i]['AllowRoot']
 
@@ -1528,8 +1528,8 @@ Server connection settings
     :default: ``''``
 
     Name of session which will be used for signon authentication method.
-    You should use something different than ``dbAdmin``, because this
-    is session which dbAdmin uses internally. Takes effect only if
+    You should use something different than ``nexadb``, because this
+    is session which nexadb uses internally. Takes effect only if
     :config:option:`$cfg['Servers'][$i]['SignonScript']` is not configured.
 
     .. seealso:: :ref:`auth_signon`
@@ -1593,7 +1593,7 @@ Generic settings
     :type: boolean
     :default: false
 
-    You can disable dbAdmin shortcut keys by setting :config:option:`$cfg['DisableShortcutKeys']` to true.
+    You can disable nexadb shortcut keys by setting :config:option:`$cfg['DisableShortcutKeys']` to true.
 
 .. config:option:: $cfg['ServerDefault']
 
@@ -1602,7 +1602,7 @@ Generic settings
 
     If you have more than one server configured, you can set
     :config:option:`$cfg['ServerDefault']` to any one of them to autoconnect to that
-    server when dbAdmin is started, or set it to 0 to be given a list
+    server when nexadb is started, or set it to 0 to be given a list
     of servers without logging in.
 
     If you have only one server configured,
@@ -1613,7 +1613,7 @@ Generic settings
     :type: boolean
     :default: true
 
-    Enables check for latest versions using JavaScript on the main dbAdmin
+    Enables check for latest versions using JavaScript on the main nexadb
     page or by directly accessing ``index.php?route=/version-check``.
 
     .. note::
@@ -1625,9 +1625,9 @@ Generic settings
     :type: string
     :default: ``''``
 
-    The url of the proxy to be used when dbAdmin needs to access the outside
+    The url of the proxy to be used when nexadb needs to access the outside
     internet such as when retrieving the latest version info or submitting error
-    reports.  You need this if the server where dbAdmin is installed does not
+    reports.  You need this if the server where nexadb is installed does not
     have direct access to the internet.
     The format is: "hostname:portnumber"
 
@@ -1702,10 +1702,10 @@ Generic settings
 
     .. deprecated:: 4.6.0
 
-        This setting is no longer available since dbAdmin 4.6.0. Please
+        This setting is no longer available since nexadb 4.6.0. Please
         adjust your webserver instead.
 
-    Whether to force using https while accessing dbAdmin. In a reverse
+    Whether to force using https while accessing nexadb. In a reverse
     proxy setup, setting this to ``true`` is not supported.
 
     .. note::
@@ -1789,7 +1789,7 @@ Generic settings
     :default: true
 
     Defines whether :term:`SQL` queries
-    generated by dbAdmin should be displayed or not.
+    generated by nexadb should be displayed or not.
 
 .. config:option:: $cfg['RetainQueryBox']
 
@@ -1869,7 +1869,7 @@ Generic settings
     :type: boolean
     :default: false
 
-    Define whether dbAdmin will continue executing a multi-query
+    Define whether nexadb will continue executing a multi-query
     statement if one of the queries fails. Default is to abort execution.
 
 .. config:option:: $cfg['enable_drag_drop_import']
@@ -1878,7 +1878,7 @@ Generic settings
     :default: true
 
     Whether or not the drag and drop import feature is enabled.
-    When enabled, a user can drag a file in to their browser and dbAdmin will
+    When enabled, a user can drag a file in to their browser and nexadb will
     attempt to import the file.
 
 .. config:option:: $cfg['URLQueryEncryption']
@@ -1888,7 +1888,7 @@ Generic settings
 
     .. versionadded:: 4.9.8
 
-    Define whether dbAdmin will encrypt sensitive data (like database name
+    Define whether nexadb will encrypt sensitive data (like database name
     and table name) from the URL query string. Default is to not encrypt the URL
     query string.
 
@@ -1954,14 +1954,14 @@ Cookie authentication options
 
     .. versionchanged:: 3.1.0
 
-        Since version 3.1.0 dbAdmin can generate this on the fly, but it
+        Since version 3.1.0 nexadb can generate this on the fly, but it
         makes a bit weaker security as this generated secret is stored in
         session and furthermore it makes impossible to recall user name from
         cookie.
 
     .. versionchanged:: 5.2.0
 
-        Since version 5.2.0, dbAdmin uses the
+        Since version 5.2.0, nexadb uses the
         `sodium\_crypto\_secretbox <https://www.php.net/sodium_crypto_secretbox>`_ and
         `sodium\_crypto\_secretbox\_open <https://www.php.net/sodium_crypto_secretbox_open>`_ PHP functions to encrypt
         and decrypt cookies, respectively.
@@ -2248,10 +2248,10 @@ Navigation panel setup
     :default: true
 
     Enables Zero Configuration mode in which the user will be offered a choice to
-    create dbAdmin configuration storage in the current database
+    create nexadb configuration storage in the current database
     or use the existing one, if already present.
 
-    This setting has no effect if the dbAdmin configuration storage database
+    This setting has no effect if the nexadb configuration storage database
     is properly created and the related configuration directives (such as
     :config:option:`$cfg['Servers'][$i]['pmadb']` and so on) are configured.
 
@@ -2268,7 +2268,7 @@ Navigation panel setup
     :type: boolean
     :default: true
 
-    Defines whether or not to display the dbAdmin logo at the top of
+    Defines whether or not to display the nexadb logo at the top of
     the navigation panel.
 
 .. config:option:: $cfg['NavigationLogoLink']
@@ -2290,7 +2290,7 @@ Navigation panel setup
 
     Whether to open the linked page in the main window (``main``) or in a
     new one (``new``). Note: use ``new`` if you are linking to
-    ``dbAdmin.net``.
+    ``nexadb.net``.
 
     To open the link in the main window you will need to add the value of :config:option:`$cfg['NavigationLogoLink']`
     to :config:option:`$cfg['CSPAllow']` because of the :term:`Content Security Policy` header.
@@ -2501,9 +2501,9 @@ Main panel
     :type: array
 
     Defines the minimum supported MySQL version. The default is chosen
-    by the dbAdmin team; however this directive was asked by a developer
+    by the nexadb team; however this directive was asked by a developer
     of the Plesk control panel to ease integration with older MySQL servers
-    (where most of the dbAdmin features work).
+    (where most of the nexadb features work).
 
 Database structure
 ------------------
@@ -2619,7 +2619,7 @@ Browse mode
     TIMESTAMP, ascending order else- by default.
 
     .. versionchanged:: 3.4.0
-        Since dbAdmin 3.4.0 the default value is ``'SMART'``.
+        Since nexadb 3.4.0 the default value is ``'SMART'``.
 
 .. config:option:: $cfg['DisplayBinaryAsHex']
 
@@ -2951,7 +2951,7 @@ Languages
 
     Defines the default language to use, if not browser-defined or user-
     defined. The corresponding language file needs to be in
-    ``locale/*code*/LC_MESSAGES/dbAdmin.mo``.
+    ``locale/*code*/LC_MESSAGES/nexadb.mo``.
 
 .. config:option:: $cfg['DefaultConnectionCollation']
 
@@ -2969,7 +2969,7 @@ Languages
     :default: not set
 
     Force language to use. The corresponding language file needs to be in
-    ``locale/*code*/LC_MESSAGES/dbAdmin.mo``.
+    ``locale/*code*/LC_MESSAGES/nexadb.mo``.
 
 .. config:option:: $cfg['FilterLanguages']
 
@@ -3032,7 +3032,7 @@ Web server settings
     Defines whether to use GZip output buffering for increased speed in
     :term:`HTTP` transfers. Set to
     true/false for enabling/disabling. When set to 'auto' (string),
-    dbAdmin tries to enable output buffering and will automatically
+    nexadb tries to enable output buffering and will automatically
     disable it if your browser has some problems with buffering. IE6 with
     a certain patch is known to cause data corruption when having enabled
     buffering.
@@ -3047,7 +3047,7 @@ Web server settings
     default empty, you need to fill in some trusted proxy servers if you
     want to use rules for IP addresses behind proxy.
 
-    The following example specifies that dbAdmin should trust a
+    The following example specifies that nexadb should trust a
     ``HTTP_X_FORWARDED_FOR`` (``X-Forwarded-For``) header coming from the proxy
     1.2.3.4:
 
@@ -3076,7 +3076,7 @@ Web server settings
     :default: true
 
     We normally check the permissions on the configuration file to ensure
-    it's not world writable. However, dbAdmin could be installed on a
+    it's not world writable. However, nexadb could be installed on a
     NTFS filesystem mounted on a non-Windows server, in which case the
     permissions seems wrong but in fact cannot be detected. In this case a
     sysadmin would set this parameter to ``false``.
@@ -3355,9 +3355,9 @@ Web server upload/save/import directories
 -----------------------------------------
 
 If PHP is running in safe mode, all directories must be owned by the same user
-as the owner of the dbAdmin scripts.
+as the owner of the nexadb scripts.
 
-If the directory where dbAdmin is installed is subject to an
+If the directory where nexadb is installed is subject to an
 ``open_basedir`` restriction, you need to create a temporary directory in some
 directory accessible by the PHP interpreter.
 
@@ -3375,7 +3375,7 @@ the files.
     :default: ``''``
 
     The name of the directory where :term:`SQL` files have been uploaded by
-    other means than dbAdmin (for example, FTP). Those files are available
+    other means than nexadb (for example, FTP). Those files are available
     under a drop-down box when you click the database or table name, then the
     Import tab.
 
@@ -3551,7 +3551,7 @@ Various display setting
     :type: integer
     :default: 50000
 
-    For InnoDB tables, determines for how large tables dbAdmin should
+    For InnoDB tables, determines for how large tables nexadb should
     get the exact row count using ``SELECT COUNT``. If the approximate row
     count as returned by ``SHOW TABLE STATUS`` is smaller than this value,
     ``SELECT COUNT`` will be used, otherwise the approximate count will be
@@ -3612,34 +3612,34 @@ Various display setting
     .. versionadded:: 3.4.0
 
     Activates in the user preferences a tab containing options for
-    developers of dbAdmin.
+    developers of nexadb.
 
 Page titles
 -----------
 
 The page title displayed by your browser's window or tab title bar can be customized. You can use :ref:`faq6_27`.
-The following four options allow customizing various parts of the dbAdmin interface. Note that the login page
+The following four options allow customizing various parts of the nexadb interface. Note that the login page
 title cannot be changed.
 
 .. config:option:: $cfg['TitleTable']
 
     :type: string
-    :default: ``'@HTTP_HOST@ / @VSERVER@ / @DATABASE@ / @TABLE@ | @dbAdmin@'``
+    :default: ``'@HTTP_HOST@ / @VSERVER@ / @DATABASE@ / @TABLE@ | @nexadb@'``
 
 .. config:option:: $cfg['TitleDatabase']
 
     :type: string
-    :default: ``'@HTTP_HOST@ / @VSERVER@ / @DATABASE@ | @dbAdmin@'``
+    :default: ``'@HTTP_HOST@ / @VSERVER@ / @DATABASE@ | @nexadb@'``
 
 .. config:option:: $cfg['TitleServer']
 
     :type: string
-    :default: ``'@HTTP_HOST@ / @VSERVER@ | @dbAdmin@'``
+    :default: ``'@HTTP_HOST@ / @VSERVER@ | @nexadb@'``
 
 .. config:option:: $cfg['TitleDefault']
 
     :type: string
-    :default: ``'@HTTP_HOST@ | @dbAdmin@'``
+    :default: ``'@HTTP_HOST@ | @nexadb@'``
 
 Theme manager settings
 ----------------------
@@ -3842,7 +3842,7 @@ Developer
 
     Sets the working environment.
 
-    This only needs to be changed when you are developing dbAdmin itself.
+    This only needs to be changed when you are developing nexadb itself.
     The ``development`` mode may display debug information in some places.
 
     Possible values are ``'production'`` or ``'development'``.
@@ -3895,13 +3895,13 @@ Developer
 Examples
 --------
 
-See following configuration snippets for typical setups of dbAdmin.
+See following configuration snippets for typical setups of nexadb.
 
 Basic example
 +++++++++++++
 
 Example configuration file, which can be copied to :file:`config.inc.php` to
-get some core configuration layout; it is distributed with dbAdmin as
+get some core configuration layout; it is distributed with nexadb as
 :file:`config.sample.inc.php`. Please note that it does not contain all
 configuration options, only the most frequently used ones.
 
@@ -3932,7 +3932,7 @@ This example uses :file:`examples/signon.php` to demonstrate usage of :ref:`auth
 Example for IP address limited autologin
 ++++++++++++++++++++++++++++++++++++++++
 
-If you want to automatically login when accessing dbAdmin locally while asking
+If you want to automatically login when accessing nexadb locally while asking
 for a password when accessing remotely, you can achieve it using following snippet:
 
 .. code-block:: php
@@ -4001,8 +4001,8 @@ these two. With verification you end up with error message like:
     With disabled verification your traffic is encrypted, but you're open to
     man in the middle attacks.
 
-To connect dbAdmin to Google Cloud SQL using SSL download the client and
-server certificates and tell dbAdmin to use them:
+To connect nexadb to Google Cloud SQL using SSL download the client and
+server certificates and tell nexadb to use them:
 
 .. code-block:: php
 
@@ -4034,8 +4034,8 @@ server certificates and tell dbAdmin to use them:
 Amazon RDS Aurora with SSL
 ++++++++++++++++++++++++++
 
-To connect dbAdmin to an Amazon RDS Aurora MySQL database instance using SSL,
-download the CA server certificate and tell dbAdmin to use it:
+To connect nexadb to an Amazon RDS Aurora MySQL database instance using SSL,
+download the CA server certificate and tell nexadb to use it:
 
 .. code-block:: php
 

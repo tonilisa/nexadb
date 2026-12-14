@@ -293,7 +293,7 @@ class OperationsController extends AbstractController
         if (! $relationParameters->hasAllFeatures() && $cfg['PmaNoRelation_DisableWarning'] == false) {
             $message = Message::notice(
                 __(
-                    'The dbAdmin configuration storage has been deactivated. %sFind out why%s.'
+                    'The nexadb configuration storage has been deactivated. %sFind out why%s.'
                 )
             );
             $message->addParamHtml(

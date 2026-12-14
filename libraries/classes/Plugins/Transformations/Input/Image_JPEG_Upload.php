@@ -1,6 +1,6 @@
 <?php
 /**
- * Image JPEG Upload Input Transformations plugin for dbAdmin
+ * Image JPEG Upload Input Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

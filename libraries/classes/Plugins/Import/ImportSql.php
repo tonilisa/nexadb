@@ -1,6 +1,6 @@
 <?php
 /**
- * SQL import plugin for dbAdmin
+ * SQL import plugin for nexadb
  */
 
 declare(strict_types=1);

@@ -51,7 +51,7 @@ class IpAllowDeny
      * Based on IP Pattern Matcher
      * Originally by J.Adams <jna@retina.net>
      * Found on <https://www.php.net/manual/en/function.ip2long.php>
-     * Modified for dbAdmin
+     * Modified for nexadb
      *
      * Matches:
      * xxx.xxx.xxx.xxx        (exact)
@@ -109,7 +109,7 @@ class IpAllowDeny
     /**
      * IPv6 matcher
      * CIDR section taken from https://stackoverflow.com/a/10086404
-     * Modified for dbAdmin
+     * Modified for nexadb
      *
      * Matches:
      * xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx

@@ -15,7 +15,7 @@
     "license": "GPL-2.0-only",
     "authors": [
         {
-            "name": "The dbAdmin Team",
+            "name": "The nexadb Team",
             "email": "developers@phpmyadmin.net",
             "homepage": "https://www.phpmyadmin.net/team/"
         }

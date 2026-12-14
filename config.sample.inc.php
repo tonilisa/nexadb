@@ -1,6 +1,6 @@
 <?php
 /**
- * dbAdmin sample configuration, you can use it as base for
+ * nexadb sample configuration, you can use it as base for
  * manual configuration. For easier setup you can use setup/
  *
  * All directives are explained in documentation in the doc/ folder
@@ -32,7 +32,7 @@ $cfg['Servers'][$i]['compress'] = false;
 $cfg['Servers'][$i]['AllowNoPassword'] = false;
 
 /**
- * dbAdmin configuration storage settings.
+ * nexadb configuration storage settings.
  */
 
 /* User used to manipulate with storage */
@@ -139,7 +139,7 @@ $cfg['SaveDir'] = '';
 
 /**
  * Whether or not to query the user before sending the error report to
- * the dbAdmin team when a JavaScript error occurs
+ * the nexadb team when a JavaScript error occurs
  *
  * Available options
  * ('ask' | 'always' | 'never')
@@ -148,7 +148,7 @@ $cfg['SaveDir'] = '';
 //$cfg['SendErrorReports'] = 'always';
 
 /**
- * 'URLQueryEncryption' defines whether dbAdmin will encrypt sensitive data from the URL query string.
+ * 'URLQueryEncryption' defines whether nexadb will encrypt sensitive data from the URL query string.
  * 'URLQueryEncryptionSecretKey' is a 32 bytes long secret key used to encrypt/decrypt the URL query string.
  */
 //$cfg['URLQueryEncryption'] = true;

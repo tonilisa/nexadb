@@ -29,7 +29,7 @@ class HomeController extends AbstractController
         // message handling
         Index::messagesBegin();
 
-        // Check dbAdmin version
+        // Check nexadb version
         if (isset($params['version_check'])) {
             Index::versionCheck();
         }

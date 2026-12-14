@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain Bool2Text Transformations plugin for dbAdmin
+ * Text Plain Bool2Text Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

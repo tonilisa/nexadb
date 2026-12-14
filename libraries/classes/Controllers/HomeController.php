@@ -98,7 +98,7 @@ class HomeController extends AbstractController
         if (isset($_SESSION['partial_logout'])) {
             $partialLogout = Message::success(__(
                 'You were logged out from one server, to logout completely '
-                . 'from dbAdmin, you need to logout from all servers.'
+                . 'from nexadb, you need to logout from all servers.'
             ))->getDisplay();
             unset($_SESSION['partial_logout']);
         }
@@ -198,7 +198,7 @@ class HomeController extends AbstractController
             $relationParameters = $relation->getRelationParameters();
             if (! $relationParameters->hasAllFeatures() && $cfg['PmaNoRelation_DisableWarning'] == false) {
                 $messageText = __(
-                    'The dbAdmin configuration storage is not completely '
+                    'The nexadb configuration storage is not completely '
                     . 'configured, some extended features have been deactivated. '
                     . '%sFind out why%s. '
                 );
@@ -245,8 +245,8 @@ class HomeController extends AbstractController
             'web_server' => $webServer,
             'show_php_info' => $cfg['ShowPhpInfo'],
             'is_version_checked' => $cfg['VersionCheck'],
-            'dbAdmin_version' => Version::VERSION,
-            'dbAdmin_major_version' => Version::SERIES,
+            'nexadb_version' => Version::VERSION,
+            'nexadb_major_version' => Version::SERIES,
             'config_storage_message' => $configStorageMessage ?? '',
             'has_theme_manager' => $cfg['ThemeManager'],
             'themes' => $this->themeManager->getThemesArray(),
@@ -271,8 +271,8 @@ class HomeController extends AbstractController
                         'Your PHP parameter [a@https://www.php.net/manual/en/session.' .
                         'configuration.php#ini.session.gc-maxlifetime@_blank]session.' .
                         'gc_maxlifetime[/a] is lower than cookie validity configured ' .
-                        'in dbAdmin, because of this, your login might expire sooner ' .
-                        'than configured in dbAdmin.'
+                        'in nexadb, because of this, your login might expire sooner ' .
+                        'than configured in nexadb.'
                     ),
                     'severity' => 'warning',
                 ];
@@ -286,8 +286,8 @@ class HomeController extends AbstractController
             $this->errors[] = [
                 'message' => __(
                     'Login cookie store is lower than cookie validity configured in ' .
-                    'dbAdmin, because of this, your login will expire sooner than ' .
-                    'configured in dbAdmin.'
+                    'nexadb, because of this, your login will expire sooner than ' .
+                    'configured in nexadb.'
                 ),
                 'severity' => 'warning',
             ];
@@ -355,8 +355,8 @@ class HomeController extends AbstractController
             $this->errors[] = [
                 'message' => __(
                     'Directory [code]config[/code], which is used by the setup script, ' .
-                    'still exists in your dbAdmin directory. It is strongly ' .
-                    'recommended to remove it once dbAdmin has been configured. ' .
+                    'still exists in your nexadb directory. It is strongly ' .
+                    'recommended to remove it once nexadb has been configured. ' .
                     'Otherwise the security of your server may be compromised by ' .
                     'unauthorized people downloading your configuration.'
                 ),
@@ -390,7 +390,7 @@ class HomeController extends AbstractController
                 'message' => sprintf(
                     __(
                         'The $cfg[\'TempDir\'] (%s) is not accessible. ' .
-                        'dbAdmin is not able to cache templates and will ' .
+                        'nexadb is not able to cache templates and will ' .
                         'be slow because of this.'
                     ),
                     $this->config->get('TempDir')
@@ -407,7 +407,7 @@ class HomeController extends AbstractController
             $this->errors[] = [
                 'message' => __(
                     'The [code]HTTP_HOST[/code] variable is missing,'
-                    . ' which might cause dbAdmin to not work properly.'
+                    . ' which might cause nexadb to not work properly.'
                     . ' Please refer to [doc@faq1-46]documentation[/doc] for possible issues.'
                 ),
                 'severity' => 'warning',
@@ -462,7 +462,7 @@ class HomeController extends AbstractController
             $this->errors[] = [
                 'message' => __(
                     'The mbstring PHP extension was not found and you seem to be using'
-                    . ' a multibyte charset. Without the mbstring extension dbAdmin'
+                    . ' a multibyte charset. Without the mbstring extension nexadb'
                     . ' is unable to split strings correctly and it may result in'
                     . ' unexpected results.'
                 ),

@@ -70,7 +70,7 @@ class __TwigTemplate_64e81a950ded2a6e176121bde0e3c3cbb66355e4379a9b82cd368764543
                 yield "            <div class=\"card mt-4\">
               <div class=\"card-header\">
                 ";
-yield _gettext("dbAdmin Demo Server");
+yield _gettext("nexadb Demo Server");
                 // line 19
                 yield "              </div>
               <div class=\"card-body\">
@@ -552,7 +552,7 @@ yield _gettext("Show PHP information");
         yield "
           <div class=\"card mt-4\">
             <div class=\"card-header\">
-              dbAdmin
+              nexadb
             </div>
             <ul class=\"list-group list-group-flush\">
               <li id=\"li_pma_version\" class=\"list-group-item";
@@ -563,7 +563,7 @@ yield _gettext("Show PHP information");
 yield _gettext("Version information:");
         // line 242
         yield "                <span class=\"version\">";
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["dbAdmin_version"] ?? null), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["nexadb_version"] ?? null), "html", null, true);
         yield "</span>
               </li>
               <li class=\"list-group-item\">
@@ -678,7 +678,7 @@ yield _gettext("License");
       <div class=\"modal-content\">
         <div class=\"modal-header\">
           <h5 class=\"modal-title\" id=\"themesModalLabel\">";
-yield _gettext("dbAdmin Themes");
+yield _gettext("nexadb Themes");
             // line 297
             yield "</h5>
           <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"modal\" aria-label=\"";
@@ -751,6 +751,6 @@ yield _gettext("Get more themes!");
 
     public function getSourceContext()
     {
-        return new Source("", "home/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\home\\index.twig");
+        return new Source("", "home/index.twig", "C:\\xampp\\nexadb\\templates\\home\\index.twig");
     }
 }

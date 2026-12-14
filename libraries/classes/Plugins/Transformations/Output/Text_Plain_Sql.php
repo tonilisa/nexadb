@@ -1,6 +1,6 @@
 <?php
 /**
- * Text Plain SQL Transformations plugin for dbAdmin
+ * Text Plain SQL Transformations plugin for nexadb
  */
 
 declare(strict_types=1);

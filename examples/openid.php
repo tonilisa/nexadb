@@ -1,15 +1,15 @@
 <?php
 /**
- * Single signon for dbAdmin using OpenID
+ * Single signon for nexadb using OpenID
  *
- * This is just example how to use single signon with dbAdmin, it is
+ * This is just example how to use single signon with nexadb, it is
  * not intended to be perfect code and look, only shows how you can
  * integrate this functionality in your application.
  *
  * It uses OpenID pear package, see https://pear.php.net/package/OpenID
  *
  * User first authenticates using OpenID and based on content of $AUTH_MAP
- * the login information is passed to dbAdmin in session data.
+ * the login information is passed to nexadb in session data.
  */
 
 declare(strict_types=1);
@@ -18,7 +18,7 @@ if (false === @include_once 'OpenID/RelyingParty.php') {
     exit;
 }
 
-/* Change this to true if using dbAdmin over https */
+/* Change this to true if using nexadb over https */
 $secure_cookie = false;
 
 /**
@@ -49,7 +49,7 @@ function Show_page($contents): void
 <link rel="icon" href="../favicon.ico" type="image/x-icon">
 <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
-<title>dbAdmin OpenID signon example</title>
+<title>nexadb OpenID signon example</title>
 </head>
 <body>';
 
@@ -102,7 +102,7 @@ if ($returnTo[strlen($returnTo) - 1] !== '/') {
 $returnTo .= 'openid.php';
 
 /* Display form */
-if ((! count($_GET) && ! count($_POST)) || isset($_GET['dbAdmin'])) {
+if ((! count($_GET) && ! count($_POST)) || isset($_GET['nexadb'])) {
     /* Show simple form */
     $content = '<form action="openid.php" method="post">
 OpenID: <input type="text" name="identifier"><br>
@@ -167,5 +167,5 @@ $_SESSION['PMA_single_signon_user'] = $AUTH_MAP[$id]['user'];
 $_SESSION['PMA_single_signon_password'] = $AUTH_MAP[$id]['password'];
 $_SESSION['PMA_single_signon_HMAC_secret'] = hash('sha1', uniqid(strval(random_int(0, mt_getrandmax())), true));
 session_write_close();
-/* Redirect to dbAdmin (should use absolute URL here!) */
+/* Redirect to nexadb (should use absolute URL here!) */
 header('Location: ../index.php');

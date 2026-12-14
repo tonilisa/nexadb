@@ -658,7 +658,7 @@ interface DbalInterface
     public function getKillQuery(int $process): string;
 
     /**
-     * Get the dbAdmin database manager
+     * Get the nexadb database manager
      */
     public function getSystemDatabase(): SystemDatabase;
 

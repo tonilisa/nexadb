@@ -1,6 +1,6 @@
 <?php
 /**
- * MediaWiki import plugin for dbAdmin
+ * MediaWiki import plugin for nexadb
  */
 
 declare(strict_types=1);

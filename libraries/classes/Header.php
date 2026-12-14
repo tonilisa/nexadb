@@ -559,7 +559,7 @@ class Header
                     Util::expandUserString($tempTitle)
                 );
             } else {
-                $this->title = 'dbAdmin';
+                $this->title = 'nexadb';
             }
         }
 
@@ -655,7 +655,7 @@ class Header
     }
 
     /**
-     * Returns the dbAdmin version to be appended to the url to avoid caching
+     * Returns the nexadb version to be appended to the url to avoid caching
      * between versions
      *
      * @return string urlencoded pma version as a parameter

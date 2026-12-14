@@ -20,7 +20,7 @@ if (PHP_VERSION_ID < 70205) {
 }
 
 // phpcs:disable PSR1.Files.SideEffects
-define('dbAdmin', true);
+define('nexadb', true);
 // phpcs:enable
 
 require_once ROOT_PATH . 'libraries/constants.php';

@@ -22,7 +22,7 @@ final class FixPoTwigCommand extends Command
     /** @var string|null */
     protected static $defaultName = 'fix-po-twig';
 
-    private const POT_FILE = ROOT_PATH . 'po/dbAdmin.pot';
+    private const POT_FILE = ROOT_PATH . 'po/nexadb.pot';
     private const REPLACE_FILE = ROOT_PATH . 'twig-templates/replace.json';
 
     protected function configure(): void

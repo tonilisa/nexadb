@@ -1,6 +1,6 @@
 <?php
 /**
- * This example configuration shows how to configure dbAdmin for
+ * This example configuration shows how to configure nexadb for
  * many hosts that all have identical configuration otherwise. To add
  * a new host, just drop it into $hosts below. Contributed by
  * Matthew Hawkins.

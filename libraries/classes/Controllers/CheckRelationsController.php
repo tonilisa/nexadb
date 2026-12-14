@@ -12,7 +12,7 @@ use PhpMyAdmin\Template;
 use const SQL_DIR;
 
 /**
- * Displays status of dbAdmin configuration storage
+ * Displays status of nexadb configuration storage
  */
 class CheckRelationsController extends AbstractController
 {
