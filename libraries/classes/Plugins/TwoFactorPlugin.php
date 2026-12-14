@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins;
+namespace nexadb\Plugins;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\TwoFactor;
+use nexadb\Core;
+use nexadb\Message;
+use nexadb\Template;
+use nexadb\TwoFactor;
 
 use function __;
 use function is_array;

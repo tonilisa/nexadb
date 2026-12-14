@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\Database\Triggers;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\DbTableExists;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Database\Triggers;
+use nexadb\DatabaseInterface;
+use nexadb\DbTableExists;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function in_array;
 use function strlen;

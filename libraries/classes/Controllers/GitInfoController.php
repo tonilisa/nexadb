@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\Git;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\Config;
+use nexadb\Git;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Util;
 
 use function strtotime;
 

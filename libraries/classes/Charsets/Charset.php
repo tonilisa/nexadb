@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Charsets;
+namespace nexadb\Charsets;
 
 /**
  * Value object class for a character set

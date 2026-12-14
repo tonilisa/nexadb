@@ -1001,17 +1001,17 @@
             "install-path": "../paragonie/sodium_compat"
         },
         {
-            "name": "phpmyadmin/motranslator",
+            "name": "nexadb/motranslator",
             "version": "5.4.0",
             "version_normalized": "5.4.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/phpmyadmin/motranslator.git",
+                "url": "https://github.com/nexadb/motranslator.git",
                 "reference": "6aca7c750ce27328c56b8d66f9883e9ec7357a0e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpmyadmin/motranslator/zipball/6aca7c750ce27328c56b8d66f9883e9ec7357a0e",
+                "url": "https://api.github.com/repos/nexadb/motranslator/zipball/6aca7c750ce27328c56b8d66f9883e9ec7357a0e",
                 "reference": "6aca7c750ce27328c56b8d66f9883e9ec7357a0e",
                 "shasum": ""
             },
@@ -1020,7 +1020,7 @@
                 "symfony/expression-language": "^5.0 || ^6.0 || ^7.0"
             },
             "require-dev": {
-                "phpmyadmin/coding-standard": "^3.0.0",
+                "nexadb/coding-standard": "^3.0.0",
                 "phpstan/extension-installer": "^1.4",
                 "phpstan/phpstan": "^1.12",
                 "phpstan/phpstan-deprecation-rules": "^1.2",
@@ -1036,7 +1036,7 @@
             "installation-source": "dist",
             "autoload": {
                 "psr-4": {
-                    "PhpMyAdmin\\MoTranslator\\": "src"
+                    "nexadb\\MoTranslator\\": "src"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -1045,13 +1045,13 @@
             ],
             "authors": [
                 {
-                    "name": "The phpMyAdmin Team",
-                    "email": "developers@phpmyadmin.net",
-                    "homepage": "https://www.phpmyadmin.net/team/"
+                    "name": "The nexadb Team",
+                    "email": "developers@nexadb.net",
+                    "homepage": "https://www.nexadb.net/team/"
                 }
             ],
             "description": "Translation API for PHP using Gettext MO files",
-            "homepage": "https://github.com/phpmyadmin/motranslator",
+            "homepage": "https://github.com/nexadb/motranslator",
             "keywords": [
                 "gettext",
                 "i18n",
@@ -1059,23 +1059,23 @@
                 "translator"
             ],
             "support": {
-                "issues": "https://github.com/phpmyadmin/motranslator/issues",
-                "source": "https://github.com/phpmyadmin/motranslator"
+                "issues": "https://github.com/nexadb/motranslator/issues",
+                "source": "https://github.com/nexadb/motranslator"
             },
-            "install-path": "../phpmyadmin/motranslator"
+            "install-path": "../nexadb/motranslator"
         },
         {
-            "name": "phpmyadmin/shapefile",
+            "name": "nexadb/shapefile",
             "version": "3.0.2",
             "version_normalized": "3.0.2.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/phpmyadmin/shapefile.git",
+                "url": "https://github.com/nexadb/shapefile.git",
                 "reference": "c8240ec25d04c8d03ca83ab7eed7aec165b57a1e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpmyadmin/shapefile/zipball/c8240ec25d04c8d03ca83ab7eed7aec165b57a1e",
+                "url": "https://api.github.com/repos/nexadb/shapefile/zipball/c8240ec25d04c8d03ca83ab7eed7aec165b57a1e",
                 "reference": "c8240ec25d04c8d03ca83ab7eed7aec165b57a1e",
                 "shasum": ""
             },
@@ -1083,7 +1083,7 @@
                 "php": "^7.1 || ^8.0"
             },
             "require-dev": {
-                "phpmyadmin/coding-standard": "^3.0.0",
+                "nexadb/coding-standard": "^3.0.0",
                 "phpstan/phpstan": "^1.4.10",
                 "phpstan/phpstan-phpunit": "^1.0",
                 "phpunit/phpunit": "^7.5 || ^8.5 || ^9.6 || ^10.3"
@@ -1096,7 +1096,7 @@
             "installation-source": "dist",
             "autoload": {
                 "psr-4": {
-                    "PhpMyAdmin\\ShapeFile\\": "src"
+                    "nexadb\\ShapeFile\\": "src"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -1105,13 +1105,13 @@
             ],
             "authors": [
                 {
-                    "name": "The phpMyAdmin Team",
-                    "email": "developers@phpmyadmin.net",
-                    "homepage": "https://www.phpmyadmin.net/team/"
+                    "name": "The nexadb Team",
+                    "email": "developers@nexadb.net",
+                    "homepage": "https://www.nexadb.net/team/"
                 }
             ],
             "description": "ESRI ShapeFile library for PHP",
-            "homepage": "https://github.com/phpmyadmin/shapefile",
+            "homepage": "https://github.com/nexadb/shapefile",
             "keywords": [
                 "ESRI",
                 "Shapefile",
@@ -1122,23 +1122,23 @@
                 "shp"
             ],
             "support": {
-                "issues": "https://github.com/phpmyadmin/shapefile/issues",
-                "source": "https://github.com/phpmyadmin/shapefile"
+                "issues": "https://github.com/nexadb/shapefile/issues",
+                "source": "https://github.com/nexadb/shapefile"
             },
-            "install-path": "../phpmyadmin/shapefile"
+            "install-path": "../nexadb/shapefile"
         },
         {
-            "name": "phpmyadmin/sql-parser",
+            "name": "nexadb/sql-parser",
             "version": "5.11.1",
             "version_normalized": "5.11.1.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/phpmyadmin/sql-parser.git",
+                "url": "https://github.com/nexadb/sql-parser.git",
                 "reference": "1b70d03526df92bd1e170e2670b7d3510e1b722b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpmyadmin/sql-parser/zipball/1b70d03526df92bd1e170e2670b7d3510e1b722b",
+                "url": "https://api.github.com/repos/nexadb/sql-parser/zipball/1b70d03526df92bd1e170e2670b7d3510e1b722b",
                 "reference": "1b70d03526df92bd1e170e2670b7d3510e1b722b",
                 "shasum": ""
             },
@@ -1148,12 +1148,12 @@
                 "symfony/polyfill-php80": "^1.16"
             },
             "conflict": {
-                "phpmyadmin/motranslator": "<3.0"
+                "nexadb/motranslator": "<3.0"
             },
             "require-dev": {
                 "phpbench/phpbench": "^1.1",
-                "phpmyadmin/coding-standard": "^3.0",
-                "phpmyadmin/motranslator": "^4.0 || ^5.0",
+                "nexadb/coding-standard": "^3.0",
+                "nexadb/motranslator": "^4.0 || ^5.0",
                 "phpstan/extension-installer": "^1.4",
                 "phpstan/phpstan": "^1.12",
                 "phpstan/phpstan-deprecation-rules": "^1.2",
@@ -1166,7 +1166,7 @@
             },
             "suggest": {
                 "ext-mbstring": "For best performance",
-                "phpmyadmin/motranslator": "Translate messages to your favorite locale"
+                "nexadb/motranslator": "Translate messages to your favorite locale"
             },
             "time": "2025-07-20T15:49:56+00:00",
             "bin": [
@@ -1179,7 +1179,7 @@
             "installation-source": "dist",
             "autoload": {
                 "psr-4": {
-                    "PhpMyAdmin\\SqlParser\\": "src"
+                    "nexadb\\SqlParser\\": "src"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -1188,13 +1188,13 @@
             ],
             "authors": [
                 {
-                    "name": "The phpMyAdmin Team",
-                    "email": "developers@phpmyadmin.net",
-                    "homepage": "https://www.phpmyadmin.net/team/"
+                    "name": "The nexadb Team",
+                    "email": "developers@nexadb.net",
+                    "homepage": "https://www.nexadb.net/team/"
                 }
             ],
             "description": "A validating SQL lexer and parser with a focus on MySQL dialect.",
-            "homepage": "https://github.com/phpmyadmin/sql-parser",
+            "homepage": "https://github.com/nexadb/sql-parser",
             "keywords": [
                 "analysis",
                 "lexer",
@@ -1208,29 +1208,29 @@
                 "sql tokenizer"
             ],
             "support": {
-                "issues": "https://github.com/phpmyadmin/sql-parser/issues",
-                "source": "https://github.com/phpmyadmin/sql-parser"
+                "issues": "https://github.com/nexadb/sql-parser/issues",
+                "source": "https://github.com/nexadb/sql-parser"
             },
             "funding": [
                 {
-                    "url": "https://www.phpmyadmin.net/donate/",
+                    "url": "https://www.nexadb.net/donate/",
                     "type": "other"
                 }
             ],
-            "install-path": "../phpmyadmin/sql-parser"
+            "install-path": "../nexadb/sql-parser"
         },
         {
-            "name": "phpmyadmin/twig-i18n-extension",
+            "name": "nexadb/twig-i18n-extension",
             "version": "4.1.5",
             "version_normalized": "4.1.5.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/phpmyadmin/twig-i18n-extension.git",
+                "url": "https://github.com/nexadb/twig-i18n-extension.git",
                 "reference": "6ba51d4f6fdc545f5fa3274ac30be628eba1583e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpmyadmin/twig-i18n-extension/zipball/6ba51d4f6fdc545f5fa3274ac30be628eba1583e",
+                "url": "https://api.github.com/repos/nexadb/twig-i18n-extension/zipball/6ba51d4f6fdc545f5fa3274ac30be628eba1583e",
                 "reference": "6ba51d4f6fdc545f5fa3274ac30be628eba1583e",
                 "shasum": ""
             },
@@ -1239,8 +1239,8 @@
                 "twig/twig": "^1.42.3 || ^2.0 || ^3.0"
             },
             "require-dev": {
-                "phpmyadmin/coding-standard": "^3.0.0",
-                "phpmyadmin/motranslator": "^5.2",
+                "nexadb/coding-standard": "^3.0.0",
+                "nexadb/motranslator": "^5.2",
                 "phpstan/phpstan": "^1.9.4",
                 "phpunit/phpunit": "^8.5 || ^9.6"
             },
@@ -1249,7 +1249,7 @@
             "installation-source": "dist",
             "autoload": {
                 "psr-4": {
-                    "PhpMyAdmin\\Twig\\Extensions\\": "src/"
+                    "nexadb\\Twig\\Extensions\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -1262,9 +1262,9 @@
                     "email": "fabien@symfony.com"
                 },
                 {
-                    "name": "The phpMyAdmin Team",
-                    "email": "developers@phpmyadmin.net",
-                    "homepage": "https://www.phpmyadmin.net/team/"
+                    "name": "The nexadb Team",
+                    "email": "developers@nexadb.net",
+                    "homepage": "https://www.nexadb.net/team/"
                 }
             ],
             "description": "Internationalization support for Twig via the gettext library",
@@ -1273,10 +1273,10 @@
                 "i18n"
             ],
             "support": {
-                "issues": "https://github.com/phpmyadmin/twig-i18n-extension/issues",
-                "source": "https://github.com/phpmyadmin/twig-i18n-extension"
+                "issues": "https://github.com/nexadb/twig-i18n-extension/issues",
+                "source": "https://github.com/nexadb/twig-i18n-extension"
             },
-            "install-path": "../phpmyadmin/twig-i18n-extension"
+            "install-path": "../nexadb/twig-i18n-extension"
         },
         {
             "name": "pragmarx/google2fa",

@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Import;
+namespace nexadb\Plugins\Import;
 
-use PhpMyAdmin\File;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins\ImportPlugin;
-use PhpMyAdmin\Properties\Plugins\ImportPluginProperties;
+use nexadb\File;
+use nexadb\Message;
+use nexadb\Plugins\ImportPlugin;
+use nexadb\Properties\Plugins\ImportPluginProperties;
 
 use function __;
 use function count;

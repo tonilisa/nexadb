@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Import;
+namespace nexadb\Plugins\Import;
 
-use PhpMyAdmin\Plugins\ImportPlugin;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup;
-use PhpMyAdmin\Properties\Options\Items\BoolPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\TextPropertyItem;
+use nexadb\Plugins\ImportPlugin;
+use nexadb\Properties\Options\Groups\OptionsPropertyMainGroup;
+use nexadb\Properties\Options\Items\BoolPropertyItem;
+use nexadb\Properties\Options\Items\TextPropertyItem;
 
 use function __;
 

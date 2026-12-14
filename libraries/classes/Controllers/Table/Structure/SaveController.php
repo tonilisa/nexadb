@@ -2,22 +2,22 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table\Structure;
+namespace nexadb\Controllers\Table\Structure;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Controllers\Table\AbstractController;
-use PhpMyAdmin\Controllers\Table\StructureController;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Controllers\Table\AbstractController;
+use nexadb\Controllers\Table\StructureController;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Index;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Table;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function count;

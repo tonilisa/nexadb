@@ -2,19 +2,19 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Table;
+namespace nexadb\Table;
 
-use PhpMyAdmin\Charsets;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Partitioning\Partition;
-use PhpMyAdmin\Partitioning\TablePartitionDefinition;
-use PhpMyAdmin\Query\Compatibility;
-use PhpMyAdmin\StorageEngine;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Charsets;
+use nexadb\ConfigStorage\Relation;
+use nexadb\DatabaseInterface;
+use nexadb\Partitioning\Partition;
+use nexadb\Partitioning\TablePartitionDefinition;
+use nexadb\Query\Compatibility;
+use nexadb\StorageEngine;
+use nexadb\Table;
+use nexadb\Transformations;
+use nexadb\Url;
+use nexadb\Util;
 
 use function array_keys;
 use function array_merge;

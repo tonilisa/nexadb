@@ -381,7 +381,7 @@ var makeGrid = function (t, enableResize, enableReorder, enableVisib, enableGrid
             if ($(g.t).is('.ajax')) {   // only send preferences if ajax class
                 if (typeof g.db !== 'string' && typeof g.table !== 'string') {
                     // The server has nothing to do with it
-                    // Issue: https://github.com/phpmyadmin/phpmyadmin/issues/15658
+                    // Issue: https://github.com/nexadb/nexadb/issues/15658
                     return;
                 }
                 var postParams = {

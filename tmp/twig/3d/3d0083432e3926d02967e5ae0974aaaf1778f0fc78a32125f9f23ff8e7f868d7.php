@@ -72,6 +72,6 @@ class __TwigTemplate_4e8baefd34cb183b41510cf3751689099263446a59bcd7798b14ade31b3
 
     public function getSourceContext()
     {
-        return new Source("", "login/footer.twig", "C:\\xampp\\phpMyAdmin\\templates\\login\\footer.twig");
+        return new Source("", "login/footer.twig", "C:\\xampp\\nexadb\\templates\\login\\footer.twig");
     }
 }

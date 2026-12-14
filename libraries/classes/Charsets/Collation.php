@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Charsets;
+namespace nexadb\Charsets;
 
 use function __;
 use function _pgettext;

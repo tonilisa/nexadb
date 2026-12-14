@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use Exception;
 use TCPDF;

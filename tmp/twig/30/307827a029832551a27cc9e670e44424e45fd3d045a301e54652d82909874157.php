@@ -45,7 +45,7 @@ yield _gettext("Git revision:");
         if (($context["is_remote_commit"] ?? null)) {
             // line 5
             yield "    <a href=\"";
-            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Core::linkURL(Twig\Extension\CoreExtension::sprintf("https://github.com/phpmyadmin/phpmyadmin/commit/%s", $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["hash"] ?? null)))), "html", null, true);
+            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL(Twig\Extension\CoreExtension::sprintf("https://github.com/nexadb/nexadb/commit/%s", $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["hash"] ?? null)))), "html", null, true);
             yield "\" rel=\"noopener noreferrer\" target=\"_blank\">
       <strong title=\"";
             // line 6
@@ -78,7 +78,7 @@ yield _gettext("no branch");
 ($context["is_remote_branch"] ?? null)) {
             // line 15
             yield "    ";
-            yield Twig\Extension\CoreExtension::sprintf(_gettext("from %s branch"), Twig\Extension\CoreExtension::sprintf("<a href=\"%s\" rel=\"noopener noreferrer\" target=\"_blank\">%s</a>", PhpMyAdmin\Core::linkURL(Twig\Extension\CoreExtension::sprintf("https://github.com/phpmyadmin/phpmyadmin/tree/%s", $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(            // line 17
+            yield Twig\Extension\CoreExtension::sprintf(_gettext("from %s branch"), Twig\Extension\CoreExtension::sprintf("<a href=\"%s\" rel=\"noopener noreferrer\" target=\"_blank\">%s</a>", nexadb\Core::linkURL(Twig\Extension\CoreExtension::sprintf("https://github.com/nexadb/nexadb/tree/%s", $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(            // line 17
 ($context["branch"] ?? null)))), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(            // line 18
 ($context["branch"] ?? null))));
             // line 20
@@ -143,6 +143,6 @@ yield _gettext("no branch");
 
     public function getSourceContext()
     {
-        return new Source("", "home/git_info.twig", "C:\\xampp\\phpMyAdmin\\templates\\home\\git_info.twig");
+        return new Source("", "home/git_info.twig", "C:\\xampp\\nexadb\\templates\\home\\git_info.twig");
     }
 }

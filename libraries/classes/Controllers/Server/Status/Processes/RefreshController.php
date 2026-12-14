@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server\Status\Processes;
+namespace nexadb\Controllers\Server\Status\Processes;
 
-use PhpMyAdmin\Controllers\Server\Status\AbstractController;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Status\Data;
-use PhpMyAdmin\Server\Status\Processes;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\Server\Status\AbstractController;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Status\Data;
+use nexadb\Server\Status\Processes;
+use nexadb\Template;
 
 final class RefreshController extends AbstractController
 {

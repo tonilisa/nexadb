@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\Core;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
 
 use function __;
 use function strlen;
@@ -95,7 +95,8 @@ abstract class AbstractController
      */
     protected function redirect(string $route, array $params = []): void
     {
-        $uri = './index.php?route=' . $route . Url::getCommonRaw($params, '&');
+        //$uri = './index.php?route=' . $route . Url::getCommonRaw($params, '&');
+        $uri = './?route=' . $route . Url::getCommonRaw($params, '&');
         Core::sendHeaderLocation($uri);
     }
 }

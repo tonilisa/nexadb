@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use function __;
 use function is_scalar;

@@ -5,19 +5,19 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Setup;
+namespace nexadb\Setup;
 
-use PhpMyAdmin\Config\FormDisplay;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\Config\FormDisplay;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
 
 use function in_array;
 use function is_numeric;
 use function is_string;
 
 /**
- * PhpMyAdmin\Setup\FormProcessing class
+ * nexadb\Setup\FormProcessing class
  */
 class FormProcessing
 {

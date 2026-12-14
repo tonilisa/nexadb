@@ -2,22 +2,22 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Sql;
+namespace nexadb\Controllers\Sql;
 
-use PhpMyAdmin\Bookmark;
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\Config\PageSettings;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ParseAnalyze;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Sql;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Bookmark;
+use nexadb\CheckUserPrivileges;
+use nexadb\Config\PageSettings;
+use nexadb\Controllers\AbstractController;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Message;
+use nexadb\ParseAnalyze;
+use nexadb\ResponseRenderer;
+use nexadb\Sql;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function mb_strpos;

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Transformation;
+namespace nexadb\Controllers\Transformation;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
+use nexadb\Controllers\AbstractController;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Transformations;
 
 use function array_keys;
 

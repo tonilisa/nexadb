@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Features\SavedQueryByExampleSearchesFeature;
+use nexadb\ConfigStorage\Features\SavedQueryByExampleSearchesFeature;
 
 use function __;
 use function count;

@@ -8,18 +8,18 @@
 // 2. Include Bootstrap
 @import "vendors/bootstrap";
 
-// 3. Include "phpMyAdmin" base code
+// 3. Include "nexadb" base code
 @import "base/root";
 @import "base/reboot";
 @import "base/common";
 @import "base/polish";
 
-// 4. Include "phpMyAdmin" layout code
+// 4. Include "nexadb" layout code
 @import "layout/navigation";
 @import "layout/forms";
 @import "layout/console";
 
-// 5. Include "phpMyAdmin" components code
+// 5. Include "nexadb" components code
 @import "components/tables";
 @import "components/buttons";
 @import "components/icons";
@@ -30,7 +30,7 @@
 @import "components/modal";
 @import "components/text";
 
-// 6. Include "phpMyAdmin" modules code
+// 6. Include "nexadb" modules code
 @import "modules/ui-custom";
 @import "modules/enum-editor";
 @import "modules/gis";
@@ -38,7 +38,7 @@
 @import "modules/codemirror";
 @import "modules/jqplot";
 
-// 7. Include "phpMyAdmin" pages/specific code
+// 7. Include "nexadb" pages/specific code
 @import "pages/settings";
 @import "pages/print";
 

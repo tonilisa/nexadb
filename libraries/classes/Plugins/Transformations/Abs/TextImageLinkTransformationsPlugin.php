@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Abs;
+namespace nexadb\Plugins\Transformations\Abs;
 
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Plugins\TransformationsPlugin;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\Template;
+use nexadb\FieldMetadata;
+use nexadb\Plugins\TransformationsPlugin;
+use nexadb\Sanitize;
+use nexadb\Template;
 
 use function __;
 use function htmlspecialchars;

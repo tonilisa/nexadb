@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server\Status\Monitor;
+namespace nexadb\Controllers\Server\Status\Monitor;
 
-use PhpMyAdmin\Controllers\Server\Status\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Status\Data;
-use PhpMyAdmin\Server\Status\Monitor;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\Controllers\Server\Status\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Status\Data;
+use nexadb\Server\Status\Monitor;
+use nexadb\Template;
+use nexadb\Url;
 
 final class ChartingDataController extends AbstractController
 {

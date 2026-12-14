@@ -90,12 +90,12 @@ class __TwigTemplate_28524e0899276a51586c57539004eac6017cd48ade195ac6cdd9b6a392f
         <div id=\"navipanellinks\">
           <a href=\"";
             // line 25
-            yield PhpMyAdmin\Url::getFromRoute("/");
+            yield nexadb\Url::getFromRoute("/");
             yield "\" title=\"";
 yield _gettext("Home");
             yield "\">";
             // line 26
-            yield PhpMyAdmin\Html\Generator::getImage("b_home", _gettext("Home"));
+            yield nexadb\Html\Generator::getImage("b_home", _gettext("Home"));
             // line 27
             yield "</a>
 
@@ -104,12 +104,12 @@ yield _gettext("Home");
             if ((($context["server"] ?? null) != 0)) {
                 // line 30
                 yield "            <a class=\"logout disableAjax\" href=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/logout");
+                yield nexadb\Url::getFromRoute("/logout");
                 yield "\" title=\"";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((((($context["auth_type"] ?? null) == "config")) ? (_gettext("Empty session data")) : (_gettext("Log out"))), "html", null, true);
                 yield "\">";
                 // line 31
-                yield PhpMyAdmin\Html\Generator::getImage("s_loggoff", (((($context["auth_type"] ?? null) == "config")) ? (_gettext("Empty session data")) : (_gettext("Log out"))));
+                yield nexadb\Html\Generator::getImage("s_loggoff", (((($context["auth_type"] ?? null) == "config")) ? (_gettext("Empty session data")) : (_gettext("Log out"))));
                 // line 32
                 yield "</a>
           ";
@@ -118,23 +118,23 @@ yield _gettext("Home");
             yield "
           <a href=\"";
             // line 35
-            yield PhpMyAdmin\Html\MySQLDocumentation::getDocumentationLink("index");
+            yield nexadb\Html\MySQLDocumentation::getDocumentationLink("index");
             yield "\" title=\"";
 yield _gettext("nexadb documentation");
             yield "\" target=\"_blank\" rel=\"noopener noreferrer\">";
             // line 36
-            yield PhpMyAdmin\Html\Generator::getImage("b_docs", _gettext("nexadb documentation"));
+            yield nexadb\Html\Generator::getImage("b_docs", _gettext("nexadb documentation"));
             // line 37
             yield "</a>
 
           <a href=\"";
             // line 39
-            yield PhpMyAdmin\Util::getdocuURL(($context["is_mariadb"] ?? null));
+            yield nexadb\Util::getdocuURL(($context["is_mariadb"] ?? null));
             yield "\" title=\"";
             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(((($context["is_mariadb"] ?? null)) ? (_gettext("MariaDB Documentation")) : (_gettext("MySQL Documentation"))), "html", null, true);
             yield "\" target=\"_blank\" rel=\"noopener noreferrer\">";
             // line 40
-            yield PhpMyAdmin\Html\Generator::getImage("b_sqlhelp", ((($context["is_mariadb"] ?? null)) ? (_gettext("MariaDB Documentation")) : (_gettext("MySQL Documentation"))));
+            yield nexadb\Html\Generator::getImage("b_sqlhelp", ((($context["is_mariadb"] ?? null)) ? (_gettext("MariaDB Documentation")) : (_gettext("MySQL Documentation"))));
             // line 41
             yield "</a>
 
@@ -145,7 +145,7 @@ yield _gettext("nexadb documentation");
 yield _gettext("Navigation panel settings");
             yield "\">";
             // line 44
-            yield PhpMyAdmin\Html\Generator::getImage("s_cog", _gettext("Navigation panel settings"));
+            yield nexadb\Html\Generator::getImage("s_cog", _gettext("Navigation panel settings"));
             // line 45
             yield "</a>
 
@@ -154,7 +154,7 @@ yield _gettext("Reload navigation panel");
             // line 47
             yield "\">";
             // line 48
-            yield PhpMyAdmin\Html\Generator::getImage("s_reload", _gettext("Reload navigation panel"));
+            yield nexadb\Html\Generator::getImage("s_reload", _gettext("Reload navigation panel"));
             // line 49
             yield "</a>
         </div>
@@ -175,7 +175,7 @@ yield _gettext("Reload navigation panel");
             yield "
         ";
             // line 58
-            yield PhpMyAdmin\Html\Generator::getImage("ajax_clock_small", _gettext("Loading…"), ["style" => "visibility: hidden; display:none", "class" => "throbber"]);
+            yield nexadb\Html\Generator::getImage("ajax_clock_small", _gettext("Loading…"), ["style" => "visibility: hidden; display:none", "class" => "throbber"]);
             // line 61
             yield "
       </div>

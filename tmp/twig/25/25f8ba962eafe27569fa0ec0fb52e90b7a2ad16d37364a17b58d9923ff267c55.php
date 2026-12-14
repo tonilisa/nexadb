@@ -36,16 +36,16 @@ class __TwigTemplate_6d712895c31e73c3c183b9faa8e756701ba20765bc7fe69675153d6e710
         $macros = $this->macros;
         // line 1
         yield "<a href=\"";
-        yield PhpMyAdmin\Url::getFromRoute("/table/tracking", ["table" => ($context["table"] ?? null), "db" => ($context["db"] ?? null)]);
+        yield nexadb\Url::getFromRoute("/table/tracking", ["table" => ($context["table"] ?? null), "db" => ($context["db"] ?? null)]);
         yield "\">
     ";
         // line 2
         if (($context["is_tracked"] ?? null)) {
             // line 3
-            yield PhpMyAdmin\Html\Generator::getImage("eye", _gettext("Tracking is active."));
+            yield nexadb\Html\Generator::getImage("eye", _gettext("Tracking is active."));
         } else {
             // line 5
-            yield PhpMyAdmin\Html\Generator::getImage("eye_grey", _gettext("Tracking is not active."));
+            yield nexadb\Html\Generator::getImage("eye_grey", _gettext("Tracking is not active."));
         }
         // line 7
         yield "</a>
@@ -79,6 +79,6 @@ class __TwigTemplate_6d712895c31e73c3c183b9faa8e756701ba20765bc7fe69675153d6e710
 
     public function getSourceContext()
     {
-        return new Source("", "database/structure/tracking_icon.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\structure\\tracking_icon.twig");
+        return new Source("", "database/structure/tracking_icon.twig", "C:\\xampp\\nexadb\\templates\\database\\structure\\tracking_icon.twig");
     }
 }

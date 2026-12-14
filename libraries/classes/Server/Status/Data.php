@@ -1,15 +1,15 @@
 <?php
 /**
- * PhpMyAdmin\Server\Status\Data class
+ * nexadb\Server\Status\Data class
  * Used by server_status_*.php pages
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Server\Status;
+namespace nexadb\Server\Status;
 
-use PhpMyAdmin\ReplicationInfo;
-use PhpMyAdmin\Url;
+use nexadb\ReplicationInfo;
+use nexadb\Url;
 
 use function __;
 use function basename;

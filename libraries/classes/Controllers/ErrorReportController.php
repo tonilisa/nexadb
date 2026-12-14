@@ -5,15 +5,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\ErrorHandler;
-use PhpMyAdmin\ErrorReport;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\UserPreferences;
+use nexadb\ErrorHandler;
+use nexadb\ErrorReport;
+use nexadb\Http\ServerRequest;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\UserPreferences;
 
 use function __;
 use function count;

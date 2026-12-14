@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
-use PhpMyAdmin\Config\Settings\Console;
-use PhpMyAdmin\Config\Settings\Debug;
-use PhpMyAdmin\Config\Settings\Export;
-use PhpMyAdmin\Config\Settings\Import;
-use PhpMyAdmin\Config\Settings\Schema;
-use PhpMyAdmin\Config\Settings\Server;
-use PhpMyAdmin\Config\Settings\SqlQueryBox;
-use PhpMyAdmin\Config\Settings\Transformations;
+use nexadb\Config\Settings\Console;
+use nexadb\Config\Settings\Debug;
+use nexadb\Config\Settings\Export;
+use nexadb\Config\Settings\Import;
+use nexadb\Config\Settings\Schema;
+use nexadb\Config\Settings\Server;
+use nexadb\Config\Settings\SqlQueryBox;
+use nexadb\Config\Settings\Transformations;
 
 use function array_keys;
 use function count;
@@ -40,7 +40,7 @@ final class Settings
      * Your nexadb URL.
      *
      * Complete the variable below with the full URL ie
-     *    https://example.com/path_to_your_phpmyadmin_directory/
+     *    https://example.com/path_to_your_nexadb_directory/
      *
      * It must contain characters that are valid for a URL, and the path is
      * case sensitive on some Web servers, for example Unix-based servers.
@@ -458,7 +458,7 @@ final class Settings
     /**
      * Enable drag and drop import
      *
-     * @see https://github.com/phpmyadmin/phpmyadmin/issues/13155
+     * @see https://github.com/nexadb/nexadb/issues/13155
      *
      * @var bool
      */

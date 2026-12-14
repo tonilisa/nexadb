@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Dbal;
+namespace nexadb\Dbal;
 
 use Generator;
 use mysqli_result;
-use PhpMyAdmin\FieldMetadata;
+use nexadb\FieldMetadata;
 use Webmozart\Assert\Assert;
 
 use function array_column;

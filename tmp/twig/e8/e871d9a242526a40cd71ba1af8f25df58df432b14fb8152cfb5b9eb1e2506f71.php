@@ -36,11 +36,11 @@ class __TwigTemplate_0b10d5aac0593178af681f11fb59deb1fb3707a448faa9ebf50e5dd7b5c
         $macros = $this->macros;
         // line 1
         yield "<form name=\"usersForm\" id=\"usersForm\" action=\"";
-        yield PhpMyAdmin\Url::getFromRoute("/server/privileges");
+        yield nexadb\Url::getFromRoute("/server/privileges");
         yield "\" method=\"post\">
   ";
         // line 2
-        yield PhpMyAdmin\Url::getHiddenInputs();
+        yield nexadb\Url::getHiddenInputs();
         yield "
   <div class=\"table-responsive\">
     <table id=\"userRightsTable\" class=\"table table-striped table-hover w-auto\">
@@ -64,7 +64,7 @@ yield _gettext("Password");
 yield _gettext("Global privileges");
         // line 13
         yield "            ";
-        yield PhpMyAdmin\Html\Generator::showHint("Note: MySQL privilege names are expressed in English.");
+        yield nexadb\Html\Generator::showHint("Note: MySQL privilege names are expressed in English.");
         yield "
           </th>
           ";
@@ -145,7 +145,7 @@ yield _gettext("Any");
             } else {
                 // line 38
                 yield "                 <a class=\"edit_user_anchor\" href=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/server/privileges", ["username" => CoreExtension::getAttribute($this->env, $this->source,                 // line 39
+                yield nexadb\Url::getFromRoute("/server/privileges", ["username" => CoreExtension::getAttribute($this->env, $this->source,                 // line 39
 $context["host"], "user", [], "any", false, false, false, 39), "hostname" => CoreExtension::getAttribute($this->env, $this->source,                 // line 40
 $context["host"], "host", [], "any", false, false, false, 40), "dbname" => "", "tablename" => "", "routinename" => ""]);
                 // line 44
@@ -182,7 +182,7 @@ yield _gettext("No");
             }
             // line 57
             yield "              ";
-            yield (( !CoreExtension::getAttribute($this->env, $this->source, $context["host"], "has_select_priv", [], "any", false, false, false, 57)) ? (PhpMyAdmin\Html\Generator::showHint(_gettext("The selected user was not found in the privilege table."))) : (""));
+            yield (( !CoreExtension::getAttribute($this->env, $this->source, $context["host"], "has_select_priv", [], "any", false, false, false, 57)) ? (nexadb\Html\Generator::showHint(_gettext("The selected user was not found in the privilege table."))) : (""));
             yield "
             </td>
             <td>
@@ -211,14 +211,14 @@ yield _gettext("No");
                 yield "              <td class=\"text-center\">
                 <a class=\"edit_user_anchor\" href=\"";
                 // line 68
-                yield PhpMyAdmin\Url::getFromRoute("/server/privileges", ["username" => CoreExtension::getAttribute($this->env, $this->source,                 // line 69
+                yield nexadb\Url::getFromRoute("/server/privileges", ["username" => CoreExtension::getAttribute($this->env, $this->source,                 // line 69
 $context["host"], "user", [], "any", false, false, false, 69), "hostname" => CoreExtension::getAttribute($this->env, $this->source,                 // line 70
 $context["host"], "host", [], "any", false, false, false, 70), "dbname" => "", "tablename" => "", "routinename" => ""]);
                 // line 74
                 yield "\">
                   ";
                 // line 75
-                yield PhpMyAdmin\Html\Generator::getIcon("b_usredit", _gettext("Edit privileges"));
+                yield nexadb\Html\Generator::getIcon("b_usredit", _gettext("Edit privileges"));
                 yield "
                 </a>
               </td>
@@ -238,7 +238,7 @@ $context["host"], "host", [], "any", false, false, false, 70), "dbname" => "", "
                     yield "\">
                     ";
                     // line 83
-                    yield PhpMyAdmin\Html\Generator::getIcon("b_usrlist", _gettext("Edit user group"));
+                    yield nexadb\Html\Generator::getIcon("b_usrlist", _gettext("Edit user group"));
                     yield "
                   </button>
                 ";
@@ -251,7 +251,7 @@ $context["host"], "host", [], "any", false, false, false, 70), "dbname" => "", "
             yield "            <td class=\"text-center\">
               <a class=\"export_user_anchor ajax\" href=\"";
             // line 89
-            yield PhpMyAdmin\Url::getFromRoute("/server/privileges", ["username" => CoreExtension::getAttribute($this->env, $this->source,             // line 90
+            yield nexadb\Url::getFromRoute("/server/privileges", ["username" => CoreExtension::getAttribute($this->env, $this->source,             // line 90
 $context["host"], "user", [], "any", false, false, false, 90), "hostname" => CoreExtension::getAttribute($this->env, $this->source,             // line 91
 $context["host"], "host", [], "any", false, false, false, 91), "initial" =>             // line 92
 ($context["initial"] ?? null), "export" => true]);
@@ -259,7 +259,7 @@ $context["host"], "host", [], "any", false, false, false, 91), "initial" =>     
             yield "\">
                 ";
             // line 95
-            yield PhpMyAdmin\Html\Generator::getIcon("b_tblexport", _gettext("Export"));
+            yield nexadb\Html\Generator::getIcon("b_tblexport", _gettext("Export"));
             yield "
               </a>
             </td>
@@ -289,7 +289,7 @@ yield _pgettext("Unlock the account.", "Unlock");
                     })())) ? '' : new Markup($tmp, $this->env->getCharset());
                     // line 103
                     yield "                    ";
-                    yield PhpMyAdmin\Html\Generator::getIcon("s_unlock", $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["unlock_text"] ?? null)));
+                    yield nexadb\Html\Generator::getIcon("s_unlock", $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["unlock_text"] ?? null)));
                     yield "
                   ";
                 } else {
@@ -301,7 +301,7 @@ yield _pgettext("Lock the account.", "Lock");
                     })())) ? '' : new Markup($tmp, $this->env->getCharset());
                     // line 106
                     yield "                    ";
-                    yield PhpMyAdmin\Html\Generator::getIcon("s_lock", $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["lock_text"] ?? null)));
+                    yield nexadb\Html\Generator::getIcon("s_lock", $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["lock_text"] ?? null)));
                     yield "
                   ";
                 }
@@ -334,7 +334,7 @@ yield _pgettext("Lock the account.", "Lock");
     <div class=\"col-12\">
       <img class=\"selectallarrow\" width=\"38\" height=\"22\" src=\"";
         // line 120
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['PhpMyAdmin\Twig\AssetExtension']->getImagePath((("arrow_" . ($context["text_dir"] ?? null)) . ".png")), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['nexadb\Twig\AssetExtension']->getImagePath((("arrow_" . ($context["text_dir"] ?? null)) . ".png")), "html", null, true);
         yield "\" alt=\"";
 yield _gettext("With selected:");
         yield "\">
@@ -357,7 +357,7 @@ yield _gettext("Export");
         yield "\">
         ";
         // line 126
-        yield PhpMyAdmin\Html\Generator::getIcon("b_tblexport", _gettext("Export"));
+        yield nexadb\Html\Generator::getIcon("b_tblexport", _gettext("Export"));
         yield "
       </button>
 
@@ -382,11 +382,11 @@ yield _pgettext("Create new user", "New");
       <div class=\"card-body\">
         <a id=\"add_user_anchor\" href=\"";
             // line 139
-            yield PhpMyAdmin\Url::getFromRoute("/server/privileges", ["adduser" => true]);
+            yield nexadb\Url::getFromRoute("/server/privileges", ["adduser" => true]);
             yield "\">
           ";
             // line 140
-            yield PhpMyAdmin\Html\Generator::getIcon("b_usradd", _gettext("Add user account"));
+            yield nexadb\Html\Generator::getIcon("b_usradd", _gettext("Add user account"));
             yield "
         </a>
       </div>
@@ -398,7 +398,7 @@ yield _pgettext("Create new user", "New");
   <div id=\"deleteUserCard\" class=\"card mb-3\">
     <div class=\"card-header\">";
         // line 147
-        yield PhpMyAdmin\Html\Generator::getIcon("b_usrdrop", _gettext("Remove selected user accounts"));
+        yield nexadb\Html\Generator::getIcon("b_usrdrop", _gettext("Remove selected user accounts"));
         yield "</div>
     <div class=\"card-body\">
       <p class=\"card-text\">";
@@ -488,6 +488,6 @@ yield _gettext("Save changes");
 
     public function getSourceContext()
     {
-        return new Source("", "server/privileges/users_overview.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\privileges\\users_overview.twig");
+        return new Source("", "server/privileges/users_overview.twig", "C:\\xampp\\nexadb\\templates\\server\\privileges\\users_overview.twig");
     }
 }

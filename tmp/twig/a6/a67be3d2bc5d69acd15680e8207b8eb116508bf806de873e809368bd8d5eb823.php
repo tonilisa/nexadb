@@ -36,7 +36,7 @@ class __TwigTemplate_e2def18f33e1dacc4bfd79a1411d3fd9f05e6a87da6e18ba3d706cf53ed
         $macros = $this->macros;
         // line 1
         yield "<img class=\"selectallarrow\" src=\"";
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['PhpMyAdmin\Twig\AssetExtension']->getImagePath((("arrow_" . ($context["text_dir"] ?? null)) . ".png")), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['nexadb\Twig\AssetExtension']->getImagePath((("arrow_" . ($context["text_dir"] ?? null)) . ".png")), "html", null, true);
         yield "\"
     width=\"38\" height=\"22\" alt=\"";
 yield _gettext("With selected:");
@@ -90,6 +90,6 @@ yield _gettext("With selected:");
 
     public function getSourceContext()
     {
-        return new Source("", "select_all.twig", "C:\\xampp\\phpMyAdmin\\templates\\select_all.twig");
+        return new Source("", "select_all.twig", "C:\\xampp\\nexadb\\templates\\select_all.twig");
     }
 }

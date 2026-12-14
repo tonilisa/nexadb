@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\ConfigStorage\RelationCleanup;
-use PhpMyAdmin\Database\Qbe;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Operations;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\SavedSearches;
-use PhpMyAdmin\Sql;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\ConfigStorage\RelationCleanup;
+use nexadb\Database\Qbe;
+use nexadb\DatabaseInterface;
+use nexadb\Operations;
+use nexadb\ResponseRenderer;
+use nexadb\SavedSearches;
+use nexadb\Sql;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Url;
+use nexadb\Util;
 
 use function stripos;
 

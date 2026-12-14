@@ -97,6 +97,6 @@ yield _gettext("No tables found in database.");
 
     public function getSourceContext()
     {
-        return new Source("", "navigation/tree/path.twig", "C:\\xampp\\phpMyAdmin\\templates\\navigation\\tree\\path.twig");
+        return new Source("", "navigation/tree/path.twig", "C:\\xampp\\nexadb\\templates\\navigation\\tree\\path.twig");
     }
 }

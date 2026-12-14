@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Tracker;
-use PhpMyAdmin\Tracking;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\CheckUserPrivileges;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Tracker;
+use nexadb\Tracking;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function count;

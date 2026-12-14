@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Navigation\Nodes;
+namespace nexadb\Navigation\Nodes;
 
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\Navigation\NodeFactory;
+use nexadb\CheckUserPrivileges;
+use nexadb\Navigation\NodeFactory;
 
 use function _pgettext;
 

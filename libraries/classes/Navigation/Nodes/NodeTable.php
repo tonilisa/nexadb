@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Navigation\Nodes;
+namespace nexadb\Navigation\Nodes;
 
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function in_array;
@@ -72,8 +72,8 @@ class NodeTable extends NodeDatabaseChild
 
     /**
      * Returns the number of children of type $type present inside this container
-     * This method is overridden by the PhpMyAdmin\Navigation\Nodes\NodeDatabase
-     * and PhpMyAdmin\Navigation\Nodes\NodeTable classes
+     * This method is overridden by the nexadb\Navigation\Nodes\NodeDatabase
+     * and nexadb\Navigation\Nodes\NodeTable classes
      *
      * @param string $type         The type of item we are looking for
      *                             ('columns' or 'indexes')
@@ -140,8 +140,8 @@ class NodeTable extends NodeDatabaseChild
 
     /**
      * Returns the names of children of type $type present inside this container
-     * This method is overridden by the PhpMyAdmin\Navigation\Nodes\NodeDatabase
-     * and PhpMyAdmin\Navigation\Nodes\NodeTable classes
+     * This method is overridden by the nexadb\Navigation\Nodes\NodeDatabase
+     * and nexadb\Navigation\Nodes\NodeTable classes
      *
      * @param string $type         The type of item we are looking for
      *                             ('tables', 'views', etc)

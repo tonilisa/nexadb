@@ -38,13 +38,13 @@ class __TwigTemplate_7172a7ded9959cfad9c0da5162b9bdaaa58bab4fada84dcc64c31b7f938
         yield "<td>
     <form action=\"";
         // line 2
-        yield PhpMyAdmin\Url::getFromRoute("/sql");
+        yield nexadb\Url::getFromRoute("/sql");
         yield "\" method=\"post\" ";
         yield ($context["onsubmit"] ?? null);
         yield ">
         ";
         // line 3
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
         <input type=\"hidden\" name=\"sql_query\" value=\"";
         // line 4
@@ -104,6 +104,6 @@ class __TwigTemplate_7172a7ded9959cfad9c0da5162b9bdaaa58bab4fada84dcc64c31b7f938
 
     public function getSourceContext()
     {
-        return new Source("", "display/results/table_navigation_button.twig", "C:\\xampp\\phpMyAdmin\\templates\\display\\results\\table_navigation_button.twig");
+        return new Source("", "display/results/table_navigation_button.twig", "C:\\xampp\\nexadb\\templates\\display\\results\\table_navigation_button.twig");
     }
 }

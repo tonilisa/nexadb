@@ -42,7 +42,7 @@ class __TwigTemplate_63184575d9fb33fe256a70d30e23a0189512eb385c61e1f25028f991928
         // line 4
         yield (((($context["active"] ?? null) == "privileges")) ? (" active") : (""));
         yield " disableAjax\" href=\"";
-        yield PhpMyAdmin\Url::getFromRoute("/server/privileges", ["viewing_mode" => "server"]);
+        yield nexadb\Url::getFromRoute("/server/privileges", ["viewing_mode" => "server"]);
         yield "\">
         ";
 yield _gettext("User accounts overview");
@@ -58,7 +58,7 @@ yield _gettext("User accounts overview");
             // line 10
             yield (((($context["active"] ?? null) == "user-groups")) ? (" active") : (""));
             yield " disableAjax\" href=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/server/user-groups");
+            yield nexadb\Url::getFromRoute("/server/user-groups");
             yield "\">
           ";
 yield _gettext("User groups");
@@ -100,6 +100,6 @@ yield _gettext("User groups");
 
     public function getSourceContext()
     {
-        return new Source("", "server/privileges/subnav.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\privileges\\subnav.twig");
+        return new Source("", "server/privileges/subnav.twig", "C:\\xampp\\nexadb\\templates\\server\\privileges\\subnav.twig");
     }
 }

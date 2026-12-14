@@ -91,6 +91,6 @@ class __TwigTemplate_dab7e27b4319c887a36d55da0821b4c827281c3bfabf37ddf6d35f838da
 
     public function getSourceContext()
     {
-        return new Source("", "sql/sql_query_results.twig", "C:\\xampp\\phpMyAdmin\\templates\\sql\\sql_query_results.twig");
+        return new Source("", "sql/sql_query_results.twig", "C:\\xampp\\nexadb\\templates\\sql\\sql_query_results.twig");
     }
 }

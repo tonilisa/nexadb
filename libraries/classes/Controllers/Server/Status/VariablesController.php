@@ -5,14 +5,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server\Status;
+namespace nexadb\Controllers\Server\Status;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Status\Data;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Status\Data;
+use nexadb\Template;
+use nexadb\Url;
 
 use function __;
 use function in_array;

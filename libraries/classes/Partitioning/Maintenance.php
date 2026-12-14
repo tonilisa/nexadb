@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Partitioning;
+namespace nexadb\Partitioning;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\TableName;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\TableName;
+use nexadb\Table;
+use nexadb\Util;
 
 use function __;
 use function sprintf;

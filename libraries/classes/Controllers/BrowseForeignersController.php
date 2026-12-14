@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\BrowseForeigners;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\BrowseForeigners;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Http\ServerRequest;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 /**
  * Display selection for relational field values

@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\Setup;
+namespace nexadb\Config\Forms\Setup;
 
-use PhpMyAdmin\Config\Forms\BaseFormList;
+use nexadb\Config\Forms\BaseFormList;
 
 class SetupFormList extends BaseFormList
 {
@@ -23,5 +23,5 @@ class SetupFormList extends BaseFormList
         'Sql',
     ];
     /** @var string */
-    protected static $ns = 'PhpMyAdmin\\Config\\Forms\\Setup\\';
+    protected static $ns = 'nexadb\\Config\\Forms\\Setup\\';
 }

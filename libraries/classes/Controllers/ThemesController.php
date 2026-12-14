@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\ThemeManager;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\ThemeManager;
 
 class ThemesController extends AbstractController
 {

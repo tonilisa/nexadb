@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use function __;
 use function array_keys;
@@ -18,7 +18,7 @@ use function mb_strlen;
 use function mb_substr;
 
 /**
- * PhpMyAdmin\BrowseForeigners class
+ * nexadb\BrowseForeigners class
  */
 class BrowseForeigners
 {

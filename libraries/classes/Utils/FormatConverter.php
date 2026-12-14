@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Utils;
+namespace nexadb\Utils;
 
-use PhpMyAdmin\Util;
+use nexadb\Util;
 
 use function bin2hex;
 use function hex2bin;

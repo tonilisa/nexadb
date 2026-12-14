@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server\Status;
+namespace nexadb\Controllers\Server\Status;
 
-use PhpMyAdmin\Controllers\AbstractController as Controller;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Status\Data;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\AbstractController as Controller;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Status\Data;
+use nexadb\Template;
 
 abstract class AbstractController extends Controller
 {

@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Pdf;
+namespace nexadb\Plugins\Schema\Pdf;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Pdf as PdfLib;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Pdf as PdfLib;
+use nexadb\Util;
 
 use function __;
 use function count;

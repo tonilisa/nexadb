@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Providers\ServerVariables;
+namespace nexadb\Providers\ServerVariables;
 
 interface ServerVariablesProviderInterface
 {

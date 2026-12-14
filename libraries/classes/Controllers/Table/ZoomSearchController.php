@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\DbTableExists;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Table\Search;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\Gis;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\DbTableExists;
+use nexadb\ResponseRenderer;
+use nexadb\Table\Search;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
+use nexadb\Utils\Gis;
 
 use function array_map;
 use function array_search;

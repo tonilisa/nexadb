@@ -508,6 +508,6 @@ yield _gettext("Storage engine");
 
     public function getSourceContext()
     {
-        return new Source("", "columns_definitions/partitions.twig", "C:\\xampp\\phpMyAdmin\\templates\\columns_definitions\\partitions.twig");
+        return new Source("", "columns_definitions/partitions.twig", "C:\\xampp\\nexadb\\templates\\columns_definitions\\partitions.twig");
     }
 }

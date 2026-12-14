@@ -2,25 +2,25 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\Charsets;
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\DbTableExists;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Operations;
-use PhpMyAdmin\Partitioning\Partition;
-use PhpMyAdmin\Query\Generator as QueryGenerator;
-use PhpMyAdmin\Query\Utilities;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\StorageEngine;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Charsets;
+use nexadb\CheckUserPrivileges;
+use nexadb\ConfigStorage\Relation;
+use nexadb\DatabaseInterface;
+use nexadb\DbTableExists;
+use nexadb\Html\Generator;
+use nexadb\Index;
+use nexadb\Message;
+use nexadb\Operations;
+use nexadb\Partitioning\Partition;
+use nexadb\Query\Generator as QueryGenerator;
+use nexadb\Query\Utilities;
+use nexadb\ResponseRenderer;
+use nexadb\StorageEngine;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function count;

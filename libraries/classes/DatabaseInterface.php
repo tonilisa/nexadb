@@ -5,23 +5,23 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Database\DatabaseList;
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\DbalInterface;
-use PhpMyAdmin\Dbal\DbiExtension;
-use PhpMyAdmin\Dbal\DbiMysqli;
-use PhpMyAdmin\Dbal\ResultInterface;
-use PhpMyAdmin\Dbal\Warning;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Query\Cache;
-use PhpMyAdmin\Query\Compatibility;
-use PhpMyAdmin\Query\Generator as QueryGenerator;
-use PhpMyAdmin\Query\Utilities;
-use PhpMyAdmin\SqlParser\Context;
-use PhpMyAdmin\Utils\SessionCache;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Database\DatabaseList;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\DbalInterface;
+use nexadb\Dbal\DbiExtension;
+use nexadb\Dbal\DbiMysqli;
+use nexadb\Dbal\ResultInterface;
+use nexadb\Dbal\Warning;
+use nexadb\Html\Generator;
+use nexadb\Query\Cache;
+use nexadb\Query\Compatibility;
+use nexadb\Query\Generator as QueryGenerator;
+use nexadb\Query\Utilities;
+use nexadb\SqlParser\Context;
+use nexadb\Utils\SessionCache;
 
 use function __;
 use function array_column;
@@ -504,7 +504,7 @@ class DatabaseInterface implements DbalInterface
             // MySQL returns
             // with SHOW DATABASES or information_schema.SCHEMATA: `Test`
             // but information_schema.TABLES gives `test`
-            // see https://github.com/phpmyadmin/phpmyadmin/issues/8402
+            // see https://github.com/nexadb/nexadb/issues/8402
             $tables = $tables[$database]
                 ?? $tables[mb_strtolower($database)]
                 ?? [];

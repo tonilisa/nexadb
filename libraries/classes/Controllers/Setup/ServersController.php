@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Setup;
+namespace nexadb\Controllers\Setup;
 
-use PhpMyAdmin\Config\Forms\Setup\ServersForm;
-use PhpMyAdmin\Setup\FormProcessing;
+use nexadb\Config\Forms\Setup\ServersForm;
+use nexadb\Setup\FormProcessing;
 
 use function in_array;
 use function is_numeric;

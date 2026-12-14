@@ -1,16 +1,16 @@
 <?php
 /**
- * Contains PhpMyAdmin\Plugins\Schema\ExportRelationSchema class which is
+ * Contains nexadb\Plugins\Schema\ExportRelationSchema class which is
  * inherited by all schema classes.
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema;
+namespace nexadb\Plugins\Schema;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function htmlspecialchars;

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Config\Settings;
+use nexadb\Config\Settings;
 use Throwable;
 
 use function __;
@@ -113,7 +113,7 @@ class Config
         $this->settings = ['is_setup' => false];
 
         // functions need to refresh in case of config file changed goes in
-        // PhpMyAdmin\Config::load()
+        // nexadb\Config::load()
         $this->load($source);
 
         // other settings, independent from config file, comes in

@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Dbal\ResultInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Html\MySQLDocumentation;
-use PhpMyAdmin\Query\Compatibility;
-use PhpMyAdmin\Query\Utilities;
-use PhpMyAdmin\SqlParser\Components\Expression;
-use PhpMyAdmin\SqlParser\Context;
-use PhpMyAdmin\SqlParser\Token;
-use PhpMyAdmin\Utils\SessionCache;
+use nexadb\Dbal\ResultInterface;
+use nexadb\Html\Generator;
+use nexadb\Html\MySQLDocumentation;
+use nexadb\Query\Compatibility;
+use nexadb\Query\Utilities;
+use nexadb\SqlParser\Components\Expression;
+use nexadb\SqlParser\Context;
+use nexadb\SqlParser\Token;
+use nexadb\Utils\SessionCache;
 use Stringable;
 
 use function __;
@@ -736,10 +736,10 @@ class Util
         $date = (string) preg_replace('@%[pP]@', $amPm, $date);
 
         // Can return false on windows for Japanese language
-        // See https://github.com/phpmyadmin/phpmyadmin/issues/15830
+        // See https://github.com/nexadb/nexadb/issues/15830
         $ret = @strftime($date, (int) $timestamp);
         // Some OSes such as Win8.1 Traditional Chinese version did not produce UTF-8
-        // output here. See https://github.com/phpmyadmin/phpmyadmin/issues/10598
+        // output here. See https://github.com/nexadb/nexadb/issues/10598
         if ($ret === false || mb_detect_encoding($ret, 'UTF-8', true) !== 'UTF-8') {
             $ret = date('Y-m-d H:i:s', (int) $timestamp);
         }

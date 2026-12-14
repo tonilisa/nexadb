@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Utils;
+namespace nexadb\Utils;
 
 final class SessionCache
 {

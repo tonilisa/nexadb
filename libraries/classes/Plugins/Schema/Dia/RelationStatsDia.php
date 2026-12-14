@@ -1,11 +1,11 @@
 <?php
 /**
- * Contains PhpMyAdmin\Plugins\Schema\Dia\RelationStatsDia class
+ * Contains nexadb\Plugins\Schema\Dia\RelationStatsDia class
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Dia;
+namespace nexadb\Plugins\Schema\Dia;
 
 use function array_search;
 use function shuffle;

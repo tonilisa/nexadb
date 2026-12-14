@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Query;
+namespace nexadb\Query;
 
-use PhpMyAdmin\Dbal\ResultInterface;
-use PhpMyAdmin\Error;
-use PhpMyAdmin\Url;
+use nexadb\Dbal\ResultInterface;
+use nexadb\Error;
+use nexadb\Url;
 
 use function __;
 use function array_slice;

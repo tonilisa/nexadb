@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Http\ServerRequest;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 use const SQL_DIR;
 

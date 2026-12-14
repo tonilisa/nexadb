@@ -1,4 +1,4 @@
-phpMyAdmin - ChangeLog
+nexadb - ChangeLog
 ======================
 
 5.2.3 (2025-10-07)
@@ -57,7 +57,7 @@ phpMyAdmin - ChangeLog
 - issue        Prevent the user from deleting system databases
 - issue        [security] Fix an XSS vulnerability when checking tables (PMASA-2025-1)
 - issue        [security] Fix an XSS vulnerability on the Insert tab (PMASA-2025-2)
-- issue        [security] Fix a possible glibc/iconv vulnerability (CVE-2024-2961, assigned PMASA-2025-3 but please note that phpMyAdmin is not vulnerable by default)
+- issue        [security] Fix a possible glibc/iconv vulnerability (CVE-2024-2961, assigned PMASA-2025-3 but please note that nexadb is not vulnerable by default)
 - issue        Fix for sql-parser relating to quadratic complexity in certain queries, which could have caused long execution times.
 - issue #17851 Fix total count of rows in not accurate
 - issue #17766 Allow to open in a new tab copy and edit row actions
@@ -65,7 +65,7 @@ phpMyAdmin - ChangeLog
 - issue #17364 Fix error when trying to import a status monitor chart arrangement
 - issue #18106 Fix renaming database with a view
 - issue #18120 Fix bug with numerical tables during renaming database
-- issue #16851 Fix ($cfg['Order']) default column order doesn't have have any effect since phpMyAdmin 4.2.0
+- issue #16851 Fix ($cfg['Order']) default column order doesn't have have any effect since nexadb 4.2.0
 - issue #18138 Fix some issues with numerical table names
 - issue #18112 Fix open base dir warning on git version class
 - issue #18211 Fix the themes route missing the server ID
@@ -229,7 +229,7 @@ phpMyAdmin - ChangeLog
 - issue #17551 Enum/Set editor will not fail to open when creating a new column
 - issue #17659 Fix error when a database group is named tables, views, functions, procedures or events
 - issue #17673 Allow empty values to be inserted into columns
-- issue #17620 Fix error handling at phpMyAdmin startup for the JS SQL console
+- issue #17620 Fix error handling at nexadb startup for the JS SQL console
 - issue        Fixed debug queries console broken UI for query time and group count
 - issue        Fixed escaping of SQL query and errors for the debug console
 - issue        Fix console toolbar UI when the bookmark feature is disabled and sql debug is enabled
@@ -320,7 +320,7 @@ phpMyAdmin - ChangeLog
 - issue #17499 Remove stickyfilljs JavaScript dependency
 
          --- Older ChangeLogs can be found on our project website ---
-                     https://www.phpmyadmin.net/old-stuff/ChangeLogs/
+                     https://www.nexadb.net/old-stuff/ChangeLogs/
 
 # vim: et ts=4 sw=4 sts=4
 # vim: ft=changelog fenc=utf-8

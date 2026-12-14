@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Server;
+namespace nexadb\Server;
 
 /**
  * Server Plugin value object

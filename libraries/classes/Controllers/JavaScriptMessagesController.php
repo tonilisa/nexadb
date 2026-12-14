@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Theme;
+use nexadb\Theme;
 
 use function __;
 use function _pgettext;

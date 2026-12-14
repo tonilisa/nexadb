@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Setup;
+namespace nexadb\Setup;
 
-use PhpMyAdmin\Config\ConfigFile;
-use PhpMyAdmin\Version;
+use nexadb\Config\ConfigFile;
+use nexadb\Version;
 
 use function array_keys;
 use function count;

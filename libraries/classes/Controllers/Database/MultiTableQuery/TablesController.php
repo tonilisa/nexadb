@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\MultiTableQuery;
+namespace nexadb\Controllers\Database\MultiTableQuery;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Query\Generator as QueryGenerator;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\Query\Generator as QueryGenerator;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 use function rtrim;
 

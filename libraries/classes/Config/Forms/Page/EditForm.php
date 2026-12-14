@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\Page;
+namespace nexadb\Config\Forms\Page;
 
-use PhpMyAdmin\Config\Forms\BaseForm;
-use PhpMyAdmin\Config\Forms\User\FeaturesForm;
-use PhpMyAdmin\Config\Forms\User\MainForm;
+use nexadb\Config\Forms\BaseForm;
+use nexadb\Config\Forms\User\FeaturesForm;
+use nexadb\Config\Forms\User\MainForm;
 
 class EditForm extends BaseForm
 {

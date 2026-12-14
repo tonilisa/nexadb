@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Url;
+use nexadb\Util;
 
 class SpecialSchemaLinks
 {

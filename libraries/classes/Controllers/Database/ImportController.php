@@ -2,21 +2,21 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\Charsets;
-use PhpMyAdmin\Config\PageSettings;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Encoding;
-use PhpMyAdmin\Import;
-use PhpMyAdmin\Import\Ajax;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\ForeignKey;
+use nexadb\Charsets;
+use nexadb\Config\PageSettings;
+use nexadb\DatabaseInterface;
+use nexadb\Encoding;
+use nexadb\Import;
+use nexadb\Import\Ajax;
+use nexadb\Message;
+use nexadb\Plugins;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
+use nexadb\Utils\ForeignKey;
 
 use function __;
 use function intval;

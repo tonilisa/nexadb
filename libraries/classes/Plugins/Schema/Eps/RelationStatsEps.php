@@ -1,13 +1,13 @@
 <?php
 /**
- * Contains PhpMyAdmin\Plugins\Schema\Eps\RelationStatsEps class
+ * Contains nexadb\Plugins\Schema\Eps\RelationStatsEps class
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Eps;
+namespace nexadb\Plugins\Schema\Eps;
 
-use PhpMyAdmin\Plugins\Schema\RelationStats;
+use nexadb\Plugins\Schema\RelationStats;
 
 use function sqrt;
 

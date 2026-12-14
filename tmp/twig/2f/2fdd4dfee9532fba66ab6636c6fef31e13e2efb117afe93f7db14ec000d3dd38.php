@@ -36,14 +36,14 @@ class __TwigTemplate_b6fef7d19b9ec79f16b16613bc25f247edbba77694fa70ef3fb58b459e9
         $macros = $this->macros;
         // line 1
         yield "<form method=\"post\" action=\"";
-        yield PhpMyAdmin\Url::getFromRoute("/import");
+        yield nexadb\Url::getFromRoute("/import");
         yield "\" class=\"ajax lock-page\" id=\"sqlqueryform\" name=\"sqlform\"";
         // line 2
         yield ((($context["is_upload"] ?? null)) ? (" enctype=\"multipart/form-data\"") : (""));
         yield ">
   ";
         // line 3
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
   <input type=\"hidden\" name=\"is_js_confirmed\" value=\"0\">
   <input type=\"hidden\" name=\"pos\" value=\"0\">
@@ -141,7 +141,7 @@ yield _gettext("Get auto-saved query");
 yield _gettext("Bind parameters");
             // line 52
             yield "                    ";
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("faq", "faq6-40");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("faq", "faq6-40");
             yield "
                   </label>
                 </div>
@@ -170,7 +170,7 @@ yield _gettext("Columns");
                 foreach ($context['_seq'] as $context["_key"] => $context["field"]) {
                     // line 65
                     yield "                      <option value=\"";
-                    yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Util::backquote((($__internal_compile_0 = $context["field"]) && is_array($__internal_compile_0) || $__internal_compile_0 instanceof ArrayAccess ? ($__internal_compile_0["Field"] ?? null) : null)), "html", null, true);
+                    yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Util::backquote((($__internal_compile_0 = $context["field"]) && is_array($__internal_compile_0) || $__internal_compile_0 instanceof ArrayAccess ? ($__internal_compile_0["Field"] ?? null) : null)), "html", null, true);
                     yield "\"";
                     // line 66
                     (((( !(null === (($__internal_compile_1 = $context["field"]) && is_array($__internal_compile_1) || $__internal_compile_1 instanceof ArrayAccess ? ($__internal_compile_1["Field"] ?? null) : null)) &&  !(null === (($__internal_compile_2 = $context["field"]) && is_array($__internal_compile_2) || $__internal_compile_2 instanceof ArrayAccess ? ($__internal_compile_2["Comment"] ?? null) : null))) && (Twig\Extension\CoreExtension::length($this->env->getCharset(), (($__internal_compile_3 = $context["field"]) && is_array($__internal_compile_3) || $__internal_compile_3 instanceof ArrayAccess ? ($__internal_compile_3["Field"] ?? null) : null)) > 0))) ? (yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(((" title=\"" . (($__internal_compile_4 = $context["field"]) && is_array($__internal_compile_4) || $__internal_compile_4 instanceof ArrayAccess ? ($__internal_compile_4["Comment"] ?? null) : null)) . "\""), "html", null, true)) : (yield ""));
@@ -191,7 +191,7 @@ yield _gettext("Columns");
 
                 <input type=\"button\" class=\"btn btn-secondary button\" id=\"insertBtn\" name=\"insert\" value=\"";
                 // line 74
-                if (PhpMyAdmin\Util::showIcons("ActionLinksMode")) {
+                if (nexadb\Util::showIcons("ActionLinksMode")) {
                     yield "<<\" title=\"";
                 }
 yield _gettext("Insert");
@@ -405,7 +405,7 @@ yield _gettext("Delete");
 yield _gettext("Variables");
             // line 192
             yield "          ";
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("faq", "faqbookmark");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("faq", "faqbookmark");
             yield "
           <div class=\"row row-cols-auto\" id=\"bookmarkVariables\"></div>
         </div>
@@ -495,6 +495,6 @@ yield _gettext("Close");
 
     public function getSourceContext()
     {
-        return new Source("", "sql/query.twig", "C:\\xampp\\phpMyAdmin\\templates\\sql\\query.twig");
+        return new Source("", "sql/query.twig", "C:\\xampp\\nexadb\\templates\\sql\\query.twig");
     }
 }

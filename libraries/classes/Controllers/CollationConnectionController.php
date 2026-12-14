@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\Config;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
 
 final class CollationConnectionController extends AbstractController
 {

@@ -2,28 +2,28 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Import;
+namespace nexadb\Controllers\Import;
 
-use PhpMyAdmin\Bookmark;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Console;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Encoding;
-use PhpMyAdmin\File;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Import;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ParseAnalyze;
-use PhpMyAdmin\Plugins;
-use PhpMyAdmin\Plugins\ImportPlugin;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Sql;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\ForeignKey;
+use nexadb\Bookmark;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Console;
+use nexadb\Controllers\AbstractController;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\Encoding;
+use nexadb\File;
+use nexadb\Html\Generator;
+use nexadb\Import;
+use nexadb\Message;
+use nexadb\ParseAnalyze;
+use nexadb\Plugins;
+use nexadb\Plugins\ImportPlugin;
+use nexadb\ResponseRenderer;
+use nexadb\Sql;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
+use nexadb\Utils\ForeignKey;
 use Throwable;
 
 use function __;

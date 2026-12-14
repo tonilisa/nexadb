@@ -6,15 +6,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Properties\Plugins;
+namespace nexadb\Properties\Plugins;
 
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup;
-use PhpMyAdmin\Properties\PropertyItem;
+use nexadb\Properties\Options\Groups\OptionsPropertyRootGroup;
+use nexadb\Properties\PropertyItem;
 
 /**
  * Superclass for
- *  - PhpMyAdmin\Properties\Plugins\ExportPluginProperties,
- *  - PhpMyAdmin\Properties\Plugins\ImportPluginProperties and
+ *  - nexadb\Properties\Plugins\ExportPluginProperties,
+ *  - nexadb\Properties\Plugins\ImportPluginProperties and
  *  - TransformationsPluginProperties
  */
 abstract class PluginPropertyItem extends PropertyItem

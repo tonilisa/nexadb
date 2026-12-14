@@ -1,13 +1,13 @@
 <?php
 /**
- * Contains PhpMyAdmin\Plugins\Schema\Svg\RelationStatsSvg class
+ * Contains nexadb\Plugins\Schema\Svg\RelationStatsSvg class
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Svg;
+namespace nexadb\Plugins\Schema\Svg;
 
-use PhpMyAdmin\Plugins\Schema\RelationStats;
+use nexadb\Plugins\Schema\RelationStats;
 
 use function shuffle;
 use function sqrt;

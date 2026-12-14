@@ -70,6 +70,6 @@ class __TwigTemplate_cdd6fd23ed60e782b45d7319822f64bef1d54bf68e79508f0a0fe57279c
 
     public function getSourceContext()
     {
-        return new Source("", "database/structure/collation_definition.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\structure\\collation_definition.twig");
+        return new Source("", "database/structure/collation_definition.twig", "C:\\xampp\\nexadb\\templates\\database\\structure\\collation_definition.twig");
     }
 }

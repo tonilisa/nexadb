@@ -36,11 +36,11 @@ class __TwigTemplate_6d4965b492ceb1eb29ea82107f309829c0f454552e3675d96425be6972e
         $macros = $this->macros;
         // line 1
         yield "<form method=\"post\" action=\"";
-        yield PhpMyAdmin\Url::getFromRoute("/database/structure");
+        yield nexadb\Url::getFromRoute("/database/structure");
         yield "\" name=\"tablesForm\" id=\"tablesForm\">
 ";
         // line 2
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null));
         yield "
 <div class=\"table-responsive\">
 <table class=\"table table-striped table-hover table-sm w-auto data\">
@@ -49,7 +49,7 @@ class __TwigTemplate_6d4965b492ceb1eb29ea82107f309829c0f454552e3675d96425be6972e
             <th class=\"d-print-none\"></th>
             <th>";
         // line 8
-        yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Table"), "table");
+        yield nexadb\Util::sortableTableHeader(_gettext("Table"), "table");
         yield "</th>
             ";
         // line 9
@@ -99,11 +99,11 @@ yield _gettext("Action");
         yield "            <th>
                 ";
         // line 26
-        yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Rows"), "records", "DESC");
+        yield nexadb\Util::sortableTableHeader(_gettext("Rows"), "records", "DESC");
         yield "
                 ";
         // line 27
-        yield PhpMyAdmin\Html\Generator::showHint(PhpMyAdmin\Sanitize::sanitizeMessage(_gettext("May be approximate. Click on the number to get the exact count. See [doc@faq3-11]FAQ 3.11[/doc].")));
+        yield nexadb\Html\Generator::showHint(nexadb\Sanitize::sanitizeMessage(_gettext("May be approximate. Click on the number to get the exact count. See [doc@faq3-11]FAQ 3.11[/doc].")));
         yield "
             </th>
             ";
@@ -111,11 +111,11 @@ yield _gettext("Action");
         if ( !(($context["properties_num_columns"] ?? null) > 1)) {
             // line 30
             yield "                <th>";
-            yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Type"), "type");
+            yield nexadb\Util::sortableTableHeader(_gettext("Type"), "type");
             yield "</th>
                 <th>";
             // line 31
-            yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Collation"), "collation");
+            yield nexadb\Util::sortableTableHeader(_gettext("Collation"), "collation");
             yield "</th>
             ";
         }
@@ -128,12 +128,12 @@ yield _gettext("Action");
             yield "                ";
             // line 36
             yield "                <th>";
-            yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Size"), "size", "DESC");
+            yield nexadb\Util::sortableTableHeader(_gettext("Size"), "size", "DESC");
             yield "</th>
                 ";
             // line 38
             yield "                <th>";
-            yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Overhead"), "overhead", "DESC");
+            yield nexadb\Util::sortableTableHeader(_gettext("Overhead"), "overhead", "DESC");
             yield "</th>
             ";
         }
@@ -144,7 +144,7 @@ yield _gettext("Action");
         if (($context["show_charset"] ?? null)) {
             // line 42
             yield "                <th>";
-            yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Charset"), "charset");
+            yield nexadb\Util::sortableTableHeader(_gettext("Charset"), "charset");
             yield "</th>
             ";
         }
@@ -155,7 +155,7 @@ yield _gettext("Action");
         if (($context["show_comment"] ?? null)) {
             // line 46
             yield "                <th>";
-            yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Comment"), "comment");
+            yield nexadb\Util::sortableTableHeader(_gettext("Comment"), "comment");
             yield "</th>
             ";
         }
@@ -168,7 +168,7 @@ yield _gettext("Action");
             yield "                ";
             // line 51
             yield "                <th>";
-            yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Creation"), "creation", "DESC");
+            yield nexadb\Util::sortableTableHeader(_gettext("Creation"), "creation", "DESC");
             yield "</th>
             ";
         }
@@ -181,7 +181,7 @@ yield _gettext("Action");
             yield "                ";
             // line 56
             yield "                <th>";
-            yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Last update"), "last_update", "DESC");
+            yield nexadb\Util::sortableTableHeader(_gettext("Last update"), "last_update", "DESC");
             yield "</th>
             ";
         }
@@ -194,7 +194,7 @@ yield _gettext("Action");
             yield "                ";
             // line 61
             yield "                <th>";
-            yield PhpMyAdmin\Util::sortableTableHeader(_gettext("Last check"), "last_check", "DESC");
+            yield nexadb\Util::sortableTableHeader(_gettext("Last check"), "last_check", "DESC");
             yield "</th>
             ";
         }
@@ -275,6 +275,6 @@ yield _gettext("Action");
 
     public function getSourceContext()
     {
-        return new Source("", "database/structure/table_header.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\structure\\table_header.twig");
+        return new Source("", "database/structure/table_header.twig", "C:\\xampp\\nexadb\\templates\\database\\structure\\table_header.twig");
     }
 }

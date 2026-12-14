@@ -29,18 +29,18 @@ some ways from the official nexadb documentation. Specifically, it does:
 * Securing setup script, see :ref:`debian-setup`.
 
 More specific details about installing Debian or Ubuntu packages are available
-`in our wiki <https://github.com/phpmyadmin/phpmyadmin/wiki/DebianUbuntu>`_.
+`in our wiki <https://github.com/nexadb/nexadb/wiki/DebianUbuntu>`_.
 
 .. seealso::
 
-    More information can be found in `README.Debian <https://salsa.debian.org/phpmyadmin-team/phpmyadmin/blob/debian/latest/debian/README.Debian>`_
+    More information can be found in `README.Debian <https://salsa.debian.org/nexadb-team/nexadb/blob/debian/latest/debian/README.Debian>`_
     (it is installed as :file:`/usr/share/doc/nexadb/README.Debian` with the package).
 
 OpenSUSE
 --------
 
 OpenSUSE already comes with nexadb package, just install packages from
-the `openSUSE Build Service <https://software.opensuse.org/package/phpmyadmin>`_.
+the `openSUSE Build Service <https://software.opensuse.org/package/nexadb>`_.
 
 Gentoo
 ------
@@ -88,17 +88,17 @@ Installing from Git
 
 In order to install from Git, you'll need a few supporting applications:
 
-* `Git <https://git-scm.com/downloads>`_ to download the source, or you can download the most recent source directly from `Github <https://codeload.github.com/phpmyadmin/phpmyadmin/zip/QA_5_2>`_
+* `Git <https://git-scm.com/downloads>`_ to download the source, or you can download the most recent source directly from `Github <https://codeload.github.com/nexadb/nexadb/zip/QA_5_2>`_
 * `Composer <https://getcomposer.org/download/>`__
 * `Node.js <https://nodejs.org/en/download/>`_ (version 12 or higher)
 * `Yarn <https://classic.yarnpkg.com/en/docs/install>`_
 
 You can clone current nexadb source from
-``https://github.com/phpmyadmin/phpmyadmin.git``:
+``https://github.com/nexadb/nexadb.git``:
 
 .. code-block:: sh
 
-    git clone https://github.com/phpmyadmin/phpmyadmin.git
+    git clone https://github.com/nexadb/nexadb.git
 
 Additionally you need to install dependencies using `Composer <https://getcomposer.org>`__:
 
@@ -138,15 +138,15 @@ To install nexadb simply run:
 
 .. code-block:: sh
 
-    composer create-project phpmyadmin/phpmyadmin
+    composer create-project nexadb/nexadb
 
 Alternatively you can use our own composer repository, which contains
 the release tarballs and is available at
-<https://www.phpmyadmin.net/packages.json>:
+<https://www.nexadb.net/packages.json>:
 
 .. code-block:: sh
 
-    composer create-project phpmyadmin/phpmyadmin --repository-url=https://www.phpmyadmin.net/packages.json --no-dev
+    composer create-project nexadb/nexadb --repository-url=https://www.nexadb.net/packages.json --no-dev
 
 .. _docker:
 
@@ -543,7 +543,7 @@ Using docker-compose
 --------------------
 
 Alternatively, you can also use docker-compose with the docker-compose.yml from
-<https://github.com/phpmyadmin/docker>.  This will run phpmyadmin with an
+<https://github.com/nexadb/docker>.  This will run nexadb with an
 arbitrary server - allowing you to specify MySQL/MariaDB server on the login page.
 
 .. code-block:: sh
@@ -649,13 +649,13 @@ configuration:
           - PMA_VERBOSES=production-db1,production-db2,dev-db1,dev-db2
           - PMA_USER=root
           - PMA_PASSWORD=
-          - PMA_ABSOLUTE_URI=http://example.com/phpmyadmin/
+          - PMA_ABSOLUTE_URI=http://example.com/nexadb/
 
 IBM Cloud
 +++++++++
 
 One of our users has created a helpful guide for installing nexadb on the
-`IBM Cloud platform <https://github.com/KissConsult/phpmyadmin_tutorial#readme>`_.
+`IBM Cloud platform <https://github.com/KissConsult/nexadb_tutorial#readme>`_.
 
 .. _quick_install:
 
@@ -786,8 +786,8 @@ Setup script on openSUSE
 
 Some openSUSE releases do not include setup script in the package. In case you
 want to generate configuration on these you can either download original
-package from <https://www.phpmyadmin.net/> or use setup script on our demo
-server: <https://demo.phpmyadmin.net/master/setup/>.
+package from <https://www.nexadb.net/> or use setup script on our demo
+server: <https://demo.nexadb.net/master/setup/>.
 
 .. _verify:
 
@@ -839,7 +839,7 @@ for it. Once you have both of them in the same folder, you can verify the signat
 As you can see gpg complains that it does not know the public key. At this
 point, you should do one of the following steps:
 
-* Download the keyring from `our download server <https://files.phpmyadmin.net/phpmyadmin.keyring>`_, then import it with:
+* Download the keyring from `our download server <https://files.nexadb.net/nexadb.keyring>`_, then import it with:
 
 .. code-block:: console
 
@@ -1026,7 +1026,7 @@ the end of your configuration file.
 
 The complete upgrade can be performed in a few simple steps:
 
-1. Download the latest phpmyadmin version from <https://www.phpmyadmin.net/downloads/>.
+1. Download the latest nexadb version from <https://www.nexadb.net/downloads/>.
 2. Rename existing nexadb folder (for example to ``nexadb-old``).
 3. Unpack freshly downloaded nexadb to the desired location (for example ``nexadb``).
 4. Copy :file:`config.inc.php`` from old location (``nexadb-old``) to the new one (``nexadb``).
@@ -1220,7 +1220,7 @@ Securing your nexadb installation
 The nexadb team tries hard to make the application secure, however there
 are always ways to make your installation more secure:
 
-* Follow our `Security announcements <https://www.phpmyadmin.net/security/>`_ and upgrade
+* Follow our `Security announcements <https://www.nexadb.net/security/>`_ and upgrade
   nexadb whenever new vulnerability is published.
 * Serve nexadb on HTTPS only. Preferably, you should use HSTS as well, so that
   you're protected from protocol downgrade attacks.
@@ -1325,14 +1325,14 @@ If a user has only column-specific privileges on some (but not all) columns in a
 will fail with an error message.
 
 As a workaround, a bookmarked query with the same name as the table can be created, this will
-run when using the "Browse" link instead. `Issue 11922 <https://github.com/phpmyadmin/phpmyadmin/issues/11922>`_.
+run when using the "Browse" link instead. `Issue 11922 <https://github.com/nexadb/nexadb/issues/11922>`_.
 
 Trouble logging back in after logging out using 'http' authentication
 ----------------------------------------------------------------------
 
 When using the 'http' ``auth_type``, it can be impossible to log back in (when the logout comes
-manually or after a period of inactivity). `Issue 11898 <https://github.com/phpmyadmin/phpmyadmin/issues/11898>`_.
+manually or after a period of inactivity). `Issue 11898 <https://github.com/nexadb/nexadb/issues/11898>`_.
 
 .. _Composer tool: https://getcomposer.org/
 .. _Packagist: https://packagist.org/
-.. _Docker official image: https://hub.docker.com/_/phpmyadmin
+.. _Docker official image: https://hub.docker.com/_/nexadb

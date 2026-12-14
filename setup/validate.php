@@ -5,8 +5,8 @@
 
 declare(strict_types=1);
 
-use PhpMyAdmin\Config\Validator;
-use PhpMyAdmin\Core;
+use nexadb\Config\Validator;
+use nexadb\Core;
 
 if (! defined('ROOT_PATH')) {
     // phpcs:disable PSR1.Files.SideEffects

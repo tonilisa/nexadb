@@ -8,16 +8,16 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Import;
+namespace nexadb\Plugins\Import;
 
-use PhpMyAdmin\File;
-use PhpMyAdmin\Import;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins\ImportPlugin;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup;
-use PhpMyAdmin\Properties\Options\Items\BoolPropertyItem;
-use PhpMyAdmin\Properties\Plugins\ImportPluginProperties;
+use nexadb\File;
+use nexadb\Import;
+use nexadb\Message;
+use nexadb\Plugins\ImportPlugin;
+use nexadb\Properties\Options\Groups\OptionsPropertyMainGroup;
+use nexadb\Properties\Options\Groups\OptionsPropertyRootGroup;
+use nexadb\Properties\Options\Items\BoolPropertyItem;
+use nexadb\Properties\Plugins\ImportPluginProperties;
 use SimpleXMLElement;
 
 use function __;

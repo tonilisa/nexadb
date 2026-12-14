@@ -5,19 +5,19 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Auth;
+namespace nexadb\Plugins\Auth;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\LanguageManager;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins\AuthenticationPlugin;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Select;
-use PhpMyAdmin\Session;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\SessionCache;
+use nexadb\Config;
+use nexadb\Core;
+use nexadb\LanguageManager;
+use nexadb\Message;
+use nexadb\Plugins\AuthenticationPlugin;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Select;
+use nexadb\Session;
+use nexadb\Url;
+use nexadb\Util;
+use nexadb\Utils\SessionCache;
 use ReCaptcha;
 use Throwable;
 

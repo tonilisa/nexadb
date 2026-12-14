@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Output;
+namespace nexadb\Plugins\Transformations\Output;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\SQLTransformationsPlugin;
-use PhpMyAdmin\ResponseRenderer;
+use nexadb\Plugins\Transformations\Abs\SQLTransformationsPlugin;
+use nexadb\ResponseRenderer;
 
 /**
  * Handles the sql transformation for text plain

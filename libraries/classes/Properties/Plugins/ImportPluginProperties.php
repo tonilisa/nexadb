@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Properties\Plugins;
+namespace nexadb\Properties\Plugins;
 
 /**
  * Defines possible options and getters and setters for them.
@@ -14,9 +14,9 @@ class ImportPluginProperties extends PluginPropertyItem
 {
     /**
      * Returns the property item type of either an instance of
-     *  - PhpMyAdmin\Properties\Options\OptionsPropertyOneItem ( f.e. "bool", "text", "radio", etc ) or
-     *  - PhpMyAdmin\Properties\Options\OptionsPropertyGroup   ( "root", "main" or "subgroup" )
-     *  - PhpMyAdmin\Properties\Plugins\PluginPropertyItem     ( "export", "import", "transformations" )
+     *  - nexadb\Properties\Options\OptionsPropertyOneItem ( f.e. "bool", "text", "radio", etc ) or
+     *  - nexadb\Properties\Options\OptionsPropertyGroup   ( "root", "main" or "subgroup" )
+     *  - nexadb\Properties\Plugins\PluginPropertyItem     ( "export", "import", "transformations" )
      *
      * @return string
      */

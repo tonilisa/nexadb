@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\Setup;
+namespace nexadb\Config\Forms\Setup;
 
-class SqlForm extends \PhpMyAdmin\Config\Forms\User\SqlForm
+class SqlForm extends \nexadb\Config\Forms\User\SqlForm
 {
     /**
      * @return array

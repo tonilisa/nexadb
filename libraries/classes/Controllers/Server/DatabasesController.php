@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server;
+namespace nexadb\Controllers\Server;
 
-use PhpMyAdmin\Charsets;
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\ConfigStorage\RelationCleanup;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Query\Utilities;
-use PhpMyAdmin\ReplicationInfo;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Charsets;
+use nexadb\CheckUserPrivileges;
+use nexadb\ConfigStorage\RelationCleanup;
+use nexadb\Controllers\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\Query\Utilities;
+use nexadb\ReplicationInfo;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function array_keys;

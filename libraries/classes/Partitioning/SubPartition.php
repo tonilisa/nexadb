@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Partitioning;
+namespace nexadb\Partitioning;
 
 /**
  * Represents a sub partition of a table

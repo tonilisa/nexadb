@@ -1,14 +1,14 @@
 <?php
 /**
- * Contains PhpMyAdmin\Plugins\Schema\Dia\TableStatsDia class
+ * Contains nexadb\Plugins\Schema\Dia\TableStatsDia class
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Dia;
+namespace nexadb\Plugins\Schema\Dia;
 
-use PhpMyAdmin\Plugins\Schema\ExportRelationSchema;
-use PhpMyAdmin\Plugins\Schema\TableStats;
+use nexadb\Plugins\Schema\ExportRelationSchema;
+use nexadb\Plugins\Schema\TableStats;
 
 use function __;
 use function in_array;

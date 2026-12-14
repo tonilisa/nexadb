@@ -16,7 +16,7 @@ declare(strict_types=1);
 /**
  * Handles the export for the [Name] format
  */
-class Export[Name] extends PhpMyAdmin\Plugins\ExportPlugin
+class Export[Name] extends nexadb\Plugins\ExportPlugin
 {
     /**
      * optional - declare variables and descriptions
@@ -64,7 +64,7 @@ class Export[Name] extends PhpMyAdmin\Plugins\ExportPlugin
      */
     protected function setProperties()
     {
-        $exportPluginProperties = new PhpMyAdmin\Properties\Plugins\ExportPluginProperties();
+        $exportPluginProperties = new nexadb\Properties\Plugins\ExportPluginProperties();
         $exportPluginProperties->setText('[name]');             // the name of your plug-in
         $exportPluginProperties->setExtension('[ext]');         // extension this plug-in can handle
         $exportPluginProperties->setOptionsText(__('Options'));
@@ -72,12 +72,12 @@ class Export[Name] extends PhpMyAdmin\Plugins\ExportPlugin
         // create the root group that will be the options field for
         // $exportPluginProperties
         // this will be shown as "Format specific options"
-        $exportSpecificOptions = new PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup(
+        $exportSpecificOptions = new nexadb\Properties\Options\Groups\OptionsPropertyRootGroup(
             'Format Specific Options'
         );
 
         // general options main group
-        $generalOptions = new PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup(
+        $generalOptions = new nexadb\Properties\Options\Groups\OptionsPropertyMainGroup(
             'general_opts'
         );
 
@@ -89,7 +89,7 @@ class Export[Name] extends PhpMyAdmin\Plugins\ExportPlugin
         // size - size of text element
         // len  - maximal size of input
         // values - possible values of the item
-        $leaf = new PhpMyAdmin\Properties\Options\Items\RadioPropertyItem(
+        $leaf = new nexadb\Properties\Options\Items\RadioPropertyItem(
             'structure_or_data'
         );
         $leaf->setValues(
@@ -197,7 +197,7 @@ class Export[Name] extends PhpMyAdmin\Plugins\ExportPlugin
         return true;
     }
 
-    // optional - implement other methods defined in PhpMyAdmin\Plugins\ExportPlugin.php:
+    // optional - implement other methods defined in nexadb\Plugins\ExportPlugin.php:
     //  - exportRoutines()
     //  - exportStructure()
     //  - getTableDefStandIn()
@@ -206,7 +206,7 @@ class Export[Name] extends PhpMyAdmin\Plugins\ExportPlugin
     // optional - implement other private methods in order to avoid
     // having huge methods or avoid duplicate code. Make use of them
     // as well as of the getters and setters declared both here
-    // and in the PhpMyAdmin\Plugins\ExportPlugin class
+    // and in the nexadb\Plugins\ExportPlugin class
 
 
     // optional:

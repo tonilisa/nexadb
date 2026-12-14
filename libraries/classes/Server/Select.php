@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Server;
+namespace nexadb\Server;
 
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function count;
 use function implode;

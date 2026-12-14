@@ -5,15 +5,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\SqlParser\Utils\Query;
+use nexadb\SqlParser\Utils\Query;
 
 use function count;
 use function strcasecmp;
 
 /**
- * PhpMyAdmin\ParseAnalyze class
+ * nexadb\ParseAnalyze class
  */
 class ParseAnalyze
 {

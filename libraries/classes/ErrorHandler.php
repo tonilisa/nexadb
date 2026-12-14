@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use ErrorException;
 use Throwable;
@@ -199,7 +199,7 @@ class ErrorHandler
             /**
             * Check if Error Control Operator (@) was used, but still show
             * user errors even in this case.
-            * See: https://github.com/phpmyadmin/phpmyadmin/issues/16729
+            * See: https://github.com/nexadb/nexadb/issues/16729
             */
             $isSilenced = ! (error_reporting() & $errno);
             if (PHP_VERSION_ID < 80000) {

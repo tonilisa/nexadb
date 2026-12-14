@@ -2,8 +2,8 @@
 
 declare(strict_types=1);
 
-use PhpMyAdmin\Common;
-use PhpMyAdmin\Routing;
+use nexadb\Common;
+use nexadb\Routing;
 
 if (! defined('ROOT_PATH')) {
     // phpcs:disable PSR1.Files.SideEffects

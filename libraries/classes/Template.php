@@ -2,21 +2,21 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Twig\AssetExtension;
-use PhpMyAdmin\Twig\CoreExtension;
-use PhpMyAdmin\Twig\Extensions\Node\TransNode;
-use PhpMyAdmin\Twig\FlashMessagesExtension;
-use PhpMyAdmin\Twig\I18nExtension;
-use PhpMyAdmin\Twig\MessageExtension;
-use PhpMyAdmin\Twig\RelationExtension;
-use PhpMyAdmin\Twig\SanitizeExtension;
-use PhpMyAdmin\Twig\TableExtension;
-use PhpMyAdmin\Twig\TrackerExtension;
-use PhpMyAdmin\Twig\TransformationsExtension;
-use PhpMyAdmin\Twig\UrlExtension;
-use PhpMyAdmin\Twig\UtilExtension;
+use nexadb\Twig\AssetExtension;
+use nexadb\Twig\CoreExtension;
+use nexadb\Twig\Extensions\Node\TransNode;
+use nexadb\Twig\FlashMessagesExtension;
+use nexadb\Twig\I18nExtension;
+use nexadb\Twig\MessageExtension;
+use nexadb\Twig\RelationExtension;
+use nexadb\Twig\SanitizeExtension;
+use nexadb\Twig\TableExtension;
+use nexadb\Twig\TrackerExtension;
+use nexadb\Twig\TransformationsExtension;
+use nexadb\Twig\UrlExtension;
+use nexadb\Twig\UtilExtension;
 use RuntimeException;
 use Throwable;
 use Twig\Environment;

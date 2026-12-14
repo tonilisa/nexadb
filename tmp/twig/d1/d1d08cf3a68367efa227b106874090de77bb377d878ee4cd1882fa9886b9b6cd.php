@@ -73,7 +73,7 @@ class __TwigTemplate_e050c4afd91c40191e467a0fe9112c606ce0a15e9df918a97e4cc2be839
         yield ">
     ";
         // line 23
-        yield PhpMyAdmin\Util::getSupportedDatatypes(true, ($context["type_upper"] ?? null));
+        yield nexadb\Util::getSupportedDatatypes(true, ($context["type_upper"] ?? null));
         yield "
   </select>
   ";
@@ -150,7 +150,7 @@ yield _gettext("As defined:");
     </option>
     ";
         // line 49
-        if (PhpMyAdmin\Util::isUUIDSupported()) {
+        if (nexadb\Util::isUUIDSupported()) {
             // line 50
             yield "    <option value=\"UUID\"";
             yield (((CoreExtension::getAttribute($this->env, $this->source, ($context["column_meta"] ?? null), "DefaultType", [], "array", true, true, false, 50) && ((($__internal_compile_6 = ($context["column_meta"] ?? null)) && is_array($__internal_compile_6) || $__internal_compile_6 instanceof ArrayAccess ? ($__internal_compile_6["DefaultType"] ?? null) : null) == "UUID"))) ? (" selected") : (""));
@@ -571,7 +571,7 @@ yield _gettext("first");
                 yield ">
             ";
                 // line 191
-                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("after %s"), PhpMyAdmin\Util::backquote($this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, (($__internal_compile_27 = ($context["move_columns"] ?? null)) && is_array($__internal_compile_27) || $__internal_compile_27 instanceof ArrayAccess ? ($__internal_compile_27[$context["mi"]] ?? null) : null), "name", [], "any", false, false, false, 191)))), "html", null, true);
+                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("after %s"), nexadb\Util::backquote($this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, (($__internal_compile_27 = ($context["move_columns"] ?? null)) && is_array($__internal_compile_27) || $__internal_compile_27 instanceof ArrayAccess ? ($__internal_compile_27[$context["mi"]] ?? null) : null), "name", [], "any", false, false, false, 191)))), "html", null, true);
                 yield "
           </option>
         ";
@@ -815,6 +815,6 @@ yield _gettext("None");
 
     public function getSourceContext()
     {
-        return new Source("", "columns_definitions/column_attributes.twig", "C:\\xampp\\phpMyAdmin\\templates\\columns_definitions\\column_attributes.twig");
+        return new Source("", "columns_definitions/column_attributes.twig", "C:\\xampp\\nexadb\\templates\\columns_definitions\\column_attributes.twig");
     }
 }

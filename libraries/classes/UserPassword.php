@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Query\Compatibility;
-use PhpMyAdmin\Server\Privileges;
+use nexadb\Html\Generator;
+use nexadb\Query\Compatibility;
+use nexadb\Server\Privileges;
 
 use function __;
 use function strlen;
@@ -141,7 +141,7 @@ class UserPassword
 
         // Starting with MySQL 5.7.37 the security check changed
         // See: https://github.com/mysql/mysql-server/commit/b31a8a5d7805834ca2d25629c0e584d2c53b1a5b
-        // See: https://github.com/phpmyadmin/phpmyadmin/issues/17654
+        // See: https://github.com/nexadb/nexadb/issues/17654
         // That means that you should not try to change or state a plugin using IDENTIFIED WITH
         // Or it will say: Access denied; you need (at least one of) the CREATE USER privilege(s) for this operation
         // So let's avoid stating a plugin if it's not needed/changed

@@ -2,8 +2,8 @@
   "name": "nexadb",
   "version": "5.2.3",
   "description": "A web interface for MySQL and MariaDB",
-  "repository": "https://github.com/phpmyadmin/phpmyadmin.git",
-  "author": "The phpmyadmin Team <developers@phpmyadmin.net> (https://www.phpmyadmin.net/team/)",
+  "repository": "https://github.com/nexadb/nexadb.git",
+  "author": "The nexadb Team <developers@nexadb.net> (https://www.nexadb.net/team/)",
   "license": "GPL-2.0",
   "private": true,
   "engines": {

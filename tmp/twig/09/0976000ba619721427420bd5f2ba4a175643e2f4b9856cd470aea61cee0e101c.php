@@ -38,7 +38,7 @@ class __TwigTemplate_a24e7e4da2c9e1d5dbfe19a40dbeedb5df10df2e562b77b7ab3e94ad971
         yield "<div class=\"clearfloat d-print-none\">
     <img class=\"selectallarrow\" src=\"";
         // line 2
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['PhpMyAdmin\Twig\AssetExtension']->getImagePath((("arrow_" . ($context["text_dir"] ?? null)) . ".png")), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['nexadb\Twig\AssetExtension']->getImagePath((("arrow_" . ($context["text_dir"] ?? null)) . ".png")), "html", null, true);
         yield "\" width=\"38\" height=\"22\" alt=\"";
 yield _gettext("With selected:");
         yield "\">
@@ -191,7 +191,7 @@ yield _gettext("Cancel");
         <div class=\"modal-body\">
           ";
             // line 52
-            yield PhpMyAdmin\Sanitize::sanitizeMessage(_gettext("This action may change some of the columns definition.[br]Are you sure you want to continue?"));
+            yield nexadb\Sanitize::sanitizeMessage(_gettext("This action may change some of the columns definition.[br]Are you sure you want to continue?"));
             yield "
         </div>
         <div class=\"modal-footer\">
@@ -238,6 +238,6 @@ yield _gettext("Continue");
 
     public function getSourceContext()
     {
-        return new Source("", "database/structure/check_all_tables.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\structure\\check_all_tables.twig");
+        return new Source("", "database/structure/check_all_tables.twig", "C:\\xampp\\nexadb\\templates\\database\\structure\\check_all_tables.twig");
     }
 }

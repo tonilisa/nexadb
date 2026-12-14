@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\Structure\CentralColumns;
+namespace nexadb\Controllers\Database\Structure\CentralColumns;
 
-use PhpMyAdmin\Controllers\Database\AbstractController;
-use PhpMyAdmin\Controllers\Database\StructureController;
-use PhpMyAdmin\Database\CentralColumns;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\Database\AbstractController;
+use nexadb\Controllers\Database\StructureController;
+use nexadb\Database\CentralColumns;
+use nexadb\DatabaseInterface;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 use function __;
 

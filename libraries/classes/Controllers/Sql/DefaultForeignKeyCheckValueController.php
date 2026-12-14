@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Sql;
+namespace nexadb\Controllers\Sql;
 
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Utils\ForeignKey;
+use nexadb\CheckUserPrivileges;
+use nexadb\Controllers\AbstractController;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Utils\ForeignKey;
 
 final class DefaultForeignKeyCheckValueController extends AbstractController
 {

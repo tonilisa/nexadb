@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Query;
+namespace nexadb\Query;
 
-use PhpMyAdmin\Util;
+use nexadb\Util;
 
 use function count;
 use function implode;

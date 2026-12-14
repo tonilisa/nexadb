@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Twig;
+namespace nexadb\Twig;
 
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Html\MySQLDocumentation;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\ForeignKey;
-use PhpMyAdmin\Utils\Gis;
+use nexadb\Html\Generator;
+use nexadb\Html\MySQLDocumentation;
+use nexadb\Util;
+use nexadb\Utils\ForeignKey;
+use nexadb\Utils\Gis;
 use Twig\Extension\AbstractExtension;
 use Twig\TwigFilter;
 use Twig\TwigFunction;
@@ -146,7 +146,7 @@ class UtilExtension extends AbstractExtension
                 'timespan_format',
                 [Util::class, 'timespanFormat']
             ),
-            new TwigFunction('parse_enum_set_values', 'PhpMyAdmin\Util::parseEnumSetValues'),
+            new TwigFunction('parse_enum_set_values', 'nexadb\Util::parseEnumSetValues'),
         ];
     }
 

@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Util;
+use nexadb\Core;
+use nexadb\Util;
 
 use function __;
 use function array_map;
@@ -76,7 +76,7 @@ class Validator
 
         // not in setup script: load additional validators for user
         // preferences we need original config values not overwritten
-        // by user preferences, creating a new PhpMyAdmin\Config instance is a
+        // by user preferences, creating a new nexadb\Config instance is a
         // better idea than hacking into its code
         $uvs = $cf->getDbEntry('_userValidators', []);
         foreach ($uvs as $field => $uvList) {
@@ -166,7 +166,7 @@ class Validator
                 $vdef = (array) $validator;
                 $vname = array_shift($vdef);
                 /** @var callable $vname */
-                $vname = 'PhpMyAdmin\Config\Validator::' . $vname;
+                $vname = 'nexadb\Config\Validator::' . $vname;
                 $args = array_merge([$vid, &$arguments], $vdef);
                 $r = call_user_func_array($vname, $args);
 
@@ -185,7 +185,7 @@ class Validator
                         $result[$key] = [];
                     }
 
-                    $errorList = array_map('PhpMyAdmin\Sanitize::sanitizeMessage', (array) $errorList);
+                    $errorList = array_map('nexadb\Sanitize::sanitizeMessage', (array) $errorList);
                     $result[$key] = array_merge($result[$key], $errorList);
                 }
             }

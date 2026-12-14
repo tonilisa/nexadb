@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Sql;
+namespace nexadb\Controllers\Sql;
 
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Sql;
-use PhpMyAdmin\Template;
+use nexadb\CheckUserPrivileges;
+use nexadb\Controllers\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Sql;
+use nexadb\Template;
 
 final class ColumnPreferencesController extends AbstractController
 {

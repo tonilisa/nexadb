@@ -59,7 +59,7 @@ yield _gettext("You are using the demo server. You can do anything here, but ple
                 return; yield '';
             })())) ? '' : new Markup($tmp, $this->env->getCharset());
             // line 7
-            yield Twig\Extension\CoreExtension::sprintf($___internal_parse_0_, "<a href=\"url.php?url=https://demo.phpmyadmin.net/\" target=\"_blank\" rel=\"noopener noreferrer\">demo.phpmyadmin.net</a>");
+            yield Twig\Extension\CoreExtension::sprintf($___internal_parse_0_, "<a href=\"url.php?url=https://demo.nexadb.net/\" target=\"_blank\" rel=\"noopener noreferrer\">demo.nexadb.net</a>");
             // line 12
             yield "    </div>
   </div>
@@ -95,11 +95,11 @@ yield _gettext("Language");
       <div class=\"card-body\">
         <form method=\"get\" action=\"";
             // line 32
-            yield PhpMyAdmin\Url::getFromRoute("/");
+            yield nexadb\Url::getFromRoute("/");
             yield "\" class=\"disableAjax\">
           ";
             // line 33
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["form_params"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["form_params"] ?? null));
             yield "
           <select name=\"lang\" class=\"form-select autosubmit\" lang=\"en\" dir=\"ltr\" id=\"languageSelect\" aria-labelledby=\"languageSelectLabel\">
             ";
@@ -141,7 +141,7 @@ yield _gettext("Language");
   ";
         // line 50
         yield "  ";
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["form_params"] ?? null), "", 0, "server");
+        yield nexadb\Url::getHiddenInputs(($context["form_params"] ?? null), "", 0, "server");
         yield "
   <input type=\"hidden\" name=\"set_session\" value=\"";
         // line 51
@@ -162,7 +162,7 @@ yield _gettext("Language");
 yield _gettext("Log in");
         // line 59
         yield "      ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("index");
+        yield nexadb\Html\MySQLDocumentation::showDocumentation("index");
         yield "
     </div>
     <div class=\"card-body\">

@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server;
+namespace nexadb\Controllers\Server;
 
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\ConfigStorage\Features\ConfigurableMenusFeature;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\CheckUserPrivileges;
+use nexadb\ConfigStorage\Features\ConfigurableMenusFeature;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Controllers\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Util;
 
 use function __;
 use function sprintf;

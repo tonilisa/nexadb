@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table\Maintenance;
+namespace nexadb\Controllers\Table\Maintenance;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\Controllers\Table\AbstractController;
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\TableName;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Table\Maintenance;
-use PhpMyAdmin\Template;
+use nexadb\Config;
+use nexadb\Controllers\Table\AbstractController;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\TableName;
+use nexadb\Html\Generator;
+use nexadb\Http\ServerRequest;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Table\Maintenance;
+use nexadb\Template;
 use Webmozart\Assert\Assert;
 use Webmozart\Assert\InvalidArgumentException;
 

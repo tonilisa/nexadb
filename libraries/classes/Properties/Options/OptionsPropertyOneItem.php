@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Properties\Options;
+namespace nexadb\Properties\Options;
 
 /**
  * Parents only single property items (not groups).

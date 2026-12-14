@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table\Structure;
+namespace nexadb\Controllers\Table\Structure;
 
-use PhpMyAdmin\Controllers\Table\AbstractController;
-use PhpMyAdmin\SqlParser\Context;
+use nexadb\Controllers\Table\AbstractController;
+use nexadb\SqlParser\Context;
 
 use function _ngettext;
 use function count;

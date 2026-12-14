@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Import\Upload;
+namespace nexadb\Plugins\Import\Upload;
 
-use PhpMyAdmin\Plugins\UploadInterface;
+use nexadb\Plugins\UploadInterface;
 
 use function array_key_exists;
 use function trim;

@@ -105,6 +105,6 @@ class __TwigTemplate_eadc1f005d4e6a726fe7ab3727943714e2afb2fa43693b7d1a26b367163
 
     public function getSourceContext()
     {
-        return new Source("", "console/query_action.twig", "C:\\xampp\\phpMyAdmin\\templates\\console\\query_action.twig");
+        return new Source("", "console/query_action.twig", "C:\\xampp\\nexadb\\templates\\console\\query_action.twig");
     }
 }

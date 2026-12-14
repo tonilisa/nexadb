@@ -94,6 +94,6 @@ class __TwigTemplate_635ae340113c4dfb3b06a1bb961f6ae030ec6699f8778e846185898125b
 
     public function getSourceContext()
     {
-        return new Source("", "navigation/tree/state.twig", "C:\\xampp\\phpMyAdmin\\templates\\navigation\\tree\\state.twig");
+        return new Source("", "navigation/tree/state.twig", "C:\\xampp\\nexadb\\templates\\navigation\\tree\\state.twig");
     }
 }

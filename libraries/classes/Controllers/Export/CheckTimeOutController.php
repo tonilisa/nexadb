@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Export;
+namespace nexadb\Controllers\Export;
 
-use PhpMyAdmin\Controllers\AbstractController;
+use nexadb\Controllers\AbstractController;
 
 final class CheckTimeOutController extends AbstractController
 {

@@ -73,6 +73,6 @@ class __TwigTemplate_2313fe1759f120c0fbc7744ade9c966eb319f520803ce6602be12332491
 
     public function getSourceContext()
     {
-        return new Source("", "display/results/value_display.twig", "C:\\xampp\\phpMyAdmin\\templates\\display\\results\\value_display.twig");
+        return new Source("", "display/results/value_display.twig", "C:\\xampp\\nexadb\\templates\\display\\results\\value_display.twig");
     }
 }

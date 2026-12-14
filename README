@@ -1,23 +1,23 @@
-phpMyAdmin - Readme
+nexadb - Readme
 ===================
 
 Version 5.2.3
 
 A web interface for MySQL and MariaDB.
 
-https://www.phpmyadmin.net/
+https://www.nexadb.net/
 
 Summary
 -------
 
-phpMyAdmin is intended to handle the administration of MySQL over the web.
+nexadb is intended to handle the administration of MySQL over the web.
 For a summary of features, list of requirements, and installation instructions,
-please see the documentation in the ./doc/ folder or at https://docs.phpmyadmin.net/
+please see the documentation in the ./doc/ folder or at https://docs.nexadb.net/
 
 Copyright
 ---------
 
-Copyright © 1998 onwards -- the phpMyAdmin team
+Copyright © 1998 onwards -- the nexadb team
 
 Certain libraries are copyrighted by their respective authors;
 see the full copyright list for details.
@@ -43,10 +43,10 @@ Licensing of current contributions
 ----------------------------------
 
 Beginning on 2013-12-01, new contributions to this codebase are all licensed
-under terms compatible with GPLv2-or-later.  phpMyAdmin is currently
+under terms compatible with GPLv2-or-later.  nexadb is currently
 transitioning older code to GPLv2-or-later, but work is not yet complete.
 
 Enjoy!
 ------
 
-The phpMyAdmin team
+The nexadb team

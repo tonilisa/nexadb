@@ -6,13 +6,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Properties\Options;
+namespace nexadb\Properties\Options;
 
-use PhpMyAdmin\Properties\PropertyItem;
+use nexadb\Properties\PropertyItem;
 
 /**
  * Superclass for
- *  - PhpMyAdmin\Properties\Options\OptionsPropertyOneItem and
+ *  - nexadb\Properties\Options\OptionsPropertyOneItem and
  *  - OptionsProperty Group
  */
 abstract class OptionsPropertyItem extends PropertyItem

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Query\Compatibility;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Html\Generator;
+use nexadb\Query\Compatibility;
 
 use function __;
 use function _pgettext;

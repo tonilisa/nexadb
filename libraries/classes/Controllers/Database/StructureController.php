@@ -2,27 +2,27 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\Charsets;
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\Config\PageSettings;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\ConfigStorage\RelationCleanup;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\FlashMessages;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Operations;
-use PhpMyAdmin\RecentFavoriteTable;
-use PhpMyAdmin\Replication;
-use PhpMyAdmin\ReplicationInfo;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\StorageEngine;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Tracker;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Charsets;
+use nexadb\CheckUserPrivileges;
+use nexadb\Config\PageSettings;
+use nexadb\ConfigStorage\Relation;
+use nexadb\ConfigStorage\RelationCleanup;
+use nexadb\DatabaseInterface;
+use nexadb\FlashMessages;
+use nexadb\Html\Generator;
+use nexadb\Operations;
+use nexadb\RecentFavoriteTable;
+use nexadb\Replication;
+use nexadb\ReplicationInfo;
+use nexadb\ResponseRenderer;
+use nexadb\Sanitize;
+use nexadb\StorageEngine;
+use nexadb\Template;
+use nexadb\Tracker;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function array_search;

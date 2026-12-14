@@ -89,7 +89,7 @@ yield _gettext("Action");
                 <td class=\"text-nowrap\">
                     <a class=\"delete_entry_anchor ajax\" href=\"";
             // line 19
-            yield PhpMyAdmin\Url::getFromRoute("/table/tracking");
+            yield nexadb\Url::getFromRoute("/table/tracking");
             yield "\" data-post=\"";
             // line 20
             yield CoreExtension::getAttribute($this->env, $this->source, $context["entry"], "url_params", [], "any", false, false, false, 20);
@@ -139,6 +139,6 @@ yield _gettext("Action");
 
     public function getSourceContext()
     {
-        return new Source("", "table/tracking/report_table.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\tracking\\report_table.twig");
+        return new Source("", "table/tracking/report_table.twig", "C:\\xampp\\nexadb\\templates\\table\\tracking\\report_table.twig");
     }
 }

@@ -92,9 +92,9 @@ yield _gettext("Binary");
                 yield "][";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 20), "html", null, true);
                 yield "]\" onchange=\"return verificationsAfterFieldChange('";
-                yield PhpMyAdmin\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 20));
+                yield nexadb\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 20));
                 yield "', '";
-                yield PhpMyAdmin\Sanitize::escapeJsString(($context["row_id"] ?? null));
+                yield nexadb\Sanitize::escapeJsString(($context["row_id"] ?? null));
                 yield "', '";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "pma_type", [], "any", false, false, false, 20), "html", null, true);
                 yield "')\" id=\"field_";
@@ -159,7 +159,7 @@ yield _gettext("Use the NULL value for this column.");
             yield "][";
             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 33), "html", null, true);
             yield "]\" value=\"";
-            yield PhpMyAdmin\Sanitize::escapeJsString((("[multi_edit][" . ($context["row_id"] ?? null)) . "]"));
+            yield nexadb\Sanitize::escapeJsString((("[multi_edit][" . ($context["row_id"] ?? null)) . "]"));
             yield "\">
     ";
         }
@@ -208,9 +208,9 @@ yield _gettext("Use the NULL value for this column.");
                 yield "]\" class=\"textfield\" tabindex=\"";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($context["tab_index"] ?? null) + ($context["tab_index_for_value"] ?? null)), "html", null, true);
                 yield "\" onchange=\"return verificationsAfterFieldChange('";
-                yield PhpMyAdmin\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 47));
+                yield nexadb\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 47));
                 yield "', '";
-                yield PhpMyAdmin\Sanitize::escapeJsString(($context["row_id"] ?? null));
+                yield nexadb\Sanitize::escapeJsString(($context["row_id"] ?? null));
                 yield "', '";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "pma_type", [], "any", false, false, false, 47), "html", null, true);
                 yield "')\" id=\"field_";
@@ -220,11 +220,11 @@ yield _gettext("Use the NULL value for this column.");
                 yield "\">
         <a class=\"ajax browse_foreign\" href=\"";
                 // line 48
-                yield PhpMyAdmin\Url::getFromRoute("/browse-foreigners");
+                yield nexadb\Url::getFromRoute("/browse-foreigners");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "field" => CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field", [], "any", false, false, false, 48), "rownumber" => ($context["row_id"] ?? null), "data" => ($context["data"] ?? null)]);
+                yield nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "field" => CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field", [], "any", false, false, false, 48), "rownumber" => ($context["row_id"] ?? null), "data" => ($context["data"] ?? null)]);
                 yield "\">";
-                yield PhpMyAdmin\Html\Generator::getIcon("b_browse", _gettext("Browse foreign values"));
+                yield nexadb\Html\Generator::getIcon("b_browse", _gettext("Browse foreign values"));
                 yield "</a>
       ";
             } elseif ( !Twig\Extension\CoreExtension::testEmpty(            // line 49
@@ -251,9 +251,9 @@ yield _gettext("Use the NULL value for this column.");
                 yield "\" id=\"field_";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["id_index"] ?? null), "html", null, true);
                 yield "_3\" onchange=\"return verificationsAfterFieldChange('";
-                yield PhpMyAdmin\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 52));
+                yield nexadb\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 52));
                 yield "', '";
-                yield PhpMyAdmin\Sanitize::escapeJsString(($context["row_id"] ?? null));
+                yield nexadb\Sanitize::escapeJsString(($context["row_id"] ?? null));
                 yield "', '";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "pma_type", [], "any", false, false, false, 52), "html", null, true);
                 yield "')\">
@@ -291,9 +291,9 @@ yield _gettext("Use the NULL value for this column.");
                 ((($context["max_length"] ?? null)) ? (yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(((" data-maxlength=\"" . ($context["max_length"] ?? null)) . "\""), "html", null, true)) : (yield ""));
                 yield ((CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "is_char", [], "any", false, false, false, 58)) ? (" class=\"charField\"") : (""));
                 yield " onchange=\"return verificationsAfterFieldChange('";
-                yield PhpMyAdmin\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 58));
+                yield nexadb\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 58));
                 yield "', '";
-                yield PhpMyAdmin\Sanitize::escapeJsString(($context["row_id"] ?? null));
+                yield nexadb\Sanitize::escapeJsString(($context["row_id"] ?? null));
                 yield "', '";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "pma_type", [], "any", false, false, false, 58), "html", null, true);
                 yield "')\">";
@@ -341,9 +341,9 @@ yield _gettext("Because of its length,<br> this column might not be editable.");
                     yield "\" id=\"field_";
                     yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["id_index"] ?? null), "html", null, true);
                     yield "_3\" onchange=\"return verificationsAfterFieldChange('";
-                    yield PhpMyAdmin\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 71));
+                    yield nexadb\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 71));
                     yield "', '";
-                    yield PhpMyAdmin\Sanitize::escapeJsString(($context["row_id"] ?? null));
+                    yield nexadb\Sanitize::escapeJsString(($context["row_id"] ?? null));
                     yield "', '";
                     yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "pma_type", [], "any", false, false, false, 71), "html", null, true);
                     yield "')\">
@@ -402,9 +402,9 @@ yield _gettext("Because of its length,<br> this column might not be editable.");
                         yield "_3_";
                         yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["loop"], "index0", [], "any", false, false, false, 79), "html", null, true);
                         yield "\" onchange=\"return verificationsAfterFieldChange('";
-                        yield PhpMyAdmin\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 79));
+                        yield nexadb\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 79));
                         yield "', '";
-                        yield PhpMyAdmin\Sanitize::escapeJsString(($context["row_id"] ?? null));
+                        yield nexadb\Sanitize::escapeJsString(($context["row_id"] ?? null));
                         yield "', '";
                         yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "pma_type", [], "any", false, false, false, 79), "html", null, true);
                         yield "')\"";
@@ -459,9 +459,9 @@ yield _gettext("Because of its length,<br> this column might not be editable.");
                 yield "\" id=\"field_";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["id_index"] ?? null), "html", null, true);
                 yield "_3\" onchange=\"return verificationsAfterFieldChange('";
-                yield PhpMyAdmin\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 86));
+                yield nexadb\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 86));
                 yield "', '";
-                yield PhpMyAdmin\Sanitize::escapeJsString(($context["row_id"] ?? null));
+                yield nexadb\Sanitize::escapeJsString(($context["row_id"] ?? null));
                 yield "', '";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "pma_type", [], "any", false, false, false, 86), "html", null, true);
                 yield "')\" multiple>
@@ -545,9 +545,9 @@ yield _gettext("Binary - do not edit");
                     ((($context["max_length"] ?? null)) ? (yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(((" data-maxlength=\"" . ($context["max_length"] ?? null)) . "\""), "html", null, true)) : (yield ""));
                     yield ((CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "is_char", [], "any", false, false, false, 101)) ? (" class=\"charField\"") : (""));
                     yield " onchange=\"return verificationsAfterFieldChange('";
-                    yield PhpMyAdmin\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 101));
+                    yield nexadb\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 101));
                     yield "', '";
-                    yield PhpMyAdmin\Sanitize::escapeJsString(($context["row_id"] ?? null));
+                    yield nexadb\Sanitize::escapeJsString(($context["row_id"] ?? null));
                     yield "', '";
                     yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "pma_type", [], "any", false, false, false, 101), "html", null, true);
                     yield "')\">";
@@ -590,9 +590,9 @@ yield _gettext("Binary - do not edit");
                     yield "]\" class=\"textfield noDragDrop\" id=\"field_";
                     yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["id_index"] ?? null), "html", null, true);
                     yield "_3\" size=\"10\" onchange=\"return verificationsAfterFieldChange('";
-                    yield PhpMyAdmin\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 113));
+                    yield nexadb\Sanitize::escapeJsString(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "Field_md5", [], "any", false, false, false, 113));
                     yield "', '";
-                    yield PhpMyAdmin\Sanitize::escapeJsString(($context["row_id"] ?? null));
+                    yield nexadb\Sanitize::escapeJsString(($context["row_id"] ?? null));
                     yield "', '";
                     yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["column"] ?? null), "pma_type", [], "any", false, false, false, 113), "html", null, true);
                     yield "')\">
@@ -625,7 +625,7 @@ yield _gettext("Binary - do not edit");
                 yield "\">
           ";
                 // line 123
-                yield PhpMyAdmin\Html\Generator::linkOrButton("#", null, PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Edit/Insert")));
+                yield nexadb\Html\Generator::linkOrButton("#", null, nexadb\Html\Generator::getIcon("b_edit", _gettext("Edit/Insert")));
                 yield "
         </span>
       ";
@@ -666,6 +666,6 @@ yield _gettext("Binary - do not edit");
 
     public function getSourceContext()
     {
-        return new Source("", "table/insert/column_row.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\insert\\column_row.twig");
+        return new Source("", "table/insert/column_row.twig", "C:\\xampp\\nexadb\\templates\\table\\insert\\column_row.twig");
     }
 }

@@ -40,7 +40,7 @@ class __TwigTemplate_e6100cd68c582992960196c1133cdc554a5efb7bc305a04310de37dfee4
 <h2>
   ";
         // line 4
-        yield PhpMyAdmin\Html\Generator::getImage("s_replication");
+        yield nexadb\Html\Generator::getImage("s_replication");
         yield "
   ";
 yield _gettext("Replication");
@@ -87,7 +87,7 @@ yield _gettext("This server is not configured as primary in a replication proces
                     return; yield '';
                 })())) ? '' : new Markup($tmp, $this->env->getCharset());
                 // line 20
-                yield Twig\Extension\CoreExtension::sprintf($___internal_parse_1_, (((("<a href=\"" . PhpMyAdmin\Url::getFromRoute("/server/replication")) . "\" data-post=\"") . PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["primary_configure" => true]), "", false)) . "\">"), "</a>");
+                yield Twig\Extension\CoreExtension::sprintf($___internal_parse_1_, (((("<a href=\"" . nexadb\Url::getFromRoute("/server/replication")) . "\" data-post=\"") . nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["primary_configure" => true]), "", false)) . "\">"), "</a>");
                 // line 25
                 yield "        </div>
       </div>
@@ -166,6 +166,6 @@ yield _gettext("This server is not configured as primary in a replication proces
 
     public function getSourceContext()
     {
-        return new Source("", "server/replication/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\replication\\index.twig");
+        return new Source("", "server/replication/index.twig", "C:\\xampp\\nexadb\\templates\\server\\replication\\index.twig");
     }
 }

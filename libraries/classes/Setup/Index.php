@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Setup;
+namespace nexadb\Setup;
 
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\Version;
-use PhpMyAdmin\VersionInformation;
+use nexadb\Sanitize;
+use nexadb\Version;
+use nexadb\VersionInformation;
 
 use function __;
 use function htmlspecialchars;
@@ -18,7 +18,7 @@ use function sprintf;
 use function uniqid;
 
 /**
- * PhpMyAdmin\Setup\Index class
+ * nexadb\Setup\Index class
  *
  * Various checks and message functions used on index page.
  */

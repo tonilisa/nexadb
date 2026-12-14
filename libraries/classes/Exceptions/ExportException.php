@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Exceptions;
+namespace nexadb\Exceptions;
 
 use Exception;
 

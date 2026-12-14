@@ -1,14 +1,14 @@
 <?php
 /**
- * Contains PhpMyAdmin\Plugins\Schema\Svg\TableStatsSvg class
+ * Contains nexadb\Plugins\Schema\Svg\TableStatsSvg class
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Svg;
+namespace nexadb\Plugins\Schema\Svg;
 
-use PhpMyAdmin\Plugins\Schema\ExportRelationSchema;
-use PhpMyAdmin\Plugins\Schema\TableStats;
+use nexadb\Plugins\Schema\ExportRelationSchema;
+use nexadb\Plugins\Schema\TableStats;
 
 use function __;
 use function count;

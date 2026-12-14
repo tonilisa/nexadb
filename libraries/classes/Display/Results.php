@@ -2,35 +2,35 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Display;
+namespace nexadb\Display;
 
-use PhpMyAdmin\Config\SpecialSchemaLinks;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Dbal\ResultInterface;
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins\Transformations\Output\Text_Octetstream_Sql;
-use PhpMyAdmin\Plugins\Transformations\Output\Text_Plain_Json;
-use PhpMyAdmin\Plugins\Transformations\Output\Text_Plain_Sql;
-use PhpMyAdmin\Plugins\Transformations\Text_Plain_Link;
-use PhpMyAdmin\Plugins\TransformationsPlugin;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\Sql;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\SelectStatement;
-use PhpMyAdmin\SqlParser\Utils\Query;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Theme;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\Gis;
+use nexadb\Config\SpecialSchemaLinks;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\Dbal\ResultInterface;
+use nexadb\FieldMetadata;
+use nexadb\Html\Generator;
+use nexadb\Index;
+use nexadb\Message;
+use nexadb\Plugins\Transformations\Output\Text_Octetstream_Sql;
+use nexadb\Plugins\Transformations\Output\Text_Plain_Json;
+use nexadb\Plugins\Transformations\Output\Text_Plain_Sql;
+use nexadb\Plugins\Transformations\Text_Plain_Link;
+use nexadb\Plugins\TransformationsPlugin;
+use nexadb\ResponseRenderer;
+use nexadb\Sanitize;
+use nexadb\Sql;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\SelectStatement;
+use nexadb\SqlParser\Utils\Query;
+use nexadb\Table;
+use nexadb\Template;
+use nexadb\Theme;
+use nexadb\Transformations;
+use nexadb\Url;
+use nexadb\Util;
+use nexadb\Utils\Gis;
 
 use function __;
 use function _pgettext;
@@ -1949,7 +1949,7 @@ class Results
     private function isColumnNumeric(FieldMetadata $fieldsMeta): bool
     {
         // This was defined in commit b661cd7c9b31f8bc564d2f9a1b8527e0eb966de8
-        // For issue https://github.com/phpmyadmin/phpmyadmin/issues/4746
+        // For issue https://github.com/nexadb/nexadb/issues/4746
         return $fieldsMeta->isType(FieldMetadata::TYPE_REAL)
             || $fieldsMeta->isMappedTypeBit
             || $fieldsMeta->isType(FieldMetadata::TYPE_INT);
@@ -4197,7 +4197,7 @@ class Results
         $geometryFound = false;
 
         // Export link
-        // (the single_table parameter is used in \PhpMyAdmin\Export->getDisplay()
+        // (the single_table parameter is used in \nexadb\Export->getDisplay()
         //  to hide the SQL and the structure export dialogs)
         // If the parser found a PROCEDURE clause
         // (most probably PROCEDURE ANALYSE()) it makes no sense to

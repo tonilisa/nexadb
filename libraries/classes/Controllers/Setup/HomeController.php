@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Setup;
+namespace nexadb\Controllers\Setup;
 
-use PhpMyAdmin\Config\ServerConfigChecks;
-use PhpMyAdmin\LanguageManager;
-use PhpMyAdmin\Setup\Index;
+use nexadb\Config\ServerConfigChecks;
+use nexadb\LanguageManager;
+use nexadb\Setup\Index;
 
 use function __;
 use function array_keys;

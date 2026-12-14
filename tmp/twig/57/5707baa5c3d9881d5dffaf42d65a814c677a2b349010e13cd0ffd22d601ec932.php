@@ -42,13 +42,13 @@ class __TwigTemplate_fbee9e8992d5fbf26dd60703ac5a56c4e2412575077f8c370ee2f510a1a
     <li class=\"nav-item\">
       <a href=\"";
             // line 4
-            yield PhpMyAdmin\Url::getFromRoute("/table/structure", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
+            yield nexadb\Url::getFromRoute("/table/structure", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
             yield "\" id=\"table_structure_id\" class=\"nav-link";
             yield (((($context["route"] ?? null) == "/table/structure")) ? (" active") : (""));
             yield " disableAjax\">
         ";
             // line 5
-            yield PhpMyAdmin\Html\Generator::getIcon("b_props", _gettext("Table structure"), true);
+            yield nexadb\Html\Generator::getIcon("b_props", _gettext("Table structure"), true);
             yield "
       </a>
     </li>
@@ -56,13 +56,13 @@ class __TwigTemplate_fbee9e8992d5fbf26dd60703ac5a56c4e2412575077f8c370ee2f510a1a
     <li class=\"nav-item\">
       <a href=\"";
             // line 10
-            yield PhpMyAdmin\Url::getFromRoute("/table/relation", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
+            yield nexadb\Url::getFromRoute("/table/relation", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
             yield "\" id=\"table_relation_id\" class=\"nav-link";
             yield (((($context["route"] ?? null) == "/table/relation")) ? (" active") : (""));
             yield " disableAjax\">
         ";
             // line 11
-            yield PhpMyAdmin\Html\Generator::getIcon("b_relations", _gettext("Relation view"), true);
+            yield nexadb\Html\Generator::getIcon("b_relations", _gettext("Relation view"), true);
             yield "
       </a>
     </li>
@@ -74,7 +74,7 @@ class __TwigTemplate_fbee9e8992d5fbf26dd60703ac5a56c4e2412575077f8c370ee2f510a1a
 ";
         // line 17
         $context['_parent'] = $context;
-        $context['_seq'] = CoreExtension::ensureTraversable($this->env->getRuntime('PhpMyAdmin\FlashMessages')->getMessages());
+        $context['_seq'] = CoreExtension::ensureTraversable($this->env->getRuntime('nexadb\FlashMessages')->getMessages());
         foreach ($context['_seq'] as $context["flash_key"] => $context["flash_messages"]) {
             // line 18
             yield "  ";
@@ -144,6 +144,6 @@ class __TwigTemplate_fbee9e8992d5fbf26dd60703ac5a56c4e2412575077f8c370ee2f510a1a
 
     public function getSourceContext()
     {
-        return new Source("", "table/page_with_secondary_tabs.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\page_with_secondary_tabs.twig");
+        return new Source("", "table/page_with_secondary_tabs.twig", "C:\\xampp\\nexadb\\templates\\table\\page_with_secondary_tabs.twig");
     }
 }

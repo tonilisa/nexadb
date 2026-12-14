@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\Setup;
+namespace nexadb\Config\Forms\Setup;
 
 use function array_diff;
 
-class FeaturesForm extends \PhpMyAdmin\Config\Forms\User\FeaturesForm
+class FeaturesForm extends \nexadb\Config\Forms\User\FeaturesForm
 {
     /**
      * @return array

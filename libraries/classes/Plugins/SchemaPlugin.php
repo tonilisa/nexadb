@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins;
+namespace nexadb\Plugins;
 
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup;
-use PhpMyAdmin\Properties\Options\Items\BoolPropertyItem;
-use PhpMyAdmin\Properties\Plugins\PluginPropertyItem;
-use PhpMyAdmin\Properties\Plugins\SchemaPluginProperties;
+use nexadb\Properties\Options\Groups\OptionsPropertyMainGroup;
+use nexadb\Properties\Options\Items\BoolPropertyItem;
+use nexadb\Properties\Plugins\PluginPropertyItem;
+use nexadb\Properties\Plugins\SchemaPluginProperties;
 
 use function __;
 

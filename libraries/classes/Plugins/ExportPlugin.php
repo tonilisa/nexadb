@@ -5,13 +5,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins;
+namespace nexadb\Plugins;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Export;
-use PhpMyAdmin\Properties\Plugins\ExportPluginProperties;
-use PhpMyAdmin\Properties\Plugins\PluginPropertyItem;
-use PhpMyAdmin\Transformations;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Export;
+use nexadb\Properties\Plugins\ExportPluginProperties;
+use nexadb\Properties\Plugins\PluginPropertyItem;
+use nexadb\Transformations;
 
 use function stripos;
 

@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\DbTableExists;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Table\Indexes;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\DbTableExists;
+use nexadb\Index;
+use nexadb\ResponseRenderer;
+use nexadb\Table\Indexes;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function count;
 use function is_array;

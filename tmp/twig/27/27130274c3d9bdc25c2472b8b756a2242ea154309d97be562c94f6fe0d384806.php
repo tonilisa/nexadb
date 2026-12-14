@@ -55,10 +55,10 @@ yield _gettext("Open new nexadb window");
                 yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
         ";
                 // line 8
-                if (PhpMyAdmin\Util::showIcons("TabsMode")) {
+                if (nexadb\Util::showIcons("TabsMode")) {
                     // line 9
                     yield "          ";
-                    yield PhpMyAdmin\Html\Generator::getImage("window-new", _gettext("Open new nexadb window"));
+                    yield nexadb\Html\Generator::getImage("window-new", _gettext("Open new nexadb window"));
                     yield "
         ";
                 } else {
@@ -97,7 +97,7 @@ yield _gettext("Open new nexadb window");
                 $___internal_parse_1_ = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
                     // line 26
                     yield "        <a href=\"";
-                    yield PhpMyAdmin\Url::getFromRoute("/");
+                    yield nexadb\Url::getFromRoute("/");
                     yield "\">";
 yield _gettext("nexadb Demo Server");
                     yield ":</a>
@@ -109,7 +109,7 @@ yield _gettext("nexadb Demo Server");
                         $context["revision_info"] = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
                             // line 29
                             yield "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"";
-                            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Core::linkURL(CoreExtension::getAttribute($this->env, $this->source, ($context["git_revision_info"] ?? null), "revisionUrl", [], "any", false, false, false, 29)), "html", null, true);
+                            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL(CoreExtension::getAttribute($this->env, $this->source, ($context["git_revision_info"] ?? null), "revisionUrl", [], "any", false, false, false, 29)), "html", null, true);
                             yield "\">";
                             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["git_revision_info"] ?? null), "revision", [], "any", false, false, false, 29), "html", null, true);
                             yield "</a>";
@@ -120,7 +120,7 @@ yield _gettext("nexadb Demo Server");
                         $context["branch_info"] = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
                             // line 32
                             yield "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"";
-                            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Core::linkURL(CoreExtension::getAttribute($this->env, $this->source, ($context["git_revision_info"] ?? null), "branchUrl", [], "any", false, false, false, 32)), "html", null, true);
+                            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL(CoreExtension::getAttribute($this->env, $this->source, ($context["git_revision_info"] ?? null), "branchUrl", [], "any", false, false, false, 32)), "html", null, true);
                             yield "\">";
                             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["git_revision_info"] ?? null), "branch", [], "any", false, false, false, 32), "html", null, true);
                             yield "</a>";

@@ -7,7 +7,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use function chr;
 use function mb_strlen;
@@ -15,7 +15,7 @@ use function mb_substr;
 use function substr;
 
 /**
- * PhpMyAdmin\Mime class;
+ * nexadb\Mime class;
  */
 class Mime
 {

@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
 use function __;
 use function is_readable;
@@ -36,7 +36,7 @@ class LicenseController extends AbstractController
                 'The %s file is not available on this system, please visit %s for more information.'
             ),
             $filename,
-            'https://www.phpmyadmin.net/'
+            'https://www.nexadb.net/'
         );
     }
 }

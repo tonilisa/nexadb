@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Server\Status;
+namespace nexadb\Server\Status;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Profiling;
-use PhpMyAdmin\Server\SysInfo\SysInfo;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\Profiling;
+use nexadb\Server\SysInfo\SysInfo;
+use nexadb\Util;
 
 use function array_sum;
 use function count;

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use DateTimeImmutable;
 use DateTimeZone;
 use DirectoryIterator;
-use PhpMyAdmin\Utils\HttpRequest;
+use nexadb\Utils\HttpRequest;
 use stdClass;
 
 use function array_key_exists;
@@ -438,7 +438,7 @@ class Git
             return null;
         }
 
-        $link = 'https://www.phpmyadmin.net/api/commit/' . $hash . '/';
+        $link = 'https://www.nexadb.net/api/commit/' . $hash . '/';
         $is_found = $httpRequest->create($link, 'GET');
         if ($is_found === false) {
             $isRemoteCommit = false;
@@ -673,7 +673,7 @@ class Git
                 $is_remote_branch = $_SESSION['PMA_VERSION_REMOTEBRANCH_' . $hash];
             } else {
                 $httpRequest = new HttpRequest();
-                $link = 'https://www.phpmyadmin.net/api/tree/' . $branch . '/';
+                $link = 'https://www.nexadb.net/api/tree/' . $branch . '/';
                 $is_found = $httpRequest->create($link, 'GET', true);
                 if (is_bool($is_found)) {
                     $is_remote_branch = $is_found;

@@ -18,7 +18,7 @@
                 {% trans 'nexadb Demo Server' %}
               </div>
               <div class="card-body">
-                {% apply format('<a href="url.php?url=https://demo.phpmyadmin.net/" target="_blank" rel="noopener noreferrer">demo.phpmyadmin.net</a>')|raw %}
+                {% apply format('<a href="url.php?url=https://demo.nexadb.net/" target="_blank" rel="noopener noreferrer">demo.nexadb.net</a>')|raw %}
                   {% trans %}
                     You are using the demo server. You can do anything here, but please do not change root, debian-sys-maint and pma users. More information is available at %s.
                   {% endtrans %}
@@ -247,17 +247,17 @@
                 </a>
               </li>
               <li class="list-group-item">
-                <a href="{{ 'https://www.phpmyadmin.net/'|link }}" target="_blank" rel="noopener noreferrer">
+                <a href="{{ 'https://www.nexadb.net/'|link }}" target="_blank" rel="noopener noreferrer">
                   {% trans 'Official Homepage' %}
                 </a>
               </li>
               <li class="list-group-item">
-                <a href="{{ 'https://www.phpmyadmin.net/contribute/'|link }}" target="_blank" rel="noopener noreferrer">
+                <a href="{{ 'https://www.nexadb.net/contribute/'|link }}" target="_blank" rel="noopener noreferrer">
                   {% trans 'Contribute' %}
                 </a>
               </li>
               <li class="list-group-item">
-                <a href="{{ 'https://www.phpmyadmin.net/support/'|link }}" target="_blank" rel="noopener noreferrer">
+                <a href="{{ 'https://www.nexadb.net/support/'|link }}" target="_blank" rel="noopener noreferrer">
                   {% trans 'Get support' %}
                 </a>
               </li>
@@ -304,7 +304,7 @@
         </div>
         <div class="modal-footer">
           <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{% trans 'Close' %}</button>
-          <a href="{{ 'https://www.phpmyadmin.net/themes/'|link }}#pma_{{ phpmyadmin_major_version|replace({'.': '_'}) }}" class="btn btn-primary" rel="noopener noreferrer" target="_blank">
+          <a href="{{ 'https://www.nexadb.net/themes/'|link }}#pma_{{ nexadb_major_version|replace({'.': '_'}) }}" class="btn btn-primary" rel="noopener noreferrer" target="_blank">
             {% trans 'Get more themes!' %}
           </a>
         </div>

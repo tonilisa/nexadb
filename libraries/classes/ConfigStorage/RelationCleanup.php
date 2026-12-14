@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\ConfigStorage;
+namespace nexadb\ConfigStorage;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\Util;
 
 /**
  * Set of functions used for cleaning up nexadb tables

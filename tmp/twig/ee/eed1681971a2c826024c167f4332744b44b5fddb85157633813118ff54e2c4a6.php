@@ -40,7 +40,7 @@ class __TwigTemplate_600043094915af029ea4089c63a9034aa09fd6973dcb307c17d851ad758
     <h2>
       ";
         // line 4
-        yield PhpMyAdmin\Html\Generator::getIcon("b_usrlist");
+        yield nexadb\Html\Generator::getIcon("b_usrlist");
         yield "
       ";
 yield _gettext("User accounts overview");
@@ -84,11 +84,11 @@ yield _pgettext("Create new user", "New");
             yield "</legend>
         <a id=\"add_user_anchor\" href=\"";
             // line 23
-            yield PhpMyAdmin\Url::getFromRoute("/server/privileges", ["adduser" => true]);
+            yield nexadb\Url::getFromRoute("/server/privileges", ["adduser" => true]);
             yield "\">
           ";
             // line 24
-            yield PhpMyAdmin\Html\Generator::getIcon("b_usradd", _gettext("Add user account"));
+            yield nexadb\Html\Generator::getIcon("b_usradd", _gettext("Add user account"));
             yield "
         </a>
       </fieldset>
@@ -132,6 +132,6 @@ yield _pgettext("Create new user", "New");
 
     public function getSourceContext()
     {
-        return new Source("", "server/privileges/user_overview.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\privileges\\user_overview.twig");
+        return new Source("", "server/privileges/user_overview.twig", "C:\\xampp\\nexadb\\templates\\server\\privileges\\user_overview.twig");
     }
 }

@@ -100,6 +100,6 @@ yield _gettext("Go");
 
     public function getSourceContext()
     {
-        return new Source("", "table/insert/get_head_and_foot_of_insert_row_table.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\insert\\get_head_and_foot_of_insert_row_table.twig");
+        return new Source("", "table/insert/get_head_and_foot_of_insert_row_table.twig", "C:\\xampp\\nexadb\\templates\\table\\insert\\get_head_and_foot_of_insert_row_table.twig");
     }
 }

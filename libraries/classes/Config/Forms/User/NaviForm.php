@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\User;
+namespace nexadb\Config\Forms\User;
 
-use PhpMyAdmin\Config\Forms\BaseForm;
+use nexadb\Config\Forms\BaseForm;
 
 use function __;
 

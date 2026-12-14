@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\TwoFactor;
+namespace nexadb\Plugins\TwoFactor;
 
-use PhpMyAdmin\Plugins\TwoFactorPlugin;
-use PhpMyAdmin\TwoFactor;
+use nexadb\Plugins\TwoFactorPlugin;
+use nexadb\TwoFactor;
 use PragmaRX\Google2FA\Exceptions\IncompatibleWithGoogleAuthenticatorException;
 use PragmaRX\Google2FA\Exceptions\InvalidCharactersException;
 use PragmaRX\Google2FA\Exceptions\SecretKeyTooShortException;

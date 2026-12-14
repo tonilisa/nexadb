@@ -82,6 +82,6 @@ class __TwigTemplate_fb0d81ab5842b2b98dc22479b91195195c0ee27ef3df37ccb732fe182b3
 
     public function getSourceContext()
     {
-        return new Source("", "display/results/row_data.twig", "C:\\xampp\\phpMyAdmin\\templates\\display\\results\\row_data.twig");
+        return new Source("", "display/results/row_data.twig", "C:\\xampp\\nexadb\\templates\\display\\results\\row_data.twig");
     }
 }

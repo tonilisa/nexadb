@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Abs;
+namespace nexadb\Plugins\Transformations\Abs;
 
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Plugins\TransformationsPlugin;
-use PhpMyAdmin\Url;
+use nexadb\FieldMetadata;
+use nexadb\Plugins\TransformationsPlugin;
+use nexadb\Url;
 
 use function __;
 use function htmlspecialchars;
@@ -41,7 +41,7 @@ abstract class ImageLinkTransformationsPlugin extends TransformationsPlugin
     public function applyTransformation($buffer, array $options = [], ?FieldMetadata $meta = null)
     {
         // must disable the page loader, see
-        // https://wiki.phpmyadmin.net/pma/Page_loader#Bypassing_the_page_loader
+        // https://wiki.nexadb.net/pma/Page_loader#Bypassing_the_page_loader
         $link = '<a class="disableAjax" target="_blank" rel="noopener noreferrer" href="';
         $link .= Url::getFromRoute('/transformation/wrapper', $options['wrapper_params']);
         $link .= '" alt="[' . htmlspecialchars($buffer);

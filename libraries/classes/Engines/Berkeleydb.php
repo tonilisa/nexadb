@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Engines;
+namespace nexadb\Engines;
 
 /**
  * This is same as BDB

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Export;
+namespace nexadb\Export;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\TableName;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\TableName;
+use nexadb\Util;
 
 use function sprintf;
 

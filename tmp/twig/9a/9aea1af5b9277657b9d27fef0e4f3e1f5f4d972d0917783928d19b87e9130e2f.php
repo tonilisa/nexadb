@@ -39,7 +39,7 @@ class __TwigTemplate_f93ea2c78ceb473443e7b19da753e3d1a9167c79b2d3ed8c859c0da27f1
 <h2>
   ";
         // line 3
-        yield PhpMyAdmin\Html\Generator::getImage("b_plugin");
+        yield nexadb\Html\Generator::getImage("b_plugin");
         yield "
   ";
 yield _gettext("Plugins");
@@ -229,6 +229,6 @@ yield _gettext("deleted");
 
     public function getSourceContext()
     {
-        return new Source("", "server/plugins/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\plugins\\index.twig");
+        return new Source("", "server/plugins/index.twig", "C:\\xampp\\nexadb\\templates\\server\\plugins\\index.twig");
     }
 }

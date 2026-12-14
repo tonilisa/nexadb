@@ -5,14 +5,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema;
+namespace nexadb\Plugins\Schema;
 
-use PhpMyAdmin\Plugins\Schema\Dia\DiaRelationSchema;
-use PhpMyAdmin\Plugins\SchemaPlugin;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup;
-use PhpMyAdmin\Properties\Options\Items\SelectPropertyItem;
-use PhpMyAdmin\Properties\Plugins\SchemaPluginProperties;
+use nexadb\Plugins\Schema\Dia\DiaRelationSchema;
+use nexadb\Plugins\SchemaPlugin;
+use nexadb\Properties\Options\Groups\OptionsPropertyMainGroup;
+use nexadb\Properties\Options\Groups\OptionsPropertyRootGroup;
+use nexadb\Properties\Options\Items\SelectPropertyItem;
+use nexadb\Properties\Plugins\SchemaPluginProperties;
 
 use function __;
 

@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table\Partition;
+namespace nexadb\Controllers\Table\Partition;
 
-use PhpMyAdmin\Controllers\Table\AbstractController;
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\TableName;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Partitioning\Maintenance;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\Table\AbstractController;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\TableName;
+use nexadb\Html\Generator;
+use nexadb\Http\ServerRequest;
+use nexadb\Message;
+use nexadb\Partitioning\Maintenance;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 use Webmozart\Assert\Assert;
 use Webmozart\Assert\InvalidArgumentException;
 

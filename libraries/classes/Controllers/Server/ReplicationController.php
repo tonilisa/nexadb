@@ -5,15 +5,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server;
+namespace nexadb\Controllers\Server;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\ReplicationGui;
-use PhpMyAdmin\ReplicationInfo;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\Controllers\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\ReplicationGui;
+use nexadb\ReplicationInfo;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
 
 use function is_array;
 

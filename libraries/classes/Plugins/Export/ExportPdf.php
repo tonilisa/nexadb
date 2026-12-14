@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Export;
+namespace nexadb\Plugins\Export;
 
-use PhpMyAdmin\Plugins\Export\Helpers\Pdf;
-use PhpMyAdmin\Plugins\ExportPlugin;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup;
-use PhpMyAdmin\Properties\Options\Items\RadioPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\TextPropertyItem;
-use PhpMyAdmin\Properties\Plugins\ExportPluginProperties;
+use nexadb\Plugins\Export\Helpers\Pdf;
+use nexadb\Plugins\ExportPlugin;
+use nexadb\Properties\Options\Groups\OptionsPropertyMainGroup;
+use nexadb\Properties\Options\Groups\OptionsPropertyRootGroup;
+use nexadb\Properties\Options\Items\RadioPropertyItem;
+use nexadb\Properties\Options\Items\TextPropertyItem;
+use nexadb\Properties\Plugins\ExportPluginProperties;
 use TCPDF;
 
 use function __;
@@ -23,7 +23,7 @@ use function extension_loaded;
 class ExportPdf extends ExportPlugin
 {
     /**
-     * PhpMyAdmin\Plugins\Export\Helpers\Pdf instance
+     * nexadb\Plugins\Export\Helpers\Pdf instance
      *
      * @var Pdf
      */
@@ -312,7 +312,7 @@ class ExportPdf extends ExportPlugin
     /* ~~~~~~~~~~~~~~~~~~~~ Getters and Setters ~~~~~~~~~~~~~~~~~~~~ */
 
     /**
-     * Gets the PhpMyAdmin\Plugins\Export\Helpers\Pdf instance
+     * Gets the nexadb\Plugins\Export\Helpers\Pdf instance
      *
      * @return Pdf
      */
@@ -322,7 +322,7 @@ class ExportPdf extends ExportPlugin
     }
 
     /**
-     * Instantiates the PhpMyAdmin\Plugins\Export\Helpers\Pdf class
+     * Instantiates the nexadb\Plugins\Export\Helpers\Pdf class
      *
      * @param Pdf $pdf The instance
      */

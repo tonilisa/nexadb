@@ -43,7 +43,7 @@ Basic settings
 
     Sets here the complete :term:`URL` (with full path) to your nexadb
     installation's directory. E.g.
-    ``https://www.example.net/path_to_your_phpmyadmin_directory/``. Note also
+    ``https://www.example.net/path_to_your_nexadb_directory/``. Note also
     that the :term:`URL` on most of web servers are case sensitive (even on
     Windows). Don’t forget the trailing slash at the end.
 
@@ -3474,7 +3474,7 @@ Various display setting
     :type: boolean
     :default: true
 
-    .. seealso:: `Feature request to add a pop-up window back <https://github.com/phpmyadmin/phpmyadmin/issues/11983>`_
+    .. seealso:: `Feature request to add a pop-up window back <https://github.com/nexadb/nexadb/issues/11983>`_
 
     .. deprecated:: 4.3.0
 
@@ -3874,7 +3874,7 @@ Developer
     :default: false
 
     Enable to let server present itself as demo server.
-    This is used for `phpmyadmin demo server <https://www.phpmyadmin.net/try/>`_.
+    This is used for `nexadb demo server <https://www.nexadb.net/try/>`_.
 
     It currently changes following behavior:
 

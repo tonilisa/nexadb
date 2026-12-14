@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Linter;
+use nexadb\Core;
+use nexadb\Linter;
 
 use function is_array;
 use function is_string;

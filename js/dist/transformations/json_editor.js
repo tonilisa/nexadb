@@ -1,7 +1,7 @@
 /**
  * JSON syntax highlighting transformation plugin
  *
- * @package PhpMyAdmin
+ * @package nexadb
  */
 AJAX.registerOnload('transformations/json_editor.js', function () {
   $('textarea.transform_json_editor').each(function () {

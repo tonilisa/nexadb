@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins;
+namespace nexadb\Plugins;
 
-use PhpMyAdmin\File;
-use PhpMyAdmin\Import;
-use PhpMyAdmin\Properties\Plugins\ImportPluginProperties;
-use PhpMyAdmin\Properties\Plugins\PluginPropertyItem;
+use nexadb\File;
+use nexadb\Import;
+use nexadb\Properties\Plugins\ImportPluginProperties;
+use nexadb\Properties\Plugins\PluginPropertyItem;
 
 use function strlen;
 

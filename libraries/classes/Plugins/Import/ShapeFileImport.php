@@ -6,9 +6,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Import;
+namespace nexadb\Plugins\Import;
 
-use PhpMyAdmin\ShapeFile\ShapeFile;
+use nexadb\ShapeFile\ShapeFile;
 
 /**
  * ShapeFileImport class

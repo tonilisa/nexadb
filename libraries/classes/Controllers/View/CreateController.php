@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\View;
+namespace nexadb\Controllers\View;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Controllers\Table\StructureController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\CreateStatement;
-use PhpMyAdmin\SqlParser\TokensList;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Controllers\AbstractController;
+use nexadb\Controllers\Table\StructureController;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\CreateStatement;
+use nexadb\SqlParser\TokensList;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function array_merge;

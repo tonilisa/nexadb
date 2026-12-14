@@ -6,13 +6,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Auth;
+namespace nexadb\Plugins\Auth;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins\AuthenticationPlugin;
-use PhpMyAdmin\ResponseRenderer;
+use nexadb\Config;
+use nexadb\Core;
+use nexadb\Message;
+use nexadb\Plugins\AuthenticationPlugin;
+use nexadb\ResponseRenderer;
 
 use function __;
 use function base64_decode;

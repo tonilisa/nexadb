@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Query\Utilities;
-use PhpMyAdmin\Utils\SessionCache;
+use nexadb\Query\Utilities;
+use nexadb\Utils\SessionCache;
 
 use function mb_strpos;
 use function mb_substr;
@@ -17,7 +17,7 @@ use function preg_replace;
 use function str_contains;
 
 /**
- * PhpMyAdmin\CheckUserPrivileges class
+ * nexadb\CheckUserPrivileges class
  */
 class CheckUserPrivileges
 {
@@ -285,7 +285,7 @@ class CheckUserPrivileges
         }
 
         // must also cacheUnset() them in
-        // PhpMyAdmin\Plugins\Auth\AuthenticationCookie
+        // nexadb\Plugins\Auth\AuthenticationCookie
         SessionCache::set('is_create_db_priv', $GLOBALS['is_create_db_priv']);
         SessionCache::set('is_reload_priv', $GLOBALS['is_reload_priv']);
         SessionCache::set('db_to_create', $GLOBALS['db_to_create']);

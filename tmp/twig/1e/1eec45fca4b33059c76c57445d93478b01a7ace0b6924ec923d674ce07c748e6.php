@@ -53,11 +53,11 @@ class __TwigTemplate_56e8ca699b61eacaaf14fc08189a0d70ac7351e3d07b2f9aaa010268b77
         yield "</h1>
 <form method=\"post\" action=\"";
         // line 4
-        yield PhpMyAdmin\Url::getFromRoute("/table/structure");
+        yield nexadb\Url::getFromRoute("/table/structure");
         yield "\" name=\"fieldsForm\" id=\"fieldsForm\">
     ";
         // line 5
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
     <input type=\"hidden\" name=\"table_type\" value=";
         // line 7
@@ -124,7 +124,7 @@ yield _gettext("Extra");
         if (( !($context["db_is_system_schema"] ?? null) &&  !($context["tbl_is_view"] ?? null))) {
             // line 33
             yield "                    <th colspan=\"";
-            yield ((PhpMyAdmin\Util::showIcons("ActionLinksMode")) ? ("8") : ("9"));
+            yield ((nexadb\Util::showIcons("ActionLinksMode")) ? ("8") : ("9"));
             // line 34
             yield "\" class=\"action d-print-none\">";
 yield _gettext("Action");
@@ -257,7 +257,7 @@ yield _gettext("Media type:");
                 // line 83
                 if (((($__internal_compile_23 = ($context["extracted_columnspec"] ?? null)) && is_array($__internal_compile_23) || $__internal_compile_23 instanceof ArrayAccess ? ($__internal_compile_23["type"] ?? null) : null) == "bit")) {
                     // line 84
-                    yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Util::convertBitDefaultValue((($__internal_compile_24 = $context["row"]) && is_array($__internal_compile_24) || $__internal_compile_24 instanceof ArrayAccess ? ($__internal_compile_24["Default"] ?? null) : null)), "html", null, true);
+                    yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Util::convertBitDefaultValue((($__internal_compile_24 = $context["row"]) && is_array($__internal_compile_24) || $__internal_compile_24 instanceof ArrayAccess ? ($__internal_compile_24["Default"] ?? null) : null)), "html", null, true);
                 } else {
                     // line 86
                     yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_25 = $context["row"]) && is_array($__internal_compile_25) || $__internal_compile_25 instanceof ArrayAccess ? ($__internal_compile_25["Default"] ?? null) : null), "html", null, true);
@@ -297,7 +297,7 @@ yield _pgettext("None for default", "None");
                 yield "                <td class=\"edit text-center d-print-none\">
                     <a class=\"change_column_anchor ajax\" href=\"";
                 // line 102
-                yield PhpMyAdmin\Url::getFromRoute("/table/structure/change", ["db" =>                 // line 103
+                yield nexadb\Url::getFromRoute("/table/structure/change", ["db" =>                 // line 103
 ($context["db"] ?? null), "table" =>                 // line 104
 ($context["table"] ?? null), "field" => (($__internal_compile_28 =                 // line 105
 $context["row"]) && is_array($__internal_compile_28) || $__internal_compile_28 instanceof ArrayAccess ? ($__internal_compile_28["Field"] ?? null) : null), "change_column" => 1]);
@@ -305,26 +305,26 @@ $context["row"]) && is_array($__internal_compile_28) || $__internal_compile_28 i
                 yield "\">
                       ";
                 // line 108
-                yield PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Change"));
+                yield nexadb\Html\Generator::getIcon("b_edit", _gettext("Change"));
                 yield "
                     </a>
                 </td>
                 <td class=\"drop text-center d-print-none\">
                     <a class=\"drop_column_anchor ajax\" href=\"";
                 // line 112
-                yield PhpMyAdmin\Url::getFromRoute("/sql");
+                yield nexadb\Url::getFromRoute("/sql");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" =>                 // line 113
+                yield nexadb\Url::getCommon(["db" =>                 // line 113
 ($context["db"] ?? null), "table" =>                 // line 114
-($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . PhpMyAdmin\Util::backquote(                // line 115
-($context["table"] ?? null))) . " DROP ") . PhpMyAdmin\Util::backquote((($__internal_compile_29 = $context["row"]) && is_array($__internal_compile_29) || $__internal_compile_29 instanceof ArrayAccess ? ($__internal_compile_29["Field"] ?? null) : null))) . ";"), "dropped_column" => (($__internal_compile_30 =                 // line 116
+($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . nexadb\Util::backquote(                // line 115
+($context["table"] ?? null))) . " DROP ") . nexadb\Util::backquote((($__internal_compile_29 = $context["row"]) && is_array($__internal_compile_29) || $__internal_compile_29 instanceof ArrayAccess ? ($__internal_compile_29["Field"] ?? null) : null))) . ";"), "dropped_column" => (($__internal_compile_30 =                 // line 116
 $context["row"]) && is_array($__internal_compile_30) || $__internal_compile_30 instanceof ArrayAccess ? ($__internal_compile_30["Field"] ?? null) : null), "purge" => true, "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("Column %s has been dropped."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_31 =                 // line 118
 $context["row"]) && is_array($__internal_compile_31) || $__internal_compile_31 instanceof ArrayAccess ? ($__internal_compile_31["Field"] ?? null) : null)))], "", false);
                 // line 119
                 yield "\">
                       ";
                 // line 120
-                yield PhpMyAdmin\Html\Generator::getIcon("b_drop", _gettext("Drop"));
+                yield nexadb\Html\Generator::getIcon("b_drop", _gettext("Drop"));
                 yield "
                     </a>
                 </td>
@@ -367,7 +367,7 @@ yield _gettext("More");
                     yield "                            <span class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item-text") : ("nav-link px-1"));
                     yield " disabled\">";
-                    yield PhpMyAdmin\Html\Generator::getIcon("bd_primary", _gettext("Primary"));
+                    yield nexadb\Html\Generator::getIcon("bd_primary", _gettext("Primary"));
                     yield "</span>
                           ";
                 } else {
@@ -375,18 +375,18 @@ yield _gettext("More");
                     yield "                            <a rel=\"samepage\" class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item") : ("nav-link px-1"));
                     yield " ajax add_key d-print-none add_primary_key_anchor\" href=\"";
-                    yield PhpMyAdmin\Url::getFromRoute("/table/structure/add-key");
+                    yield nexadb\Url::getFromRoute("/table/structure/add-key");
                     yield "\" data-post=\"";
-                    yield PhpMyAdmin\Url::getCommon(["db" =>                     // line 140
+                    yield nexadb\Url::getCommon(["db" =>                     // line 140
 ($context["db"] ?? null), "table" =>                     // line 141
-($context["table"] ?? null), "sql_query" => ((((("ALTER TABLE " . PhpMyAdmin\Util::backquote(                    // line 142
-($context["table"] ?? null))) . ((($context["primary"] ?? null)) ? (" DROP PRIMARY KEY,") : (""))) . " ADD PRIMARY KEY(") . PhpMyAdmin\Util::backquote((($__internal_compile_34 = $context["row"]) && is_array($__internal_compile_34) || $__internal_compile_34 instanceof ArrayAccess ? ($__internal_compile_34["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("A primary key has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_35 =                     // line 143
+($context["table"] ?? null), "sql_query" => ((((("ALTER TABLE " . nexadb\Util::backquote(                    // line 142
+($context["table"] ?? null))) . ((($context["primary"] ?? null)) ? (" DROP PRIMARY KEY,") : (""))) . " ADD PRIMARY KEY(") . nexadb\Util::backquote((($__internal_compile_34 = $context["row"]) && is_array($__internal_compile_34) || $__internal_compile_34 instanceof ArrayAccess ? ($__internal_compile_34["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("A primary key has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_35 =                     // line 143
 $context["row"]) && is_array($__internal_compile_35) || $__internal_compile_35 instanceof ArrayAccess ? ($__internal_compile_35["Field"] ?? null) : null)))], "", false);
                     // line 144
                     yield "\">
                               ";
                     // line 145
-                    yield PhpMyAdmin\Html\Generator::getIcon("b_primary", _gettext("Primary"));
+                    yield nexadb\Html\Generator::getIcon("b_primary", _gettext("Primary"));
                     yield "
                             </a>
                           ";
@@ -405,7 +405,7 @@ $context["row"]) && is_array($__internal_compile_35) || $__internal_compile_35 i
                     yield "                            <span class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item-text") : ("nav-link px-1"));
                     yield " disabled\">";
-                    yield PhpMyAdmin\Html\Generator::getIcon("bd_unique", _gettext("Unique"));
+                    yield nexadb\Html\Generator::getIcon("bd_unique", _gettext("Unique"));
                     yield "</span>
                           ";
                 } else {
@@ -413,18 +413,18 @@ $context["row"]) && is_array($__internal_compile_35) || $__internal_compile_35 i
                     yield "                            <a rel=\"samepage\" class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item") : ("nav-link px-1"));
                     yield " ajax add_key d-print-none add_unique_anchor\" href=\"";
-                    yield PhpMyAdmin\Url::getFromRoute("/table/structure/add-key");
+                    yield nexadb\Url::getFromRoute("/table/structure/add-key");
                     yield "\" data-post=\"";
-                    yield PhpMyAdmin\Url::getCommon(["db" =>                     // line 155
+                    yield nexadb\Url::getCommon(["db" =>                     // line 155
 ($context["db"] ?? null), "table" =>                     // line 156
-($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . PhpMyAdmin\Util::backquote(                    // line 157
-($context["table"] ?? null))) . " ADD UNIQUE(") . PhpMyAdmin\Util::backquote((($__internal_compile_36 = $context["row"]) && is_array($__internal_compile_36) || $__internal_compile_36 instanceof ArrayAccess ? ($__internal_compile_36["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("An index has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_37 =                     // line 158
+($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . nexadb\Util::backquote(                    // line 157
+($context["table"] ?? null))) . " ADD UNIQUE(") . nexadb\Util::backquote((($__internal_compile_36 = $context["row"]) && is_array($__internal_compile_36) || $__internal_compile_36 instanceof ArrayAccess ? ($__internal_compile_36["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("An index has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_37 =                     // line 158
 $context["row"]) && is_array($__internal_compile_37) || $__internal_compile_37 instanceof ArrayAccess ? ($__internal_compile_37["Field"] ?? null) : null)))], "", false);
                     // line 159
                     yield "\">
                               ";
                     // line 160
-                    yield PhpMyAdmin\Html\Generator::getIcon("b_unique", _gettext("Unique"));
+                    yield nexadb\Html\Generator::getIcon("b_unique", _gettext("Unique"));
                     yield "
                             </a>
                           ";
@@ -443,7 +443,7 @@ $context["row"]) && is_array($__internal_compile_37) || $__internal_compile_37 i
                     yield "                            <span class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item-text") : ("nav-link px-1"));
                     yield " disabled\">";
-                    yield PhpMyAdmin\Html\Generator::getIcon("bd_index", _gettext("Index"));
+                    yield nexadb\Html\Generator::getIcon("bd_index", _gettext("Index"));
                     yield "</span>
                           ";
                 } else {
@@ -451,18 +451,18 @@ $context["row"]) && is_array($__internal_compile_37) || $__internal_compile_37 i
                     yield "                            <a rel=\"samepage\" class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item") : ("nav-link px-1"));
                     yield " ajax add_key d-print-none add_index_anchor\" href=\"";
-                    yield PhpMyAdmin\Url::getFromRoute("/table/structure/add-key");
+                    yield nexadb\Url::getFromRoute("/table/structure/add-key");
                     yield "\" data-post=\"";
-                    yield PhpMyAdmin\Url::getCommon(["db" =>                     // line 170
+                    yield nexadb\Url::getCommon(["db" =>                     // line 170
 ($context["db"] ?? null), "table" =>                     // line 171
-($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . PhpMyAdmin\Util::backquote(                    // line 172
-($context["table"] ?? null))) . " ADD INDEX(") . PhpMyAdmin\Util::backquote((($__internal_compile_38 = $context["row"]) && is_array($__internal_compile_38) || $__internal_compile_38 instanceof ArrayAccess ? ($__internal_compile_38["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("An index has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_39 =                     // line 173
+($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . nexadb\Util::backquote(                    // line 172
+($context["table"] ?? null))) . " ADD INDEX(") . nexadb\Util::backquote((($__internal_compile_38 = $context["row"]) && is_array($__internal_compile_38) || $__internal_compile_38 instanceof ArrayAccess ? ($__internal_compile_38["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("An index has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_39 =                     // line 173
 $context["row"]) && is_array($__internal_compile_39) || $__internal_compile_39 instanceof ArrayAccess ? ($__internal_compile_39["Field"] ?? null) : null)))], "", false);
                     // line 174
                     yield "\">
                               ";
                     // line 175
-                    yield PhpMyAdmin\Html\Generator::getIcon("b_index", _gettext("Index"));
+                    yield nexadb\Html\Generator::getIcon("b_index", _gettext("Index"));
                     yield "
                             </a>
                           ";
@@ -484,7 +484,7 @@ $context["row"]) && is_array($__internal_compile_39) || $__internal_compile_39 i
                     yield "                            <span class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item-text") : ("nav-link px-1"));
                     yield " disabled\">";
-                    yield PhpMyAdmin\Html\Generator::getIcon("bd_spatial", _gettext("Spatial"));
+                    yield nexadb\Html\Generator::getIcon("bd_spatial", _gettext("Spatial"));
                     yield "</span>
                           ";
                 } else {
@@ -492,18 +492,18 @@ $context["row"]) && is_array($__internal_compile_39) || $__internal_compile_39 i
                     yield "                            <a rel=\"samepage\" class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item") : ("nav-link px-1"));
                     yield " ajax add_key d-print-none add_spatial_anchor\" href=\"";
-                    yield PhpMyAdmin\Url::getFromRoute("/table/structure/add-key");
+                    yield nexadb\Url::getFromRoute("/table/structure/add-key");
                     yield "\" data-post=\"";
-                    yield PhpMyAdmin\Url::getCommon(["db" =>                     // line 195
+                    yield nexadb\Url::getCommon(["db" =>                     // line 195
 ($context["db"] ?? null), "table" =>                     // line 196
-($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . PhpMyAdmin\Util::backquote(                    // line 197
-($context["table"] ?? null))) . " ADD SPATIAL(") . PhpMyAdmin\Util::backquote((($__internal_compile_40 = $context["row"]) && is_array($__internal_compile_40) || $__internal_compile_40 instanceof ArrayAccess ? ($__internal_compile_40["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("An index has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_41 =                     // line 198
+($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . nexadb\Util::backquote(                    // line 197
+($context["table"] ?? null))) . " ADD SPATIAL(") . nexadb\Util::backquote((($__internal_compile_40 = $context["row"]) && is_array($__internal_compile_40) || $__internal_compile_40 instanceof ArrayAccess ? ($__internal_compile_40["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("An index has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_41 =                     // line 198
 $context["row"]) && is_array($__internal_compile_41) || $__internal_compile_41 instanceof ArrayAccess ? ($__internal_compile_41["Field"] ?? null) : null)))], "", false);
                     // line 199
                     yield "\">
                               ";
                     // line 200
-                    yield PhpMyAdmin\Html\Generator::getIcon("b_spatial", _gettext("Spatial"));
+                    yield nexadb\Html\Generator::getIcon("b_spatial", _gettext("Spatial"));
                     yield "
                             </a>
                           ";
@@ -528,18 +528,18 @@ $context["row"]) && is_array($__internal_compile_41) || $__internal_compile_41 i
                     yield "                            <a rel=\"samepage\" class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item") : ("nav-link px-1"));
                     yield " ajax add_key add_fulltext_anchor\" href=\"";
-                    yield PhpMyAdmin\Url::getFromRoute("/table/structure/add-key");
+                    yield nexadb\Url::getFromRoute("/table/structure/add-key");
                     yield "\" data-post=\"";
-                    yield PhpMyAdmin\Url::getCommon(["db" =>                     // line 214
+                    yield nexadb\Url::getCommon(["db" =>                     // line 214
 ($context["db"] ?? null), "table" =>                     // line 215
-($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . PhpMyAdmin\Util::backquote(                    // line 216
-($context["table"] ?? null))) . " ADD FULLTEXT(") . PhpMyAdmin\Util::backquote((($__internal_compile_42 = $context["row"]) && is_array($__internal_compile_42) || $__internal_compile_42 instanceof ArrayAccess ? ($__internal_compile_42["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("An index has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_43 =                     // line 217
+($context["table"] ?? null), "sql_query" => (((("ALTER TABLE " . nexadb\Util::backquote(                    // line 216
+($context["table"] ?? null))) . " ADD FULLTEXT(") . nexadb\Util::backquote((($__internal_compile_42 = $context["row"]) && is_array($__internal_compile_42) || $__internal_compile_42 instanceof ArrayAccess ? ($__internal_compile_42["Field"] ?? null) : null))) . ");"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("An index has been added on %s."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((($__internal_compile_43 =                     // line 217
 $context["row"]) && is_array($__internal_compile_43) || $__internal_compile_43 instanceof ArrayAccess ? ($__internal_compile_43["Field"] ?? null) : null)))], "", false);
                     // line 218
                     yield "\">
                               ";
                     // line 219
-                    yield PhpMyAdmin\Html\Generator::getIcon("b_ftext", _gettext("Fulltext"));
+                    yield nexadb\Html\Generator::getIcon("b_ftext", _gettext("Fulltext"));
                     yield "
                             </a>
                         ";
@@ -548,7 +548,7 @@ $context["row"]) && is_array($__internal_compile_43) || $__internal_compile_43 i
                     yield "                            <span class=\"";
                     yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item-text") : ("nav-link px-1"));
                     yield " disabled\">";
-                    yield PhpMyAdmin\Html\Generator::getIcon("bd_ftext", _gettext("Fulltext"));
+                    yield nexadb\Html\Generator::getIcon("bd_ftext", _gettext("Fulltext"));
                     yield "</span>
                         ";
                 }
@@ -564,20 +564,20 @@ $context["row"]) && is_array($__internal_compile_43) || $__internal_compile_43 i
                 // line 228
                 yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item") : ("nav-link px-1"));
                 yield "\" href=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/sql");
+                yield nexadb\Url::getFromRoute("/sql");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" =>                 // line 229
+                yield nexadb\Url::getCommon(["db" =>                 // line 229
 ($context["db"] ?? null), "table" =>                 // line 230
-($context["table"] ?? null), "sql_query" => ((((((((("SELECT COUNT(*) AS " . PhpMyAdmin\Util::backquote(_gettext("Rows"))) . ", ") . PhpMyAdmin\Util::backquote((($__internal_compile_44 =                 // line 232
-$context["row"]) && is_array($__internal_compile_44) || $__internal_compile_44 instanceof ArrayAccess ? ($__internal_compile_44["Field"] ?? null) : null))) . " FROM ") . PhpMyAdmin\Util::backquote(                // line 233
-($context["table"] ?? null))) . " GROUP BY ") . PhpMyAdmin\Util::backquote((($__internal_compile_45 =                 // line 234
-$context["row"]) && is_array($__internal_compile_45) || $__internal_compile_45 instanceof ArrayAccess ? ($__internal_compile_45["Field"] ?? null) : null))) . " ORDER BY ") . PhpMyAdmin\Util::backquote((($__internal_compile_46 =                 // line 235
+($context["table"] ?? null), "sql_query" => ((((((((("SELECT COUNT(*) AS " . nexadb\Util::backquote(_gettext("Rows"))) . ", ") . nexadb\Util::backquote((($__internal_compile_44 =                 // line 232
+$context["row"]) && is_array($__internal_compile_44) || $__internal_compile_44 instanceof ArrayAccess ? ($__internal_compile_44["Field"] ?? null) : null))) . " FROM ") . nexadb\Util::backquote(                // line 233
+($context["table"] ?? null))) . " GROUP BY ") . nexadb\Util::backquote((($__internal_compile_45 =                 // line 234
+$context["row"]) && is_array($__internal_compile_45) || $__internal_compile_45 instanceof ArrayAccess ? ($__internal_compile_45["Field"] ?? null) : null))) . " ORDER BY ") . nexadb\Util::backquote((($__internal_compile_46 =                 // line 235
 $context["row"]) && is_array($__internal_compile_46) || $__internal_compile_46 instanceof ArrayAccess ? ($__internal_compile_46["Field"] ?? null) : null))), "is_browse_distinct" => true], "", false);
                 // line 237
                 yield "\">
                               ";
                 // line 238
-                yield PhpMyAdmin\Html\Generator::getIcon("b_browse", _gettext("Distinct values"));
+                yield nexadb\Html\Generator::getIcon("b_browse", _gettext("Distinct values"));
                 yield "
                             </a>
                         </li>
@@ -595,9 +595,9 @@ $context["row"]) && is_array($__internal_compile_46) || $__internal_compile_46 i
                         yield "                                <a class=\"";
                         yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item") : ("nav-link px-1"));
                         yield "\" href=\"";
-                        yield PhpMyAdmin\Url::getFromRoute("/table/structure/central-columns-remove");
+                        yield nexadb\Url::getFromRoute("/table/structure/central-columns-remove");
                         yield "\" data-post=\"";
-                        yield PhpMyAdmin\Url::getCommon(["db" =>                         // line 245
+                        yield nexadb\Url::getCommon(["db" =>                         // line 245
 ($context["db"] ?? null), "table" =>                         // line 246
 ($context["table"] ?? null), "selected_fld" => [(($__internal_compile_48 =                         // line 247
 $context["row"]) && is_array($__internal_compile_48) || $__internal_compile_48 instanceof ArrayAccess ? ($__internal_compile_48["Field"] ?? null) : null)]]);
@@ -605,7 +605,7 @@ $context["row"]) && is_array($__internal_compile_48) || $__internal_compile_48 i
                         yield "\">
                                     ";
                         // line 249
-                        yield PhpMyAdmin\Html\Generator::getIcon("centralColumns_delete", _gettext("Remove from central columns"));
+                        yield nexadb\Html\Generator::getIcon("centralColumns_delete", _gettext("Remove from central columns"));
                         yield "
                                 </a>
                             ";
@@ -614,9 +614,9 @@ $context["row"]) && is_array($__internal_compile_48) || $__internal_compile_48 i
                         yield "                                <a class=\"";
                         yield ((($context["hide_structure_actions"] ?? null)) ? ("dropdown-item") : ("nav-link px-1"));
                         yield "\" href=\"";
-                        yield PhpMyAdmin\Url::getFromRoute("/table/structure/central-columns-add");
+                        yield nexadb\Url::getFromRoute("/table/structure/central-columns-add");
                         yield "\" data-post=\"";
-                        yield PhpMyAdmin\Url::getCommon(["db" =>                         // line 253
+                        yield nexadb\Url::getCommon(["db" =>                         // line 253
 ($context["db"] ?? null), "table" =>                         // line 254
 ($context["table"] ?? null), "selected_fld" => [(($__internal_compile_49 =                         // line 255
 $context["row"]) && is_array($__internal_compile_49) || $__internal_compile_49 instanceof ArrayAccess ? ($__internal_compile_49["Field"] ?? null) : null)]]);
@@ -624,7 +624,7 @@ $context["row"]) && is_array($__internal_compile_49) || $__internal_compile_49 i
                         yield "\">
                                     ";
                         // line 257
-                        yield PhpMyAdmin\Html\Generator::getIcon("centralColumns_add", _gettext("Add to central columns"));
+                        yield nexadb\Html\Generator::getIcon("centralColumns_add", _gettext("Add to central columns"));
                         yield "
                                 </a>
                             ";
@@ -669,11 +669,11 @@ $context["row"]) && is_array($__internal_compile_49) || $__internal_compile_49 i
         yield "
         <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
         // line 281
-        yield PhpMyAdmin\Url::getFromRoute("/table/structure/browse");
+        yield nexadb\Url::getFromRoute("/table/structure/browse");
         yield "\">
           ";
         // line 282
-        yield PhpMyAdmin\Html\Generator::getIcon("b_browse", _gettext("Browse"));
+        yield nexadb\Html\Generator::getIcon("b_browse", _gettext("Browse"));
         yield "
         </button>
 
@@ -682,20 +682,20 @@ $context["row"]) && is_array($__internal_compile_49) || $__internal_compile_49 i
         if (( !($context["tbl_is_view"] ?? null) &&  !($context["db_is_system_schema"] ?? null))) {
             // line 286
             yield "          <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/table/structure/change");
+            yield nexadb\Url::getFromRoute("/table/structure/change");
             yield "\">
             ";
             // line 287
-            yield PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Change"));
+            yield nexadb\Html\Generator::getIcon("b_edit", _gettext("Change"));
             yield "
           </button>
           <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
             // line 289
-            yield PhpMyAdmin\Url::getFromRoute("/table/structure/drop-confirm");
+            yield nexadb\Url::getFromRoute("/table/structure/drop-confirm");
             yield "\">
             ";
             // line 290
-            yield PhpMyAdmin\Html\Generator::getIcon("b_drop", _gettext("Drop"));
+            yield nexadb\Html\Generator::getIcon("b_drop", _gettext("Drop"));
             yield "
           </button>
 
@@ -704,47 +704,47 @@ $context["row"]) && is_array($__internal_compile_49) || $__internal_compile_49 i
             if ((($context["tbl_storage_engine"] ?? null) != "ARCHIVE")) {
                 // line 294
                 yield "            <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/table/structure/primary");
+                yield nexadb\Url::getFromRoute("/table/structure/primary");
                 yield "\">
               ";
                 // line 295
-                yield PhpMyAdmin\Html\Generator::getIcon("b_primary", _gettext("Primary"));
+                yield nexadb\Html\Generator::getIcon("b_primary", _gettext("Primary"));
                 yield "
             </button>
             <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
                 // line 297
-                yield PhpMyAdmin\Url::getFromRoute("/table/structure/unique");
+                yield nexadb\Url::getFromRoute("/table/structure/unique");
                 yield "\">
               ";
                 // line 298
-                yield PhpMyAdmin\Html\Generator::getIcon("b_unique", _gettext("Unique"));
+                yield nexadb\Html\Generator::getIcon("b_unique", _gettext("Unique"));
                 yield "
             </button>
             <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
                 // line 300
-                yield PhpMyAdmin\Url::getFromRoute("/table/structure/index");
+                yield nexadb\Url::getFromRoute("/table/structure/index");
                 yield "\">
               ";
                 // line 301
-                yield PhpMyAdmin\Html\Generator::getIcon("b_index", _gettext("Index"));
+                yield nexadb\Html\Generator::getIcon("b_index", _gettext("Index"));
                 yield "
             </button>
             <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
                 // line 303
-                yield PhpMyAdmin\Url::getFromRoute("/table/structure/spatial");
+                yield nexadb\Url::getFromRoute("/table/structure/spatial");
                 yield "\">
               ";
                 // line 304
-                yield PhpMyAdmin\Html\Generator::getIcon("b_spatial", _gettext("Spatial"));
+                yield nexadb\Html\Generator::getIcon("b_spatial", _gettext("Spatial"));
                 yield "
             </button>
             <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
                 // line 306
-                yield PhpMyAdmin\Url::getFromRoute("/table/structure/fulltext");
+                yield nexadb\Url::getFromRoute("/table/structure/fulltext");
                 yield "\">
               ";
                 // line 307
-                yield PhpMyAdmin\Html\Generator::getIcon("b_ftext", _gettext("Fulltext"));
+                yield nexadb\Html\Generator::getIcon("b_ftext", _gettext("Fulltext"));
                 yield "
             </button>
 
@@ -753,20 +753,20 @@ $context["row"]) && is_array($__internal_compile_49) || $__internal_compile_49 i
                 if ( !(null === CoreExtension::getAttribute($this->env, $this->source, ($context["relation_parameters"] ?? null), "centralColumnsFeature", [], "any", false, false, false, 310))) {
                     // line 311
                     yield "              <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
-                    yield PhpMyAdmin\Url::getFromRoute("/table/structure/central-columns-add");
+                    yield nexadb\Url::getFromRoute("/table/structure/central-columns-add");
                     yield "\">
                 ";
                     // line 312
-                    yield PhpMyAdmin\Html\Generator::getIcon("centralColumns_add", _gettext("Add to central columns"));
+                    yield nexadb\Html\Generator::getIcon("centralColumns_add", _gettext("Add to central columns"));
                     yield "
               </button>
               <button class=\"btn btn-link mult_submit\" type=\"submit\" formaction=\"";
                     // line 314
-                    yield PhpMyAdmin\Url::getFromRoute("/table/structure/central-columns-remove");
+                    yield nexadb\Url::getFromRoute("/table/structure/central-columns-remove");
                     yield "\">
                 ";
                     // line 315
-                    yield PhpMyAdmin\Html\Generator::getIcon("centralColumns_delete", _gettext("Remove from central columns"));
+                    yield nexadb\Html\Generator::getIcon("centralColumns_delete", _gettext("Remove from central columns"));
                     yield "
               </button>
             ";
@@ -806,12 +806,12 @@ yield _gettext("Move the columns by dragging them up and down.");
         yield "</p>
           <form action=\"";
         // line 334
-        yield PhpMyAdmin\Url::getFromRoute("/table/structure/move-columns");
+        yield nexadb\Url::getFromRoute("/table/structure/move-columns");
         yield "\" name=\"move_column_form\" id=\"move_column_form\">
             <div>
               ";
         // line 336
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
               <ul></ul>
             </div>
@@ -898,15 +898,15 @@ yield _gettext("OK");
         if ((($context["tbl_is_view"] ?? null) &&  !($context["db_is_system_schema"] ?? null))) {
             // line 387
             yield "        ";
-            yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/view/create"), ["db" =>             // line 389
-($context["db"] ?? null), "table" => ($context["table"] ?? null)], PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Edit view"), true));
+            yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/view/create"), ["db" =>             // line 389
+($context["db"] ?? null), "table" => ($context["table"] ?? null)], nexadb\Html\Generator::getIcon("b_edit", _gettext("Edit view"), true));
             // line 391
             yield "
     ";
         }
         // line 393
         yield "    <button type=\"button\" class=\"btn btn-link p-0 jsPrintButton\">";
-        yield PhpMyAdmin\Html\Generator::getIcon("b_print", _gettext("Print"), true);
+        yield nexadb\Html\Generator::getIcon("b_print", _gettext("Print"), true);
         yield "</button>
     ";
         // line 394
@@ -918,23 +918,23 @@ yield _gettext("OK");
             if (((($context["mysql_int_version"] ?? null) < 80000) || ($context["is_mariadb"] ?? null))) {
                 // line 397
                 yield "          <a class=\"me-0\" href=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/sql");
+                yield nexadb\Url::getFromRoute("/sql");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" =>                 // line 398
+                yield nexadb\Url::getCommon(["db" =>                 // line 398
 ($context["db"] ?? null), "table" =>                 // line 399
-($context["table"] ?? null), "sql_query" => (("SELECT * FROM " . PhpMyAdmin\Util::backquote(                // line 400
+($context["table"] ?? null), "sql_query" => (("SELECT * FROM " . nexadb\Util::backquote(                // line 400
 ($context["table"] ?? null))) . " PROCEDURE ANALYSE()"), "session_max_rows" => "all"], "", false);
                 // line 402
                 yield "\">
             ";
                 // line 403
-                yield PhpMyAdmin\Html\Generator::getIcon("b_tblanalyse", _gettext("Propose table structure"), true);
+                yield nexadb\Html\Generator::getIcon("b_tblanalyse", _gettext("Propose table structure"), true);
                 // line 407
                 yield "
           </a>
           ";
                 // line 409
-                yield PhpMyAdmin\Html\MySQLDocumentation::show("procedure_analyse");
+                yield nexadb\Html\MySQLDocumentation::show("procedure_analyse");
                 yield "
         ";
             }
@@ -943,11 +943,11 @@ yield _gettext("OK");
             if (($context["is_active"] ?? null)) {
                 // line 412
                 yield "            <a href=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/table/tracking", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
+                yield nexadb\Url::getFromRoute("/table/tracking", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
                 yield "\">
                 ";
                 // line 413
-                yield PhpMyAdmin\Html\Generator::getIcon("eye", _gettext("Track table"), true);
+                yield nexadb\Html\Generator::getIcon("eye", _gettext("Track table"), true);
                 yield "
             </a>
         ";
@@ -956,16 +956,16 @@ yield _gettext("OK");
             yield "        <a href=\"#\" id=\"move_columns_anchor\">
             ";
             // line 417
-            yield PhpMyAdmin\Html\Generator::getIcon("b_move", _gettext("Move columns"), true);
+            yield nexadb\Html\Generator::getIcon("b_move", _gettext("Move columns"), true);
             yield "
         </a>
         <a href=\"";
             // line 419
-            yield PhpMyAdmin\Url::getFromRoute("/normalization", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
+            yield nexadb\Url::getFromRoute("/normalization", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
             yield "\">
             ";
             // line 420
-            yield PhpMyAdmin\Html\Generator::getIcon("normalize", _gettext("Normalize"), true);
+            yield nexadb\Html\Generator::getIcon("normalize", _gettext("Normalize"), true);
             yield "
         </a>
     ";
@@ -978,11 +978,11 @@ yield _gettext("OK");
             if (($context["is_active"] ?? null)) {
                 // line 425
                 yield "            <a href=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/table/tracking", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
+                yield nexadb\Url::getFromRoute("/table/tracking", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
                 yield "\">
                 ";
                 // line 426
-                yield PhpMyAdmin\Html\Generator::getIcon("eye", _gettext("Track view"), true);
+                yield nexadb\Html\Generator::getIcon("eye", _gettext("Track view"), true);
                 yield "
             </a>
         ";
@@ -997,18 +997,18 @@ yield _gettext("OK");
         if (( !($context["tbl_is_view"] ?? null) &&  !($context["db_is_system_schema"] ?? null))) {
             // line 432
             yield "    <form method=\"post\" action=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/table/add-field");
+            yield nexadb\Url::getFromRoute("/table/add-field");
             yield "\" id=\"addColumns\" name=\"addColumns\" class=\"d-print-none\">
         ";
             // line 433
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
             yield "
         ";
             // line 434
-            if (PhpMyAdmin\Util::showIcons("ActionLinksMode")) {
+            if (nexadb\Util::showIcons("ActionLinksMode")) {
                 // line 435
                 yield "            ";
-                yield PhpMyAdmin\Html\Generator::getImage("b_insrow", _gettext("Add column"));
+                yield nexadb\Html\Generator::getImage("b_insrow", _gettext("Add column"));
                 yield "&nbsp;
         ";
             }
@@ -1093,7 +1093,7 @@ yield _gettext("Go");
 yield _gettext("Indexes");
             // line 463
             yield "        ";
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("optimizing-database-structure");
+            yield nexadb\Html\MySQLDocumentation::show("optimizing-database-structure");
             yield "
       </legend>
 
@@ -1173,9 +1173,9 @@ yield _gettext("Comment");
                     yield "\" class=\"edit_index d-print-none ajax\">
                   <a class=\"ajax\" href=\"";
                     // line 492
-                    yield PhpMyAdmin\Url::getFromRoute("/table/indexes");
+                    yield nexadb\Url::getFromRoute("/table/indexes");
                     yield "\" data-post=\"";
-                    yield PhpMyAdmin\Url::getCommon(["db" =>                     // line 493
+                    yield nexadb\Url::getCommon(["db" =>                     // line 493
 ($context["db"] ?? null), "table" =>                     // line 494
 ($context["table"] ?? null), "index" => CoreExtension::getAttribute($this->env, $this->source,                     // line 495
 $context["index"], "getName", [], "method", false, false, false, 495)], "", false);
@@ -1183,7 +1183,7 @@ $context["index"], "getName", [], "method", false, false, false, 495)], "", fals
                     yield "\">
                     ";
                     // line 497
-                    yield PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Edit"));
+                    yield nexadb\Html\Generator::getIcon("b_edit", _gettext("Edit"));
                     yield "
                   </a>
                 </td>
@@ -1193,9 +1193,9 @@ $context["index"], "getName", [], "method", false, false, false, 495)], "", fals
                     yield "\" class=\"rename_index d-print-none ajax\" >
                   <a class=\"ajax\" href=\"";
                     // line 501
-                    yield PhpMyAdmin\Url::getFromRoute("/table/indexes/rename");
+                    yield nexadb\Url::getFromRoute("/table/indexes/rename");
                     yield "\" data-post=\"";
-                    yield PhpMyAdmin\Url::getCommon(["db" =>                     // line 502
+                    yield nexadb\Url::getCommon(["db" =>                     // line 502
 ($context["db"] ?? null), "table" =>                     // line 503
 ($context["table"] ?? null), "index" => CoreExtension::getAttribute($this->env, $this->source,                     // line 504
 $context["index"], "getName", [], "method", false, false, false, 504)], "", false);
@@ -1203,7 +1203,7 @@ $context["index"], "getName", [], "method", false, false, false, 504)], "", fals
                     yield "\">
                     ";
                     // line 506
-                    yield PhpMyAdmin\Html\Generator::getIcon("b_rename", _gettext("Rename"));
+                    yield nexadb\Html\Generator::getIcon("b_rename", _gettext("Rename"));
                     yield "
                   </a>
                 </td>
@@ -1216,15 +1216,15 @@ $context["index"], "getName", [], "method", false, false, false, 504)], "", fals
                     if ((CoreExtension::getAttribute($this->env, $this->source, $context["index"], "getName", [], "method", false, false, false, 510) == "PRIMARY")) {
                         // line 511
                         yield "                    ";
-                        $context["index_params"] = ["sql_query" => (("ALTER TABLE " . PhpMyAdmin\Util::backquote(                        // line 512
+                        $context["index_params"] = ["sql_query" => (("ALTER TABLE " . nexadb\Util::backquote(                        // line 512
 ($context["table"] ?? null))) . " DROP PRIMARY KEY;"), "message_to_show" => _gettext("The primary key has been dropped.")];
                         // line 515
                         yield "                  ";
                     } else {
                         // line 516
                         yield "                    ";
-                        $context["index_params"] = ["sql_query" => (((("ALTER TABLE " . PhpMyAdmin\Util::backquote(                        // line 517
-($context["table"] ?? null))) . " DROP INDEX ") . PhpMyAdmin\Util::backquote(CoreExtension::getAttribute($this->env, $this->source, $context["index"], "getName", [], "method", false, false, false, 517))) . ";"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("Index %s has been dropped."), CoreExtension::getAttribute($this->env, $this->source,                         // line 518
+                        $context["index_params"] = ["sql_query" => (((("ALTER TABLE " . nexadb\Util::backquote(                        // line 517
+($context["table"] ?? null))) . " DROP INDEX ") . nexadb\Util::backquote(CoreExtension::getAttribute($this->env, $this->source, $context["index"], "getName", [], "method", false, false, false, 517))) . ";"), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("Index %s has been dropped."), CoreExtension::getAttribute($this->env, $this->source,                         // line 518
 $context["index"], "getName", [], "method", false, false, false, 518))];
                         // line 520
                         yield "                  ";
@@ -1237,8 +1237,8 @@ $context["index"], "getName", [], "method", false, false, false, 518))];
                     yield "\">
                   ";
                     // line 523
-                    yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/sql"), Twig\Extension\CoreExtension::merge(                    // line 525
-($context["index_params"] ?? null), ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]), PhpMyAdmin\Html\Generator::getIcon("b_drop", _gettext("Drop")), ["class" => "drop_primary_key_index_anchor ajax"]);
+                    yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/sql"), Twig\Extension\CoreExtension::merge(                    // line 525
+($context["index_params"] ?? null), ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]), nexadb\Html\Generator::getIcon("b_drop", _gettext("Drop")), ["class" => "drop_primary_key_index_anchor ajax"]);
                     // line 528
                     yield "
                 </td>
@@ -1354,11 +1354,11 @@ $context["index"], "getName", [], "method", false, false, false, 518))];
     <fieldset class=\"pma-fieldset tblFooters d-print-none text-start\">
       <form action=\"";
             // line 564
-            yield PhpMyAdmin\Url::getFromRoute("/table/indexes");
+            yield nexadb\Url::getFromRoute("/table/indexes");
             yield "\" method=\"post\">
         ";
             // line 565
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
             yield "
         <input type=\"hidden\" name=\"create_index\" value=\"1\">
 
@@ -1522,6 +1522,6 @@ yield _gettext("Partitions");
 
     public function getSourceContext()
     {
-        return new Source("", "table/structure/display_structure.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\structure\\display_structure.twig");
+        return new Source("", "table/structure/display_structure.twig", "C:\\xampp\\nexadb\\templates\\table\\structure\\display_structure.twig");
     }
 }

@@ -2,23 +2,23 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\Structure;
+namespace nexadb\Controllers\Database\Structure;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\ConfigStorage\RelationCleanup;
-use PhpMyAdmin\Controllers\Database\AbstractController;
-use PhpMyAdmin\Controllers\Database\StructureController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\FlashMessages;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Operations;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Sql;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\ForeignKey;
+use nexadb\ConfigStorage\Relation;
+use nexadb\ConfigStorage\RelationCleanup;
+use nexadb\Controllers\Database\AbstractController;
+use nexadb\Controllers\Database\StructureController;
+use nexadb\DatabaseInterface;
+use nexadb\FlashMessages;
+use nexadb\Message;
+use nexadb\Operations;
+use nexadb\ResponseRenderer;
+use nexadb\Sql;
+use nexadb\Table;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Util;
+use nexadb\Utils\ForeignKey;
 
 use function __;
 use function count;

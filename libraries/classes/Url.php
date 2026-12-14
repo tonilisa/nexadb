@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Crypto\Crypto;
+use nexadb\Crypto\Crypto;
 
 use function base64_decode;
 use function base64_encode;
@@ -337,9 +337,9 @@ class Url
     private static function getArgSeparatorValueFromIni()
     {
         /** @psalm-suppress ArgumentTypeCoercion */
-        if (method_exists('PhpMyAdmin\Tests\UrlTest', 'getInputArgSeparator')) {
+        if (method_exists('nexadb\Tests\UrlTest', 'getInputArgSeparator')) {
             // phpcs:ignore SlevomatCodingStandard.Namespaces.ReferenceUsedNamesOnly.ReferenceViaFullyQualifiedName
-            return \PhpMyAdmin\Tests\UrlTest::getInputArgSeparator();
+            return \nexadb\Tests\UrlTest::getInputArgSeparator();
         }
 
         return ini_get('arg_separator.input');
@@ -351,6 +351,7 @@ class Url
      */
     public static function getFromRoute(string $route, array $additionalParameters = [], bool $encrypt = true): string
     {
-        return 'index.php?route=' . $route . self::getCommon($additionalParameters, self::getArgSeparator(), $encrypt);
+        //return 'index.php?route=' . $route . self::getCommon($additionalParameters, self::getArgSeparator(), $encrypt);
+        return '?route=' . $route . self::getCommon($additionalParameters, self::getArgSeparator(), $encrypt);
     }
 }

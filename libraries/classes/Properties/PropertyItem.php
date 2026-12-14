@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Properties;
+namespace nexadb\Properties;
 
 /**
  * Provides an interface for Property classes
@@ -21,19 +21,19 @@ abstract class PropertyItem
 
     /**
      * Returns the property item type of either an instance of
-     *  - PhpMyAdmin\Properties\Options\OptionsPropertyOneItem ( f.e. "bool", "text", "radio", etc ) or
-     *  - PhpMyAdmin\Properties\Options\OptionsPropertyGroup   ( "root", "main" or "subgroup" )
-     *  - PhpMyAdmin\Properties\Plugins\PluginPropertyItem     ( "export", "import", "transformations" )
+     *  - nexadb\Properties\Options\OptionsPropertyOneItem ( f.e. "bool", "text", "radio", etc ) or
+     *  - nexadb\Properties\Options\OptionsPropertyGroup   ( "root", "main" or "subgroup" )
+     *  - nexadb\Properties\Plugins\PluginPropertyItem     ( "export", "import", "transformations" )
      *
      * @return string
      */
     abstract public function getItemType();
 
     /**
-     * Only overwritten in the PhpMyAdmin\Properties\Options\OptionsPropertyGroup class:
+     * Only overwritten in the nexadb\Properties\Options\OptionsPropertyGroup class:
      * Used to tell whether we can use the current item as a group by calling
      * the addProperty() or removeProperty() methods, which are not available
-     * for simple PhpMyAdmin\Properties\Options\OptionsPropertyOneItem subclasses.
+     * for simple nexadb\Properties\Options\OptionsPropertyOneItem subclasses.
      *
      * @return object|null
      */

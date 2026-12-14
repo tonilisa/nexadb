@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Charsets\Charset;
-use PhpMyAdmin\Charsets\Collation;
+use nexadb\Charsets\Charset;
+use nexadb\Charsets\Collation;
 
 use function __;
 use function array_keys;

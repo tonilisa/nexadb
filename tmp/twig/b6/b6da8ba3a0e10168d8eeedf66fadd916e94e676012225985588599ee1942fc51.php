@@ -36,12 +36,12 @@ class __TwigTemplate_2cf25ce4fcf9ea453fc9c5f28e3d246aaa86a963a00306aac152b8b8e37
         $macros = $this->macros;
         // line 1
         yield "<form action=\"";
-        yield PhpMyAdmin\Url::getFromRoute("/sql");
+        yield nexadb\Url::getFromRoute("/sql");
         yield "\" method=\"post\" class=\"bookmarkQueryForm d-print-none\"
     onsubmit=\"return ! Functions.emptyCheckTheField(this, 'bkm_fields[bkm_label]');\">
     ";
         // line 3
-        yield PhpMyAdmin\Url::getHiddenInputs();
+        yield nexadb\Url::getHiddenInputs();
         yield "
     <input type=\"hidden\" name=\"db\" value=\"";
         // line 4
@@ -67,7 +67,7 @@ class __TwigTemplate_2cf25ce4fcf9ea453fc9c5f28e3d246aaa86a963a00306aac152b8b8e37
         <legend>
             ";
         // line 11
-        yield PhpMyAdmin\Html\Generator::getIcon("b_bookmark", _gettext("Bookmark this SQL query"), true);
+        yield nexadb\Html\Generator::getIcon("b_bookmark", _gettext("Bookmark this SQL query"), true);
         yield "
         </legend>
         <div class=\"formelement\">
@@ -126,6 +126,6 @@ yield _gettext("Bookmark this SQL query");
 
     public function getSourceContext()
     {
-        return new Source("", "sql/bookmark.twig", "C:\\xampp\\phpMyAdmin\\templates\\sql\\bookmark.twig");
+        return new Source("", "sql/bookmark.twig", "C:\\xampp\\nexadb\\templates\\sql\\bookmark.twig");
     }
 }

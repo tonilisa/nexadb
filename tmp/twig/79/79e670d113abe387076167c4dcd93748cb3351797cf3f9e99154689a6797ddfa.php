@@ -58,7 +58,7 @@ yield _gettext("Page number:");
                 yield "    <a href=\"";
                 yield ($context["script"] ?? null);
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), [($context["param_name"] ?? null) => 0]), "", false);
+                yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), [($context["param_name"] ?? null) => 0]), "", false);
                 yield "\"";
                 yield (((($context["frame"] ?? null) == "frame_navigation")) ? (" class=\"ajax\"") : (""));
                 yield " title=\"";
@@ -66,14 +66,14 @@ yield _pgettext("First page", "Begin");
                 yield "\">
       ";
                 // line 9
-                if (PhpMyAdmin\Util::showIcons("TableNavigationLinksMode")) {
+                if (nexadb\Util::showIcons("TableNavigationLinksMode")) {
                     // line 10
                     yield "        &lt;&lt;
       ";
                 }
                 // line 12
                 yield "      ";
-                if (PhpMyAdmin\Util::showText("TableNavigationLinksMode")) {
+                if (nexadb\Util::showText("TableNavigationLinksMode")) {
                     // line 13
                     yield "        ";
 yield _pgettext("First page", "Begin");
@@ -86,7 +86,7 @@ yield _pgettext("First page", "Begin");
                 // line 16
                 yield ($context["script"] ?? null);
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), [($context["param_name"] ?? null) => (($context["position"] ?? null) - ($context["max_count"] ?? null))]), "", false);
+                yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), [($context["param_name"] ?? null) => (($context["position"] ?? null) - ($context["max_count"] ?? null))]), "", false);
                 yield "\"";
                 yield (((($context["frame"] ?? null) == "frame_navigation")) ? (" class=\"ajax\"") : (""));
                 yield " title=\"";
@@ -94,14 +94,14 @@ yield _pgettext("Previous page", "Previous");
                 yield "\">
       ";
                 // line 17
-                if (PhpMyAdmin\Util::showIcons("TableNavigationLinksMode")) {
+                if (nexadb\Util::showIcons("TableNavigationLinksMode")) {
                     // line 18
                     yield "        &lt;
       ";
                 }
                 // line 20
                 yield "      ";
-                if (PhpMyAdmin\Util::showText("TableNavigationLinksMode")) {
+                if (nexadb\Util::showText("TableNavigationLinksMode")) {
                     // line 21
                     yield "        ";
 yield _pgettext("Previous page", "Previous");
@@ -120,7 +120,7 @@ yield _pgettext("Previous page", "Previous");
             yield "\" method=\"post\">
     ";
             // line 27
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["url_params"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["url_params"] ?? null));
             yield "
 
     ";
@@ -136,7 +136,7 @@ yield _pgettext("Previous page", "Previous");
                 yield "    <a href=\"";
                 yield ($context["script"] ?? null);
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), [($context["param_name"] ?? null) => (($context["position"] ?? null) + ($context["max_count"] ?? null))]), "", false);
+                yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), [($context["param_name"] ?? null) => (($context["position"] ?? null) + ($context["max_count"] ?? null))]), "", false);
                 yield "\"";
                 yield (((($context["frame"] ?? null) == "frame_navigation")) ? (" class=\"ajax\"") : (""));
                 yield " title=\"";
@@ -144,7 +144,7 @@ yield _pgettext("Next page", "Next");
                 yield "\">
       ";
                 // line 34
-                if (PhpMyAdmin\Util::showText("TableNavigationLinksMode")) {
+                if (nexadb\Util::showText("TableNavigationLinksMode")) {
                     // line 35
                     yield "        ";
 yield _pgettext("Next page", "Next");
@@ -153,7 +153,7 @@ yield _pgettext("Next page", "Next");
                 }
                 // line 37
                 yield "      ";
-                if (PhpMyAdmin\Util::showIcons("TableNavigationLinksMode")) {
+                if (nexadb\Util::showIcons("TableNavigationLinksMode")) {
                     // line 38
                     yield "        &gt;
       ";
@@ -167,7 +167,7 @@ yield _pgettext("Next page", "Next");
                 yield "    <a href=\"";
                 yield ($context["script"] ?? null);
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), [($context["param_name"] ?? null) => (((($context["last_pos"] ?? null) == ($context["count"] ?? null))) ? ((($context["count"] ?? null) - ($context["max_count"] ?? null))) : (($context["last_pos"] ?? null)))]), "", false);
+                yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), [($context["param_name"] ?? null) => (((($context["last_pos"] ?? null) == ($context["count"] ?? null))) ? ((($context["count"] ?? null) - ($context["max_count"] ?? null))) : (($context["last_pos"] ?? null)))]), "", false);
                 yield "\"";
                 yield (((($context["frame"] ?? null) == "frame_navigation")) ? (" class=\"ajax\"") : (""));
                 yield " title=\"";
@@ -175,7 +175,7 @@ yield _pgettext("Last page", "End");
                 yield "\">
       ";
                 // line 43
-                if (PhpMyAdmin\Util::showText("TableNavigationLinksMode")) {
+                if (nexadb\Util::showText("TableNavigationLinksMode")) {
                     // line 44
                     yield "        ";
 yield _pgettext("Last page", "End");
@@ -184,7 +184,7 @@ yield _pgettext("Last page", "End");
                 }
                 // line 46
                 yield "      ";
-                if (PhpMyAdmin\Util::showIcons("TableNavigationLinksMode")) {
+                if (nexadb\Util::showIcons("TableNavigationLinksMode")) {
                     // line 47
                     yield "        &gt;&gt;
       ";
@@ -226,6 +226,6 @@ yield _pgettext("Last page", "End");
 
     public function getSourceContext()
     {
-        return new Source("", "list_navigator.twig", "C:\\xampp\\phpMyAdmin\\templates\\list_navigator.twig");
+        return new Source("", "list_navigator.twig", "C:\\xampp\\nexadb\\templates\\list_navigator.twig");
     }
 }

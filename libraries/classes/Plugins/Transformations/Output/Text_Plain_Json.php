@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Output;
+namespace nexadb\Plugins\Transformations\Output;
 
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Plugins\TransformationsPlugin;
-use PhpMyAdmin\ResponseRenderer;
+use nexadb\FieldMetadata;
+use nexadb\Plugins\TransformationsPlugin;
+use nexadb\ResponseRenderer;
 
 use function __;
 use function htmlspecialchars;

@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Import;
+namespace nexadb\Plugins\Import;
 
-use PhpMyAdmin\File;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup;
-use PhpMyAdmin\Properties\Options\Items\BoolPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\TextPropertyItem;
-use PhpMyAdmin\Properties\Plugins\ImportPluginProperties;
-use PhpMyAdmin\Util;
+use nexadb\File;
+use nexadb\Message;
+use nexadb\Properties\Options\Groups\OptionsPropertyRootGroup;
+use nexadb\Properties\Options\Items\BoolPropertyItem;
+use nexadb\Properties\Options\Items\TextPropertyItem;
+use nexadb\Properties\Plugins\ImportPluginProperties;
+use nexadb\Util;
 
 use function __;
 use function count;

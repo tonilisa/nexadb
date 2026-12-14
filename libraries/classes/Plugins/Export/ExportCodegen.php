@@ -5,16 +5,16 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Export;
+namespace nexadb\Plugins\Export;
 
-use PhpMyAdmin\Plugins\Export\Helpers\TableProperty;
-use PhpMyAdmin\Plugins\ExportPlugin;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup;
-use PhpMyAdmin\Properties\Options\Items\HiddenPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\SelectPropertyItem;
-use PhpMyAdmin\Properties\Plugins\ExportPluginProperties;
-use PhpMyAdmin\Util;
+use nexadb\Plugins\Export\Helpers\TableProperty;
+use nexadb\Plugins\ExportPlugin;
+use nexadb\Properties\Options\Groups\OptionsPropertyMainGroup;
+use nexadb\Properties\Options\Groups\OptionsPropertyRootGroup;
+use nexadb\Properties\Options\Items\HiddenPropertyItem;
+use nexadb\Properties\Options\Items\SelectPropertyItem;
+use nexadb\Properties\Plugins\ExportPluginProperties;
+use nexadb\Util;
 
 use function __;
 use function implode;

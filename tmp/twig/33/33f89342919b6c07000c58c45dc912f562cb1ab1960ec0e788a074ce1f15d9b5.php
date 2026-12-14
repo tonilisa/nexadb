@@ -126,6 +126,6 @@ class __TwigTemplate_1d8be96eb30d585e59e3fbb1ea7c1fa049dfe317ebd14d03638067f78d9
 
     public function getSourceContext()
     {
-        return new Source("", "table/tracking/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\tracking\\index.twig");
+        return new Source("", "table/tracking/index.twig", "C:\\xampp\\nexadb\\templates\\table\\tracking\\index.twig");
     }
 }

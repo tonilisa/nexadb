@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\Structure;
+namespace nexadb\Controllers\Database\Structure;
 
-use PhpMyAdmin\Controllers\Database\AbstractController;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\Database\AbstractController;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 use function __;
 

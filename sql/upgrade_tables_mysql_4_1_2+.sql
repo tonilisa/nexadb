@@ -1,5 +1,5 @@
 -- -------------------------------------------------------------
--- SQL Commands to upgrade pmadb for normal phpMyAdmin operation
+-- SQL Commands to upgrade pmadb for normal nexadb operation
 -- with MySQL 4.1.2 and above.
 --
 -- This file is meant for use with MySQL 4.1.2 and above!
@@ -14,11 +14,11 @@
 -- --------------------------------------------------------
 
 --
--- Database : `phpmyadmin`
+-- Database : `nexadb`
 --
-ALTER DATABASE `phpmyadmin`
+ALTER DATABASE `nexadb`
   DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
-USE phpmyadmin;
+USE nexadb;
 
 -- --------------------------------------------------------
 

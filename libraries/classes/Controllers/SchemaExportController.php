@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Export;
-use PhpMyAdmin\Util;
+use nexadb\Export;
+use nexadb\Util;
 
 /**
  * Schema export handler

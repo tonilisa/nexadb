@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\DatabaseInterface;
+use nexadb\Index;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Util;
 
 use function is_array;
 use function str_replace;

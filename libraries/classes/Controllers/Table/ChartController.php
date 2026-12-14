@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\DbTableExists;
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\SqlParser\Components\Limit;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\SelectStatement;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\DbTableExists;
+use nexadb\FieldMetadata;
+use nexadb\Html\Generator;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\SqlParser\Components\Limit;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\SelectStatement;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function array_keys;

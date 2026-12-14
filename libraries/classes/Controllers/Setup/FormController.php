@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Setup;
+namespace nexadb\Controllers\Setup;
 
-use PhpMyAdmin\Config\Forms\BaseForm;
-use PhpMyAdmin\Config\Forms\Setup\SetupFormList;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Setup\FormProcessing;
+use nexadb\Config\Forms\BaseForm;
+use nexadb\Config\Forms\Setup\SetupFormList;
+use nexadb\Core;
+use nexadb\Setup\FormProcessing;
 
 use function __;
 use function is_string;

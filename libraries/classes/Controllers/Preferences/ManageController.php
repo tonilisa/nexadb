@@ -2,21 +2,21 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Preferences;
+namespace nexadb\Controllers\Preferences;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\Config\ConfigFile;
-use PhpMyAdmin\Config\Forms\User\UserFormList;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\File;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\ThemeManager;
-use PhpMyAdmin\UserPreferences;
-use PhpMyAdmin\Util;
+use nexadb\Config;
+use nexadb\Config\ConfigFile;
+use nexadb\Config\Forms\User\UserFormList;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Controllers\AbstractController;
+use nexadb\Core;
+use nexadb\File;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\ThemeManager;
+use nexadb\UserPreferences;
+use nexadb\Util;
 
 use function __;
 use function array_merge;

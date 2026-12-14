@@ -39,11 +39,11 @@ class __TwigTemplate_5fb32df8e484c23e9959eb0d7d8f25cfb327beb8d67d200dde539f6906b
   <li class=\"nav-item\">
     <a class=\"nav-link active disableAjax\" href=\"";
         // line 3
-        yield PhpMyAdmin\Url::getFromRoute("/table/search", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "pos" => 0]);
+        yield nexadb\Url::getFromRoute("/table/search", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "pos" => 0]);
         yield "\">
       ";
         // line 4
-        yield PhpMyAdmin\Html\Generator::getIcon("b_search", _gettext("Table search"), false, false, "TabsMode");
+        yield nexadb\Html\Generator::getIcon("b_search", _gettext("Table search"), false, false, "TabsMode");
         yield "
     </a>
   </li>
@@ -51,11 +51,11 @@ class __TwigTemplate_5fb32df8e484c23e9959eb0d7d8f25cfb327beb8d67d200dde539f6906b
   <li class=\"nav-item\">
     <a class=\"nav-link disableAjax\" href=\"";
         // line 9
-        yield PhpMyAdmin\Url::getFromRoute("/table/zoom-search", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
+        yield nexadb\Url::getFromRoute("/table/zoom-search", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
         yield "\">
       ";
         // line 10
-        yield PhpMyAdmin\Html\Generator::getIcon("b_select", _gettext("Zoom search"), false, false, "TabsMode");
+        yield nexadb\Html\Generator::getIcon("b_select", _gettext("Zoom search"), false, false, "TabsMode");
         yield "
     </a>
   </li>
@@ -63,11 +63,11 @@ class __TwigTemplate_5fb32df8e484c23e9959eb0d7d8f25cfb327beb8d67d200dde539f6906b
   <li class=\"nav-item\">
     <a class=\"nav-link disableAjax\" href=\"";
         // line 15
-        yield PhpMyAdmin\Url::getFromRoute("/table/find-replace", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
+        yield nexadb\Url::getFromRoute("/table/find-replace", ["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
         yield "\">
       ";
         // line 16
-        yield PhpMyAdmin\Html\Generator::getIcon("b_find_replace", _gettext("Find and replace"), false, false, "TabsMode");
+        yield nexadb\Html\Generator::getIcon("b_find_replace", _gettext("Find and replace"), false, false, "TabsMode");
         yield "
     </a>
   </li>
@@ -75,11 +75,11 @@ class __TwigTemplate_5fb32df8e484c23e9959eb0d7d8f25cfb327beb8d67d200dde539f6906b
 
 <form method=\"post\" action=\"";
         // line 21
-        yield PhpMyAdmin\Url::getFromRoute("/table/search");
+        yield nexadb\Url::getFromRoute("/table/search");
         yield "\" name=\"insertForm\" id=\"tbl_search_form\" class=\"ajax lock-page\">
   ";
         // line 22
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
   <input type=\"hidden\" name=\"goto\" value=\"";
         // line 23
@@ -87,7 +87,7 @@ class __TwigTemplate_5fb32df8e484c23e9959eb0d7d8f25cfb327beb8d67d200dde539f6906b
         yield "\">
   <input type=\"hidden\" name=\"back\" value=\"";
         // line 24
-        yield PhpMyAdmin\Url::getFromRoute("/table/search");
+        yield nexadb\Url::getFromRoute("/table/search");
         yield "\">
 
   <div class=\"card\">
@@ -151,7 +151,7 @@ yield _gettext("Value");
                 yield "                    <td>
                       ";
                 // line 52
-                $context["geom_types"] = PhpMyAdmin\Utils\Gis::getDataTypes();
+                $context["geom_types"] = nexadb\Utils\Gis::getDataTypes();
                 // line 53
                 yield "                      ";
                 if (CoreExtension::inFilter((($__internal_compile_0 = ($context["column_types"] ?? null)) && is_array($__internal_compile_0) || $__internal_compile_0 instanceof ArrayAccess ? ($__internal_compile_0[$context["column_index"]] ?? null) : null), ($context["geom_types"] ?? null))) {
@@ -162,7 +162,7 @@ yield _gettext("Value");
                           ";
                     // line 56
                     yield "                          ";
-                    $context["funcs"] = PhpMyAdmin\Utils\Gis::getFunctions((($__internal_compile_1 = ($context["column_types"] ?? null)) && is_array($__internal_compile_1) || $__internal_compile_1 instanceof ArrayAccess ? ($__internal_compile_1[$context["column_index"]] ?? null) : null), true, true);
+                    $context["funcs"] = nexadb\Utils\Gis::getFunctions((($__internal_compile_1 = ($context["column_types"] ?? null)) && is_array($__internal_compile_1) || $__internal_compile_1 instanceof ArrayAccess ? ($__internal_compile_1[$context["column_index"]] ?? null) : null), true, true);
                     // line 57
                     yield "                          ";
                     $context['_parent'] = $context;
@@ -340,7 +340,7 @@ yield _gettext("Or");
 yield _gettext("Add search conditions (body of the \"where\" clause):");
         // line 131
         yield "            ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::show("Functions");
+        yield nexadb\Html\MySQLDocumentation::show("Functions");
         yield "
           </label>
           <input class=\"form-control\" id=\"customWhereClauseInput\" type=\"text\" name=\"customWhereClause\" size=\"64\">
@@ -505,6 +505,6 @@ yield _gettext("Cancel");
 
     public function getSourceContext()
     {
-        return new Source("", "table/search/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\search\\index.twig");
+        return new Source("", "table/search/index.twig", "C:\\xampp\\nexadb\\templates\\table\\search\\index.twig");
     }
 }

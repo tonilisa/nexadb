@@ -395,7 +395,7 @@ function getFieldValidators (fieldId, onKeyUpOnly) {
  * Displays errors for given form fields
  *
  * WARNING: created DOM elements must be identical with the ones made by
- * PhpMyAdmin\Config\FormDisplayTemplate::displayInput()!
+ * nexadb\Config\FormDisplayTemplate::displayInput()!
  *
  * @param {object} errorList list of errors in the form {field id: error array}
  */

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Export;
+namespace nexadb\Export;
 
 /** @psalm-immutable */
 final class Template

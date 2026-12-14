@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Query;
+namespace nexadb\Query;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Dbal\DbalInterface;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\Dbal\DbalInterface;
+use nexadb\Util;
 
 use function in_array;
 use function is_string;

@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server;
+namespace nexadb\Controllers\Server;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\StorageEngine;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\Controllers\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\Http\ServerRequest;
+use nexadb\ResponseRenderer;
+use nexadb\StorageEngine;
+use nexadb\Template;
+use nexadb\Url;
 
 /**
  * Displays details about a given Storage Engine.

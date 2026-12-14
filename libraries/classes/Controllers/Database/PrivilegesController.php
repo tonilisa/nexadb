@@ -5,13 +5,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Privileges;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Privileges;
+use nexadb\Template;
+use nexadb\Util;
 
 use function mb_strtolower;
 

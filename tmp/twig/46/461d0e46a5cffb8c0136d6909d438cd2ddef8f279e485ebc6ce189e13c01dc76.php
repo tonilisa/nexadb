@@ -99,6 +99,6 @@ class __TwigTemplate_fed9bcf0117a0039d0dce092e4338c03f48cec03286bdf3f27748d6fd32
 
     public function getSourceContext()
     {
-        return new Source("", "console/toolbar.twig", "C:\\xampp\\phpMyAdmin\\templates\\console\\toolbar.twig");
+        return new Source("", "console/toolbar.twig", "C:\\xampp\\nexadb\\templates\\console\\toolbar.twig");
     }
 }

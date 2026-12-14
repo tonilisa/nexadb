@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations;
+namespace nexadb\Plugins\Transformations;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\LongToIPv4TransformationsPlugin;
+use nexadb\Plugins\Transformations\Abs\LongToIPv4TransformationsPlugin;
 
 /**
  * Handles the long to ipv4 transformation for text plain

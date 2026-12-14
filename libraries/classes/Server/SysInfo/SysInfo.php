@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Server\SysInfo;
+namespace nexadb\Server\SysInfo;
 
 use function in_array;
 use function ucfirst;

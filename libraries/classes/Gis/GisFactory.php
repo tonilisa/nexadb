@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Gis;
+namespace nexadb\Gis;
 
 use function strtoupper;
 

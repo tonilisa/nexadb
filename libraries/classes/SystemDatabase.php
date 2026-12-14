@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Dbal\ResultInterface;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Dbal\ResultInterface;
 
 use function count;
 use function sprintf;

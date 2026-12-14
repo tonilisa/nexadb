@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema;
+namespace nexadb\Plugins\Schema;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Font;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Font;
+use nexadb\Index;
+use nexadb\Util;
 
 use function array_flip;
 use function array_keys;

@@ -73,11 +73,11 @@ class __TwigTemplate_5c38c85ab6aa39ce0f36f4c94aff7a59cbe262a16db0379272d934b6193
                     yield "          <td>
             <form action=\"";
                     // line 17
-                    yield PhpMyAdmin\Url::getFromRoute("/sql");
+                    yield nexadb\Url::getFromRoute("/sql");
                     yield "\" method=\"post\">
               ";
                     // line 18
-                    yield PhpMyAdmin\Url::getHiddenFields(Twig\Extension\CoreExtension::merge(CoreExtension::getAttribute($this->env, $this->source, ($context["navigation"] ?? null), "hidden_fields", [], "any", false, false, false, 18), ["session_max_rows" => CoreExtension::getAttribute($this->env, $this->source,                     // line 19
+                    yield nexadb\Url::getHiddenFields(Twig\Extension\CoreExtension::merge(CoreExtension::getAttribute($this->env, $this->source, ($context["navigation"] ?? null), "hidden_fields", [], "any", false, false, false, 18), ["session_max_rows" => CoreExtension::getAttribute($this->env, $this->source,                     // line 19
 ($context["navigation"] ?? null), "session_max_rows", [], "any", false, false, false, 19), "pos" => "0"]));
                     // line 21
                     yield "
@@ -122,11 +122,11 @@ yield _gettext("Restore column order");
         <td class=\"navigation_goto\">
           <form action=\"";
                 // line 43
-                yield PhpMyAdmin\Url::getFromRoute("/sql");
+                yield nexadb\Url::getFromRoute("/sql");
                 yield "\" method=\"post\" class=\"maxRowsForm\">
             ";
                 // line 44
-                yield PhpMyAdmin\Url::getHiddenFields(Twig\Extension\CoreExtension::merge(CoreExtension::getAttribute($this->env, $this->source, ($context["navigation"] ?? null), "hidden_fields", [], "any", false, false, false, 44), ["pos" => CoreExtension::getAttribute($this->env, $this->source,                 // line 45
+                yield nexadb\Url::getHiddenFields(Twig\Extension\CoreExtension::merge(CoreExtension::getAttribute($this->env, $this->source, ($context["navigation"] ?? null), "hidden_fields", [], "any", false, false, false, 44), ["pos" => CoreExtension::getAttribute($this->env, $this->source,                 // line 45
 ($context["navigation"] ?? null), "pos", [], "any", false, false, false, 45), "unlim_num_rows" =>                 // line 46
 ($context["unlim_num_rows"] ?? null)]));
                 // line 47
@@ -197,11 +197,11 @@ yield _gettext("Search this table");
                 if ( !Twig\Extension\CoreExtension::testEmpty(CoreExtension::getAttribute($this->env, $this->source, ($context["navigation"] ?? null), "sort_by_key", [], "any", false, false, false, 70))) {
                     // line 71
                     yield "            <form action=\"";
-                    yield PhpMyAdmin\Url::getFromRoute("/sql");
+                    yield nexadb\Url::getFromRoute("/sql");
                     yield "\" method=\"post\" class=\"d-print-none\">
               ";
                     // line 72
-                    yield PhpMyAdmin\Url::getHiddenFields(CoreExtension::getAttribute($this->env, $this->source, CoreExtension::getAttribute($this->env, $this->source, ($context["navigation"] ?? null), "sort_by_key", [], "any", false, false, false, 72), "hidden_fields", [], "any", false, false, false, 72));
+                    yield nexadb\Url::getHiddenFields(CoreExtension::getAttribute($this->env, $this->source, CoreExtension::getAttribute($this->env, $this->source, ($context["navigation"] ?? null), "sort_by_key", [], "any", false, false, false, 72), "hidden_fields", [], "any", false, false, false, 72));
                     yield "
               ";
 yield _gettext("Sort by key:");
@@ -258,7 +258,7 @@ yield _gettext("Sort by key:");
 <div class=\"common_hidden_inputs\">
   ";
         // line 94
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
 </div>
 
@@ -300,11 +300,11 @@ yield _gettext("Sort by key:");
         if ( !Twig\Extension\CoreExtension::testEmpty(CoreExtension::getAttribute($this->env, $this->source, ($context["headers"] ?? null), "options", [], "any", false, false, false, 109))) {
             // line 110
             yield "  <form method=\"post\" action=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/sql");
+            yield nexadb\Url::getFromRoute("/sql");
             yield "\" name=\"displayOptionsForm\" class=\"ajax d-print-none\">
     ";
             // line 111
-            yield PhpMyAdmin\Url::getHiddenInputs(["db" =>             // line 112
+            yield nexadb\Url::getHiddenInputs(["db" =>             // line 112
 ($context["db"] ?? null), "table" =>             // line 113
 ($context["table"] ?? null), "sql_query" =>             // line 114
 ($context["sql_query"] ?? null), "goto" =>             // line 115
@@ -534,11 +534,11 @@ yield _gettext("Go");
             yield "\" class=\"ajax\">
     ";
             // line 203
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null), 1);
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null), 1);
             yield "
     <input type=\"hidden\" name=\"goto\" value=\"";
             // line 204
-            yield PhpMyAdmin\Url::getFromRoute("/sql");
+            yield nexadb\Url::getFromRoute("/sql");
             yield "\">
 ";
         }
@@ -582,7 +582,7 @@ yield _gettext("Go");
             yield "    <div class=\"d-print-none\">
       <img class=\"selectallarrow\" src=\"";
             // line 225
-            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['PhpMyAdmin\Twig\AssetExtension']->getImagePath((("arrow_" . ($context["text_dir"] ?? null)) . ".png")), "html", null, true);
+            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['nexadb\Twig\AssetExtension']->getImagePath((("arrow_" . ($context["text_dir"] ?? null)) . ".png")), "html", null, true);
             yield "\" width=\"38\" height=\"22\" alt=\"";
 yield _gettext("With selected:");
             yield "\">
@@ -609,7 +609,7 @@ yield _gettext("Edit");
             yield "\">
         ";
             // line 231
-            yield PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Edit"));
+            yield nexadb\Html\Generator::getIcon("b_edit", _gettext("Edit"));
             yield "
       </button>
 
@@ -619,7 +619,7 @@ yield _gettext("Copy");
             yield "\">
         ";
             // line 235
-            yield PhpMyAdmin\Html\Generator::getIcon("b_insrow", _gettext("Copy"));
+            yield nexadb\Html\Generator::getIcon("b_insrow", _gettext("Copy"));
             yield "
       </button>
 
@@ -629,7 +629,7 @@ yield _gettext("Delete");
             yield "\">
         ";
             // line 239
-            yield PhpMyAdmin\Html\Generator::getIcon("b_drop", _gettext("Delete"));
+            yield nexadb\Html\Generator::getIcon("b_drop", _gettext("Delete"));
             yield "
       </button>
 
@@ -642,7 +642,7 @@ yield _gettext("Export");
                 yield "\">
           ";
                 // line 244
-                yield PhpMyAdmin\Html\Generator::getIcon("b_tblexport", _gettext("Export"));
+                yield nexadb\Html\Generator::getIcon("b_tblexport", _gettext("Export"));
                 yield "
         </button>
       ";
@@ -683,12 +683,12 @@ yield _gettext("Query results operations");
             if (CoreExtension::getAttribute($this->env, $this->source, ($context["operations"] ?? null), "has_print_link", [], "any", false, false, false, 260)) {
                 // line 261
                 yield "      <button type=\"button\" class=\"btn btn-link jsPrintButton\">";
-                yield PhpMyAdmin\Html\Generator::getIcon("b_print", _gettext("Print"), true);
+                yield nexadb\Html\Generator::getIcon("b_print", _gettext("Print"), true);
                 yield "</button>
 
       ";
                 // line 263
-                yield PhpMyAdmin\Html\Generator::linkOrButton("#", null, PhpMyAdmin\Html\Generator::getIcon("b_insrow", _gettext("Copy to clipboard"), true), ["id" => "copyToClipBoard", "class" => "btn"]);
+                yield nexadb\Html\Generator::linkOrButton("#", null, nexadb\Html\Generator::getIcon("b_insrow", _gettext("Copy to clipboard"), true), ["id" => "copyToClipBoard", "class" => "btn"]);
                 // line 268
                 yield "
     ";
@@ -703,15 +703,15 @@ yield _gettext("Query results operations");
                 if (CoreExtension::getAttribute($this->env, $this->source, ($context["operations"] ?? null), "has_export_link", [], "any", false, false, false, 272)) {
                     // line 273
                     yield "        ";
-                    yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/table/export"), CoreExtension::getAttribute($this->env, $this->source,                     // line 275
-($context["operations"] ?? null), "url_params", [], "any", false, false, false, 275), PhpMyAdmin\Html\Generator::getIcon("b_tblexport", _gettext("Export"), true), ["class" => "btn"]);
+                    yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/table/export"), CoreExtension::getAttribute($this->env, $this->source,                     // line 275
+($context["operations"] ?? null), "url_params", [], "any", false, false, false, 275), nexadb\Html\Generator::getIcon("b_tblexport", _gettext("Export"), true), ["class" => "btn"]);
                     // line 278
                     yield "
 
         ";
                     // line 280
-                    yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/table/chart"), CoreExtension::getAttribute($this->env, $this->source,                     // line 282
-($context["operations"] ?? null), "url_params", [], "any", false, false, false, 282), PhpMyAdmin\Html\Generator::getIcon("b_chart", _gettext("Display chart"), true), ["class" => "btn"]);
+                    yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/table/chart"), CoreExtension::getAttribute($this->env, $this->source,                     // line 282
+($context["operations"] ?? null), "url_params", [], "any", false, false, false, 282), nexadb\Html\Generator::getIcon("b_chart", _gettext("Display chart"), true), ["class" => "btn"]);
                     // line 285
                     yield "
 
@@ -720,8 +720,8 @@ yield _gettext("Query results operations");
                     if (CoreExtension::getAttribute($this->env, $this->source, ($context["operations"] ?? null), "has_geometry", [], "any", false, false, false, 287)) {
                         // line 288
                         yield "          ";
-                        yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/table/gis-visualization"), CoreExtension::getAttribute($this->env, $this->source,                         // line 290
-($context["operations"] ?? null), "url_params", [], "any", false, false, false, 290), PhpMyAdmin\Html\Generator::getIcon("b_globe", _gettext("Visualize GIS data"), true), ["class" => "btn"]);
+                        yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/table/gis-visualization"), CoreExtension::getAttribute($this->env, $this->source,                         // line 290
+($context["operations"] ?? null), "url_params", [], "any", false, false, false, 290), nexadb\Html\Generator::getIcon("b_globe", _gettext("Visualize GIS data"), true), ["class" => "btn"]);
                         // line 293
                         yield "
         ";
@@ -734,8 +734,8 @@ yield _gettext("Query results operations");
       <span>
         ";
                 // line 298
-                yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/view/create"), ["db" =>                 // line 300
-($context["db"] ?? null), "table" => ($context["table"] ?? null), "sql_query" => ($context["sql_query"] ?? null), "printview" => true], PhpMyAdmin\Html\Generator::getIcon("b_view_add", _gettext("Create view"), true), ["class" => "btn create_view ajax"]);
+                yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/view/create"), ["db" =>                 // line 300
+($context["db"] ?? null), "table" => ($context["table"] ?? null), "sql_query" => ($context["sql_query"] ?? null), "printview" => true], nexadb\Html\Generator::getIcon("b_view_add", _gettext("Create view"), true), ["class" => "btn create_view ajax"]);
                 // line 303
                 yield "
       </span>
@@ -781,6 +781,6 @@ yield _gettext("Query results operations");
 
     public function getSourceContext()
     {
-        return new Source("", "display/results/table.twig", "C:\\xampp\\phpMyAdmin\\templates\\display\\results\\table.twig");
+        return new Source("", "display/results/table.twig", "C:\\xampp\\nexadb\\templates\\display\\results\\table.twig");
     }
 }

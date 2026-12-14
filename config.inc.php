@@ -4,7 +4,7 @@
  * manual configuration. For easier setup you can use setup/
  *
  * All directives are explained in documentation in the doc/ folder
- * or at <https://docs.phpmyadmin.net/>.
+ * or at <https://docs.nexadb.net/>.
  */
 
 declare(strict_types=1);
@@ -44,7 +44,7 @@ $cfg['blowfish_secret'] = sodium_hex2bin('f16ce59f45714194371b48fe362072dc3b019d
 // $cfg['Servers'][$i]['controlpass'] = 'pmapass';
 
 /* Storage database and tables */
-// $cfg['Servers'][$i]['pmadb'] = 'phpmyadmin';
+// $cfg['Servers'][$i]['pmadb'] = 'nexadb';
 // $cfg['Servers'][$i]['bookmarktable'] = 'pma__bookmark';
 // $cfg['Servers'][$i]['relation'] = 'pma__relation';
 // $cfg['Servers'][$i]['table_info'] = 'pma__table_info';
@@ -158,5 +158,5 @@ $cfg['SaveDir'] = '';
 
 /**
  * You can find more configuration options in the documentation
- * in the doc/ folder or at <https://docs.phpmyadmin.net/>.
+ * in the doc/ folder or at <https://docs.nexadb.net/>.
  */

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Config\ConfigFile;
-use PhpMyAdmin\Config\Forms\User\UserFormList;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Dbal\DatabaseName;
+use nexadb\Config\ConfigFile;
+use nexadb\Config\Forms\User\UserFormList;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Dbal\DatabaseName;
 
 use function __;
 use function array_flip;

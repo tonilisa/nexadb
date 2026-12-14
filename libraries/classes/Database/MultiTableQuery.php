@@ -5,17 +5,17 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Database;
+namespace nexadb\Database;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\ConfigStorage\RelationCleanup;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Operations;
-use PhpMyAdmin\ParseAnalyze;
-use PhpMyAdmin\Sql;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Url;
+use nexadb\ConfigStorage\Relation;
+use nexadb\ConfigStorage\RelationCleanup;
+use nexadb\DatabaseInterface;
+use nexadb\Operations;
+use nexadb\ParseAnalyze;
+use nexadb\Sql;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Url;
 
 use function array_keys;
 use function md5;

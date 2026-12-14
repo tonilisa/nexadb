@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Table;
+namespace nexadb\Table;
 
-use PhpMyAdmin\Controllers\Table\StructureController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Query\Compatibility;
-use PhpMyAdmin\Query\Generator as QueryGenerator;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\Table\StructureController;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Index;
+use nexadb\Message;
+use nexadb\Query\Compatibility;
+use nexadb\Query\Generator as QueryGenerator;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 use function __;
 

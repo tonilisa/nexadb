@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Html;
+namespace nexadb\Html;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Util;
+use nexadb\Core;
+use nexadb\Util;
 
 use function __;
 use function defined;
@@ -97,6 +97,6 @@ class MySQLDocumentation
             return $pathPrefix . 'doc/html/' . $url;
         }
 
-        return Core::linkURL('https://docs.phpmyadmin.net/en/latest/' . $url);
+        return Core::linkURL('https://docs.nexadb.net/en/latest/' . $url);
     }
 }

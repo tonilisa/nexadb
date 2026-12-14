@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\WebAuthn;
+namespace nexadb\WebAuthn;
 
 use Psr\Http\Message\ServerRequestInterface;
 use SodiumException;

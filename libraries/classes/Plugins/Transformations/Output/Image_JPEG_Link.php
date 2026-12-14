@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Output;
+namespace nexadb\Plugins\Transformations\Output;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\ImageLinkTransformationsPlugin;
+use nexadb\Plugins\Transformations\Abs\ImageLinkTransformationsPlugin;
 
 /**
  * Handles the link transformation for image jpeg

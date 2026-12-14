@@ -38,11 +38,11 @@ class __TwigTemplate_71d65068eda09e68ea22ca19d4bf16ded33932a4b68bd01124848b3d70b
         yield "<a id=\"db_search\"></a>
 <form id=\"db_search_form\" method=\"post\" action=\"";
         // line 2
-        yield PhpMyAdmin\Url::getFromRoute("/database/search");
+        yield nexadb\Url::getFromRoute("/database/search");
         yield "\" name=\"db_search\" class=\"ajax lock-page\">
     ";
         // line 3
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null));
         yield "
     <fieldset class=\"pma-fieldset\">
         <legend>";
@@ -76,7 +76,7 @@ yield _gettext("Find:");
 yield _gettext("at least one of the words");
         // line 19
         yield " ";
-        yield PhpMyAdmin\Html\Generator::showHint(_gettext("Words are separated by a space character (\" \")."));
+        yield nexadb\Html\Generator::showHint(_gettext("Words are separated by a space character (\" \")."));
         yield "</label>
             </div>
             <div>
@@ -88,7 +88,7 @@ yield _gettext("at least one of the words");
 yield _gettext("all of the words");
         // line 23
         yield " ";
-        yield PhpMyAdmin\Html\Generator::showHint(_gettext("Words are separated by a space character (\" \")."));
+        yield nexadb\Html\Generator::showHint(_gettext("Words are separated by a space character (\" \")."));
         yield "</label>
             </div>
             <div>
@@ -120,7 +120,7 @@ yield _gettext("the exact phrase as whole field");
 yield _gettext("as regular expression");
         // line 35
         yield " ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::show("Regexp");
+        yield nexadb\Html\MySQLDocumentation::show("Regexp");
         yield "</label>
             </div>
         </fieldset>
@@ -255,6 +255,6 @@ yield _gettext("Go");
 
     public function getSourceContext()
     {
-        return new Source("", "database/search/main.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\search\\main.twig");
+        return new Source("", "database/search/main.twig", "C:\\xampp\\nexadb\\templates\\database\\search\\main.twig");
     }
 }

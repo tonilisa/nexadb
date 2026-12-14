@@ -12,12 +12,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
-use PhpMyAdmin\Config\Forms\User\UserFormList;
-use PhpMyAdmin\Html\MySQLDocumentation;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\Util;
+use nexadb\Config\Forms\User\UserFormList;
+use nexadb\Html\MySQLDocumentation;
+use nexadb\Sanitize;
+use nexadb\Util;
 
 use function __;
 use function array_flip;

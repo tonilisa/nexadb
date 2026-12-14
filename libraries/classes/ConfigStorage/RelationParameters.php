@@ -2,29 +2,29 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\ConfigStorage;
+namespace nexadb\ConfigStorage;
 
-use PhpMyAdmin\ConfigStorage\Features\BookmarkFeature;
-use PhpMyAdmin\ConfigStorage\Features\BrowserTransformationFeature;
-use PhpMyAdmin\ConfigStorage\Features\CentralColumnsFeature;
-use PhpMyAdmin\ConfigStorage\Features\ColumnCommentsFeature;
-use PhpMyAdmin\ConfigStorage\Features\ConfigurableMenusFeature;
-use PhpMyAdmin\ConfigStorage\Features\DatabaseDesignerSettingsFeature;
-use PhpMyAdmin\ConfigStorage\Features\DisplayFeature;
-use PhpMyAdmin\ConfigStorage\Features\ExportTemplatesFeature;
-use PhpMyAdmin\ConfigStorage\Features\FavoriteTablesFeature;
-use PhpMyAdmin\ConfigStorage\Features\NavigationItemsHidingFeature;
-use PhpMyAdmin\ConfigStorage\Features\PdfFeature;
-use PhpMyAdmin\ConfigStorage\Features\RecentlyUsedTablesFeature;
-use PhpMyAdmin\ConfigStorage\Features\RelationFeature;
-use PhpMyAdmin\ConfigStorage\Features\SavedQueryByExampleSearchesFeature;
-use PhpMyAdmin\ConfigStorage\Features\SqlHistoryFeature;
-use PhpMyAdmin\ConfigStorage\Features\TrackingFeature;
-use PhpMyAdmin\ConfigStorage\Features\UiPreferencesFeature;
-use PhpMyAdmin\ConfigStorage\Features\UserPreferencesFeature;
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\TableName;
-use PhpMyAdmin\Version;
+use nexadb\ConfigStorage\Features\BookmarkFeature;
+use nexadb\ConfigStorage\Features\BrowserTransformationFeature;
+use nexadb\ConfigStorage\Features\CentralColumnsFeature;
+use nexadb\ConfigStorage\Features\ColumnCommentsFeature;
+use nexadb\ConfigStorage\Features\ConfigurableMenusFeature;
+use nexadb\ConfigStorage\Features\DatabaseDesignerSettingsFeature;
+use nexadb\ConfigStorage\Features\DisplayFeature;
+use nexadb\ConfigStorage\Features\ExportTemplatesFeature;
+use nexadb\ConfigStorage\Features\FavoriteTablesFeature;
+use nexadb\ConfigStorage\Features\NavigationItemsHidingFeature;
+use nexadb\ConfigStorage\Features\PdfFeature;
+use nexadb\ConfigStorage\Features\RecentlyUsedTablesFeature;
+use nexadb\ConfigStorage\Features\RelationFeature;
+use nexadb\ConfigStorage\Features\SavedQueryByExampleSearchesFeature;
+use nexadb\ConfigStorage\Features\SqlHistoryFeature;
+use nexadb\ConfigStorage\Features\TrackingFeature;
+use nexadb\ConfigStorage\Features\UiPreferencesFeature;
+use nexadb\ConfigStorage\Features\UserPreferencesFeature;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\TableName;
+use nexadb\Version;
 use Webmozart\Assert\Assert;
 use Webmozart\Assert\InvalidArgumentException;
 

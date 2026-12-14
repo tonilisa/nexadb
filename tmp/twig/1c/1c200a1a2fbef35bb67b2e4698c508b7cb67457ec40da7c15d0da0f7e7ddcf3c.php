@@ -38,11 +38,11 @@ class __TwigTemplate_225fd30731c17f3630d6dfbce33d8302c9a9136b209302f0dfbd1fe47fd
         if ((($context["selectable_tables_num_rows"] ?? null) > 0)) {
             // line 2
             yield "    <form method=\"post\" action=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/table/tracking", ($context["url_params"] ?? null));
+            yield nexadb\Url::getFromRoute("/table/tracking", ($context["url_params"] ?? null));
             yield "\">
         ";
             // line 3
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
             yield "
         <select name=\"table\" class=\"autosubmit\">
             ";
@@ -98,11 +98,11 @@ yield _gettext("not active");
         if ((($context["last_version"] ?? null) > 0)) {
             // line 22
             yield "    <form method=\"post\" action=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/table/tracking");
+            yield nexadb\Url::getFromRoute("/table/tracking");
             yield "\" name=\"versionsForm\" id=\"versionsForm\" class=\"ajax\">
         ";
             // line 23
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
             yield "
         <table id=\"versions\" class=\"table table-striped table-hover table-sm w-auto\">
             <thead>
@@ -197,46 +197,46 @@ yield _gettext("not active");
                 yield "                        <td>
                             <a class=\"delete_version_anchor ajax\" href=\"";
                 // line 59
-                yield PhpMyAdmin\Url::getFromRoute("/table/tracking");
+                yield nexadb\Url::getFromRoute("/table/tracking");
                 yield "\" data-post=\"";
                 // line 60
-                yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["version" => (($__internal_compile_7 =                 // line 61
+                yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["version" => (($__internal_compile_7 =                 // line 61
 $context["version"]) && is_array($__internal_compile_7) || $__internal_compile_7 instanceof ArrayAccess ? ($__internal_compile_7["version"] ?? null) : null), "submit_delete_version" => true]), "", false);
                 // line 63
                 yield "\">
                                 ";
                 // line 64
-                yield PhpMyAdmin\Html\Generator::getIcon("b_drop", _gettext("Delete version"));
+                yield nexadb\Html\Generator::getIcon("b_drop", _gettext("Delete version"));
                 yield "
                             </a>
                         </td>
                         <td>
                             <a href=\"";
                 // line 68
-                yield PhpMyAdmin\Url::getFromRoute("/table/tracking");
+                yield nexadb\Url::getFromRoute("/table/tracking");
                 yield "\" data-post=\"";
                 // line 69
-                yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["version" => (($__internal_compile_8 =                 // line 70
+                yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["version" => (($__internal_compile_8 =                 // line 70
 $context["version"]) && is_array($__internal_compile_8) || $__internal_compile_8 instanceof ArrayAccess ? ($__internal_compile_8["version"] ?? null) : null), "report" => "true"]), "", false);
                 // line 72
                 yield "\">
                                 ";
                 // line 73
-                yield PhpMyAdmin\Html\Generator::getIcon("b_report", _gettext("Tracking report"));
+                yield nexadb\Html\Generator::getIcon("b_report", _gettext("Tracking report"));
                 yield "
                             </a>
                             <a href=\"";
                 // line 75
-                yield PhpMyAdmin\Url::getFromRoute("/table/tracking");
+                yield nexadb\Url::getFromRoute("/table/tracking");
                 yield "\" data-post=\"";
                 // line 76
-                yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["version" => (($__internal_compile_9 =                 // line 77
+                yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["version" => (($__internal_compile_9 =                 // line 77
 $context["version"]) && is_array($__internal_compile_9) || $__internal_compile_9 instanceof ArrayAccess ? ($__internal_compile_9["version"] ?? null) : null), "snapshot" => "true"]), "", false);
                 // line 79
                 yield "\">
                                 ";
                 // line 80
-                yield PhpMyAdmin\Html\Generator::getIcon("b_props", _gettext("Structure snapshot"));
+                yield nexadb\Html\Generator::getIcon("b_props", _gettext("Structure snapshot"));
                 yield "
                             </a>
                         </td>
@@ -259,7 +259,7 @@ yield _gettext("Delete version");
             yield "\">
             ";
             // line 92
-            yield PhpMyAdmin\Html\Generator::getIcon("b_drop", _gettext("Delete version"));
+            yield nexadb\Html\Generator::getIcon("b_drop", _gettext("Delete version"));
             yield "
         </button>
     </form>
@@ -270,11 +270,11 @@ yield _gettext("Delete version");
             yield "    <div>
         <form method=\"post\" action=\"";
             // line 97
-            yield PhpMyAdmin\Url::getFromRoute("/table/tracking", ($context["url_params"] ?? null));
+            yield nexadb\Url::getFromRoute("/table/tracking", ($context["url_params"] ?? null));
             yield "\">
             ";
             // line 98
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
             yield "
             <fieldset class=\"pma-fieldset\">
                 <legend>
@@ -366,6 +366,6 @@ yield _gettext("Delete version");
 
     public function getSourceContext()
     {
-        return new Source("", "table/tracking/main.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\tracking\\main.twig");
+        return new Source("", "table/tracking/main.twig", "C:\\xampp\\nexadb\\templates\\table\\tracking\\main.twig");
     }
 }

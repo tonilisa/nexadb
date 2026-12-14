@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Utils\HttpRequest;
+use nexadb\Utils\HttpRequest;
 use stdClass;
 
 use function count;
@@ -51,7 +51,7 @@ class VersionInformation
             $response = $_SESSION['cache']['version_check']['response'];
         } else {
             $save = true;
-            $file = 'https://www.phpmyadmin.net/home_page/version.json';
+            $file = 'https://www.nexadb.net/home_page/version.json';
             $httpRequest = new HttpRequest();
             $response = $httpRequest->create($file, 'GET');
         }

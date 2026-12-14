@@ -126,6 +126,6 @@ class __TwigTemplate_6e064c62ac8dd0d4cc8285b9657f38a70d6b86037a7e7d348f878459304
 
     public function getSourceContext()
     {
-        return new Source("", "columns_definitions/column_attribute.twig", "C:\\xampp\\phpMyAdmin\\templates\\columns_definitions\\column_attribute.twig");
+        return new Source("", "columns_definitions/column_attribute.twig", "C:\\xampp\\nexadb\\templates\\columns_definitions\\column_attribute.twig");
     }
 }

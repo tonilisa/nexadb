@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations;
+namespace nexadb\Plugins\Transformations;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\TextLinkTransformationsPlugin;
+use nexadb\Plugins\Transformations\Abs\TextLinkTransformationsPlugin;
 
 /**
  * Handles the link transformation for text plain

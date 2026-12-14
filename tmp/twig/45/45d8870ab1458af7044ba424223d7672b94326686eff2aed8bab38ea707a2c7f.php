@@ -40,11 +40,11 @@ class __TwigTemplate_b8a5355e46229d95f4d4bec8f2fcabf20a3e994057d7cb35e59b698b513
         yield "';
 var themeImagePath = '";
         // line 3
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['PhpMyAdmin\Twig\AssetExtension']->getImagePath(), "js", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['nexadb\Twig\AssetExtension']->getImagePath(), "js", null, true);
         yield "';
 var mysqlDocTemplate = '";
         // line 4
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Util::getMySQLDocuURL("%s"), "js", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Util::getMySQLDocuURL("%s"), "js", null, true);
         yield "';
 var maxInputVars = ";
         // line 5
@@ -586,6 +586,6 @@ yield _gettext("These functions are meant to return a binary result; to avoid in
 
     public function getSourceContext()
     {
-        return new Source("", "javascript/variables.twig", "C:\\xampp\\phpMyAdmin\\templates\\javascript\\variables.twig");
+        return new Source("", "javascript/variables.twig", "C:\\xampp\\nexadb\\templates\\javascript\\variables.twig");
     }
 }

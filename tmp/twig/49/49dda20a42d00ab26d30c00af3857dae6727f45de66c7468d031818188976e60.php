@@ -42,7 +42,7 @@ class __TwigTemplate_d9aeb56cba6676147a2b25ca026ed1571dcd85dada1949f686b92608e50
       <li class=\"nav-item\">
         <a href=\"";
         // line 5
-        yield PhpMyAdmin\Url::getFromRoute("/server/status");
+        yield nexadb\Url::getFromRoute("/server/status");
         yield "\" class=\"nav-link";
         yield (((($context["active"] ?? null) == "status")) ? (" active") : (""));
         yield " disableAjax\">
@@ -54,7 +54,7 @@ yield _gettext("Server");
       <li class=\"nav-item\">
         <a href=\"";
         // line 10
-        yield PhpMyAdmin\Url::getFromRoute("/server/status/processes");
+        yield nexadb\Url::getFromRoute("/server/status/processes");
         yield "\" class=\"nav-link";
         yield (((($context["active"] ?? null) == "processes")) ? (" active") : (""));
         yield " disableAjax\">
@@ -66,7 +66,7 @@ yield _gettext("Processes");
       <li class=\"nav-item\">
         <a href=\"";
         // line 15
-        yield PhpMyAdmin\Url::getFromRoute("/server/status/queries");
+        yield nexadb\Url::getFromRoute("/server/status/queries");
         yield "\" class=\"nav-link";
         yield (((($context["active"] ?? null) == "queries")) ? (" active") : (""));
         yield " disableAjax\">
@@ -78,7 +78,7 @@ yield _gettext("Query statistics");
       <li class=\"nav-item\">
         <a href=\"";
         // line 20
-        yield PhpMyAdmin\Url::getFromRoute("/server/status/variables");
+        yield nexadb\Url::getFromRoute("/server/status/variables");
         yield "\" class=\"nav-link";
         yield (((($context["active"] ?? null) == "variables")) ? (" active") : (""));
         yield " disableAjax\">
@@ -90,7 +90,7 @@ yield _gettext("All status variables");
       <li class=\"nav-item\">
         <a href=\"";
         // line 25
-        yield PhpMyAdmin\Url::getFromRoute("/server/status/monitor");
+        yield nexadb\Url::getFromRoute("/server/status/monitor");
         yield "\" class=\"nav-link";
         yield (((($context["active"] ?? null) == "monitor")) ? (" active") : (""));
         yield " disableAjax\">
@@ -102,7 +102,7 @@ yield _gettext("Monitor");
       <li class=\"nav-item\">
         <a href=\"";
         // line 30
-        yield PhpMyAdmin\Url::getFromRoute("/server/status/advisor");
+        yield nexadb\Url::getFromRoute("/server/status/advisor");
         yield "\" class=\"nav-link";
         yield (((($context["active"] ?? null) == "advisor")) ? (" active") : (""));
         yield " disableAjax\">
@@ -156,6 +156,6 @@ yield _gettext("Advisor");
 
     public function getSourceContext()
     {
-        return new Source("", "server/status/base.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\status\\base.twig");
+        return new Source("", "server/status/base.twig", "C:\\xampp\\nexadb\\templates\\server\\status\\base.twig");
     }
 }

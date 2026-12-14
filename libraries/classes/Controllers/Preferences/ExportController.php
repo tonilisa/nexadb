@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Preferences;
+namespace nexadb\Controllers\Preferences;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\Config\ConfigFile;
-use PhpMyAdmin\Config\Forms\User\ExportForm;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\TwoFactor;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\UserPreferences;
+use nexadb\Config;
+use nexadb\Config\ConfigFile;
+use nexadb\Config\Forms\User\ExportForm;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Controllers\AbstractController;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\TwoFactor;
+use nexadb\Url;
+use nexadb\UserPreferences;
 
 use function define;
 use function ltrim;

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use function define;
 use function defined;
@@ -309,7 +309,7 @@ final class FieldMetadata
         // MySQL returns MYSQLI_TYPE_STRING for CHAR
         // and MYSQLI_TYPE_CHAR === MYSQLI_TYPE_TINY
         // so this would override TINYINT and mark all TINYINT as string
-        // see https://github.com/phpmyadmin/phpmyadmin/issues/8569
+        // see https://github.com/nexadb/nexadb/issues/8569
         //$typeAr[MYSQLI_TYPE_CHAR]        = self::TYPE_STRING;
         $typeAr[MYSQLI_TYPE_GEOMETRY] = self::TYPE_GEOMETRY;
         $typeAr[MYSQLI_TYPE_BIT] = self::TYPE_BIT;

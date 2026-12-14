@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Export;
+namespace nexadb\Plugins\Export;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Plugins\ExportPlugin;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup;
-use PhpMyAdmin\Properties\Options\Items\BoolPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\HiddenPropertyItem;
-use PhpMyAdmin\Properties\Plugins\ExportPluginProperties;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Version;
+use nexadb\DatabaseInterface;
+use nexadb\Plugins\ExportPlugin;
+use nexadb\Properties\Options\Groups\OptionsPropertyMainGroup;
+use nexadb\Properties\Options\Groups\OptionsPropertyRootGroup;
+use nexadb\Properties\Options\Items\BoolPropertyItem;
+use nexadb\Properties\Options\Items\HiddenPropertyItem;
+use nexadb\Properties\Plugins\ExportPluginProperties;
+use nexadb\Util;
+use nexadb\Version;
 
 use function __;
 use function count;
@@ -227,7 +227,7 @@ class ExportXml extends ExportPlugin
             . '<!--' . $crlf
             . '- nexadb XML Dump' . $crlf
             . '- version ' . Version::VERSION . $crlf
-            . '- https://www.phpmyadmin.net' . $crlf
+            . '- https://www.nexadb.net' . $crlf
             . '-' . $crlf
             . '- ' . __('Host:') . ' ' . htmlspecialchars($cfg['Server']['host']);
         if (! empty($cfg['Server']['port'])) {
@@ -243,7 +243,7 @@ class ExportXml extends ExportPlugin
 
         $head .= '<pma_xml_export version="1.0"'
             . ($export_struct
-                ? ' xmlns:pma="https://www.phpmyadmin.net/some_doc_url/"'
+                ? ' xmlns:pma="https://www.nexadb.net/some_doc_url/"'
                 : '')
             . '>' . $crlf;
 

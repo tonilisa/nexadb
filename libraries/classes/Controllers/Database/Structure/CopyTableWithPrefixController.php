@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\Structure;
+namespace nexadb\Controllers\Database\Structure;
 
-use PhpMyAdmin\Controllers\Database\AbstractController;
-use PhpMyAdmin\Controllers\Database\StructureController;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\Database\AbstractController;
+use nexadb\Controllers\Database\StructureController;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Table;
+use nexadb\Template;
 
 use function count;
 use function mb_strlen;

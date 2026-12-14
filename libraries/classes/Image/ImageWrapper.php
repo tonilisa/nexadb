@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Image;
+namespace nexadb\Image;
 
 use function count;
 use function extension_loaded;

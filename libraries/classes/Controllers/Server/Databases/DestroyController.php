@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server\Databases;
+namespace nexadb\Controllers\Server\Databases;
 
-use PhpMyAdmin\ConfigStorage\RelationCleanup;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Query\Utilities;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\RelationCleanup;
+use nexadb\Controllers\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\Message;
+use nexadb\Query\Utilities;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function _ngettext;

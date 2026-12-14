@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use Throwable;
 
@@ -213,7 +213,7 @@ class Error extends Message
     }
 
     /**
-     * sets PhpMyAdmin\Error::$_backtrace
+     * sets nexadb\Error::$_backtrace
      *
      * We don't store full arguments to avoid wakeup or memory problems.
      *
@@ -225,7 +225,7 @@ class Error extends Message
     }
 
     /**
-     * sets PhpMyAdmin\Error::$_line
+     * sets nexadb\Error::$_line
      *
      * @param int $line the line
      */
@@ -235,7 +235,7 @@ class Error extends Message
     }
 
     /**
-     * sets PhpMyAdmin\Error::$_file
+     * sets nexadb\Error::$_file
      *
      * @param string $file the file
      */
@@ -245,9 +245,9 @@ class Error extends Message
     }
 
     /**
-     * returns unique PhpMyAdmin\Error::$hash, if not exists it will be created
+     * returns unique nexadb\Error::$hash, if not exists it will be created
      *
-     * @return string PhpMyAdmin\Error::$hash
+     * @return string nexadb\Error::$hash
      */
     public function getHash(): string
     {
@@ -271,13 +271,13 @@ class Error extends Message
     }
 
     /**
-     * returns PhpMyAdmin\Error::$_backtrace for first $count frames
+     * returns nexadb\Error::$_backtrace for first $count frames
      * pass $count = -1 to get full backtrace.
      * The same can be done by not passing $count at all.
      *
      * @param int $count Number of stack frames.
      *
-     * @return array PhpMyAdmin\Error::$_backtrace
+     * @return array nexadb\Error::$_backtrace
      */
     public function getBacktrace(int $count = -1): array
     {
@@ -289,9 +289,9 @@ class Error extends Message
     }
 
     /**
-     * returns PhpMyAdmin\Error::$file
+     * returns nexadb\Error::$file
      *
-     * @return string PhpMyAdmin\Error::$file
+     * @return string nexadb\Error::$file
      */
     public function getFile(): string
     {
@@ -299,9 +299,9 @@ class Error extends Message
     }
 
     /**
-     * returns PhpMyAdmin\Error::$line
+     * returns nexadb\Error::$line
      *
-     * @return int PhpMyAdmin\Error::$line
+     * @return int nexadb\Error::$line
      */
     public function getLine(): int
     {

@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Partitioning;
+namespace nexadb\Partitioning;
 
 use function array_values;
 

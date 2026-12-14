@@ -19,7 +19,7 @@
     </script>
 
     <form id="import_file_form" action="{{ url('/import') }}" method="post" enctype="multipart/form-data" name="import" class="ajax"
-      {%- if handler != 'PhpMyAdmin\\Plugins\\Import\\Upload\\UploadNoplugin' %} target="import_upload_iframe"{% endif %}>
+      {%- if handler != 'nexadb\\Plugins\\Import\\Upload\\UploadNoplugin' %} target="import_upload_iframe"{% endif %}>
       {{ get_hidden_inputs(hidden_inputs) }}
 
       <div class="card mb-3">

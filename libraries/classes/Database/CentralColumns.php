@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Database;
+namespace nexadb\Database;
 
-use PhpMyAdmin\Charsets;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\Charsets;
+use nexadb\ConfigStorage\Relation;
+use nexadb\DatabaseInterface;
+use nexadb\Message;
+use nexadb\Template;
+use nexadb\Util;
 
 use function __;
 use function array_diff;

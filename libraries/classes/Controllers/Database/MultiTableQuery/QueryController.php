@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\MultiTableQuery;
+namespace nexadb\Controllers\Database\MultiTableQuery;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Database\MultiTableQuery;
+use nexadb\Controllers\AbstractController;
+use nexadb\Database\MultiTableQuery;
 
 final class QueryController extends AbstractController
 {

@@ -1,7 +1,7 @@
 /**
  * Server Status Processes
  *
- * @package PhpMyAdmin
+ * @package nexadb
  */
 
 // object to store process list state information

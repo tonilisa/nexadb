@@ -42,7 +42,7 @@ class __TwigTemplate_16fcbaaa01c79001ed6492a61c530a6c7c96e3511a3052fe027612ccd25
             yield "<li class=\"warp_link\">
   <a href=\"";
             // line 3
-            yield PhpMyAdmin\Url::getFromRoute("/table/recent-favorite", $context["table"]);
+            yield nexadb\Url::getFromRoute("/table/recent-favorite", $context["table"]);
             yield "\">
     `";
             // line 4
@@ -86,6 +86,6 @@ class __TwigTemplate_16fcbaaa01c79001ed6492a61c530a6c7c96e3511a3052fe027612ccd25
 
     public function getSourceContext()
     {
-        return new Source("", "recent_favorite_table_recent.twig", "C:\\xampp\\phpMyAdmin\\templates\\recent_favorite_table_recent.twig");
+        return new Source("", "recent_favorite_table_recent.twig", "C:\\xampp\\nexadb\\templates\\recent_favorite_table_recent.twig");
     }
 }

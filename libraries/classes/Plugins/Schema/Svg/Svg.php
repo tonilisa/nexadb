@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Svg;
+namespace nexadb\Plugins\Schema\Svg;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\ResponseRenderer;
+use nexadb\Core;
+use nexadb\ResponseRenderer;
 use XMLWriter;
 
 use function intval;

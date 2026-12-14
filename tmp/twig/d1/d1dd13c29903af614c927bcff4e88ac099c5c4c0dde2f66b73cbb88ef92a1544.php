@@ -42,11 +42,11 @@ class __TwigTemplate_148c1665cc3fae58f4e0d3577040989d3ac61e6e9f384dbd579581941b4
         if ( !($context["hide_order_table"] ?? null)) {
             // line 4
             yield "  <form method=\"post\" id=\"alterTableOrderby\" action=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/table/operations");
+            yield nexadb\Url::getFromRoute("/table/operations");
             yield "\">
     ";
             // line 5
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
             yield "
     <input type=\"hidden\" name=\"submitorderby\" value=\"1\">
 
@@ -121,11 +121,11 @@ yield _gettext("Go");
         yield "
 <form method=\"post\" action=\"";
         // line 44
-        yield PhpMyAdmin\Url::getFromRoute("/table/operations");
+        yield nexadb\Url::getFromRoute("/table/operations");
         yield "\" id=\"moveTableForm\" class=\"ajax\" onsubmit=\"return Functions.emptyCheckTheField(this, 'new_name')\">
   ";
         // line 45
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
   <input type=\"hidden\" name=\"reload\" value=\"1\">
   <input type=\"hidden\" name=\"what\" value=\"data\">
@@ -212,7 +212,7 @@ yield _gettext("You don't have sufficient privileges to perform this operation; 
 yield _gettext("Adjust privileges");
         // line 80
         yield "          ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
+        yield nexadb\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
         yield "
         </label>
       </div>
@@ -229,11 +229,11 @@ yield _gettext("Go");
 
 <form method=\"post\" action=\"";
         // line 91
-        yield PhpMyAdmin\Url::getFromRoute("/table/operations");
+        yield nexadb\Url::getFromRoute("/table/operations");
         yield "\" id=\"tableOptionsForm\" class=\"ajax\">
   ";
         // line 92
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
   <input type=\"hidden\" name=\"reload\" value=\"1\">
   <input type=\"hidden\" name=\"submitoptions\" value=\"1\">
@@ -288,7 +288,7 @@ yield _gettext("You don't have sufficient privileges to perform this operation; 
 yield _gettext("Adjust privileges");
         // line 116
         yield "            ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
+        yield nexadb\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
         yield "
           </label>
         </div>
@@ -316,7 +316,7 @@ yield _gettext("Table comments");
 yield _gettext("Storage engine");
         // line 134
         yield "            ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::show("Storage_engines");
+        yield nexadb\Html\MySQLDocumentation::show("Storage_engines");
         yield "
           </label>
         </div>
@@ -559,11 +559,11 @@ yield _gettext("Go");
 
 <form method=\"post\" action=\"";
         // line 246
-        yield PhpMyAdmin\Url::getFromRoute("/table/operations");
+        yield nexadb\Url::getFromRoute("/table/operations");
         yield "\" name=\"copyTable\" id=\"copyTable\" class=\"ajax\" onsubmit=\"return Functions.emptyCheckTheField(this, 'new_name')\">
   ";
         // line 247
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
   <input type=\"hidden\" name=\"reload\" value=\"1\">
 
@@ -701,7 +701,7 @@ yield _gettext("You don't have sufficient privileges to perform this operation; 
 yield _gettext("Adjust privileges");
         // line 316
         yield "            ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
+        yield nexadb\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
         yield "
           </label>
         </div>
@@ -741,9 +741,9 @@ yield _gettext("Table maintenance");
             yield "      <li class=\"list-group-item\">
         <a href=\"";
             // line 338
-            yield PhpMyAdmin\Url::getFromRoute("/table/maintenance/analyze");
+            yield nexadb\Url::getFromRoute("/table/maintenance/analyze");
             yield "\" data-post=\"";
-            yield PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
+            yield nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
             yield "\">
           ";
 yield _gettext("Analyze table");
@@ -751,7 +751,7 @@ yield _gettext("Analyze table");
             yield "        </a>
         ";
             // line 341
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("ANALYZE_TABLE");
+            yield nexadb\Html\MySQLDocumentation::show("ANALYZE_TABLE");
             yield "
       </li>
     ";
@@ -765,9 +765,9 @@ yield _gettext("Analyze table");
             yield "      <li class=\"list-group-item\">
         <a href=\"";
             // line 347
-            yield PhpMyAdmin\Url::getFromRoute("/table/maintenance/check");
+            yield nexadb\Url::getFromRoute("/table/maintenance/check");
             yield "\" data-post=\"";
-            yield PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
+            yield nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
             yield "\">
           ";
 yield _gettext("Check table");
@@ -775,7 +775,7 @@ yield _gettext("Check table");
             yield "        </a>
         ";
             // line 350
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("CHECK_TABLE");
+            yield nexadb\Html\MySQLDocumentation::show("CHECK_TABLE");
             yield "
       </li>
     ";
@@ -785,9 +785,9 @@ yield _gettext("Check table");
     <li class=\"list-group-item\">
       <a href=\"";
         // line 355
-        yield PhpMyAdmin\Url::getFromRoute("/table/maintenance/checksum");
+        yield nexadb\Url::getFromRoute("/table/maintenance/checksum");
         yield "\" data-post=\"";
-        yield PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
+        yield nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
         yield "\">
         ";
 yield _gettext("Checksum table");
@@ -795,7 +795,7 @@ yield _gettext("Checksum table");
         yield "      </a>
       ";
         // line 358
-        yield PhpMyAdmin\Html\MySQLDocumentation::show("CHECKSUM_TABLE");
+        yield nexadb\Html\MySQLDocumentation::show("CHECKSUM_TABLE");
         yield "
     </li>
 
@@ -806,9 +806,9 @@ yield _gettext("Checksum table");
             yield "      <li class=\"list-group-item\">
         <a class=\"maintain_action ajax\" href=\"";
             // line 363
-            yield PhpMyAdmin\Url::getFromRoute("/sql");
+            yield nexadb\Url::getFromRoute("/sql");
             yield "\" data-post=\"";
-            yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sql_query" => (("ALTER TABLE " . PhpMyAdmin\Util::backquote(($context["table"] ?? null))) . " ENGINE = InnoDB;")]), "", false);
+            yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sql_query" => (("ALTER TABLE " . nexadb\Util::backquote(($context["table"] ?? null))) . " ENGINE = InnoDB;")]), "", false);
             yield "\">
           ";
 yield _gettext("Defragment table");
@@ -816,7 +816,7 @@ yield _gettext("Defragment table");
             yield "        </a>
         ";
             // line 366
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("InnoDB_File_Defragmenting");
+            yield nexadb\Html\MySQLDocumentation::show("InnoDB_File_Defragmenting");
             yield "
       </li>
     ";
@@ -826,9 +826,9 @@ yield _gettext("Defragment table");
     <li class=\"list-group-item\">
       <a class=\"maintain_action ajax\" href=\"";
         // line 371
-        yield PhpMyAdmin\Url::getFromRoute("/sql");
+        yield nexadb\Url::getFromRoute("/sql");
         yield "\" data-post=\"";
-        yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sql_query" => ("FLUSH TABLE " . PhpMyAdmin\Util::backquote(        // line 372
+        yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sql_query" => ("FLUSH TABLE " . nexadb\Util::backquote(        // line 372
 ($context["table"] ?? null))), "message_to_show" => Twig\Extension\CoreExtension::sprintf(_gettext("Table %s has been flushed."), $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(        // line 373
 ($context["table"] ?? null))), "reload" => true]), "", false);
         // line 375
@@ -839,7 +839,7 @@ yield _gettext("Flush the table (FLUSH)");
         yield "      </a>
       ";
         // line 378
-        yield PhpMyAdmin\Html\MySQLDocumentation::show("FLUSH");
+        yield nexadb\Html\MySQLDocumentation::show("FLUSH");
         yield "
     </li>
 
@@ -850,9 +850,9 @@ yield _gettext("Flush the table (FLUSH)");
             yield "      <li class=\"list-group-item\">
         <a href=\"";
             // line 383
-            yield PhpMyAdmin\Url::getFromRoute("/table/maintenance/optimize");
+            yield nexadb\Url::getFromRoute("/table/maintenance/optimize");
             yield "\" data-post=\"";
-            yield PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
+            yield nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
             yield "\">
           ";
 yield _gettext("Optimize table");
@@ -860,7 +860,7 @@ yield _gettext("Optimize table");
             yield "        </a>
         ";
             // line 386
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("OPTIMIZE_TABLE");
+            yield nexadb\Html\MySQLDocumentation::show("OPTIMIZE_TABLE");
             yield "
       </li>
     ";
@@ -874,9 +874,9 @@ yield _gettext("Optimize table");
             yield "      <li class=\"list-group-item\">
         <a href=\"";
             // line 392
-            yield PhpMyAdmin\Url::getFromRoute("/table/maintenance/repair");
+            yield nexadb\Url::getFromRoute("/table/maintenance/repair");
             yield "\" data-post=\"";
-            yield PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
+            yield nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null), "selected_tbl" => [($context["table"] ?? null)]], "", false);
             yield "\">
           ";
 yield _gettext("Repair table");
@@ -884,7 +884,7 @@ yield _gettext("Repair table");
             yield "        </a>
         ";
             // line 395
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("REPAIR_TABLE");
+            yield nexadb\Html\MySQLDocumentation::show("REPAIR_TABLE");
             yield "
       </li>
     ";
@@ -910,31 +910,31 @@ yield _gettext("Delete data or table");
                 yield "        <li class=\"list-group-item\">
           ";
                 // line 407
-                yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/sql"), Twig\Extension\CoreExtension::merge(                // line 409
-($context["url_params"] ?? null), ["sql_query" => ((("TRUNCATE TABLE " . PhpMyAdmin\Util::backquote(                // line 410
-($context["db"] ?? null))) . ".") . PhpMyAdmin\Util::backquote(($context["table"] ?? null))), "goto" => PhpMyAdmin\Url::getFromRoute("/table/structure"), "reload" => true, "message_to_show" => $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("Table %s has been emptied."),                 // line 413
-($context["table"] ?? null)))]), _gettext("Empty the table (TRUNCATE)"), ["id" => "truncate_tbl_anchor", "class" => "text-danger ajax", "data-query" => ((("TRUNCATE TABLE " . PhpMyAdmin\Util::backquote(                // line 419
-($context["db"] ?? null))) . ".") . PhpMyAdmin\Util::backquote(($context["table"] ?? null)))]);
+                yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/sql"), Twig\Extension\CoreExtension::merge(                // line 409
+($context["url_params"] ?? null), ["sql_query" => ((("TRUNCATE TABLE " . nexadb\Util::backquote(                // line 410
+($context["db"] ?? null))) . ".") . nexadb\Util::backquote(($context["table"] ?? null))), "goto" => nexadb\Url::getFromRoute("/table/structure"), "reload" => true, "message_to_show" => $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("Table %s has been emptied."),                 // line 413
+($context["table"] ?? null)))]), _gettext("Empty the table (TRUNCATE)"), ["id" => "truncate_tbl_anchor", "class" => "text-danger ajax", "data-query" => ((("TRUNCATE TABLE " . nexadb\Util::backquote(                // line 419
+($context["db"] ?? null))) . ".") . nexadb\Util::backquote(($context["table"] ?? null)))]);
                 // line 421
                 yield "
           ";
                 // line 422
-                yield PhpMyAdmin\Html\MySQLDocumentation::show("TRUNCATE_TABLE");
+                yield nexadb\Html\MySQLDocumentation::show("TRUNCATE_TABLE");
                 yield "
         </li>
         <li class=\"list-group-item\">
           ";
                 // line 425
-                yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/sql"), Twig\Extension\CoreExtension::merge(                // line 427
-($context["url_params"] ?? null), ["sql_query" => ((("DELETE FROM " . PhpMyAdmin\Util::backquote(                // line 428
-($context["db"] ?? null))) . ".") . PhpMyAdmin\Util::backquote(($context["table"] ?? null))), "goto" => PhpMyAdmin\Url::getFromRoute("/table/structure"), "reload" => true, "message_to_show" => $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("Table %s has been emptied."),                 // line 431
-($context["table"] ?? null)))]), _gettext("Empty the table (DELETE FROM)"), ["id" => "delete_tbl_anchor", "class" => "text-danger ajax", "data-query" => ((("DELETE FROM " . PhpMyAdmin\Util::backquote(                // line 437
-($context["db"] ?? null))) . ".") . PhpMyAdmin\Util::backquote(($context["table"] ?? null)))]);
+                yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/sql"), Twig\Extension\CoreExtension::merge(                // line 427
+($context["url_params"] ?? null), ["sql_query" => ((("DELETE FROM " . nexadb\Util::backquote(                // line 428
+($context["db"] ?? null))) . ".") . nexadb\Util::backquote(($context["table"] ?? null))), "goto" => nexadb\Url::getFromRoute("/table/structure"), "reload" => true, "message_to_show" => $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("Table %s has been emptied."),                 // line 431
+($context["table"] ?? null)))]), _gettext("Empty the table (DELETE FROM)"), ["id" => "delete_tbl_anchor", "class" => "text-danger ajax", "data-query" => ((("DELETE FROM " . nexadb\Util::backquote(                // line 437
+($context["db"] ?? null))) . ".") . nexadb\Util::backquote(($context["table"] ?? null)))]);
                 // line 439
                 yield "
           ";
                 // line 440
-                yield PhpMyAdmin\Html\MySQLDocumentation::show("DELETE");
+                yield nexadb\Html\MySQLDocumentation::show("DELETE");
                 yield "
         </li>
       ";
@@ -943,17 +943,17 @@ yield _gettext("Delete data or table");
             yield "      <li class=\"list-group-item\">
         ";
             // line 444
-            yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/sql"), Twig\Extension\CoreExtension::merge(            // line 446
-($context["url_params"] ?? null), ["sql_query" => ((("DROP TABLE " . PhpMyAdmin\Util::backquote(            // line 447
-($context["db"] ?? null))) . ".") . PhpMyAdmin\Util::backquote(($context["table"] ?? null))), "goto" => PhpMyAdmin\Url::getFromRoute("/database/operations"), "reload" => true, "purge" => true, "message_to_show" => ((            // line 451
+            yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/sql"), Twig\Extension\CoreExtension::merge(            // line 446
+($context["url_params"] ?? null), ["sql_query" => ((("DROP TABLE " . nexadb\Util::backquote(            // line 447
+($context["db"] ?? null))) . ".") . nexadb\Util::backquote(($context["table"] ?? null))), "goto" => nexadb\Url::getFromRoute("/database/operations"), "reload" => true, "purge" => true, "message_to_show" => ((            // line 451
 ($context["is_view"] ?? null)) ? ($this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("View %s has been dropped."), ($context["table"] ?? null)))) : ($this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("Table %s has been dropped."), ($context["table"] ?? null))))), "table" =>             // line 452
-($context["table"] ?? null)]), _gettext("Delete the table (DROP)"), ["id" => "drop_tbl_anchor", "class" => "text-danger ajax", "data-query" => ((("DROP TABLE " . PhpMyAdmin\Util::backquote(            // line 458
-($context["db"] ?? null))) . ".") . PhpMyAdmin\Util::backquote(($context["table"] ?? null)))]);
+($context["table"] ?? null)]), _gettext("Delete the table (DROP)"), ["id" => "drop_tbl_anchor", "class" => "text-danger ajax", "data-query" => ((("DROP TABLE " . nexadb\Util::backquote(            // line 458
+($context["db"] ?? null))) . ".") . nexadb\Util::backquote(($context["table"] ?? null)))]);
             // line 460
             yield "
         ";
             // line 461
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("DROP_TABLE");
+            yield nexadb\Html\MySQLDocumentation::show("DROP_TABLE");
             yield "
       </li>
     </ul>
@@ -967,11 +967,11 @@ yield _gettext("Delete data or table");
         if ( !Twig\Extension\CoreExtension::testEmpty(($context["partitions"] ?? null))) {
             // line 468
             yield "  <form id=\"partitionsForm\" class=\"ajax\" method=\"post\" action=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/table/operations");
+            yield nexadb\Url::getFromRoute("/table/operations");
             yield "\">
     ";
             // line 469
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
             yield "
     <input type=\"hidden\" name=\"submit_partition\" value=\"1\">
 
@@ -981,7 +981,7 @@ yield _gettext("Delete data or table");
 yield _gettext("Partition maintenance");
             // line 475
             yield "        ";
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("partitioning_maintenance");
+            yield nexadb\Html\MySQLDocumentation::show("partitioning_maintenance");
             yield "
       </div>
 
@@ -1069,7 +1069,7 @@ yield _gettext("Partition");
         <div class=\"form-text\">
           <a href=\"";
             // line 498
-            yield PhpMyAdmin\Url::getFromRoute("/sql", Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sql_query" => (("ALTER TABLE " . PhpMyAdmin\Util::backquote(            // line 499
+            yield nexadb\Url::getFromRoute("/sql", Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sql_query" => (("ALTER TABLE " . nexadb\Util::backquote(            // line 499
 ($context["table"] ?? null))) . " REMOVE PARTITIONING;")]));
             // line 500
             yield "\">";
@@ -1109,7 +1109,7 @@ yield _gettext("Check referential integrity");
                 yield "        <li class=\"list-group-item\">
           <a class=\"text-nowrap\" href=\"";
                 // line 517
-                yield PhpMyAdmin\Url::getFromRoute("/sql", CoreExtension::getAttribute($this->env, $this->source, $context["foreign"], "params", [], "any", false, false, false, 517));
+                yield nexadb\Url::getFromRoute("/sql", CoreExtension::getAttribute($this->env, $this->source, $context["foreign"], "params", [], "any", false, false, false, 517));
                 yield "\">
             ";
                 // line 518
@@ -1166,6 +1166,6 @@ yield _gettext("Check referential integrity");
 
     public function getSourceContext()
     {
-        return new Source("", "table/operations/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\operations\\index.twig");
+        return new Source("", "table/operations/index.twig", "C:\\xampp\\nexadb\\templates\\table\\operations\\index.twig");
     }
 }

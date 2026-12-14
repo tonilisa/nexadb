@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Twig;
+namespace nexadb\Twig;
 
-use PhpMyAdmin\Tracker;
+use nexadb\Tracker;
 use Twig\Extension\AbstractExtension;
 use Twig\TwigFunction;
 

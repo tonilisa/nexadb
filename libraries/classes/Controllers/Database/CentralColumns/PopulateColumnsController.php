@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\CentralColumns;
+namespace nexadb\Controllers\Database\CentralColumns;
 
-use PhpMyAdmin\Controllers\Database\AbstractController;
-use PhpMyAdmin\Database\CentralColumns;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\Database\AbstractController;
+use nexadb\Database\CentralColumns;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 final class PopulateColumnsController extends AbstractController
 {

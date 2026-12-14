@@ -5,13 +5,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Dbal\ResultInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Plugins\TransformationsPlugin;
-use PhpMyAdmin\Utils\Gis;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Dbal\ResultInterface;
+use nexadb\Html\Generator;
+use nexadb\Plugins\TransformationsPlugin;
+use nexadb\Utils\Gis;
 
 use function __;
 use function array_fill;
@@ -55,7 +55,7 @@ use const ENT_COMPAT;
 use const PASSWORD_DEFAULT;
 
 /**
- * PhpMyAdmin\InsertEdit class
+ * nexadb\InsertEdit class
  */
 class InsertEdit
 {

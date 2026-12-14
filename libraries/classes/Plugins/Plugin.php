@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins;
+namespace nexadb\Plugins;
 
-use PhpMyAdmin\Properties\Plugins\PluginPropertyItem;
+use nexadb\Properties\Plugins\PluginPropertyItem;
 
 interface Plugin
 {

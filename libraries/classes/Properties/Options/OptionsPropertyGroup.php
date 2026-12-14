@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Properties\Options;
+namespace nexadb\Properties\Options;
 
 use Countable;
 
@@ -22,7 +22,7 @@ use function in_array;
 abstract class OptionsPropertyGroup extends OptionsPropertyItem implements Countable
 {
     /**
-     * Holds a group of properties (PhpMyAdmin\Properties\Options\OptionsPropertyItem instances)
+     * Holds a group of properties (nexadb\Properties\Options\OptionsPropertyItem instances)
      *
      * @var array
      */

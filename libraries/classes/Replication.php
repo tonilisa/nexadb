@@ -5,16 +5,16 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Dbal\ResultInterface;
-use PhpMyAdmin\Query\Compatibility;
+use nexadb\Dbal\ResultInterface;
+use nexadb\Query\Compatibility;
 
 use function explode;
 use function mb_strtoupper;
 
 /**
- * PhpMyAdmin\Replication class
+ * nexadb\Replication class
  */
 class Replication
 {

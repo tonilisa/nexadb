@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\ConfigStorage\RelationCleanup;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\FlashMessages;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\RelationCleanup;
+use nexadb\DatabaseInterface;
+use nexadb\FlashMessages;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Util;
 
 use function __;
 use function _ngettext;

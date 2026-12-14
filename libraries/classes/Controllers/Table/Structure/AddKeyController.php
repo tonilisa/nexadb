@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table\Structure;
+namespace nexadb\Controllers\Table\Structure;
 
-use PhpMyAdmin\Controllers\Sql\SqlController;
-use PhpMyAdmin\Controllers\Table\AbstractController;
-use PhpMyAdmin\Controllers\Table\StructureController;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\Sql\SqlController;
+use nexadb\Controllers\Table\AbstractController;
+use nexadb\Controllers\Table\StructureController;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 final class AddKeyController extends AbstractController
 {

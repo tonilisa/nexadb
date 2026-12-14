@@ -2,24 +2,24 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Controllers\Database\SqlController as DatabaseSqlController;
-use PhpMyAdmin\Controllers\Sql\SqlController;
-use PhpMyAdmin\Controllers\Table\SqlController as TableSqlController;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\File;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\InsertEdit;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins\IOTransformationsPlugin;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Controllers\Database\SqlController as DatabaseSqlController;
+use nexadb\Controllers\Sql\SqlController;
+use nexadb\Controllers\Table\SqlController as TableSqlController;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\File;
+use nexadb\Html\Generator;
+use nexadb\InsertEdit;
+use nexadb\Message;
+use nexadb\Plugins\IOTransformationsPlugin;
+use nexadb\ResponseRenderer;
+use nexadb\Table;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Util;
 
 use function __;
 use function array_keys;

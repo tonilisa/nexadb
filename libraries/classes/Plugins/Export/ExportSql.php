@@ -5,29 +5,29 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Export;
+namespace nexadb\Plugins\Export;
 
-use PhpMyAdmin\Charsets;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Plugins\ExportPlugin;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertySubgroup;
-use PhpMyAdmin\Properties\Options\Items\BoolPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\MessageOnlyPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\NumberPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\RadioPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\SelectPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\TextPropertyItem;
-use PhpMyAdmin\Properties\Plugins\ExportPluginProperties;
-use PhpMyAdmin\SqlParser\Components\CreateDefinition;
-use PhpMyAdmin\SqlParser\Context;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\CreateStatement;
-use PhpMyAdmin\SqlParser\Token;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Version;
+use nexadb\Charsets;
+use nexadb\DatabaseInterface;
+use nexadb\FieldMetadata;
+use nexadb\Plugins\ExportPlugin;
+use nexadb\Properties\Options\Groups\OptionsPropertyMainGroup;
+use nexadb\Properties\Options\Groups\OptionsPropertyRootGroup;
+use nexadb\Properties\Options\Groups\OptionsPropertySubgroup;
+use nexadb\Properties\Options\Items\BoolPropertyItem;
+use nexadb\Properties\Options\Items\MessageOnlyPropertyItem;
+use nexadb\Properties\Options\Items\NumberPropertyItem;
+use nexadb\Properties\Options\Items\RadioPropertyItem;
+use nexadb\Properties\Options\Items\SelectPropertyItem;
+use nexadb\Properties\Options\Items\TextPropertyItem;
+use nexadb\Properties\Plugins\ExportPluginProperties;
+use nexadb\SqlParser\Components\CreateDefinition;
+use nexadb\SqlParser\Context;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\CreateStatement;
+use nexadb\SqlParser\Token;
+use nexadb\Util;
+use nexadb\Version;
 
 use function __;
 use function array_keys;
@@ -755,7 +755,7 @@ class ExportSql extends ExportPlugin
 
         $head = $this->exportComment('nexadb SQL Dump')
             . $this->exportComment('version ' . Version::VERSION)
-            . $this->exportComment('https://www.phpmyadmin.net/')
+            . $this->exportComment('https://www.nexadb.net/')
             . $this->exportComment();
         $hostString = __('Host:') . ' ' . $cfg['Server']['host'];
         if (! empty($cfg['Server']['port'])) {

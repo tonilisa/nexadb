@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Query\Compatibility;
+use nexadb\Query\Compatibility;
 
 use function count;
 use function explode;

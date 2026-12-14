@@ -85,7 +85,7 @@ yield _gettext("You are using the demo server. You can do anything here, but ple
                     return; yield '';
                 })())) ? '' : new Markup($tmp, $this->env->getCharset());
                 // line 21
-                yield Twig\Extension\CoreExtension::sprintf($___internal_parse_0_, "<a href=\"url.php?url=https://demo.phpmyadmin.net/\" target=\"_blank\" rel=\"noopener noreferrer\">demo.phpmyadmin.net</a>");
+                yield Twig\Extension\CoreExtension::sprintf($___internal_parse_0_, "<a href=\"url.php?url=https://demo.nexadb.net/\" target=\"_blank\" rel=\"noopener noreferrer\">demo.nexadb.net</a>");
                 // line 26
                 yield "              </div>
             </div>
@@ -107,7 +107,7 @@ yield _gettext("General settings");
                 yield "                  <li id=\"li_select_server\" class=\"list-group-item\">
                     ";
                 // line 37
-                yield PhpMyAdmin\Html\Generator::getImage("s_host");
+                yield nexadb\Html\Generator::getImage("s_host");
                 yield "
                     ";
                 // line 38
@@ -128,11 +128,11 @@ yield _gettext("General settings");
                     yield "                    <li id=\"li_change_password\" class=\"list-group-item\">
                       <a href=\"";
                     // line 45
-                    yield PhpMyAdmin\Url::getFromRoute("/user-password");
+                    yield nexadb\Url::getFromRoute("/user-password");
                     yield "\" id=\"change_password_anchor\" class=\"ajax\">
                         ";
                     // line 46
-                    yield PhpMyAdmin\Html\Generator::getIcon("s_passwd", _gettext("Change password"), true);
+                    yield nexadb\Html\Generator::getIcon("s_passwd", _gettext("Change password"), true);
                     yield "
                       </a>
                     </li>
@@ -143,23 +143,23 @@ yield _gettext("General settings");
                   <li id=\"li_select_mysql_collation\" class=\"list-group-item\">
                     <form method=\"post\" action=\"";
                 // line 52
-                yield PhpMyAdmin\Url::getFromRoute("/collation-connection");
+                yield nexadb\Url::getFromRoute("/collation-connection");
                 yield "\" class=\"row row-cols-lg-auto align-items-center disableAjax\">
                       ";
                 // line 53
-                yield PhpMyAdmin\Url::getHiddenInputs(null, null, 4, "collation_connection");
+                yield nexadb\Url::getHiddenInputs(null, null, 4, "collation_connection");
                 yield "
                       <div class=\"col-12\">
                         <label for=\"collationConnectionSelect\" class=\"col-form-label\">
                           ";
                 // line 56
-                yield PhpMyAdmin\Html\Generator::getImage("s_asci");
+                yield nexadb\Html\Generator::getImage("s_asci");
                 yield "
                           ";
 yield _gettext("Server connection collation:");
                 // line 58
                 yield "                          ";
-                yield PhpMyAdmin\Html\MySQLDocumentation::show("charset-connection");
+                yield nexadb\Html\MySQLDocumentation::show("charset-connection");
                 yield "
                         </label>
                       </div>
@@ -226,11 +226,11 @@ yield _gettext("Collation");
                   <li id=\"li_user_preferences\" class=\"list-group-item\">
                     <a href=\"";
                 // line 82
-                yield PhpMyAdmin\Url::getFromRoute("/preferences/manage");
+                yield nexadb\Url::getFromRoute("/preferences/manage");
                 yield "\">
                       ";
                 // line 83
-                yield PhpMyAdmin\Html\Generator::getIcon("b_tblops", _gettext("More settings"), true);
+                yield nexadb\Html\Generator::getIcon("b_tblops", _gettext("More settings"), true);
                 yield "
                     </a>
                   </li>
@@ -261,17 +261,17 @@ yield _gettext("Appearance settings");
                 yield "                  <li id=\"li_select_lang\" class=\"list-group-item\">
                     <form method=\"get\" action=\"";
                 // line 99
-                yield PhpMyAdmin\Url::getFromRoute("/");
+                yield nexadb\Url::getFromRoute("/");
                 yield "\" class=\"row row-cols-lg-auto align-items-center disableAjax\">
                       ";
                 // line 100
-                yield PhpMyAdmin\Url::getHiddenInputs(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
+                yield nexadb\Url::getHiddenInputs(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)]);
                 yield "
                       <div class=\"col-12\">
                         <label for=\"languageSelect\" class=\"col-form-label text-nowrap\">
                           ";
                 // line 103
-                yield PhpMyAdmin\Html\Generator::getImage("s_lang");
+                yield nexadb\Html\Generator::getImage("s_lang");
                 yield "
                           ";
 yield _gettext("Language");
@@ -284,7 +284,7 @@ yield _gettext("Language");
                 }
                 // line 110
                 yield "                          ";
-                yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("faq", "faq7-2");
+                yield nexadb\Html\MySQLDocumentation::showDocumentation("faq", "faq7-2");
                 yield "
                         </label>
                       </div>
@@ -326,17 +326,17 @@ yield _gettext("Language");
                 yield "                  <li id=\"li_select_theme\" class=\"list-group-item\">
                     <form method=\"post\" action=\"";
                 // line 128
-                yield PhpMyAdmin\Url::getFromRoute("/themes/set");
+                yield nexadb\Url::getFromRoute("/themes/set");
                 yield "\" class=\"row row-cols-lg-auto align-items-center disableAjax\">
                       ";
                 // line 129
-                yield PhpMyAdmin\Url::getHiddenInputs();
+                yield nexadb\Url::getHiddenInputs();
                 yield "
                       <div class=\"col-12\">
                         <label for=\"themeSelect\" class=\"col-form-label\">
                           ";
                 // line 132
-                yield PhpMyAdmin\Html\Generator::getIcon("s_theme", _gettext("Theme"));
+                yield nexadb\Html\Generator::getIcon("s_theme", _gettext("Theme"));
                 yield "
                         </label>
                       </div>
@@ -508,7 +508,7 @@ yield _gettext("PHP extension:");
                     yield "
                     ";
                     // line 216
-                    yield PhpMyAdmin\Html\Generator::showPHPDocumentation((("book." . $context["extension"]) . ".php"));
+                    yield nexadb\Html\Generator::showPHPDocumentation((("book." . $context["extension"]) . ".php"));
                     yield "
                   ";
                 }
@@ -534,7 +534,7 @@ yield _gettext("PHP version:");
                 yield "                <li class=\"list-group-item\">
                   <a href=\"";
                 // line 226
-                yield PhpMyAdmin\Url::getFromRoute("/phpinfo");
+                yield nexadb\Url::getFromRoute("/phpinfo");
                 yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
                     ";
 yield _gettext("Show PHP information");
@@ -569,7 +569,7 @@ yield _gettext("Version information:");
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 245
-        yield PhpMyAdmin\Html\MySQLDocumentation::getDocumentationLink("index");
+        yield nexadb\Html\MySQLDocumentation::getDocumentationLink("index");
         yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
                   ";
 yield _gettext("Documentation");
@@ -579,7 +579,7 @@ yield _gettext("Documentation");
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 250
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Core::linkURL("https://www.phpmyadmin.net/"), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/"), "html", null, true);
         yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
                   ";
 yield _gettext("Official Homepage");
@@ -589,7 +589,7 @@ yield _gettext("Official Homepage");
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 255
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Core::linkURL("https://www.phpmyadmin.net/contribute/"), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/contribute/"), "html", null, true);
         yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
                   ";
 yield _gettext("Contribute");
@@ -599,7 +599,7 @@ yield _gettext("Contribute");
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 260
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Core::linkURL("https://www.phpmyadmin.net/support/"), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/support/"), "html", null, true);
         yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
                   ";
 yield _gettext("Get support");
@@ -609,7 +609,7 @@ yield _gettext("Get support");
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 265
-        yield PhpMyAdmin\Url::getFromRoute("/changelog");
+        yield nexadb\Url::getFromRoute("/changelog");
         yield "\" target=\"_blank\">
                   ";
 yield _gettext("List of changes");
@@ -619,7 +619,7 @@ yield _gettext("List of changes");
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 270
-        yield PhpMyAdmin\Url::getFromRoute("/license");
+        yield nexadb\Url::getFromRoute("/license");
         yield "\" target=\"_blank\">
                   ";
 yield _gettext("License");
@@ -645,19 +645,19 @@ yield _gettext("License");
             if ((CoreExtension::getAttribute($this->env, $this->source, $context["error"], "severity", [], "any", false, false, false, 281) == "warning")) {
                 // line 282
                 yield "            ";
-                yield PhpMyAdmin\Html\Generator::getImage("s_attention", _gettext("Warning"));
+                yield nexadb\Html\Generator::getImage("s_attention", _gettext("Warning"));
                 yield "
           ";
             } else {
                 // line 284
                 yield "            ";
-                yield PhpMyAdmin\Html\Generator::getImage("s_notice", _gettext("Notice"));
+                yield nexadb\Html\Generator::getImage("s_notice", _gettext("Notice"));
                 yield "
           ";
             }
             // line 286
             yield "          ";
-            yield PhpMyAdmin\Sanitize::sanitizeMessage(CoreExtension::getAttribute($this->env, $this->source, $context["error"], "message", [], "any", false, false, false, 286));
+            yield nexadb\Sanitize::sanitizeMessage(CoreExtension::getAttribute($this->env, $this->source, $context["error"], "message", [], "any", false, false, false, 286));
             yield "
         </div>
       ";
@@ -701,9 +701,9 @@ yield _gettext("Close");
             yield "</button>
           <a href=\"";
             // line 307
-            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Core::linkURL("https://www.phpmyadmin.net/themes/"), "html", null, true);
+            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/themes/"), "html", null, true);
             yield "#pma_";
-            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::replace(($context["phpmyadmin_major_version"] ?? null), ["." => "_"]), "html", null, true);
+            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::replace(($context["nexadb_major_version"] ?? null), ["." => "_"]), "html", null, true);
             yield "\" class=\"btn btn-primary\" rel=\"noopener noreferrer\" target=\"_blank\">
             ";
 yield _gettext("Get more themes!");

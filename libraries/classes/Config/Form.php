@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
 use function array_combine;
 use function array_shift;
@@ -181,7 +181,7 @@ class Form
 
     /**
      * array_walk callback function, reads path of form fields from
-     * array (see docs for \PhpMyAdmin\Config\Forms\BaseForm::getForms)
+     * array (see docs for \nexadb\Config\Forms\BaseForm::getForms)
      *
      * @param mixed $value  Value
      * @param mixed $key    Key

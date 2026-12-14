@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server\Status;
+namespace nexadb\Controllers\Server\Status;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Status\Data;
-use PhpMyAdmin\Server\SysInfo\SysInfo;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\DatabaseInterface;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Status\Data;
+use nexadb\Server\SysInfo\SysInfo;
+use nexadb\Template;
+use nexadb\Url;
 
 use function is_numeric;
 use function microtime;

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Table;
+namespace nexadb\Table;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\Gis;
+use nexadb\DatabaseInterface;
+use nexadb\Util;
+use nexadb\Utils\Gis;
 
 use function count;
 use function explode;

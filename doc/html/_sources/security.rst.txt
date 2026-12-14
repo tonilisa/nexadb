@@ -104,10 +104,10 @@ You can optionally encrypt your report with PGP key ID
     sub   4096R/5E4176FB497A31F7 2016-08-02
 
 The key can be either obtained from the keyserver or is available in
-`phpmyadmin keyring <https://files.phpmyadmin.net/phpmyadmin.keyring>`_
-available on our download server or using `Keybase <https://keybase.io/phpmyadmin_sec>`_.
+`nexadb keyring <https://files.nexadb.net/nexadb.keyring>`_
+available on our download server or using `Keybase <https://keybase.io/nexadb_sec>`_.
 
 Should you have suggestion on improving nexadb to make it more secure, please
-report that to our `issue tracker <https://github.com/phpmyadmin/phpmyadmin/issues>`_.
+report that to our `issue tracker <https://github.com/nexadb/nexadb/issues>`_.
 Existing improvement suggestions can be found by
-`hardening label <https://github.com/phpmyadmin/phpmyadmin/labels/hardening>`_.
+`hardening label <https://github.com/nexadb/nexadb/labels/hardening>`_.

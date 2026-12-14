@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\Page;
+namespace nexadb\Config\Forms\Page;
 
-use PhpMyAdmin\Config\Forms\BaseFormList;
+use nexadb\Config\Forms\BaseFormList;
 
 class PageFormList extends BaseFormList
 {
@@ -23,5 +23,5 @@ class PageFormList extends BaseFormList
         'TableStructure',
     ];
     /** @var string */
-    protected static $ns = 'PhpMyAdmin\\Config\\Forms\\Page\\';
+    protected static $ns = 'nexadb\\Config\\Forms\\Page\\';
 }

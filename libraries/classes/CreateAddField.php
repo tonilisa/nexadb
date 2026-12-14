@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Html\Generator;
+use nexadb\Html\Generator;
 
 use function count;
 use function implode;

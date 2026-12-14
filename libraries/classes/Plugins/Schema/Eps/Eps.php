@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Eps;
+namespace nexadb\Plugins\Schema\Eps;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\ResponseRenderer;
+use nexadb\Core;
+use nexadb\ResponseRenderer;
 
 use function strlen;
 

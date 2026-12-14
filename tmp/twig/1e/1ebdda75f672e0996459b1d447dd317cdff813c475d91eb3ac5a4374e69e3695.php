@@ -73,6 +73,6 @@ class __TwigTemplate_b57ebe14b4dcae496b62ab361c976f5217a5ac87b33d37629fb4389dfc0
 
     public function getSourceContext()
     {
-        return new Source("", "javascript/redirect.twig", "C:\\xampp\\phpMyAdmin\\templates\\javascript\\redirect.twig");
+        return new Source("", "javascript/redirect.twig", "C:\\xampp\\nexadb\\templates\\javascript\\redirect.twig");
     }
 }

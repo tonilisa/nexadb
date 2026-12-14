@@ -2,40 +2,40 @@
 
 declare(strict_types=1);
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\ConfigStorage\RelationCleanup;
+use nexadb\ConfigStorage\Relation;
+use nexadb\ConfigStorage\RelationCleanup;
 
 return [
     'services' => [
         'advisor' => [
-            'class' => PhpMyAdmin\Advisor::class,
+            'class' => nexadb\Advisor::class,
             'arguments' => [
                 '$dbi' => '@dbi',
                 '$expression' => '@expression_language',
             ],
         ],
         'browse_foreigners' => [
-            'class' => PhpMyAdmin\BrowseForeigners::class,
+            'class' => nexadb\BrowseForeigners::class,
             'arguments' => ['@template'],
         ],
         'config' => [
-            'class' => PhpMyAdmin\Config::class,
+            'class' => nexadb\Config::class,
             'arguments' => [CONFIG_FILE],
         ],
         'central_columns' => [
-            'class' => PhpMyAdmin\Database\CentralColumns::class,
+            'class' => nexadb\Database\CentralColumns::class,
             'arguments' => ['@dbi'],
         ],
         'check_user_privileges' => [
-            'class' => PhpMyAdmin\CheckUserPrivileges::class,
+            'class' => nexadb\CheckUserPrivileges::class,
             'arguments' => ['@dbi'],
         ],
         'create_add_field' => [
-            'class' => PhpMyAdmin\CreateAddField::class,
+            'class' => nexadb\CreateAddField::class,
             'arguments' => ['@dbi'],
         ],
         'designer' => [
-            'class' => PhpMyAdmin\Database\Designer::class,
+            'class' => nexadb\Database\Designer::class,
             'arguments' => [
                 '$dbi' => '@dbi',
                 '$relation' => '@relation',
@@ -43,17 +43,17 @@ return [
             ],
         ],
         'designer_common' => [
-            'class' => PhpMyAdmin\Database\Designer\Common::class,
+            'class' => nexadb\Database\Designer\Common::class,
             'arguments' => [
                 '$dbi' => '@dbi',
                 '$relation' => '@relation',
             ],
         ],
         'error_handler' => [
-            'class' => PhpMyAdmin\ErrorHandler::class,
+            'class' => nexadb\ErrorHandler::class,
         ],
         'error_report' => [
-            'class' => PhpMyAdmin\ErrorReport::class,
+            'class' => nexadb\ErrorReport::class,
             'arguments' => [
                 '@http_request',
                 '@relation',
@@ -62,7 +62,7 @@ return [
             ],
         ],
         'events' => [
-            'class' => PhpMyAdmin\Database\Events::class,
+            'class' => nexadb\Database\Events::class,
             'arguments' => [
                 '@dbi',
                 '@template',
@@ -70,42 +70,42 @@ return [
             ],
         ],
         'export' => [
-            'class' => PhpMyAdmin\Export::class,
+            'class' => nexadb\Export::class,
             'arguments' => ['@dbi'],
         ],
         'export_options' => [
-            'class' => PhpMyAdmin\Export\Options::class,
+            'class' => nexadb\Export\Options::class,
             'arguments' => [
                 '@relation',
                 '@export_template_model',
             ],
         ],
         'export_template_model' => [
-            'class' => PhpMyAdmin\Export\TemplateModel::class,
+            'class' => nexadb\Export\TemplateModel::class,
             'arguments' => ['@dbi'],
         ],
         'expression_language' => [
             'class' => Symfony\Component\ExpressionLanguage\ExpressionLanguage::class,
         ],
         'flash' => [
-            'class' => PhpMyAdmin\FlashMessages::class,
+            'class' => nexadb\FlashMessages::class,
         ],
         'http_request' => [
-            'class' => PhpMyAdmin\Utils\HttpRequest::class,
+            'class' => nexadb\Utils\HttpRequest::class,
         ],
         'import' => [
-            'class' => PhpMyAdmin\Import::class,
+            'class' => nexadb\Import::class,
         ],
         'import_simulate_dml' => [
-            'class' => PhpMyAdmin\Import\SimulateDml::class,
+            'class' => nexadb\Import\SimulateDml::class,
             'arguments' => ['@dbi'],
         ],
         'insert_edit' => [
-            'class' => PhpMyAdmin\InsertEdit::class,
+            'class' => nexadb\InsertEdit::class,
             'arguments' => ['@dbi'],
         ],
         'navigation' => [
-            'class' => PhpMyAdmin\Navigation\Navigation::class,
+            'class' => nexadb\Navigation\Navigation::class,
             'arguments' => [
                 '@template',
                 '@relation',
@@ -113,7 +113,7 @@ return [
             ],
         ],
         'normalization' => [
-            'class' => PhpMyAdmin\Normalization::class,
+            'class' => nexadb\Normalization::class,
             'arguments' => [
                 '$dbi' => '@dbi',
                 '$relation' => '@relation',
@@ -122,14 +122,14 @@ return [
             ],
         ],
         'operations' => [
-            'class' => PhpMyAdmin\Operations::class,
+            'class' => nexadb\Operations::class,
             'arguments' => [
                 '$dbi' => '@dbi',
                 '$relation' => '@relation',
             ],
         ],
         'partitioning_maintenance' => [
-            'class' => PhpMyAdmin\Partitioning\Maintenance::class,
+            'class' => nexadb\Partitioning\Maintenance::class,
             'arguments' => ['$dbi' => '@dbi'],
         ],
         'relation' => [
@@ -144,25 +144,25 @@ return [
             ],
         ],
         'replication' => [
-            'class' => PhpMyAdmin\Replication::class,
+            'class' => nexadb\Replication::class,
         ],
         'replication_gui' => [
-            'class' => PhpMyAdmin\ReplicationGui::class,
+            'class' => nexadb\ReplicationGui::class,
             'arguments' => [
                 '$replication' => '@replication',
                 '$template' => '@template',
             ],
         ],
         'response' => [
-            'class' => PhpMyAdmin\ResponseRenderer::class,
-            'factory' => [PhpMyAdmin\ResponseRenderer::class, 'getInstance'],
+            'class' => nexadb\ResponseRenderer::class,
+            'factory' => [nexadb\ResponseRenderer::class, 'getInstance'],
         ],
         'server_plugins' => [
-            'class' => PhpMyAdmin\Server\Plugins::class,
+            'class' => nexadb\Server\Plugins::class,
             'arguments' => ['@dbi'],
         ],
         'server_privileges' => [
-            'class' => PhpMyAdmin\Server\Privileges::class,
+            'class' => nexadb\Server\Privileges::class,
             'arguments' => [
                 '@template',
                 '@dbi',
@@ -172,11 +172,11 @@ return [
             ],
         ],
         'server_privileges_account_locking' => [
-            'class' => PhpMyAdmin\Server\Privileges\AccountLocking::class,
+            'class' => nexadb\Server\Privileges\AccountLocking::class,
             'arguments' => ['@dbi'],
         ],
         'sql' => [
-            'class' => PhpMyAdmin\Sql::class,
+            'class' => nexadb\Sql::class,
             'arguments' => [
                 '@dbi',
                 '@relation',
@@ -187,37 +187,37 @@ return [
             ],
         ],
         'sql_query_form' => [
-            'class' => PhpMyAdmin\SqlQueryForm::class,
+            'class' => nexadb\SqlQueryForm::class,
             'arguments' => ['$template' => '@template'],
         ],
         'status_data' => [
-            'class' => PhpMyAdmin\Server\Status\Data::class,
+            'class' => nexadb\Server\Status\Data::class,
         ],
         'status_monitor' => [
-            'class' => PhpMyAdmin\Server\Status\Monitor::class,
+            'class' => nexadb\Server\Status\Monitor::class,
             'arguments' => ['@dbi'],
         ],
         'status_processes' => [
-            'class' => PhpMyAdmin\Server\Status\Processes::class,
+            'class' => nexadb\Server\Status\Processes::class,
             'arguments' => ['@dbi'],
         ],
         'table_indexes' => [
-            'class' => PhpMyAdmin\Table\Indexes::class,
+            'class' => nexadb\Table\Indexes::class,
             'arguments' => ['$response' => '@response', '$template' => '@template', '$dbi' => '@dbi'],
         ],
         'table_maintenance' => [
-            'class' => PhpMyAdmin\Table\Maintenance::class,
+            'class' => nexadb\Table\Maintenance::class,
             'arguments' => ['$dbi' => '@dbi'],
         ],
         'table_search' => [
-            'class' => PhpMyAdmin\Table\Search::class,
+            'class' => nexadb\Table\Search::class,
             'arguments' => ['$dbi' => '@dbi'],
         ],
         'template' => [
-            'class' => PhpMyAdmin\Template::class,
+            'class' => nexadb\Template::class,
         ],
         'tracking' => [
-            'class' => PhpMyAdmin\Tracking::class,
+            'class' => nexadb\Tracking::class,
             'arguments' => [
                 '$sqlQueryForm' => '@sql_query_form',
                 '$template' => '@template',
@@ -226,17 +226,17 @@ return [
             ],
         ],
         'transformations' => [
-            'class' => PhpMyAdmin\Transformations::class,
+            'class' => nexadb\Transformations::class,
         ],
         'user_password' => [
-            'class' => PhpMyAdmin\UserPassword::class,
+            'class' => nexadb\UserPassword::class,
             'arguments' => ['@server_privileges'],
         ],
         'user_preferences' => [
-            'class' => PhpMyAdmin\UserPreferences::class,
+            'class' => nexadb\UserPreferences::class,
         ],
-        PhpMyAdmin\DatabaseInterface::class => 'dbi',
-        PhpMyAdmin\FlashMessages::class => 'flash',
-        PhpMyAdmin\ResponseRenderer::class => 'response',
+        nexadb\DatabaseInterface::class => 'dbi',
+        nexadb\FlashMessages::class => 'flash',
+        nexadb\ResponseRenderer::class => 'response',
     ],
 ];

@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use function defined;
 use function headers_sent;
@@ -52,7 +52,7 @@ class ResponseRenderer
      */
     private $JSON;
     /**
-     * PhpMyAdmin\Footer instance
+     * nexadb\Footer instance
      *
      * @var Footer
      */
@@ -234,7 +234,7 @@ class ResponseRenderer
     }
 
     /**
-     * Returns a PhpMyAdmin\Header object
+     * Returns a nexadb\Header object
      *
      * @return Header
      */
@@ -244,7 +244,7 @@ class ResponseRenderer
     }
 
     /**
-     * Returns a PhpMyAdmin\Footer object
+     * Returns a nexadb\Footer object
      *
      * @return Footer
      */

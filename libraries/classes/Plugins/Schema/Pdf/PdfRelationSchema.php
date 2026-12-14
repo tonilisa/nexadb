@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Pdf;
+namespace nexadb\Plugins\Schema\Pdf;
 
-use PhpMyAdmin\Pdf as PdfLib;
-use PhpMyAdmin\Plugins\Schema\ExportRelationSchema;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Util;
+use nexadb\Pdf as PdfLib;
+use nexadb\Plugins\Schema\ExportRelationSchema;
+use nexadb\Transformations;
+use nexadb\Util;
 
 use function __;
 use function ceil;

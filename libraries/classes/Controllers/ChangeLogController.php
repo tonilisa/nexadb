@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Core;
+use nexadb\Core;
 
 use function __;
 use function array_keys;
@@ -41,7 +41,7 @@ class ChangeLogController extends AbstractController
                     'The %s file is not available on this system, please visit %s for more information.'
                 ),
                 basename($filename),
-                '<a href="' . Core::linkURL('https://www.phpmyadmin.net/')
+                '<a href="' . Core::linkURL('https://www.nexadb.net/')
                 . '" rel="noopener noreferrer" target="_blank">nexadb.net</a>'
             );
 
@@ -62,8 +62,8 @@ class ChangeLogController extends AbstractController
          */
         $changelog = htmlspecialchars((string) $changelog);
 
-        $github_url = 'https://github.com/phpmyadmin/phpmyadmin/';
-        $faq_url = 'https://docs.phpmyadmin.net/en/latest/faq.html';
+        $github_url = 'https://github.com/nexadb/nexadb/';
+        $faq_url = 'https://docs.nexadb.net/en/latest/faq.html';
 
         $replaces = [
             '@(https?://[./a-zA-Z0-9.-_-]*[/a-zA-Z0-9_])@' => '<a href="url.php?url=\\1">\\1</a>',
@@ -82,7 +82,7 @@ class ChangeLogController extends AbstractController
                 . 'https://www.cve.org/CVERecord?id=\\1">\\1</a>',
 
             // PMASAentries
-            '/(PMASA-[0-9]+-[0-9]+)/' => '<a href="url.php?url=https://www.phpmyadmin.net/security/\\1/">\\1</a>',
+            '/(PMASA-[0-9]+-[0-9]+)/' => '<a href="url.php?url=https://www.nexadb.net/security/\\1/">\\1</a>',
 
             // Highlight releases (with links)
             '/([0-9]+)\.([0-9]+)\.([0-9]+)\.0 (\([0-9-]+\))/' => '<a id="\\1_\\2_\\3"></a>'

@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\Database\Designer;
-use PhpMyAdmin\Database\Designer\Common as DesignerCommon;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Database\Designer;
+use nexadb\Database\Designer\Common as DesignerCommon;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function htmlspecialchars;

@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\Config\PageSettings;
-use PhpMyAdmin\Export;
-use PhpMyAdmin\Export\Options;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Config\PageSettings;
+use nexadb\Export;
+use nexadb\Export\Options;
+use nexadb\Message;
+use nexadb\Plugins;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function array_merge;

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Crypto;
+namespace nexadb\Crypto;
 
 use Throwable;
 

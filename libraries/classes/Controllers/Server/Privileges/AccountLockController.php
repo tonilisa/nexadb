@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server\Privileges;
+namespace nexadb\Controllers\Server\Privileges;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Privileges\AccountLocking;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\AbstractController;
+use nexadb\Http\ServerRequest;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Privileges\AccountLocking;
+use nexadb\Template;
 use Throwable;
 
 use function __;

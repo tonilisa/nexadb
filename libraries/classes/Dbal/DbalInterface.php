@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Dbal;
+namespace nexadb\Dbal;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\SystemDatabase;
-use PhpMyAdmin\Table;
+use nexadb\ConfigStorage\Relation;
+use nexadb\DatabaseInterface;
+use nexadb\FieldMetadata;
+use nexadb\SystemDatabase;
+use nexadb\Table;
 
 /**
  * Main interface for database interactions

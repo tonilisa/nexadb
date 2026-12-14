@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Export\Helpers;
+namespace nexadb\Plugins\Export\Helpers;
 
-use PhpMyAdmin\Plugins\Export\ExportCodegen;
+use nexadb\Plugins\Export\ExportCodegen;
 
 use function htmlspecialchars;
 use function mb_strpos;
@@ -16,7 +16,7 @@ use function trim;
 use const ENT_COMPAT;
 
 /**
- * PhpMyAdmin\Plugins\Export\Helpers\TableProperty class
+ * nexadb\Plugins\Export\Helpers\TableProperty class
  */
 class TableProperty
 {

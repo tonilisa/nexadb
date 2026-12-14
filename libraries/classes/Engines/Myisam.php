@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Engines;
+namespace nexadb\Engines;
 
-use PhpMyAdmin\StorageEngine;
+use nexadb\StorageEngine;
 
 use function __;
 

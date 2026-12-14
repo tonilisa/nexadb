@@ -41,17 +41,17 @@ class __TwigTemplate_8c6e89115be4a45e9bf4a694a40135c41dea46237988047137fa0db6747
     <li class=\"breadcrumb-item\">
       ";
         // line 5
-        yield ((PhpMyAdmin\Util::showIcons("TabsMode")) ? (PhpMyAdmin\Html\Generator::getImage("s_host")) : (""));
+        yield ((nexadb\Util::showIcons("TabsMode")) ? (nexadb\Html\Generator::getImage("s_host")) : (""));
         yield "
       <a href=\"";
         // line 6
-        yield PhpMyAdmin\Url::getFromRoute(CoreExtension::getAttribute($this->env, $this->source, ($context["server"] ?? null), "url", [], "any", false, false, false, 6));
+        yield nexadb\Url::getFromRoute(CoreExtension::getAttribute($this->env, $this->source, ($context["server"] ?? null), "url", [], "any", false, false, false, 6));
         yield "\" data-raw-text=\"";
         yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["server"] ?? null), "name", [], "any", false, false, false, 6), "html", null, true);
         yield "\" draggable=\"false\">
         ";
         // line 7
-        if (PhpMyAdmin\Util::showText("TabsMode")) {
+        if (nexadb\Util::showText("TabsMode")) {
 yield _gettext("Server:");
         }
         // line 8
@@ -68,17 +68,17 @@ yield _gettext("Server:");
             yield "      <li class=\"breadcrumb-item\">
         ";
             // line 14
-            yield ((PhpMyAdmin\Util::showIcons("TabsMode")) ? (PhpMyAdmin\Html\Generator::getImage("s_db")) : (""));
+            yield ((nexadb\Util::showIcons("TabsMode")) ? (nexadb\Html\Generator::getImage("s_db")) : (""));
             yield "
         <a href=\"";
             // line 15
-            yield PhpMyAdmin\Url::getFromRoute(CoreExtension::getAttribute($this->env, $this->source, ($context["database"] ?? null), "url", [], "any", false, false, false, 15), ["db" => CoreExtension::getAttribute($this->env, $this->source, ($context["database"] ?? null), "name", [], "any", false, false, false, 15)]);
+            yield nexadb\Url::getFromRoute(CoreExtension::getAttribute($this->env, $this->source, ($context["database"] ?? null), "url", [], "any", false, false, false, 15), ["db" => CoreExtension::getAttribute($this->env, $this->source, ($context["database"] ?? null), "name", [], "any", false, false, false, 15)]);
             yield "\" data-raw-text=\"";
             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["database"] ?? null), "name", [], "any", false, false, false, 15), "html", null, true);
             yield "\" draggable=\"false\">
           ";
             // line 16
-            if (PhpMyAdmin\Util::showText("TabsMode")) {
+            if (nexadb\Util::showText("TabsMode")) {
 yield _gettext("Database:");
             }
             // line 17
@@ -95,17 +95,17 @@ yield _gettext("Database:");
                 yield "        <li class=\"breadcrumb-item\">
           ";
                 // line 23
-                yield ((PhpMyAdmin\Util::showIcons("TabsMode")) ? (PhpMyAdmin\Html\Generator::getImage(((CoreExtension::getAttribute($this->env, $this->source, ($context["table"] ?? null), "is_view", [], "any", false, false, false, 23)) ? ("b_views") : ("s_tbl")))) : (""));
+                yield ((nexadb\Util::showIcons("TabsMode")) ? (nexadb\Html\Generator::getImage(((CoreExtension::getAttribute($this->env, $this->source, ($context["table"] ?? null), "is_view", [], "any", false, false, false, 23)) ? ("b_views") : ("s_tbl")))) : (""));
                 yield "
           <a href=\"";
                 // line 24
-                yield PhpMyAdmin\Url::getFromRoute(CoreExtension::getAttribute($this->env, $this->source, ($context["table"] ?? null), "url", [], "any", false, false, false, 24), ["db" => CoreExtension::getAttribute($this->env, $this->source, ($context["database"] ?? null), "name", [], "any", false, false, false, 24), "table" => CoreExtension::getAttribute($this->env, $this->source, ($context["table"] ?? null), "name", [], "any", false, false, false, 24)]);
+                yield nexadb\Url::getFromRoute(CoreExtension::getAttribute($this->env, $this->source, ($context["table"] ?? null), "url", [], "any", false, false, false, 24), ["db" => CoreExtension::getAttribute($this->env, $this->source, ($context["database"] ?? null), "name", [], "any", false, false, false, 24), "table" => CoreExtension::getAttribute($this->env, $this->source, ($context["table"] ?? null), "name", [], "any", false, false, false, 24)]);
                 yield "\" data-raw-text=\"";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, ($context["table"] ?? null), "name", [], "any", false, false, false, 24), "html", null, true);
                 yield "\" draggable=\"false\">
             ";
                 // line 25
-                if (PhpMyAdmin\Util::showText("TabsMode")) {
+                if (nexadb\Util::showText("TabsMode")) {
                     // line 26
                     yield "              ";
                     if (CoreExtension::getAttribute($this->env, $this->source, ($context["table"] ?? null), "is_view", [], "any", false, false, false, 26)) {
@@ -185,6 +185,6 @@ yield _gettext("Table:");
 
     public function getSourceContext()
     {
-        return new Source("", "menu/breadcrumbs.twig", "C:\\xampp\\phpMyAdmin\\templates\\menu\\breadcrumbs.twig");
+        return new Source("", "menu/breadcrumbs.twig", "C:\\xampp\\nexadb\\templates\\menu\\breadcrumbs.twig");
     }
 }

@@ -1,17 +1,17 @@
 <?php
 /**
- * Contains PhpMyAdmin\Plugins\Schema\Svg\RelationStatsSvg class
+ * Contains nexadb\Plugins\Schema\Svg\RelationStatsSvg class
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Svg;
+namespace nexadb\Plugins\Schema\Svg;
 
-use PhpMyAdmin\Plugins\Schema\Dia\TableStatsDia;
-use PhpMyAdmin\Plugins\Schema\Eps\TableStatsEps;
-use PhpMyAdmin\Plugins\Schema\ExportRelationSchema;
-use PhpMyAdmin\Plugins\Schema\Pdf\TableStatsPdf;
-use PhpMyAdmin\Version;
+use nexadb\Plugins\Schema\Dia\TableStatsDia;
+use nexadb\Plugins\Schema\Eps\TableStatsEps;
+use nexadb\Plugins\Schema\ExportRelationSchema;
+use nexadb\Plugins\Schema\Pdf\TableStatsPdf;
+use nexadb\Version;
 
 use function __;
 use function in_array;
@@ -200,7 +200,7 @@ class SvgRelationSchema extends ExportRelationSchema
      * Defines relation objects
      *
      * @see setMinMax,TableStatsSvg::__construct(),
-     *       PhpMyAdmin\Plugins\Schema\Svg\RelationStatsSvg::__construct()
+     *       nexadb\Plugins\Schema\Svg\RelationStatsSvg::__construct()
      *
      * @param string $masterTable    The master table name
      * @param string $font           The font face

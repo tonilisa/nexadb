@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Engines\Innodb;
-use PhpMyAdmin\Partitioning\Partition;
-use PhpMyAdmin\Plugins\Export\ExportSql;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Engines\Innodb;
+use nexadb\Partitioning\Partition;
+use nexadb\Plugins\Export\ExportSql;
 
 use function __;
 use function array_merge;

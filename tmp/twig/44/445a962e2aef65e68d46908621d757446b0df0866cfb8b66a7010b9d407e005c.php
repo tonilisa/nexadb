@@ -79,6 +79,6 @@ class __TwigTemplate_3bf969a4bfcf48c0f192695af70bd182f6210cf264deb41ae968b60a35a
 
     public function getSourceContext()
     {
-        return new Source("", "navigation/tree/quick_warp.twig", "C:\\xampp\\phpMyAdmin\\templates\\navigation\\tree\\quick_warp.twig");
+        return new Source("", "navigation/tree/quick_warp.twig", "C:\\xampp\\nexadb\\templates\\navigation\\tree\\quick_warp.twig");
     }
 }

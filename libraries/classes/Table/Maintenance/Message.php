@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Table\Maintenance;
+namespace nexadb\Table\Maintenance;
 
 use function is_string;
 

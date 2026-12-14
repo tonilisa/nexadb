@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Navigation\Nodes;
+namespace nexadb\Navigation\Nodes;
 
 /**
  * Represents container node that carries children of a database

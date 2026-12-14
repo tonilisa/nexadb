@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Database;
+namespace nexadb\Database;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Database\Designer\DesignerTable;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Database\Designer\DesignerTable;
+use nexadb\DatabaseInterface;
+use nexadb\Message;
+use nexadb\Plugins;
+use nexadb\Template;
+use nexadb\Util;
 use stdClass;
 
 use function __;

@@ -15,10 +15,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Plugins\TransformationsInterface;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Plugins\TransformationsInterface;
 
 use function array_shift;
 use function class_exists;
@@ -192,7 +192,7 @@ class Transformations
     {
         // get the transformation class name
         $class_name = explode('.php', $filename);
-        $class_name = 'PhpMyAdmin\\' . str_replace('/', '\\', mb_substr($class_name[0], 18));
+        $class_name = 'nexadb\\' . str_replace('/', '\\', mb_substr($class_name[0], 18));
 
         return $class_name;
     }

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Dbal;
+namespace nexadb\Dbal;
 
 use Stringable;
 use Webmozart\Assert\Assert;

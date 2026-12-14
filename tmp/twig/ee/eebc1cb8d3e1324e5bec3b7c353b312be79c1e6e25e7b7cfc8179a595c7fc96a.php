@@ -48,11 +48,11 @@ class __TwigTemplate_940b5809b741d2a379bcf1b02108b130ed6f02252cd6f4c39223e30f2aa
         }
         // line 6
         yield "  ";
-        yield PhpMyAdmin\Url::getHiddenInputs("", "", 0, "server");
+        yield nexadb\Url::getHiddenInputs("", "", 0, "server");
         yield "
   ";
         // line 7
-        yield PhpMyAdmin\Url::getHiddenFields(($context["hidden_fields"] ?? null), "", true);
+        yield nexadb\Url::getHiddenFields(($context["hidden_fields"] ?? null), "", true);
         yield "
 
   <ul class=\"nav nav-tabs\" id=\"configFormDisplayTab\" role=\"tablist\">
@@ -303,6 +303,6 @@ yield _gettext("Reset");
 
     public function getSourceContext()
     {
-        return new Source("", "config/form_display/display.twig", "C:\\xampp\\phpMyAdmin\\templates\\config\\form_display\\display.twig");
+        return new Source("", "config/form_display/display.twig", "C:\\xampp\\nexadb\\templates\\config\\form_display\\display.twig");
     }
 }

@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms;
+namespace nexadb\Config\Forms;
 
-use PhpMyAdmin\Config\ConfigFile;
+use nexadb\Config\ConfigFile;
 
 use function array_merge;
 use function class_exists;
@@ -23,7 +23,7 @@ class BaseFormList
     protected static $all = [];
 
     /** @var string */
-    protected static $ns = 'PhpMyAdmin\\Config\\Forms\\';
+    protected static $ns = 'nexadb\\Config\\Forms\\';
 
     /** @var array */
     private $forms;

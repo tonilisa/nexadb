@@ -2,7 +2,7 @@
 
 This directory holds import plugins for nexadb. Any new plugin should
 basically follow the structure presented here. The messages must use our
-gettext mechanism, see https://wiki.phpmyadmin.net/pma/Gettext_for_developers.
+gettext mechanism, see https://wiki.nexadb.net/pma/Gettext_for_developers.
 
 ```php
 <?php
@@ -12,9 +12,9 @@ gettext mechanism, see https://wiki.phpmyadmin.net/pma/Gettext_for_developers.
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Import;
+namespace nexadb\Plugins\Import;
 
-use PhpMyAdmin\Plugins\ImportPlugin;
+use nexadb\Plugins\ImportPlugin;
 use function strlen;
 
 /**
@@ -46,7 +46,7 @@ class Import[Name] extends ImportPlugin
      */
     protected function setProperties()
     {
-        $importPluginProperties = new PhpMyAdmin\Properties\Plugins\ImportPluginProperties();
+        $importPluginProperties = new nexadb\Properties\Plugins\ImportPluginProperties();
         $importPluginProperties->setText('[name]');             // the name of your plug-in
         $importPluginProperties->setExtension('[ext]');         // extension this plug-in can handle
         $importPluginProperties->setOptionsText(__('Options'));
@@ -54,12 +54,12 @@ class Import[Name] extends ImportPlugin
         // create the root group that will be the options field for
         // $importPluginProperties
         // this will be shown as "Format specific options"
-        $importSpecificOptions = new PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup(
+        $importSpecificOptions = new nexadb\Properties\Options\Groups\OptionsPropertyRootGroup(
             'Format Specific Options'
         );
 
         // general options main group
-        $generalOptions = new PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup(
+        $generalOptions = new nexadb\Properties\Options\Groups\OptionsPropertyMainGroup(
             'general_opts'
         );
 
@@ -71,7 +71,7 @@ class Import[Name] extends ImportPlugin
         // size - size of text element
         // len  - maximal size of input
         // values - possible values of the item
-        $leaf = new PhpMyAdmin\Properties\Options\Items\RadioPropertyItem(
+        $leaf = new nexadb\Properties\Options\Items\RadioPropertyItem(
             'structure_or_data'
         );
         $leaf->setValues(

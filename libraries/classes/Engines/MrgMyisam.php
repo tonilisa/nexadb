@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Engines;
+namespace nexadb\Engines;
 
 /**
  * The MERGE storage engine

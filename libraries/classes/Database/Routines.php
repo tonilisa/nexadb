@@ -2,19 +2,19 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Database;
+namespace nexadb\Database;
 
-use PhpMyAdmin\Charsets;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\CreateStatement;
-use PhpMyAdmin\SqlParser\TokensList;
-use PhpMyAdmin\SqlParser\Utils\Routine;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\Charsets;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\CreateStatement;
+use nexadb\SqlParser\TokensList;
+use nexadb\SqlParser\Utils\Routine;
+use nexadb\Template;
+use nexadb\Util;
 
 use function __;
 use function _ngettext;

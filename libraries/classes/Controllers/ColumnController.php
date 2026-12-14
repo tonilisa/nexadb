@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\DatabaseInterface;
+use nexadb\Http\ServerRequest;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 final class ColumnController extends AbstractController
 {

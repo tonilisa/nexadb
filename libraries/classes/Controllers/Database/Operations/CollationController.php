@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\Operations;
+namespace nexadb\Controllers\Database\Operations;
 
-use PhpMyAdmin\Controllers\Database\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Operations;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Controllers\Database\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\Message;
+use nexadb\Operations;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Setup;
+namespace nexadb\Controllers\Setup;
 
-use PhpMyAdmin\Config\ConfigFile;
-use PhpMyAdmin\Config\Forms\BaseForm;
-use PhpMyAdmin\Config\Forms\Setup\SetupFormList;
-use PhpMyAdmin\Template;
+use nexadb\Config\ConfigFile;
+use nexadb\Config\Forms\BaseForm;
+use nexadb\Config\Forms\Setup\SetupFormList;
+use nexadb\Template;
 
 use function in_array;
 

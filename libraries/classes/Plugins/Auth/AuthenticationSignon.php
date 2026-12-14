@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Auth;
+namespace nexadb\Plugins\Auth;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Plugins\AuthenticationPlugin;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Util;
+use nexadb\Core;
+use nexadb\Plugins\AuthenticationPlugin;
+use nexadb\ResponseRenderer;
+use nexadb\Util;
 
 use function __;
 use function array_merge;

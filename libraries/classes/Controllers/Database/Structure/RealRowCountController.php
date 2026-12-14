@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\Structure;
+namespace nexadb\Controllers\Database\Structure;
 
-use PhpMyAdmin\Controllers\Database\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Controllers\Database\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 /**
  * Handles request for real row count on database level view page.

@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Import;
+namespace nexadb\Import;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statement;
-use PhpMyAdmin\SqlParser\Statements\DeleteStatement;
-use PhpMyAdmin\SqlParser\Statements\UpdateStatement;
-use PhpMyAdmin\SqlParser\Utils\Query;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\Html;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statement;
+use nexadb\SqlParser\Statements\DeleteStatement;
+use nexadb\SqlParser\Statements\UpdateStatement;
+use nexadb\SqlParser\Utils\Query;
+use nexadb\Url;
+use nexadb\Util;
 use Webmozart\Assert\Assert;
 
 use function array_key_exists;

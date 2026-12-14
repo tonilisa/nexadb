@@ -39,12 +39,12 @@ class __TwigTemplate_6e59683f8a3db60ad2bcdb02dcdef0583a797c7784c2303e1ef9b139a8e
         yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["action"] ?? null), "html", null, true);
         yield "\" class=\"";
         // line 2
-        yield (((($context["action"] ?? null) == PhpMyAdmin\Url::getFromRoute("/table/create"))) ? ("create_table") : ("append_fields"));
+        yield (((($context["action"] ?? null) == nexadb\Url::getFromRoute("/table/create"))) ? ("create_table") : ("append_fields"));
         // line 3
         yield "_form ajax lock-page\">
     ";
         // line 4
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["form_params"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["form_params"] ?? null));
         yield "
     ";
         // line 6
@@ -75,7 +75,7 @@ class __TwigTemplate_6e59683f8a3db60ad2bcdb02dcdef0583a797c7784c2303e1ef9b139a8e
 
     ";
         // line 19
-        if ((($context["action"] ?? null) == PhpMyAdmin\Url::getFromRoute("/table/create"))) {
+        if ((($context["action"] ?? null) == nexadb\Url::getFromRoute("/table/create"))) {
             // line 20
             yield "        <div id=\"table_name_col_no_outer\">
             <table id=\"table_name_col_no\" class=\"table table-borderless tdblock\">
@@ -146,7 +146,7 @@ yield _gettext("Go");
         }
         // line 68
         yield "    ";
-        if ((($context["action"] ?? null) == PhpMyAdmin\Url::getFromRoute("/table/create"))) {
+        if ((($context["action"] ?? null) == nexadb\Url::getFromRoute("/table/create"))) {
             // line 69
             yield "        <div class=\"responsivetable\">
         <table class=\"table table-borderless w-auto align-middle mb-0\">
@@ -166,7 +166,7 @@ yield _gettext("Collation:");
 yield _gettext("Storage Engine:");
             // line 78
             yield "                    ";
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("Storage_engines");
+            yield nexadb\Html\MySQLDocumentation::show("Storage_engines");
             yield "
                 </th>
                 <td width=\"25\">&nbsp;</td>
@@ -175,7 +175,7 @@ yield _gettext("Storage Engine:");
 yield _gettext("Connection:");
             // line 83
             yield "                    ";
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("federated-create-connection");
+            yield nexadb\Html\MySQLDocumentation::show("federated-create-connection");
             yield "
                 </th>
             </tr>
@@ -298,7 +298,7 @@ yield _gettext("Storage engine");
 yield _gettext("PARTITION definition:");
                 // line 137
                 yield "                        ";
-                yield PhpMyAdmin\Html\MySQLDocumentation::show("Partitioning");
+                yield nexadb\Html\MySQLDocumentation::show("Partitioning");
                 yield "
                     </th>
                 </tr>
@@ -323,11 +323,11 @@ yield _gettext("PARTITION definition:");
         yield "    <fieldset class=\"pma-fieldset tblFooters\">
         ";
         // line 153
-        if (((($context["action"] ?? null) == PhpMyAdmin\Url::getFromRoute("/table/add-field")) || (($context["action"] ?? null) == PhpMyAdmin\Url::getFromRoute("/table/structure/save")))) {
+        if (((($context["action"] ?? null) == nexadb\Url::getFromRoute("/table/add-field")) || (($context["action"] ?? null) == nexadb\Url::getFromRoute("/table/structure/save")))) {
             // line 154
             yield "            <input type=\"checkbox\" name=\"online_transaction\" value=\"ONLINE_TRANSACTION_ENABLED\" />";
 yield _pgettext("Online transaction part of the SQL DDL for InnoDB", "Online transaction");
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("innodb-online-ddl");
+            yield nexadb\Html\MySQLDocumentation::show("innodb-online-ddl");
             yield "
         ";
         }
@@ -352,13 +352,13 @@ yield _gettext("Save");
             yield "        <div class=\"alert alert-primary\" id=\"length_not_allowed\" role=\"alert\">
             ";
             // line 165
-            yield PhpMyAdmin\Html\Generator::getImage("s_notice");
+            yield nexadb\Html\Generator::getImage("s_notice");
             yield "
             ";
 yield _gettext("The column width of integer types is ignored in your MySQL version unless defining a TINYINT(1) column");
             // line 167
             yield "            ";
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("", false, "https://dev.mysql.com/doc/relnotes/mysql/8.0/en/news-8-0-19.html");
+            yield nexadb\Html\MySQLDocumentation::show("", false, "https://dev.mysql.com/doc/relnotes/mysql/8.0/en/news-8-0-19.html");
             yield "
         </div>
      ";
@@ -424,6 +424,6 @@ yield _gettext("Close");
 
     public function getSourceContext()
     {
-        return new Source("", "columns_definitions/column_definitions_form.twig", "C:\\xampp\\phpMyAdmin\\templates\\columns_definitions\\column_definitions_form.twig");
+        return new Source("", "columns_definitions/column_definitions_form.twig", "C:\\xampp\\nexadb\\templates\\columns_definitions\\column_definitions_form.twig");
     }
 }

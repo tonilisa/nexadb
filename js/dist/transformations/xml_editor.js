@@ -1,7 +1,7 @@
 /**
  * XML editor plugin
  *
- * @package PhpMyAdmin
+ * @package nexadb
  */
 AJAX.registerOnload('transformations/xml_editor.js', function () {
   $('textarea.transform_xml_editor').each(function () {

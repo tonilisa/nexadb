@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Eps;
+namespace nexadb\Plugins\Schema\Eps;
 
-use PhpMyAdmin\Plugins\Schema\ExportRelationSchema;
-use PhpMyAdmin\Version;
+use nexadb\Plugins\Schema\ExportRelationSchema;
+use nexadb\Version;
 
 use function __;
 use function date;
@@ -165,7 +165,7 @@ class EpsRelationSchema extends ExportRelationSchema
      *
      * @see _setMinMax
      * @see TableStatsEps::__construct()
-     * @see PhpMyAdmin\Plugins\Schema\Eps\RelationStatsEps::__construct()
+     * @see nexadb\Plugins\Schema\Eps\RelationStatsEps::__construct()
      *
      * @param string $masterTable    The master table name
      * @param string $font           The font

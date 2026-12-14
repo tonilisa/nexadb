@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\VersionInformation;
+use nexadb\Core;
+use nexadb\VersionInformation;
 
 use function json_encode;
 
 /**
- * A caching proxy for retrieving version information from https://www.phpmyadmin.net/.
+ * A caching proxy for retrieving version information from https://www.nexadb.net/.
  */
 class VersionCheckController extends AbstractController
 {

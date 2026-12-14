@@ -36,15 +36,15 @@ class __TwigTemplate_1b218ee532a82f2ba73bd07a445d6e9d8432c3a135cc84d7a786c8007e6
         $macros = $this->macros;
         // line 1
         yield "<form id=\"createTableMinimalForm\" method=\"post\" action=\"";
-        yield PhpMyAdmin\Url::getFromRoute("/table/create");
+        yield nexadb\Url::getFromRoute("/table/create");
         yield "\" class=\"card d-print-none lock-page\">
   ";
         // line 2
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null));
         yield "
   <div class=\"card-header\">";
         // line 3
-        yield PhpMyAdmin\Html\Generator::getIcon("b_table_add", _gettext("Create new table"), true);
+        yield nexadb\Html\Generator::getIcon("b_table_add", _gettext("Create new table"), true);
         yield "</div>
   <div class=\"card-body row row-cols-lg-auto g-3\">
     <div class=\"col-12\">
@@ -99,6 +99,6 @@ yield _gettext("Create");
 
     public function getSourceContext()
     {
-        return new Source("", "database/create_table.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\create_table.twig");
+        return new Source("", "database/create_table.twig", "C:\\xampp\\nexadb\\templates\\database\\create_table.twig");
     }
 }

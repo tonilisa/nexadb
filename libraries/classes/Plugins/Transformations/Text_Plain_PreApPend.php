@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations;
+namespace nexadb\Plugins\Transformations;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\PreApPendTransformationsPlugin;
+use nexadb\Plugins\Transformations\Abs\PreApPendTransformationsPlugin;
 
 /**
  * Handles the prepend and/or append transformation for text plain.

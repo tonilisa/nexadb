@@ -41,7 +41,7 @@ class __TwigTemplate_42a505decd639902b6ddfa1ea9cf04f064216e43fe20a76cc39567ea747
 yield _gettext("nexadb configuration storage");
         // line 4
         yield "    ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("setup", "nexadb-configuration-storage");
+        yield nexadb\Html\MySQLDocumentation::showDocumentation("setup", "nexadb-configuration-storage");
         yield "
   </h1>
 
@@ -58,7 +58,7 @@ yield _gettext("not OK");
             yield "</strong></span>
       ";
             // line 11
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("setup", "nexadb-configuration-storage");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("setup", "nexadb-configuration-storage");
             yield "
     </p>
     <p>
@@ -86,7 +86,7 @@ yield _gettext("%sCreate%s a database named '%s' and setup the nexadb configurat
                         return; yield '';
                     })())) ? '' : new Markup($tmp, $this->env->getCharset());
                     // line 19
-                    yield $this->env->getFilter('notice')->getCallable()(Twig\Extension\CoreExtension::sprintf($___internal_parse_0_, (((("<a href=\"" . PhpMyAdmin\Url::getFromRoute("/check-relations")) . "\" data-post=\"") . PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "create_pmadb" => true, "goto" => PhpMyAdmin\Url::getFromRoute("/database/operations")])) . "\">"), "</a>", ($context["config_storage_database_name"] ?? null)));
+                    yield $this->env->getFilter('notice')->getCallable()(Twig\Extension\CoreExtension::sprintf($___internal_parse_0_, (((("<a href=\"" . nexadb\Url::getFromRoute("/check-relations")) . "\" data-post=\"") . nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "create_pmadb" => true, "goto" => nexadb\Url::getFromRoute("/database/operations")])) . "\">"), "</a>", ($context["config_storage_database_name"] ?? null)));
                     // line 22
                     yield "      ";
                 } else {
@@ -101,7 +101,7 @@ yield _gettext("%sCreate%s the nexadb configuration storage in the current datab
                         return; yield '';
                     })())) ? '' : new Markup($tmp, $this->env->getCharset());
                     // line 23
-                    yield $this->env->getFilter('notice')->getCallable()(Twig\Extension\CoreExtension::sprintf($___internal_parse_1_, (((("<a href=\"" . PhpMyAdmin\Url::getFromRoute("/check-relations")) . "\" data-post=\"") . PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "fixall_pmadb" => true, "goto" => PhpMyAdmin\Url::getFromRoute("/database/operations")])) . "\">"), "</a>"));
+                    yield $this->env->getFilter('notice')->getCallable()(Twig\Extension\CoreExtension::sprintf($___internal_parse_1_, (((("<a href=\"" . nexadb\Url::getFromRoute("/check-relations")) . "\" data-post=\"") . nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "fixall_pmadb" => true, "goto" => nexadb\Url::getFromRoute("/database/operations")])) . "\">"), "</a>"));
                     // line 26
                     yield "      ";
                 }
@@ -125,7 +125,7 @@ yield _gettext("%sCreate%s missing nexadb configuration storage tables.");
                     return; yield '';
                 })())) ? '' : new Markup($tmp, $this->env->getCharset());
                 // line 30
-                yield $this->env->getFilter('notice')->getCallable()(Twig\Extension\CoreExtension::sprintf($___internal_parse_2_, (((("<a href=\"" . PhpMyAdmin\Url::getFromRoute("/check-relations")) . "\" data-post=\"") . PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "fix_pmadb" => true, "goto" => PhpMyAdmin\Url::getFromRoute("/database/operations")])) . "\">"), "</a>"));
+                yield $this->env->getFilter('notice')->getCallable()(Twig\Extension\CoreExtension::sprintf($___internal_parse_2_, (((("<a href=\"" . nexadb\Url::getFromRoute("/check-relations")) . "\" data-post=\"") . nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "fix_pmadb" => true, "goto" => nexadb\Url::getFromRoute("/database/operations")])) . "\">"), "</a>"));
                 // line 33
                 yield "    ";
             }
@@ -137,7 +137,7 @@ yield _gettext("%sCreate%s missing nexadb configuration storage tables.");
           <code>\$cfg['Servers'][\$i]['pmadb']</code>
           ";
             // line 39
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_pmadb");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_pmadb");
             yield "
         </th>
         <td class=\"text-end\">
@@ -154,7 +154,7 @@ yield _pgettext("Correctly working", "OK");
           <code>\$cfg['Servers'][\$i]['relation']</code>
           ";
             // line 50
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_relation");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_relation");
             yield "
         </th>
         <td class=\"text-end\">
@@ -205,7 +205,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['table_info']</code>
           ";
             // line 75
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_table_info");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_table_info");
             yield "
         </th>
         <td class=\"text-end\">
@@ -256,7 +256,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['table_coords']</code>
           ";
             // line 100
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_table_coords");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_table_coords");
             yield "
         </th>
         <td class=\"text-end\">
@@ -283,7 +283,7 @@ yield _gettext("not OK");
           <code>\$cfg['Servers'][\$i]['pdf_pages']</code>
           ";
             // line 113
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_pdf_pages");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_pdf_pages");
             yield "
         </th>
         <td class=\"text-end\">
@@ -334,7 +334,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['column_info']</code>
           ";
             // line 138
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_column_info");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_column_info");
             yield "
         </th>
         <td class=\"text-end\">
@@ -411,7 +411,7 @@ yield _gettext("Disabled");
 yield _gettext("Please see the documentation on how to update your column_info table.");
                 // line 173
                 yield "              ";
-                yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_column_info");
+                yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_column_info");
                 yield "
             </span>
           </td>
@@ -426,7 +426,7 @@ yield _gettext("Please see the documentation on how to update your column_info t
           <code>\$cfg['Servers'][\$i]['bookmarktable']</code>
           ";
             // line 183
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_bookmarktable");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_bookmarktable");
             yield "
         </th>
         <td class=\"text-end\">
@@ -477,7 +477,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['history']</code>
           ";
             // line 208
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_history");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_history");
             yield "
         </th>
         <td class=\"text-end\">
@@ -528,7 +528,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['recent']</code>
           ";
             // line 233
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_recent");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_recent");
             yield "
         </th>
         <td class=\"text-end\">
@@ -579,7 +579,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['favorite']</code>
           ";
             // line 258
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_favorite");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_favorite");
             yield "
         </th>
         <td class=\"text-end\">
@@ -630,7 +630,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['table_uiprefs']</code>
           ";
             // line 283
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_table_uiprefs");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_table_uiprefs");
             yield "
         </th>
         <td class=\"text-end\">
@@ -681,7 +681,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['tracking']</code>
           ";
             // line 308
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_tracking");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_tracking");
             yield "
         </th>
         <td class=\"text-end\">
@@ -732,7 +732,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['userconfig']</code>
           ";
             // line 333
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_userconfig");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_userconfig");
             yield "
         </th>
         <td class=\"text-end\">
@@ -783,7 +783,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['users']</code>
           ";
             // line 358
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_users");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_users");
             yield "
         </th>
         <td class=\"text-end\">
@@ -810,7 +810,7 @@ yield _gettext("not OK");
           <code>\$cfg['Servers'][\$i]['usergroups']</code>
           ";
             // line 371
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_usergroups");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_usergroups");
             yield "
         </th>
         <td class=\"text-end\">
@@ -861,7 +861,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['navigationhiding']</code>
           ";
             // line 396
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_navigationhiding");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_navigationhiding");
             yield "
         </th>
         <td class=\"text-end\">
@@ -912,7 +912,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['savedsearches']</code>
           ";
             // line 421
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_savedsearches");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_savedsearches");
             yield "
         </th>
         <td class=\"text-end\">
@@ -963,7 +963,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['central_columns']</code>
           ";
             // line 446
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_central_columns");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_central_columns");
             yield "
         </th>
         <td class=\"text-end\">
@@ -1014,7 +1014,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['designer_settings']</code>
           ";
             // line 471
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_designer_settings");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_designer_settings");
             yield "
         </th>
         <td class=\"text-end\">
@@ -1065,7 +1065,7 @@ yield _gettext("Disabled");
           <code>\$cfg['Servers'][\$i]['export_templates']</code>
           ";
             // line 496
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_export_templates");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_export_templates");
             yield "
         </th>
         <td class=\"text-end\">
@@ -1127,7 +1127,7 @@ yield _gettext("Quick steps to set up advanced features:");
                 yield "
           ";
                 // line 524
-                yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("setup", "linked-tables");
+                yield nexadb\Html\MySQLDocumentation::showDocumentation("setup", "linked-tables");
                 yield "
         </li>
         <li>
@@ -1135,7 +1135,7 @@ yield _gettext("Quick steps to set up advanced features:");
 yield _gettext("Create a pma user and give access to these tables.");
                 // line 528
                 yield "          ";
-                yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_controluser");
+                yield nexadb\Html\MySQLDocumentation::showDocumentation("config", "cfg_Servers_controluser");
                 yield "
         </li>
         <li>
@@ -1143,7 +1143,7 @@ yield _gettext("Create a pma user and give access to these tables.");
 yield _gettext("Enable advanced features in configuration file (<code>config.inc.php</code>), for example by starting from <code>config.sample.inc.php</code>.");
                 // line 532
                 yield "          ";
-                yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("setup", "quick-install");
+                yield nexadb\Html\MySQLDocumentation::showDocumentation("setup", "quick-install");
                 yield "
         </li>
         <li>
@@ -1189,6 +1189,6 @@ yield _gettext("Re-login to nexadb to load the updated configuration file.");
 
     public function getSourceContext()
     {
-        return new Source("", "relation/check_relations.twig", "C:\\xampp\\phpMyAdmin\\templates\\relation\\check_relations.twig");
+        return new Source("", "relation/check_relations.twig", "C:\\xampp\\nexadb\\templates\\relation\\check_relations.twig");
     }
 }

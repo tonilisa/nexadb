@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Transformation;
+namespace nexadb\Controllers\Transformation;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\DbTableExists;
-use PhpMyAdmin\Image\ImageWrapper;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Controllers\AbstractController;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\DbTableExists;
+use nexadb\Image\ImageWrapper;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Util;
 
 use function __;
 use function define;

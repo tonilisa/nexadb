@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Server\Status;
+namespace nexadb\Server\Status;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Util;
 
 use function __;
 use function array_key_exists;

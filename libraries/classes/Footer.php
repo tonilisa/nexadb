@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
+use nexadb\ConfigStorage\Relation;
 use Traversable;
 
 use function basename;

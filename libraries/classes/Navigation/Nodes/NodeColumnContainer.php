@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Navigation\Nodes;
+namespace nexadb\Navigation\Nodes;
 
-use PhpMyAdmin\Navigation\NodeFactory;
+use nexadb\Navigation\NodeFactory;
 
 use function __;
 use function _pgettext;

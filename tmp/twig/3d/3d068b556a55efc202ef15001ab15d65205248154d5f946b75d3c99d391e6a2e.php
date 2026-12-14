@@ -39,7 +39,7 @@ class __TwigTemplate_95d4eda0d9e807f5072adbf1438a71cf5bf21f8f808266074e4897e56f4
   <h2>
     ";
         // line 3
-        yield PhpMyAdmin\Html\Generator::getIcon("s_db", ((($context["has_statistics"] ?? null)) ? (_gettext("Databases statistics")) : (_gettext("Databases"))));
+        yield nexadb\Html\Generator::getIcon("s_db", ((($context["has_statistics"] ?? null)) ? (_gettext("Databases statistics")) : (_gettext("Databases"))));
         yield "
   </h2>
 
@@ -51,11 +51,11 @@ class __TwigTemplate_95d4eda0d9e807f5072adbf1438a71cf5bf21f8f808266074e4897e56f4
       <div class=\"card-header\">
         ";
             // line 9
-            yield PhpMyAdmin\Html\Generator::getIcon("b_newdb", _gettext("Create database"));
+            yield nexadb\Html\Generator::getIcon("b_newdb", _gettext("Create database"));
             yield "
         ";
             // line 10
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("CREATE_DATABASE");
+            yield nexadb\Html\MySQLDocumentation::show("CREATE_DATABASE");
             yield "
       </div>
       <div class=\"card-body\">
@@ -64,11 +64,11 @@ class __TwigTemplate_95d4eda0d9e807f5072adbf1438a71cf5bf21f8f808266074e4897e56f4
             if (($context["has_create_database_privileges"] ?? null)) {
                 // line 14
                 yield "          <form method=\"post\" action=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/server/databases/create");
+                yield nexadb\Url::getFromRoute("/server/databases/create");
                 yield "\" id=\"create_database_form\" class=\"ajax row row-cols-md-auto g-3 align-items-center\">
             ";
                 // line 15
-                yield PhpMyAdmin\Url::getHiddenInputs("", "");
+                yield nexadb\Url::getHiddenInputs("", "");
                 yield "
             <input type=\"hidden\" name=\"reload\" value=\"1\">
             ";
@@ -164,7 +164,7 @@ yield _gettext("Create");
             } else {
                 // line 50
                 yield "          <span class=\"text-danger\">";
-                yield PhpMyAdmin\Html\Generator::getIcon("s_error", _gettext("No privileges to create databases"));
+                yield nexadb\Html\Generator::getIcon("s_error", _gettext("No privileges to create databases"));
                 yield "</span>
         ";
             }
@@ -201,7 +201,7 @@ yield _gettext("Drop");
                 yield "\">
               ";
                 // line 68
-                yield PhpMyAdmin\Html\Generator::getIcon("db_drop", _gettext("Drop"));
+                yield nexadb\Html\Generator::getIcon("db_drop", _gettext("Drop"));
                 yield "
             </button>
           </div>
@@ -214,7 +214,7 @@ yield _gettext("Drop");
         <div class=\"input-group\">
           <span class=\"input-group-text\">";
             // line 76
-            yield PhpMyAdmin\Html\Generator::getImage("b_search", _gettext("Search"));
+            yield nexadb\Html\Generator::getImage("b_search", _gettext("Search"));
             yield "</span>
           <input class=\"form-control\" name=\"filterText\" type=\"text\" id=\"filterText\" value=\"\" placeholder=\"";
 yield _gettext("Search");
@@ -228,21 +228,21 @@ yield _gettext("Search");
 
     ";
             // line 82
-            yield PhpMyAdmin\Html\Generator::getListNavigator(            // line 83
+            yield nexadb\Html\Generator::getListNavigator(            // line 83
 ($context["database_count"] ?? null),             // line 84
 ($context["pos"] ?? null),             // line 85
-($context["url_params"] ?? null), PhpMyAdmin\Url::getFromRoute("/server/databases"), "frame_content",             // line 88
+($context["url_params"] ?? null), nexadb\Url::getFromRoute("/server/databases"), "frame_content",             // line 88
 ($context["max_db_list"] ?? null));
             // line 89
             yield "
 
     <form class=\"ajax\" action=\"";
             // line 91
-            yield PhpMyAdmin\Url::getFromRoute("/server/databases");
+            yield nexadb\Url::getFromRoute("/server/databases");
             yield "\" method=\"post\" name=\"dbStatsForm\" id=\"dbStatsForm\">
       ";
             // line 92
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["url_params"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["url_params"] ?? null));
             yield "
       <div class=\"table-responsive\">
         <table class=\"table table-striped table-hover w-auto\">
@@ -259,7 +259,7 @@ yield _gettext("Search");
             yield "              <th>
                 <a href=\"";
             // line 101
-            yield PhpMyAdmin\Url::getFromRoute("/server/databases", Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sort_by" => "SCHEMA_NAME", "sort_order" => ((((CoreExtension::getAttribute($this->env, $this->source,             // line 103
+            yield nexadb\Url::getFromRoute("/server/databases", Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sort_by" => "SCHEMA_NAME", "sort_order" => ((((CoreExtension::getAttribute($this->env, $this->source,             // line 103
 ($context["url_params"] ?? null), "sort_by", [], "any", false, false, false, 103) == "SCHEMA_NAME") && (CoreExtension::getAttribute($this->env, $this->source,             // line 104
 ($context["url_params"] ?? null), "sort_order", [], "any", false, false, false, 104) == "asc"))) ? ("desc") : ("asc"))]));
             // line 105
@@ -274,13 +274,13 @@ yield _gettext("Database");
                 if ((CoreExtension::getAttribute($this->env, $this->source, ($context["url_params"] ?? null), "sort_order", [], "any", false, false, false, 108) == "asc")) {
                     // line 109
                     yield "                      ";
-                    yield PhpMyAdmin\Html\Generator::getImage("s_asc", _gettext("Ascending"));
+                    yield nexadb\Html\Generator::getImage("s_asc", _gettext("Ascending"));
                     yield "
                     ";
                 } else {
                     // line 111
                     yield "                      ";
-                    yield PhpMyAdmin\Html\Generator::getImage("s_desc", _gettext("Descending"));
+                    yield nexadb\Html\Generator::getImage("s_desc", _gettext("Descending"));
                     yield "
                     ";
                 }
@@ -294,7 +294,7 @@ yield _gettext("Database");
               <th>
                 <a href=\"";
             // line 118
-            yield PhpMyAdmin\Url::getFromRoute("/server/databases", Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sort_by" => "DEFAULT_COLLATION_NAME", "sort_order" => ((((CoreExtension::getAttribute($this->env, $this->source,             // line 120
+            yield nexadb\Url::getFromRoute("/server/databases", Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sort_by" => "DEFAULT_COLLATION_NAME", "sort_order" => ((((CoreExtension::getAttribute($this->env, $this->source,             // line 120
 ($context["url_params"] ?? null), "sort_by", [], "any", false, false, false, 120) == "DEFAULT_COLLATION_NAME") && (CoreExtension::getAttribute($this->env, $this->source,             // line 121
 ($context["url_params"] ?? null), "sort_order", [], "any", false, false, false, 121) == "asc"))) ? ("desc") : ("asc"))]));
             // line 122
@@ -309,13 +309,13 @@ yield _gettext("Collation");
                 if ((CoreExtension::getAttribute($this->env, $this->source, ($context["url_params"] ?? null), "sort_order", [], "any", false, false, false, 125) == "asc")) {
                     // line 126
                     yield "                      ";
-                    yield PhpMyAdmin\Html\Generator::getImage("s_asc", _gettext("Ascending"));
+                    yield nexadb\Html\Generator::getImage("s_asc", _gettext("Ascending"));
                     yield "
                     ";
                 } else {
                     // line 128
                     yield "                      ";
-                    yield PhpMyAdmin\Html\Generator::getImage("s_desc", _gettext("Descending"));
+                    yield nexadb\Html\Generator::getImage("s_desc", _gettext("Descending"));
                     yield "
                     ";
                 }
@@ -340,7 +340,7 @@ yield _gettext("Collation");
                     yield ">
                     <a href=\"";
                     // line 137
-                    yield PhpMyAdmin\Url::getFromRoute("/server/databases", Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sort_by" =>                     // line 138
+                    yield nexadb\Url::getFromRoute("/server/databases", Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["sort_by" =>                     // line 138
 $context["name"], "sort_order" => ((((CoreExtension::getAttribute($this->env, $this->source,                     // line 139
 ($context["url_params"] ?? null), "sort_by", [], "any", false, false, false, 139) == $context["name"]) && (CoreExtension::getAttribute($this->env, $this->source,                     // line 140
 ($context["url_params"] ?? null), "sort_order", [], "any", false, false, false, 140) == "asc"))) ? ("desc") : ("asc"))]));
@@ -358,13 +358,13 @@ $context["name"], "sort_order" => ((((CoreExtension::getAttribute($this->env, $t
                         if ((CoreExtension::getAttribute($this->env, $this->source, ($context["url_params"] ?? null), "sort_order", [], "any", false, false, false, 144) == "asc")) {
                             // line 145
                             yield "                          ";
-                            yield PhpMyAdmin\Html\Generator::getImage("s_asc", _gettext("Ascending"));
+                            yield nexadb\Html\Generator::getImage("s_asc", _gettext("Ascending"));
                             yield "
                         ";
                         } else {
                             // line 147
                             yield "                          ";
-                            yield PhpMyAdmin\Html\Generator::getImage("s_desc", _gettext("Descending"));
+                            yield nexadb\Html\Generator::getImage("s_desc", _gettext("Descending"));
                             yield "
                         ";
                         }
@@ -485,7 +485,7 @@ yield _gettext("Action");
                         if ((CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "format", [], "any", false, false, false, 194) === "byte")) {
                             // line 195
                             yield "                      ";
-                            $context["value"] = PhpMyAdmin\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "raw", [], "any", false, false, false, 195), 3, 1);
+                            $context["value"] = nexadb\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "raw", [], "any", false, false, false, 195), 3, 1);
                             // line 196
                             yield "                      <td class=\"value\">
                         <data value=\"";
@@ -516,7 +516,7 @@ yield _gettext("Action");
                             yield "\">
                           ";
                             // line 205
-                            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Util::formatNumber(CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "raw", [], "any", false, false, false, 205), 0), "html", null, true);
+                            yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Util::formatNumber(CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "raw", [], "any", false, false, false, 205), 0), "html", null, true);
                             yield "
                         </data>
                       </td>
@@ -543,7 +543,7 @@ yield _gettext("Action");
                         yield "                    <td class=\"tool text-center\">
                       ";
                         // line 215
-                        yield PhpMyAdmin\Html\Generator::getIcon("s_success", _gettext("Replicated"));
+                        yield nexadb\Html\Generator::getIcon("s_success", _gettext("Replicated"));
                         yield "
                     </td>
                   ";
@@ -552,7 +552,7 @@ yield _gettext("Action");
                         yield "                    <td class=\"tool text-center\">
                       ";
                         // line 219
-                        yield PhpMyAdmin\Html\Generator::getIcon("s_cancel", _gettext("Not replicated"));
+                        yield nexadb\Html\Generator::getIcon("s_cancel", _gettext("Not replicated"));
                         yield "
                     </td>
                   ";
@@ -572,7 +572,7 @@ yield _gettext("Action");
                         yield "                    <td class=\"tool text-center\">
                       ";
                         // line 227
-                        yield PhpMyAdmin\Html\Generator::getIcon("s_success", _gettext("Replicated"));
+                        yield nexadb\Html\Generator::getIcon("s_success", _gettext("Replicated"));
                         yield "
                     </td>
                   ";
@@ -581,7 +581,7 @@ yield _gettext("Action");
                         yield "                    <td class=\"tool text-center\">
                       ";
                         // line 231
-                        yield PhpMyAdmin\Html\Generator::getIcon("s_cancel", _gettext("Not replicated"));
+                        yield nexadb\Html\Generator::getIcon("s_cancel", _gettext("Not replicated"));
                         yield "
                     </td>
                   ";
@@ -596,7 +596,7 @@ yield _gettext("Action");
                 // line 238
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["database"], "name", [], "any", false, false, false, 238), "html", null, true);
                 yield "\" href=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/server/privileges", ["db" => CoreExtension::getAttribute($this->env, $this->source,                 // line 239
+                yield nexadb\Url::getFromRoute("/server/privileges", ["db" => CoreExtension::getAttribute($this->env, $this->source,                 // line 239
 $context["database"], "name", [], "any", false, false, false, 239), "checkprivsdb" => CoreExtension::getAttribute($this->env, $this->source,                 // line 240
 $context["database"], "name", [], "any", false, false, false, 240)]);
                 // line 241
@@ -606,7 +606,7 @@ $context["database"], "name", [], "any", false, false, false, 240)]);
                 yield "\">
                     ";
                 // line 243
-                yield PhpMyAdmin\Html\Generator::getIcon("s_rights", _gettext("Check privileges"));
+                yield nexadb\Html\Generator::getIcon("s_rights", _gettext("Check privileges"));
                 yield "
                   </a>
                 </td>
@@ -648,7 +648,7 @@ yield _gettext("Total:");
                     if ((CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "format", [], "any", false, false, false, 261) === "byte")) {
                         // line 262
                         yield "                    ";
-                        $context["value"] = PhpMyAdmin\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "raw", [], "any", false, false, false, 262), 3, 1);
+                        $context["value"] = nexadb\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "raw", [], "any", false, false, false, 262), 3, 1);
                         // line 263
                         yield "                    <th class=\"value\">
                       <data value=\"";
@@ -679,7 +679,7 @@ yield _gettext("Total:");
                         yield "\">
                         ";
                         // line 272
-                        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Util::formatNumber(CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "raw", [], "any", false, false, false, 272), 0), "html", null, true);
+                        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Util::formatNumber(CoreExtension::getAttribute($this->env, $this->source, $context["statistic"], "raw", [], "any", false, false, false, 272), 0), "html", null, true);
                         yield "
                       </data>
                     </th>
@@ -730,14 +730,14 @@ yield _gettext("Total:");
           <div class=\"alert alert-info\" role=\"alert\">
             ";
                 // line 298
-                yield PhpMyAdmin\Html\Generator::getIcon("s_notice", _gettext("Note: Enabling the database statistics here might cause heavy traffic between the web server and the MySQL server."));
+                yield nexadb\Html\Generator::getIcon("s_notice", _gettext("Note: Enabling the database statistics here might cause heavy traffic between the web server and the MySQL server."));
                 yield "
           </div>
           <a class=\"card-link\" href=\"";
                 // line 300
-                yield PhpMyAdmin\Url::getFromRoute("/server/databases");
+                yield nexadb\Url::getFromRoute("/server/databases");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["statistics" => "1"], "", false);
+                yield nexadb\Url::getCommon(["statistics" => "1"], "", false);
                 yield "\" title=\"";
 yield _gettext("Enable statistics");
                 yield "\">
@@ -756,7 +756,7 @@ yield _gettext("Enable statistics");
             yield "    <div class=\"alert alert-primary my-3\" role=\"alert\">
       ";
             // line 308
-            yield PhpMyAdmin\Html\Generator::getIcon("s_notice", _gettext("No databases"));
+            yield nexadb\Html\Generator::getIcon("s_notice", _gettext("No databases"));
             yield "
     </div>
   ";
@@ -826,6 +826,6 @@ yield _gettext("Drop");
 
     public function getSourceContext()
     {
-        return new Source("", "server/databases/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\databases\\index.twig");
+        return new Source("", "server/databases/index.twig", "C:\\xampp\\nexadb\\templates\\server\\databases\\index.twig");
     }
 }

@@ -5,8 +5,8 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\Setup;
+namespace nexadb\Config\Forms\Setup;
 
-class ExportForm extends \PhpMyAdmin\Config\Forms\User\ExportForm
+class ExportForm extends \nexadb\Config\Forms\User\ExportForm
 {
 }

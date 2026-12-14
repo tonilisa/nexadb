@@ -45,7 +45,7 @@ class __TwigTemplate_92309a48532dafa98ef53af2ef1a150e9bea689ff818ec2b7575f90239e
         <form class=\"ajax fast_filter\">
             ";
             // line 4
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["url_params"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["url_params"] ?? null));
             yield "
             <div class=\"input-group\">
               <input
@@ -105,6 +105,6 @@ yield _gettext("Clear fast filter");
 
     public function getSourceContext()
     {
-        return new Source("", "navigation/tree/fast_filter.twig", "C:\\xampp\\phpMyAdmin\\templates\\navigation\\tree\\fast_filter.twig");
+        return new Source("", "navigation/tree/fast_filter.twig", "C:\\xampp\\nexadb\\templates\\navigation\\tree\\fast_filter.twig");
     }
 }

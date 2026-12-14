@@ -47,7 +47,7 @@
             
   <section id="faq-frequently-asked-questions">
 <span id="faq"></span><h1>FAQ - Frequently Asked Questions<a class="headerlink" href="#faq-frequently-asked-questions" title="Permalink to this heading">¶</a></h1>
-<p>Please have a look at our <a class="reference external" href="https://www.phpmyadmin.net/docs/">Link section</a> on the official
+<p>Please have a look at our <a class="reference external" href="https://www.nexadb.net/docs/">Link section</a> on the official
 nexadb homepage for in-depth coverage of nexadb’s features and
 or interface.</p>
 <section id="server">
@@ -165,7 +165,7 @@ PHP. Please note that <code class="docutils literal notranslate"><span class="pr
 big or your hosting provider is unwilling to change the settings:</p>
 <ul>
 <li><p>Look at the <span class="target" id="index-2"></span><a class="reference internal" href="config.html#cfg_UploadDir"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['UploadDir']</span></code></a> feature. This allows one to upload a file to the server
-via scp, FTP, or your favorite file transfer method. PhpMyAdmin is
+via scp, FTP, or your favorite file transfer method. nexadb is
 then able to import the files from the temporary directory. More
 information is available in the <a class="reference internal" href="config.html#config"><span class="std std-ref">Configuration</span></a>  of this document.</p></li>
 <li><p>Using a utility (such as <a class="reference external" href="https://www.ozerov.de/bigdump/">BigDump</a>) to split the files before
@@ -183,7 +183,7 @@ MySQL:</p>
 <section id="which-database-versions-does-nexadb-support">
 <span id="faq1-17"></span><h3>1.17 Which Database versions does nexadb support?<a class="headerlink" href="#which-database-versions-does-nexadb-support" title="Permalink to this heading">¶</a></h3>
 <p>For <a class="reference external" href="https://www.mysql.com/">MySQL</a>, versions 5.5 and newer are supported.
-For older MySQL versions, our <a class="reference external" href="https://www.phpmyadmin.net/downloads/">Downloads</a> page offers older phpmyadmin versions
+For older MySQL versions, our <a class="reference external" href="https://www.nexadb.net/downloads/">Downloads</a> page offers older nexadb versions
 (which may have become unsupported).</p>
 <p>For <a class="reference external" href="https://mariadb.org/">MariaDB</a>, versions 5.5 and newer are supported.</p>
 </section>
@@ -385,12 +385,12 @@ and click the <code class="docutils literal notranslate"><span class="pre">Set</
 <section id="can-i-directly-access-a-database-or-table-pages">
 <span id="faq1-34"></span><h3>1.34 Can I directly access a database or table pages?<a class="headerlink" href="#can-i-directly-access-a-database-or-table-pages" title="Permalink to this heading">¶</a></h3>
 <p>Yes. Out of the box, you can use a <a class="reference internal" href="glossary.html#term-URL"><span class="xref std std-term">URL</span></a> like
-<code class="docutils literal notranslate"><span class="pre">http://server/phpmyadmin/index.php?server=X&amp;db=database&amp;table=table&amp;target=script</span></code>.
+<code class="docutils literal notranslate"><span class="pre">http://server/nexadb/index.php?server=X&amp;db=database&amp;table=table&amp;target=script</span></code>.
 For <code class="docutils literal notranslate"><span class="pre">server</span></code> you can use the server number
 which refers to the numeric host index (from <code class="docutils literal notranslate"><span class="pre">$i</span></code>) in
 <code class="file docutils literal notranslate"><span class="pre">config.inc.php</span></code>. The table and script parts are optional.</p>
 <p>If you want a URL like
-<code class="docutils literal notranslate"><span class="pre">http://server/phpmyadmin/database[/table][/script]</span></code>, you need to do some additional configuration. The following
+<code class="docutils literal notranslate"><span class="pre">http://server/nexadb/database[/table][/script]</span></code>, you need to do some additional configuration. The following
 lines apply only for the <a class="reference external" href="https://httpd.apache.org">Apache</a> web server.
 First, make sure that you have enabled some features within the Apache global
 configuration. You need <code class="docutils literal notranslate"><span class="pre">Options</span> <span class="pre">SymLinksIfOwnerMatch</span></code> and <code class="docutils literal notranslate"><span class="pre">AllowOverride</span>
@@ -509,11 +509,11 @@ the set-cookie headers. Example from the Apache 2.2 documentation:</p>
 <span class="nb">ProxyPassReverseCookiePath</span><span class="w"> </span>/<span class="w"> </span><span class="sx">/mirror/foo/</span>
 </pre></div>
 </div>
-<p>Note: if the backend url looks like <code class="docutils literal notranslate"><span class="pre">http://server/~user/phpmyadmin</span></code>, the
+<p>Note: if the backend url looks like <code class="docutils literal notranslate"><span class="pre">http://server/~user/nexadb</span></code>, the
 tilde (~) must be url encoded as %7E in the ProxyPassReverse* lines.
 This is not specific to nexadb, it’s just the behavior of Apache.</p>
-<div class="highlight-apache notranslate"><div class="highlight"><pre><span></span><span class="nb">ProxyPass</span><span class="w"> </span><span class="sx">/mirror/foo/</span><span class="w"> </span>http://backend.example.com/~user/phpmyadmin
-<span class="nb">ProxyPassReverse</span><span class="w"> </span><span class="sx">/mirror/foo/</span><span class="w"> </span>http://backend.example.com/%7Euser/phpmyadmin
+<div class="highlight-apache notranslate"><div class="highlight"><pre><span></span><span class="nb">ProxyPass</span><span class="w"> </span><span class="sx">/mirror/foo/</span><span class="w"> </span>http://backend.example.com/~user/nexadb
+<span class="nb">ProxyPassReverse</span><span class="w"> </span><span class="sx">/mirror/foo/</span><span class="w"> </span>http://backend.example.com/%7Euser/nexadb
 <span class="nb">ProxyPassReverseCookiePath</span><span class="w"> </span>/%7Euser/nexadb<span class="w"> </span><span class="sx">/mirror/foo</span>
 </pre></div>
 </div>
@@ -596,7 +596,7 @@ can be set to use the older authentication with a command such as</p>
 </div>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
-<p>&lt;<a class="reference external" href="https://github.com/phpmyadmin/phpmyadmin/issues/14220">https://github.com/phpmyadmin/phpmyadmin/issues/14220</a>&gt;, &lt;<a class="reference external" href="https://stackoverflow.com/questions/49948350/phpmyadmin-on-mysql-8-0">https://stackoverflow.com/questions/49948350/phpmyadmin-on-mysql-8-0</a>&gt;, &lt;<a class="reference external" href="https://bugs.php.net/bug.php?id=76243">https://bugs.php.net/bug.php?id=76243</a>&gt;</p>
+<p>&lt;<a class="reference external" href="https://github.com/nexadb/nexadb/issues/14220">https://github.com/nexadb/nexadb/issues/14220</a>&gt;, &lt;<a class="reference external" href="https://stackoverflow.com/questions/49948350/nexadb-on-mysql-8-0">https://stackoverflow.com/questions/49948350/nexadb-on-mysql-8-0</a>&gt;, &lt;<a class="reference external" href="https://bugs.php.net/bug.php?id=76243">https://bugs.php.net/bug.php?id=76243</a>&gt;</p>
 </div>
 </section>
 <section id="missing-http-host-variable-when-using-nginx-with-http-3">
@@ -816,7 +816,7 @@ the parent form-container with the target to tbl_row_delete.php and
 just put your own input-elements inside. If you use a custom submit
 input field, the form will submit itself to the displaying page again,
 where you can validate the $HTTP_POST_VARS in a transformation. For
-a tutorial on how to effectively use transformations, see our <a class="reference external" href="https://www.phpmyadmin.net/docs/">Link
+a tutorial on how to effectively use transformations, see our <a class="reference external" href="https://www.nexadb.net/docs/">Link
 section</a> on the
 official nexadb-homepage.</p>
 </section>
@@ -828,7 +828,7 @@ differences in how <a class="reference internal" href="glossary.html#term-SQL"><
 quote-character (”) is interpreted as an identifier quote character and not as
 a string quote character, which makes many internal nexadb operations into
 invalid <a class="reference internal" href="glossary.html#term-SQL"><span class="xref std std-term">SQL</span></a> statements. There is no
-workaround to this behaviour.  News to this item will be posted in <a class="reference external" href="https://github.com/phpmyadmin/phpmyadmin/issues/7383">issue
+workaround to this behaviour.  News to this item will be posted in <a class="reference external" href="https://github.com/nexadb/nexadb/issues/7383">issue
 #7383</a>.</p>
 </section>
 <section id="homonyms-and-no-primary-key-when-the-results-of-a-select-display-more-that-one-column-with-the-same-value-for-example-select-lastname-from-employees-where-firstname-like-a-and-two-smith-values-are-displayed-if-i-click-edit-i-cannot-be-sure-that-i-am-editing-the-intended-row">
@@ -901,7 +901,7 @@ charset. This is a limitation of how PHP and the MySQL server interact; there
 is no way for PHP to set the charset before authenticating.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
-<p><a class="reference external" href="https://github.com/phpmyadmin/phpmyadmin/issues/12232">phpmyadmin issue 12232</a>,
+<p><a class="reference external" href="https://github.com/nexadb/nexadb/issues/12232">nexadb issue 12232</a>,
 <a class="reference external" href="https://www.php.net/manual/en/mysqli.real-connect.php#refsect1-mysqli.real-connect-notes">MySQL documentation note</a></p>
 </div>
 </section>
@@ -998,14 +998,14 @@ and <code class="docutils literal notranslate"><span class="pre">server</span></
 either the numeric host index (from <code class="docutils literal notranslate"><span class="pre">$i</span></code> of the configuration file)
 or one of the host names present in the configuration file.</p>
 <p>For example, to jump directly to a particular database, a URL can be constructed as
-<code class="docutils literal notranslate"><span class="pre">https://example.com/phpmyadmin/?db=sakila</span></code>.</p>
+<code class="docutils literal notranslate"><span class="pre">https://example.com/nexadb/?db=sakila</span></code>.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <p><a class="reference internal" href="#faq1-34"><span class="std std-ref">1.34 Can I directly access a database or table pages?</span></a></p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">Changed in version 4.9.0: </span>Support for using the <code class="docutils literal notranslate"><span class="pre">pma_username</span></code> and <code class="docutils literal notranslate"><span class="pre">pma_password</span></code> parameters was removed
-in phpmyadmin 4.9.0 (see <a class="reference external" href="https://www.phpmyadmin.net/security/PMASA-2019-4/">PMASA-2019-4</a>).</p>
+in nexadb 4.9.0 (see <a class="reference external" href="https://www.nexadb.net/security/PMASA-2019-4/">PMASA-2019-4</a>).</p>
 </div>
 </section>
 </section>
@@ -1722,22 +1722,22 @@ original value.</p>
 <span id="faqproject"></span><h2>nexadb project<a class="headerlink" href="#nexadb-project" title="Permalink to this heading">¶</a></h2>
 <section id="i-have-found-a-bug-how-do-i-inform-developers">
 <span id="faq7-1"></span><h3>7.1 I have found a bug. How do I inform developers?<a class="headerlink" href="#i-have-found-a-bug-how-do-i-inform-developers" title="Permalink to this heading">¶</a></h3>
-<p>Our issues tracker is located at &lt;<a class="reference external" href="https://github.com/phpmyadmin/phpmyadmin/issues">https://github.com/phpmyadmin/phpmyadmin/issues</a>&gt;.
-For security issues, please refer to the instructions at &lt;<a class="reference external" href="https://www.phpmyadmin.net/security">https://www.phpmyadmin.net/security</a>&gt; to email
+<p>Our issues tracker is located at &lt;<a class="reference external" href="https://github.com/nexadb/nexadb/issues">https://github.com/nexadb/nexadb/issues</a>&gt;.
+For security issues, please refer to the instructions at &lt;<a class="reference external" href="https://www.nexadb.net/security">https://www.nexadb.net/security</a>&gt; to email
 the developers directly.</p>
 </section>
 <section id="i-want-to-translate-the-messages-to-a-new-language-or-upgrade-an-existing-language-where-do-i-start">
 <span id="faq7-2"></span><h3>7.2 I want to translate the messages to a new language or upgrade an existing language, where do I start?<a class="headerlink" href="#i-want-to-translate-the-messages-to-a-new-language-or-upgrade-an-existing-language-where-do-i-start" title="Permalink to this heading">¶</a></h3>
 <p>Translations are very welcome and all you need to have are the
-language skills. The easiest way is to use our <a class="reference external" href="https://hosted.weblate.org/projects/phpmyadmin/">online translation
+language skills. The easiest way is to use our <a class="reference external" href="https://hosted.weblate.org/projects/nexadb/">online translation
 service</a>. You can check
-out all the possibilities to translate in the <a class="reference external" href="https://www.phpmyadmin.net/translate/">translate section on
+out all the possibilities to translate in the <a class="reference external" href="https://www.nexadb.net/translate/">translate section on
 our website</a>.</p>
 </section>
 <section id="i-would-like-to-help-out-with-the-development-of-nexadb-how-should-i-proceed">
 <span id="faq7-3"></span><h3>7.3 I would like to help out with the development of nexadb. How should I proceed?<a class="headerlink" href="#i-would-like-to-help-out-with-the-development-of-nexadb-how-should-i-proceed" title="Permalink to this heading">¶</a></h3>
 <p>We welcome every contribution to the development of nexadb. You
-can check out all the possibilities to contribute in the <a class="reference external" href="https://www.phpmyadmin.net/contribute/">contribute
+can check out all the possibilities to contribute in the <a class="reference external" href="https://www.nexadb.net/contribute/">contribute
 section on our website</a>.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
@@ -1749,7 +1749,7 @@ section on our website</a>.</p>
 <span id="faqsecurity"></span><h2>Security<a class="headerlink" href="#security" title="Permalink to this heading">¶</a></h2>
 <section id="where-can-i-get-information-about-the-security-alerts-issued-for-nexadb">
 <span id="faq8-1"></span><h3>8.1 Where can I get information about the security alerts issued for nexadb?<a class="headerlink" href="#where-can-i-get-information-about-the-security-alerts-issued-for-nexadb" title="Permalink to this heading">¶</a></h3>
-<p>Please refer to &lt;<a class="reference external" href="https://www.phpmyadmin.net/security/">https://www.phpmyadmin.net/security/</a>&gt;.</p>
+<p>Please refer to &lt;<a class="reference external" href="https://www.nexadb.net/security/">https://www.nexadb.net/security/</a>&gt;.</p>
 </section>
 <section id="how-can-i-protect-nexadb-against-brute-force-attacks">
 <span id="faq8-2"></span><h3>8.2 How can I protect nexadb against brute force attacks?<a class="headerlink" href="#how-can-i-protect-nexadb-against-brute-force-attacks" title="Permalink to this heading">¶</a></h3>

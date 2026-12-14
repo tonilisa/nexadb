@@ -2,25 +2,25 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Features\DisplayFeature;
-use PhpMyAdmin\ConfigStorage\Features\RelationFeature;
-use PhpMyAdmin\ConfigStorage\Features\UiPreferencesFeature;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Html\MySQLDocumentation;
-use PhpMyAdmin\Plugins\Export\ExportSql;
-use PhpMyAdmin\Query\Compatibility;
-use PhpMyAdmin\Query\Generator as QueryGenerator;
-use PhpMyAdmin\SqlParser\Components\Expression;
-use PhpMyAdmin\SqlParser\Components\OptionsArray;
-use PhpMyAdmin\SqlParser\Context;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\AlterStatement;
-use PhpMyAdmin\SqlParser\Statements\CreateStatement;
-use PhpMyAdmin\SqlParser\Statements\DropStatement;
-use PhpMyAdmin\SqlParser\Utils\Table as TableUtils;
+use nexadb\ConfigStorage\Features\DisplayFeature;
+use nexadb\ConfigStorage\Features\RelationFeature;
+use nexadb\ConfigStorage\Features\UiPreferencesFeature;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Html\Generator;
+use nexadb\Html\MySQLDocumentation;
+use nexadb\Plugins\Export\ExportSql;
+use nexadb\Query\Compatibility;
+use nexadb\Query\Generator as QueryGenerator;
+use nexadb\SqlParser\Components\Expression;
+use nexadb\SqlParser\Components\OptionsArray;
+use nexadb\SqlParser\Context;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\AlterStatement;
+use nexadb\SqlParser\Statements\CreateStatement;
+use nexadb\SqlParser\Statements\DropStatement;
+use nexadb\SqlParser\Utils\Table as TableUtils;
 use Stringable;
 
 use function __;
@@ -1157,7 +1157,7 @@ class Table implements Stringable
                 $sqlStructure = $statement->build() . ';';
 
                 // This is to avoid some issues when renaming databases with views
-                // See: https://github.com/phpmyadmin/phpmyadmin/issues/16422
+                // See: https://github.com/nexadb/nexadb/issues/16422
                 if ($move) {
                     $dbi->selectDb($targetDb);
                 }

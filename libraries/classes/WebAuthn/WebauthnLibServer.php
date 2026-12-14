@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\WebAuthn;
+namespace nexadb\WebAuthn;
 
-use PhpMyAdmin\TwoFactor;
+use nexadb\TwoFactor;
 use Psr\Http\Message\ServerRequestInterface;
 use Webauthn\AuthenticatorSelectionCriteria;
 use Webauthn\PublicKeyCredentialCreationOptions;

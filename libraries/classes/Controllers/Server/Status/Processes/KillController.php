@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server\Status\Processes;
+namespace nexadb\Controllers\Server\Status\Processes;
 
-use PhpMyAdmin\Controllers\Server\Status\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Status\Data;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\Server\Status\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\Http\ServerRequest;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Status\Data;
+use nexadb\Template;
 
 use function __;
 

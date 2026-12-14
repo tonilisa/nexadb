@@ -1,15 +1,15 @@
 <?php
 /**
- * Contains PhpMyAdmin\Plugins\Schema\Pdf\TableStatsPdf class
+ * Contains nexadb\Plugins\Schema\Pdf\TableStatsPdf class
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Schema\Pdf;
+namespace nexadb\Plugins\Schema\Pdf;
 
-use PhpMyAdmin\Pdf as PdfLib;
-use PhpMyAdmin\Plugins\Schema\ExportRelationSchema;
-use PhpMyAdmin\Plugins\Schema\TableStats;
+use nexadb\Pdf as PdfLib;
+use nexadb\Plugins\Schema\ExportRelationSchema;
+use nexadb\Plugins\Schema\TableStats;
 
 use function __;
 use function count;
@@ -38,7 +38,7 @@ class TableStatsPdf extends TableStats
     /**
      * @see PMA_Schema_PDF
      * @see TableStatsPdf::setWidthTable
-     * @see PhpMyAdmin\Plugins\Schema\Pdf\TableStatsPdf::setHeightTable
+     * @see nexadb\Plugins\Schema\Pdf\TableStatsPdf::setHeightTable
      *
      * @param Pdf    $diagram        The PDF diagram
      * @param string $db             The database name

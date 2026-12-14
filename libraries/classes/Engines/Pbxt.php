@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Engines;
+namespace nexadb\Engines;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\StorageEngine;
-use PhpMyAdmin\Util;
+use nexadb\Core;
+use nexadb\StorageEngine;
+use nexadb\Util;
 
 use function __;
 use function is_string;

@@ -5,21 +5,21 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Html;
+namespace nexadb\Html;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Profiling;
-use PhpMyAdmin\Providers\ServerVariables\ServerVariablesProvider;
-use PhpMyAdmin\Query\Compatibility;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\SqlParser\Lexer;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Utils\Error as ParserError;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Core;
+use nexadb\Message;
+use nexadb\Profiling;
+use nexadb\Providers\ServerVariables\ServerVariablesProvider;
+use nexadb\Query\Compatibility;
+use nexadb\ResponseRenderer;
+use nexadb\Sanitize;
+use nexadb\SqlParser\Lexer;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Utils\Error as ParserError;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 use Throwable;
 use Twig\Error\LoaderError;
 use Twig\Error\RuntimeError;

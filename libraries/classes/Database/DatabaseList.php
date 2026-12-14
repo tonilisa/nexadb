@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Database;
+namespace nexadb\Database;
 
-use PhpMyAdmin\ListDatabase;
+use nexadb\ListDatabase;
 
 class DatabaseList
 {

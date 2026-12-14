@@ -5,17 +5,17 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\Template;
+use nexadb\Config;
+use nexadb\Sanitize;
+use nexadb\Template;
 
 use function array_shift;
 use function implode;
 
 /**
- * PhpMyAdmin\Config\FormDisplayTemplate class
+ * nexadb\Config\FormDisplayTemplate class
  */
 class FormDisplayTemplate
 {

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Setup;
+namespace nexadb\Controllers\Setup;
 
-use PhpMyAdmin\Setup\ConfigGenerator;
+use nexadb\Setup\ConfigGenerator;
 
 use function is_string;
 

@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-use PhpMyAdmin\Config\Forms\Setup\ConfigForm;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Setup\ConfigGenerator;
-use PhpMyAdmin\Url;
+use nexadb\Config\Forms\Setup\ConfigForm;
+use nexadb\Core;
+use nexadb\ResponseRenderer;
+use nexadb\Setup\ConfigGenerator;
+use nexadb\Url;
 
 if (! defined('ROOT_PATH')) {
     // phpcs:disable PSR1.Files.SideEffects

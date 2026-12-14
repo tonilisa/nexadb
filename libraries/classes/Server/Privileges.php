@@ -5,23 +5,23 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Server;
+namespace nexadb\Server;
 
 use mysqli_stmt;
-use PhpMyAdmin\ConfigStorage\Features\ConfigurableMenusFeature;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\ConfigStorage\RelationCleanup;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Dbal\MysqliResult;
-use PhpMyAdmin\Dbal\ResultInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Html\MySQLDocumentation;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Query\Compatibility;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Features\ConfigurableMenusFeature;
+use nexadb\ConfigStorage\Relation;
+use nexadb\ConfigStorage\RelationCleanup;
+use nexadb\DatabaseInterface;
+use nexadb\Dbal\MysqliResult;
+use nexadb\Dbal\ResultInterface;
+use nexadb\Html\Generator;
+use nexadb\Html\MySQLDocumentation;
+use nexadb\Message;
+use nexadb\Query\Compatibility;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function array_filter;
@@ -2253,7 +2253,7 @@ class Privileges
         if (! $this->dbi->tryQuery($sqlQuery0)) {
             // This might fail when the executing user does not have
             // ALL PRIVILEGES themselves.
-            // See https://github.com/phpmyadmin/phpmyadmin/issues/9673
+            // See https://github.com/nexadb/nexadb/issues/9673
             $sqlQuery0 = '';
         }
 
@@ -2440,7 +2440,7 @@ class Privileges
             $queries = [];
         }
 
-        // this happens, was seen in https://reports.phpmyadmin.net/reports/view/17146
+        // this happens, was seen in https://reports.nexadb.net/reports/view/17146
         if (! is_array($selectedUsr)) {
             return [];
         }
@@ -3466,7 +3466,7 @@ class Privileges
         $createUserStmt = sprintf('CREATE USER \'%s\'@\'%s\'', $slashedUsername, $slashedHostname);
         $isMariaDBPwdPluginActive = $this->checkIfMariaDBPwdCheckPluginActive();
 
-        // See https://github.com/phpmyadmin/phpmyadmin/pull/11560#issuecomment-147158219
+        // See https://github.com/nexadb/nexadb/pull/11560#issuecomment-147158219
         // for details regarding details of syntax usage for various versions
 
         // 'IDENTIFIED WITH auth_plugin'

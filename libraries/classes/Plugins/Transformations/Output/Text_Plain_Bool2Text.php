@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Output;
+namespace nexadb\Plugins\Transformations\Output;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\Bool2TextTransformationsPlugin;
+use nexadb\Plugins\Transformations\Abs\Bool2TextTransformationsPlugin;
 
 /**
  * Handles the Boolean to Text transformation for text plain.

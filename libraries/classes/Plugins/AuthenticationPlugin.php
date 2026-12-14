@@ -5,19 +5,19 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins;
+namespace nexadb\Plugins;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\IpAllowDeny;
-use PhpMyAdmin\Logging;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Session;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\TwoFactor;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Config;
+use nexadb\Core;
+use nexadb\IpAllowDeny;
+use nexadb\Logging;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Session;
+use nexadb\Template;
+use nexadb\TwoFactor;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function array_keys;

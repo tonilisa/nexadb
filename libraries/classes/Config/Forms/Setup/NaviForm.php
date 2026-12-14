@@ -5,8 +5,8 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\Setup;
+namespace nexadb\Config\Forms\Setup;
 
-class NaviForm extends \PhpMyAdmin\Config\Forms\User\NaviForm
+class NaviForm extends \nexadb\Config\Forms\User\NaviForm
 {
 }

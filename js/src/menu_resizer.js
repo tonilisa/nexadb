@@ -16,7 +16,7 @@
  * To restore the menu to a state like before it was initialized:
  * $('#myMenu').menuResizer('destroy');
  *
- * @package PhpMyAdmin
+ * @package nexadb
  */
 (function ($) {
     function MenuResizer ($container, widthCalculator) {

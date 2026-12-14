@@ -2,22 +2,22 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\CreateAddField;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\DbTableExists;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Table\ColumnsDefinition;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Config;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Core;
+use nexadb\CreateAddField;
+use nexadb\DatabaseInterface;
+use nexadb\DbTableExists;
+use nexadb\Html\Generator;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Table\ColumnsDefinition;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function intval;

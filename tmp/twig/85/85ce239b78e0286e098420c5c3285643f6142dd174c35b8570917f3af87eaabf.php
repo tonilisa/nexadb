@@ -42,7 +42,7 @@ class __TwigTemplate_6a0bba78153c1e85a816b2c15718fd1f4108e6d96c301b3c6c4d355db62
 yield _gettext("Partitions");
         // line 5
         yield "            ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::show("partitioning");
+        yield nexadb\Html\MySQLDocumentation::show("partitioning");
         yield "
         </legend>
         ";
@@ -181,7 +181,7 @@ yield _gettext("Action");
                         <td class=\"value\">
                             ";
                 // line 59
-                $context["data_length"] = PhpMyAdmin\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source,                 // line 60
+                $context["data_length"] = nexadb\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source,                 // line 60
 $context["partition"], "getDataLength", [], "method", false, false, false, 60), 3, 1);
                 // line 64
                 yield "                            <span>";
@@ -195,7 +195,7 @@ $context["partition"], "getDataLength", [], "method", false, false, false, 60), 
                         <td class=\"value\">
                             ";
                 // line 68
-                $context["index_length"] = PhpMyAdmin\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source,                 // line 69
+                $context["index_length"] = nexadb\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source,                 // line 69
 $context["partition"], "getIndexLength", [], "method", false, false, false, 69), 3, 1);
                 // line 73
                 yield "                            <span>";
@@ -214,9 +214,9 @@ $context["partition"], "getIndexLength", [], "method", false, false, false, 69),
                         <td>
                           <a id=\"partition_action_ANALYZE\" class=\"ajax\" href=\"";
                 // line 79
-                yield PhpMyAdmin\Url::getFromRoute("/table/partition/analyze");
+                yield nexadb\Url::getFromRoute("/table/partition/analyze");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" =>                 // line 80
+                yield nexadb\Url::getCommon(["db" =>                 // line 80
 ($context["db"] ?? null), "table" =>                 // line 81
 ($context["table"] ?? null), "partition_name" => CoreExtension::getAttribute($this->env, $this->source,                 // line 82
 $context["partition"], "getName", [], "method", false, false, false, 82)], "", false);
@@ -224,7 +224,7 @@ $context["partition"], "getName", [], "method", false, false, false, 82)], "", f
                 yield "\">
                             ";
                 // line 84
-                yield PhpMyAdmin\Html\Generator::getIcon("b_search", _gettext("Analyze"));
+                yield nexadb\Html\Generator::getIcon("b_search", _gettext("Analyze"));
                 yield "
                           </a>
                         </td>
@@ -232,9 +232,9 @@ $context["partition"], "getName", [], "method", false, false, false, 82)], "", f
                         <td>
                           <a id=\"partition_action_CHECK\" class=\"ajax\" href=\"";
                 // line 89
-                yield PhpMyAdmin\Url::getFromRoute("/table/partition/check");
+                yield nexadb\Url::getFromRoute("/table/partition/check");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" =>                 // line 90
+                yield nexadb\Url::getCommon(["db" =>                 // line 90
 ($context["db"] ?? null), "table" =>                 // line 91
 ($context["table"] ?? null), "partition_name" => CoreExtension::getAttribute($this->env, $this->source,                 // line 92
 $context["partition"], "getName", [], "method", false, false, false, 92)], "", false);
@@ -242,7 +242,7 @@ $context["partition"], "getName", [], "method", false, false, false, 92)], "", f
                 yield "\">
                             ";
                 // line 94
-                yield PhpMyAdmin\Html\Generator::getIcon("eye", _gettext("Check"));
+                yield nexadb\Html\Generator::getIcon("eye", _gettext("Check"));
                 yield "
                           </a>
                         </td>
@@ -250,9 +250,9 @@ $context["partition"], "getName", [], "method", false, false, false, 92)], "", f
                         <td>
                           <a id=\"partition_action_OPTIMIZE\" class=\"ajax\" href=\"";
                 // line 99
-                yield PhpMyAdmin\Url::getFromRoute("/table/partition/optimize");
+                yield nexadb\Url::getFromRoute("/table/partition/optimize");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" =>                 // line 100
+                yield nexadb\Url::getCommon(["db" =>                 // line 100
 ($context["db"] ?? null), "table" =>                 // line 101
 ($context["table"] ?? null), "partition_name" => CoreExtension::getAttribute($this->env, $this->source,                 // line 102
 $context["partition"], "getName", [], "method", false, false, false, 102)], "", false);
@@ -260,7 +260,7 @@ $context["partition"], "getName", [], "method", false, false, false, 102)], "", 
                 yield "\">
                             ";
                 // line 104
-                yield PhpMyAdmin\Html\Generator::getIcon("normalize", _gettext("Optimize"));
+                yield nexadb\Html\Generator::getIcon("normalize", _gettext("Optimize"));
                 yield "
                           </a>
                         </td>
@@ -268,9 +268,9 @@ $context["partition"], "getName", [], "method", false, false, false, 102)], "", 
                         <td>
                           <a id=\"partition_action_REBUILD\" class=\"ajax\" href=\"";
                 // line 109
-                yield PhpMyAdmin\Url::getFromRoute("/table/partition/rebuild");
+                yield nexadb\Url::getFromRoute("/table/partition/rebuild");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" =>                 // line 110
+                yield nexadb\Url::getCommon(["db" =>                 // line 110
 ($context["db"] ?? null), "table" =>                 // line 111
 ($context["table"] ?? null), "partition_name" => CoreExtension::getAttribute($this->env, $this->source,                 // line 112
 $context["partition"], "getName", [], "method", false, false, false, 112)], "", false);
@@ -278,7 +278,7 @@ $context["partition"], "getName", [], "method", false, false, false, 112)], "", 
                 yield "\">
                             ";
                 // line 114
-                yield PhpMyAdmin\Html\Generator::getIcon("s_tbl", _gettext("Rebuild"));
+                yield nexadb\Html\Generator::getIcon("s_tbl", _gettext("Rebuild"));
                 yield "
                           </a>
                         </td>
@@ -286,9 +286,9 @@ $context["partition"], "getName", [], "method", false, false, false, 112)], "", 
                         <td>
                           <a id=\"partition_action_REPAIR\" class=\"ajax\" href=\"";
                 // line 119
-                yield PhpMyAdmin\Url::getFromRoute("/table/partition/repair");
+                yield nexadb\Url::getFromRoute("/table/partition/repair");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" =>                 // line 120
+                yield nexadb\Url::getCommon(["db" =>                 // line 120
 ($context["db"] ?? null), "table" =>                 // line 121
 ($context["table"] ?? null), "partition_name" => CoreExtension::getAttribute($this->env, $this->source,                 // line 122
 $context["partition"], "getName", [], "method", false, false, false, 122)], "", false);
@@ -296,7 +296,7 @@ $context["partition"], "getName", [], "method", false, false, false, 122)], "", 
                 yield "\">
                             ";
                 // line 124
-                yield PhpMyAdmin\Html\Generator::getIcon("b_tblops", _gettext("Repair"));
+                yield nexadb\Html\Generator::getIcon("b_tblops", _gettext("Repair"));
                 yield "
                           </a>
                         </td>
@@ -304,9 +304,9 @@ $context["partition"], "getName", [], "method", false, false, false, 122)], "", 
                         <td>
                           <a id=\"partition_action_TRUNCATE\" class=\"ajax\" href=\"";
                 // line 129
-                yield PhpMyAdmin\Url::getFromRoute("/table/partition/truncate");
+                yield nexadb\Url::getFromRoute("/table/partition/truncate");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(["db" =>                 // line 130
+                yield nexadb\Url::getCommon(["db" =>                 // line 130
 ($context["db"] ?? null), "table" =>                 // line 131
 ($context["table"] ?? null), "partition_name" => CoreExtension::getAttribute($this->env, $this->source,                 // line 132
 $context["partition"], "getName", [], "method", false, false, false, 132)], "", false);
@@ -314,7 +314,7 @@ $context["partition"], "getName", [], "method", false, false, false, 132)], "", 
                 yield "\">
                             ";
                 // line 134
-                yield PhpMyAdmin\Html\Generator::getIcon("b_empty", _gettext("Truncate"));
+                yield nexadb\Html\Generator::getIcon("b_empty", _gettext("Truncate"));
                 yield "
                           </a>
                         </td>
@@ -326,9 +326,9 @@ $context["partition"], "getName", [], "method", false, false, false, 132)], "", 
                     yield "                          <td>
                             <a id=\"partition_action_DROP\" class=\"ajax\" href=\"";
                     // line 140
-                    yield PhpMyAdmin\Url::getFromRoute("/table/partition/drop");
+                    yield nexadb\Url::getFromRoute("/table/partition/drop");
                     yield "\" data-post=\"";
-                    yield PhpMyAdmin\Url::getCommon(["db" =>                     // line 141
+                    yield nexadb\Url::getCommon(["db" =>                     // line 141
 ($context["db"] ?? null), "table" =>                     // line 142
 ($context["table"] ?? null), "partition_name" => CoreExtension::getAttribute($this->env, $this->source,                     // line 143
 $context["partition"], "getName", [], "method", false, false, false, 143)], "", false);
@@ -336,7 +336,7 @@ $context["partition"], "getName", [], "method", false, false, false, 143)], "", 
                     yield "\">
                               ";
                     // line 145
-                    yield PhpMyAdmin\Html\Generator::getIcon("b_drop", _gettext("Drop"));
+                    yield nexadb\Html\Generator::getIcon("b_drop", _gettext("Drop"));
                     yield "
                             </a>
                           </td>
@@ -377,7 +377,7 @@ $context["partition"], "getName", [], "method", false, false, false, 143)], "", 
                                     <td class=\"value\">
                                         ";
                         // line 161
-                        $context["data_length"] = PhpMyAdmin\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source,                         // line 162
+                        $context["data_length"] = nexadb\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source,                         // line 162
 $context["sub_partition"], "getDataLength", [], "method", false, false, false, 162), 3, 1);
                         // line 166
                         yield "                                        <span>";
@@ -391,7 +391,7 @@ $context["sub_partition"], "getDataLength", [], "method", false, false, false, 1
                                     <td class=\"value\">
                                         ";
                         // line 170
-                        $context["index_length"] = PhpMyAdmin\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source,                         // line 171
+                        $context["index_length"] = nexadb\Util::formatByteDown(CoreExtension::getAttribute($this->env, $this->source,                         // line 171
 $context["sub_partition"], "getIndexLength", [], "method", false, false, false, 171), 3, 1);
                         // line 175
                         yield "                                        <span>";
@@ -436,11 +436,11 @@ $context["sub_partition"], "getIndexLength", [], "method", false, false, false, 
     <fieldset class=\"pma-fieldset tblFooters d-print-none\">
         <form action=\"";
         // line 190
-        yield PhpMyAdmin\Url::getFromRoute("/table/structure/partitioning");
+        yield nexadb\Url::getFromRoute("/table/structure/partitioning");
         yield "\" method=\"post\">
             ";
         // line 191
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null), ($context["table"] ?? null));
         yield "
 
             ";
@@ -454,9 +454,9 @@ yield _gettext("Partition table");
         } else {
             // line 196
             yield "                ";
-            yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/sql"), ["db" =>             // line 199
+            yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/sql"), ["db" =>             // line 199
 ($context["db"] ?? null), "table" =>             // line 200
-($context["table"] ?? null), "sql_query" => (("ALTER TABLE " . PhpMyAdmin\Util::backquote(            // line 201
+($context["table"] ?? null), "sql_query" => (("ALTER TABLE " . nexadb\Util::backquote(            // line 201
 ($context["table"] ?? null))) . " REMOVE PARTITIONING")], _gettext("Remove partitioning"), ["class" => "btn btn-secondary ajax", "id" => "remove_partitioning"]);
             // line 206
             yield "
@@ -500,6 +500,6 @@ yield _gettext("Edit partitioning");
 
     public function getSourceContext()
     {
-        return new Source("", "table/structure/display_partitions.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\structure\\display_partitions.twig");
+        return new Source("", "table/structure/display_partitions.twig", "C:\\xampp\\nexadb\\templates\\table\\structure\\display_partitions.twig");
     }
 }

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Server\Privileges;
+namespace nexadb\Server\Privileges;
 
 use Exception;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Query\Compatibility;
+use nexadb\DatabaseInterface;
+use nexadb\Query\Compatibility;
 
 use function __;
 use function sprintf;

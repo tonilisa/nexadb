@@ -5,7 +5,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Dbal;
+namespace nexadb\Dbal;
 
 /**
  * Contract for every database extension supported by nexadb

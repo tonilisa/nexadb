@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\RecentFavoriteTable;
+use nexadb\RecentFavoriteTable;
 
 final class RecentTablesListController extends AbstractController
 {

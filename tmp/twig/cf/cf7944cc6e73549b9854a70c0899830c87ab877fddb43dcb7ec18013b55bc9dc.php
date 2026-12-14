@@ -126,6 +126,6 @@ yield _gettext("Go back");
 
     public function getSourceContext()
     {
-        return new Source("", "modals/index_dialog_modal.twig", "C:\\xampp\\phpMyAdmin\\templates\\modals\\index_dialog_modal.twig");
+        return new Source("", "modals/index_dialog_modal.twig", "C:\\xampp\\nexadb\\templates\\modals\\index_dialog_modal.twig");
     }
 }

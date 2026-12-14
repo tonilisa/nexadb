@@ -40,7 +40,7 @@ class __TwigTemplate_bc6c56dba6c2563d671018c1245d34091682da49c04dd570478c0e1bb40
   <h2>
     ";
         // line 4
-        yield PhpMyAdmin\Html\Generator::getImage("b_engine");
+        yield nexadb\Html\Generator::getImage("b_engine");
         yield "
     ";
 yield _gettext("Storage engines");
@@ -80,7 +80,7 @@ yield _gettext("Description");
             <td>
               <a rel=\"newpage\" href=\"";
             // line 23
-            yield PhpMyAdmin\Url::getFromRoute(("/server/engines/" . $context["engine"]));
+            yield nexadb\Url::getFromRoute(("/server/engines/" . $context["engine"]));
             yield "\">
                 ";
             // line 24
@@ -133,6 +133,6 @@ yield _gettext("Description");
 
     public function getSourceContext()
     {
-        return new Source("", "server/engines/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\engines\\index.twig");
+        return new Source("", "server/engines/index.twig", "C:\\xampp\\nexadb\\templates\\server\\engines\\index.twig");
     }
 }

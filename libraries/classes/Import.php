@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\DeleteStatement;
-use PhpMyAdmin\SqlParser\Statements\InsertStatement;
-use PhpMyAdmin\SqlParser\Statements\ReplaceStatement;
-use PhpMyAdmin\SqlParser\Statements\UpdateStatement;
-use PhpMyAdmin\SqlParser\Utils\Query;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\DeleteStatement;
+use nexadb\SqlParser\Statements\InsertStatement;
+use nexadb\SqlParser\Statements\ReplaceStatement;
+use nexadb\SqlParser\Statements\UpdateStatement;
+use nexadb\SqlParser\Utils\Query;
 
 use function __;
 use function abs;
@@ -882,7 +882,7 @@ class Import
     /**
      * Determines if the column types are int, decimal, or string
      *
-     * @link https://wiki.phpmyadmin.net/pma/Import
+     * @link https://wiki.nexadb.net/pma/Import
      *
      * @param array $table array(string $table_name, array $col_names, array $rows)
      *
@@ -980,7 +980,7 @@ class Import
      * Builds and executes SQL statements to create the database and tables
      * as necessary, as well as insert all the data.
      *
-     * @link https://wiki.phpmyadmin.net/pma/Import
+     * @link https://wiki.nexadb.net/pma/Import
      *
      * @param string     $dbName        Name of the database
      * @param array      $tables        Array of tables for the specified database

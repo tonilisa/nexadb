@@ -45,7 +45,7 @@ define('VERSION_SUFFIX', (string) $vendorConfig['versionSuffix']);
  * This is defined to avoid the TCPDF code to search for a directory outside of open_basedir.
  * This value if not used but is useful, no header logic is used for PDF exports.
  *
- * @see https://github.com/phpmyadmin/phpmyadmin/issues/16709
+ * @see https://github.com/nexadb/nexadb/issues/16709
  */
 define('K_PATH_IMAGES', ROOT_PATH);
 // phpcs:enable

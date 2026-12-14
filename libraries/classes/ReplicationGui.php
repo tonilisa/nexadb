@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Query\Utilities;
+use nexadb\Query\Utilities;
 
 use function __;
 use function htmlspecialchars;

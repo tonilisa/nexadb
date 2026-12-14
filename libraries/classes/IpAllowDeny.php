@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use function bin2hex;
 use function dechex;
@@ -25,7 +25,7 @@ use function str_replace;
 use function substr_replace;
 
 /**
- * PhpMyAdmin\IpAllowDeny class
+ * nexadb\IpAllowDeny class
  */
 class IpAllowDeny
 {

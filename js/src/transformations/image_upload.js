@@ -1,7 +1,7 @@
 /**
  * Image upload transformations plugin js
  *
- * @package PhpMyAdmin
+ * @package nexadb
  */
 
 AJAX.registerOnload('transformations/image_upload.js', function () {

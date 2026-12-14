@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Twig;
+namespace nexadb\Twig;
 
-use PhpMyAdmin\Sanitize;
+use nexadb\Sanitize;
 use Twig\Extension\AbstractExtension;
 use Twig\TwigFilter;
 use Twig\TwigFunction;

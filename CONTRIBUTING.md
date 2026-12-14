@@ -14,13 +14,13 @@ We appreciate your effort to improve nexadb by submitting a bug report. Before d
 
 4. Provide easy steps to reproduce and if possible include your table structure (``SHOW CREATE TABLE `tbl_name`;``); if your problem implies specific data, attach a small export file for sample rows.
 
-5. **Security problems** should not be reported here. See [our security page](https://www.phpmyadmin.net/security/).
+5. **Security problems** should not be reported here. See [our security page](https://www.nexadb.net/security/).
 
 Thanks for your help!
 
 Please report [bugs on GitHub][1].
 
-[1]: https://github.com/phpmyadmin/phpmyadmin/issues/new
+[1]: https://github.com/nexadb/nexadb/issues/new
 
 ## Patches submission
 
@@ -37,16 +37,16 @@ Note that by submitting patches with the Signed-off-by tag, you are giving
 permission to license the patch as GPLv2-or-later. See [the DCO file][3] for details.
 
 
-[2]: https://github.com/phpmyadmin/phpmyadmin/pulls
-[3]: https://github.com/phpmyadmin/phpmyadmin/blob/master/DCO
+[2]: https://github.com/nexadb/nexadb/pulls
+[3]: https://github.com/nexadb/nexadb/blob/master/DCO
 [4]: https://git-scm.com/docs/git-commit#Documentation/git-commit.txt---signoff
 
-## Triage issues [![Open Source Helpers](https://www.codetriage.com/phpmyadmin/phpmyadmin/badges/users.svg)](https://www.codetriage.com/phpmyadmin/phpmyadmin)
+## Triage issues [![Open Source Helpers](https://www.codetriage.com/nexadb/nexadb/badges/users.svg)](https://www.codetriage.com/nexadb/nexadb)
 
-You can triage issues, which may include reproducing bug reports or asking for vital information, such as version numbers or reproduction instructions. If you would like to start triaging issues, one easy way to get started is to [subscribe to phpmyadmin on CodeTriage](https://www.codetriage.com/phpmyadmin/phpmyadmin).
+You can triage issues, which may include reproducing bug reports or asking for vital information, such as version numbers or reproduction instructions. If you would like to start triaging issues, one easy way to get started is to [subscribe to nexadb on CodeTriage](https://www.codetriage.com/nexadb/nexadb).
 
 ## More information
 
 You can find more information on our website:
 
-https://www.phpmyadmin.net/contribute/
+https://www.nexadb.net/contribute/

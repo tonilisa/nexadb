@@ -5,13 +5,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Controllers\Database\ExportController as DatabaseExportController;
-use PhpMyAdmin\Controllers\Server\ExportController as ServerExportController;
-use PhpMyAdmin\Controllers\Table\ExportController as TableExportController;
-use PhpMyAdmin\Plugins\ExportPlugin;
-use PhpMyAdmin\Plugins\SchemaPlugin;
+use nexadb\Controllers\Database\ExportController as DatabaseExportController;
+use nexadb\Controllers\Server\ExportController as ServerExportController;
+use nexadb\Controllers\Table\ExportController as TableExportController;
+use nexadb\Plugins\ExportPlugin;
+use nexadb\Plugins\SchemaPlugin;
 
 use function __;
 use function array_merge_recursive;
@@ -50,7 +50,7 @@ use function urlencode;
 use const ENT_COMPAT;
 
 /**
- * PhpMyAdmin\Export class
+ * nexadb\Export class
  */
 class Export
 {

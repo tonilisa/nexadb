@@ -5,15 +5,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use BaconQrCode\Renderer\ImageRenderer;
 use CodeLts\U2F\U2FServer\U2FServer;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Plugins\TwoFactor\Application;
-use PhpMyAdmin\Plugins\TwoFactor\Invalid;
-use PhpMyAdmin\Plugins\TwoFactor\Key;
-use PhpMyAdmin\Plugins\TwoFactorPlugin;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Plugins\TwoFactor\Application;
+use nexadb\Plugins\TwoFactor\Invalid;
+use nexadb\Plugins\TwoFactor\Key;
+use nexadb\Plugins\TwoFactorPlugin;
 use PragmaRX\Google2FAQRCode\Google2FA;
 use XMLWriter;
 
@@ -195,7 +195,7 @@ class TwoFactor
         $result = TwoFactorPlugin::class;
         if (in_array($name, $this->available)) {
             /** @psalm-var class-string $result */
-            $result = 'PhpMyAdmin\\Plugins\\TwoFactor\\' . ucfirst($name);
+            $result = 'nexadb\\Plugins\\TwoFactor\\' . ucfirst($name);
         } elseif (! empty($name)) {
             $result = Invalid::class;
         }

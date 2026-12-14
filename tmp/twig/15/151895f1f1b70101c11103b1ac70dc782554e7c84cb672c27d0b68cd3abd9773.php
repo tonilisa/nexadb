@@ -60,8 +60,8 @@ yield _gettext("Query results operations");
     <span>
       ";
             // line 11
-            yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/view/create"), ["db" =>             // line 13
-($context["db"] ?? null), "table" => ($context["table"] ?? null), "printview" => "1", "sql_query" => ($context["sql_query"] ?? null)], PhpMyAdmin\Html\Generator::getIcon("b_view_add", _gettext("Create view"), true), ["class" => "create_view ajax btn"]);
+            yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/view/create"), ["db" =>             // line 13
+($context["db"] ?? null), "table" => ($context["table"] ?? null), "printview" => "1", "sql_query" => ($context["sql_query"] ?? null)], nexadb\Html\Generator::getIcon("b_view_add", _gettext("Create view"), true), ["class" => "create_view ajax btn"]);
             // line 16
             yield "
     </span>
@@ -109,6 +109,6 @@ yield _gettext("Query results operations");
 
     public function getSourceContext()
     {
-        return new Source("", "sql/no_results_returned.twig", "C:\\xampp\\phpMyAdmin\\templates\\sql\\no_results_returned.twig");
+        return new Source("", "sql/no_results_returned.twig", "C:\\xampp\\nexadb\\templates\\sql\\no_results_returned.twig");
     }
 }

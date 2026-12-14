@@ -61,7 +61,7 @@ class __TwigTemplate_13a4d733f86853d41cc70cbccb7beb9980f44dad0bab2388e2f794ac77e
     <th>
         <a href=\"";
         // line 10
-        yield PhpMyAdmin\Url::getFromRoute("/sql", Twig\Extension\CoreExtension::merge(($context["table_url_params"] ?? null), ["pos" => 0]));
+        yield nexadb\Url::getFromRoute("/sql", Twig\Extension\CoreExtension::merge(($context["table_url_params"] ?? null), ["pos" => 0]));
         yield "\" title=\"";
         yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["browse_table_label_title"] ?? null), "html", null, true);
         yield "\">";
@@ -81,11 +81,11 @@ class __TwigTemplate_13a4d733f86853d41cc70cbccb7beb9980f44dad0bab2388e2f794ac77e
             yield "        <td class=\"text-center\">
             ";
             // line 17
-            yield ((($context["ignored"] ?? null)) ? (PhpMyAdmin\Html\Generator::getImage("s_cancel", _gettext("Not replicated"))) : (""));
+            yield ((($context["ignored"] ?? null)) ? (nexadb\Html\Generator::getImage("s_cancel", _gettext("Not replicated"))) : (""));
             yield "
             ";
             // line 18
-            yield ((($context["do"] ?? null)) ? (PhpMyAdmin\Html\Generator::getImage("s_success", _gettext("Replicated"))) : (""));
+            yield ((($context["do"] ?? null)) ? (nexadb\Html\Generator::getImage("s_success", _gettext("Replicated"))) : (""));
             yield "
         </td>
     ";
@@ -121,33 +121,33 @@ class __TwigTemplate_13a4d733f86853d41cc70cbccb7beb9980f44dad0bab2388e2f794ac77e
     <td class=\"text-center d-print-none\">
         <a href=\"";
         // line 42
-        yield PhpMyAdmin\Url::getFromRoute("/sql", Twig\Extension\CoreExtension::merge(($context["table_url_params"] ?? null), ["pos" => 0]));
+        yield nexadb\Url::getFromRoute("/sql", Twig\Extension\CoreExtension::merge(($context["table_url_params"] ?? null), ["pos" => 0]));
         yield "\">
           ";
         // line 43
-        yield ((($context["may_have_rows"] ?? null)) ? (PhpMyAdmin\Html\Generator::getIcon("b_browse", _gettext("Browse"))) : (PhpMyAdmin\Html\Generator::getIcon("bd_browse", _gettext("Browse"))));
+        yield ((($context["may_have_rows"] ?? null)) ? (nexadb\Html\Generator::getIcon("b_browse", _gettext("Browse"))) : (nexadb\Html\Generator::getIcon("bd_browse", _gettext("Browse"))));
         yield "
         </a>
     </td>
     <td class=\"text-center d-print-none\">
         <a href=\"";
         // line 47
-        yield PhpMyAdmin\Url::getFromRoute("/table/structure", ($context["table_url_params"] ?? null));
+        yield nexadb\Url::getFromRoute("/table/structure", ($context["table_url_params"] ?? null));
         yield "\">
           ";
         // line 48
-        yield PhpMyAdmin\Html\Generator::getIcon("b_props", _gettext("Structure"));
+        yield nexadb\Html\Generator::getIcon("b_props", _gettext("Structure"));
         yield "
         </a>
     </td>
     <td class=\"text-center d-print-none\">
         <a href=\"";
         // line 52
-        yield PhpMyAdmin\Url::getFromRoute("/table/search", ($context["table_url_params"] ?? null));
+        yield nexadb\Url::getFromRoute("/table/search", ($context["table_url_params"] ?? null));
         yield "\">
           ";
         // line 53
-        yield ((($context["may_have_rows"] ?? null)) ? (PhpMyAdmin\Html\Generator::getIcon("b_select", _gettext("Search"))) : (PhpMyAdmin\Html\Generator::getIcon("bd_select", _gettext("Search"))));
+        yield ((($context["may_have_rows"] ?? null)) ? (nexadb\Html\Generator::getIcon("b_select", _gettext("Search"))) : (nexadb\Html\Generator::getIcon("bd_select", _gettext("Search"))));
         yield "
         </a>
     </td>
@@ -159,9 +159,9 @@ class __TwigTemplate_13a4d733f86853d41cc70cbccb7beb9980f44dad0bab2388e2f794ac77e
             yield "        <td class=\"insert_table text-center d-print-none\">
             <a href=\"";
             // line 59
-            yield PhpMyAdmin\Url::getFromRoute("/table/change", ($context["table_url_params"] ?? null));
+            yield nexadb\Url::getFromRoute("/table/change", ($context["table_url_params"] ?? null));
             yield "\">";
-            yield PhpMyAdmin\Html\Generator::getIcon("b_insrow", _gettext("Insert"));
+            yield nexadb\Html\Generator::getIcon("b_insrow", _gettext("Insert"));
             yield "</a>
         </td>
         ";
@@ -171,12 +171,12 @@ class __TwigTemplate_13a4d733f86853d41cc70cbccb7beb9980f44dad0bab2388e2f794ac77e
                 yield "            <td class=\"text-center d-print-none\">
                 <a href=\"";
                 // line 63
-                yield PhpMyAdmin\Url::getFromRoute("/view/create", ["db" =>                 // line 64
+                yield nexadb\Url::getFromRoute("/view/create", ["db" =>                 // line 64
 ($context["db"] ?? null), "table" => (($__internal_compile_3 =                 // line 65
 ($context["current_table"] ?? null)) && is_array($__internal_compile_3) || $__internal_compile_3 instanceof ArrayAccess ? ($__internal_compile_3["TABLE_NAME"] ?? null) : null)]);
                 // line 66
                 yield "\">";
-                yield PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Edit"));
+                yield nexadb\Html\Generator::getIcon("b_edit", _gettext("Edit"));
                 yield "</a>
             </td>
         ";
@@ -185,16 +185,16 @@ class __TwigTemplate_13a4d733f86853d41cc70cbccb7beb9980f44dad0bab2388e2f794ac77e
                 yield "          <td class=\"text-center d-print-none\">
                 <a class=\"truncate_table_anchor ajax\" href=\"";
                 // line 70
-                yield PhpMyAdmin\Url::getFromRoute("/sql");
+                yield nexadb\Url::getFromRoute("/sql");
                 yield "\" data-post=\"";
-                yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["table_url_params"] ?? null), ["sql_query" =>                 // line 71
+                yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["table_url_params"] ?? null), ["sql_query" =>                 // line 71
 ($context["empty_table_sql_query"] ?? null), "message_to_show" =>                 // line 72
 ($context["empty_table_message_to_show"] ?? null)]), "");
                 // line 73
                 yield "\">
                   ";
                 // line 74
-                yield ((($context["may_have_rows"] ?? null)) ? (PhpMyAdmin\Html\Generator::getIcon("b_empty", _gettext("Empty"))) : (PhpMyAdmin\Html\Generator::getIcon("bd_empty", _gettext("Empty"))));
+                yield ((($context["may_have_rows"] ?? null)) ? (nexadb\Html\Generator::getIcon("b_empty", _gettext("Empty"))) : (nexadb\Html\Generator::getIcon("bd_empty", _gettext("Empty"))));
                 yield "
                 </a>
           </td>
@@ -206,17 +206,17 @@ class __TwigTemplate_13a4d733f86853d41cc70cbccb7beb9980f44dad0bab2388e2f794ac77e
             // line 80
             yield ((($context["table_is_view"] ?? null)) ? (" view") : (""));
             yield "\" href=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/sql");
+            yield nexadb\Url::getFromRoute("/sql");
             yield "\" data-post=\"";
             // line 81
-            yield PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["table_url_params"] ?? null), ["reload" => 1, "purge" => 1, "sql_query" =>             // line 84
+            yield nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["table_url_params"] ?? null), ["reload" => 1, "purge" => 1, "sql_query" =>             // line 84
 ($context["drop_query"] ?? null), "message_to_show" =>             // line 85
 ($context["drop_message"] ?? null)]), "");
             // line 86
             yield "\">
                 ";
             // line 87
-            yield PhpMyAdmin\Html\Generator::getIcon("b_drop", _gettext("Drop"));
+            yield nexadb\Html\Generator::getIcon("b_drop", _gettext("Drop"));
             yield "
             </a>
         </td>
@@ -232,7 +232,7 @@ class __TwigTemplate_13a4d733f86853d41cc70cbccb7beb9980f44dad0bab2388e2f794ac77e
             yield "        ";
             // line 95
             yield "        ";
-            $context["row_count"] = PhpMyAdmin\Util::formatNumber((($__internal_compile_5 = ($context["current_table"] ?? null)) && is_array($__internal_compile_5) || $__internal_compile_5 instanceof ArrayAccess ? ($__internal_compile_5["TABLE_ROWS"] ?? null) : null), 0);
+            $context["row_count"] = nexadb\Util::formatNumber((($__internal_compile_5 = ($context["current_table"] ?? null)) && is_array($__internal_compile_5) || $__internal_compile_5 instanceof ArrayAccess ? ($__internal_compile_5["TABLE_ROWS"] ?? null) : null), 0);
             // line 96
             yield "
         ";
@@ -247,7 +247,7 @@ class __TwigTemplate_13a4d733f86853d41cc70cbccb7beb9980f44dad0bab2388e2f794ac77e
             if (($context["approx_rows"] ?? null)) {
                 // line 102
                 yield "                <a href=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/database/structure/real-row-count", ["ajax_request" => true, "db" =>                 // line 104
+                yield nexadb\Url::getFromRoute("/database/structure/real-row-count", ["ajax_request" => true, "db" =>                 // line 104
 ($context["db"] ?? null), "table" => (($__internal_compile_7 =                 // line 105
 ($context["current_table"] ?? null)) && is_array($__internal_compile_7) || $__internal_compile_7 instanceof ArrayAccess ? ($__internal_compile_7["TABLE_NAME"] ?? null) : null)]);
                 // line 106
@@ -320,7 +320,7 @@ yield _gettext("View");
                 yield "            <td class=\"value tbl_size font-monospace text-end\">
                 <a href=\"";
                 // line 134
-                yield PhpMyAdmin\Url::getFromRoute("/table/structure", ($context["table_url_params"] ?? null));
+                yield nexadb\Url::getFromRoute("/table/structure", ($context["table_url_params"] ?? null));
                 yield "#showusage\">
                     <span>";
                 // line 135
@@ -611,6 +611,6 @@ yield _gettext("in use");
 
     public function getSourceContext()
     {
-        return new Source("", "database/structure/structure_table_row.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\structure\\structure_table_row.twig");
+        return new Source("", "database/structure/structure_table_row.twig", "C:\\xampp\\nexadb\\templates\\database\\structure\\structure_table_row.twig");
     }
 }

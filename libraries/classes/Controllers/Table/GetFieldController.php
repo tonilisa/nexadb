@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Mime;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Mime;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Util;
 
 use function __;
 use function htmlspecialchars;

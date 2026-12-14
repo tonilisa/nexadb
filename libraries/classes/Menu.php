@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Query\Utilities;
-use PhpMyAdmin\Utils\SessionCache;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Query\Utilities;
+use nexadb\Utils\SessionCache;
 
 use function __;
 use function array_intersect_key;

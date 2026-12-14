@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\Config\PageSettings;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DbTableExists;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\InsertEdit;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\Config\PageSettings;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Core;
+use nexadb\DbTableExists;
+use nexadb\Html\Generator;
+use nexadb\InsertEdit;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
 
 use function __;
 use function array_fill;

@@ -5,13 +5,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Auth;
+namespace nexadb\Plugins\Auth;
 
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Plugins\AuthenticationPlugin;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Select;
-use PhpMyAdmin\Util;
+use nexadb\Html\Generator;
+use nexadb\Plugins\AuthenticationPlugin;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Select;
+use nexadb\Util;
 
 use function __;
 use function count;

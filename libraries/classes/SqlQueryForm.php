@@ -11,11 +11,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Html\MySQLDocumentation;
-use PhpMyAdmin\Utils\ForeignKey;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Html\MySQLDocumentation;
+use nexadb\Utils\ForeignKey;
 
 use function __;
 use function htmlspecialchars;
@@ -24,7 +24,7 @@ use function str_contains;
 use function strlen;
 
 /**
- * PhpMyAdmin\SqlQueryForm class
+ * nexadb\SqlQueryForm class
  */
 class SqlQueryForm
 {

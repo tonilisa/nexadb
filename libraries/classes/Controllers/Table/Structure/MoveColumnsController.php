@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table\Structure;
+namespace nexadb\Controllers\Table\Structure;
 
-use PhpMyAdmin\Controllers\Table\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\SqlParser\Components\CreateDefinition;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\CreateStatement;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\Controllers\Table\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\SqlParser\Components\CreateDefinition;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\CreateStatement;
+use nexadb\Template;
+use nexadb\Util;
 
 use function __;
 use function array_diff;

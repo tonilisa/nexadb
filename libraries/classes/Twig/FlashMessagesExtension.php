@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Twig;
+namespace nexadb\Twig;
 
-use PhpMyAdmin\FlashMessages;
+use nexadb\FlashMessages;
 use Twig\Extension\AbstractExtension;
 use Twig\TwigFunction;
 

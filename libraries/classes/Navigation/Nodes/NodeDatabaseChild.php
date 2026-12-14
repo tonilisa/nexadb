@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Navigation\Nodes;
+namespace nexadb\Navigation\Nodes;
 
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Url;
+use nexadb\Html\Generator;
+use nexadb\Url;
 
 use function __;
 

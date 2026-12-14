@@ -150,12 +150,12 @@ class __TwigTemplate_8eb8704d76a938b5302a2f522c147a6295cb98fca9e952ec18c100e0ad9
       <span id=\"page_settings_icon\">
         ";
             // line 44
-            yield PhpMyAdmin\Html\Generator::getImage("s_cog", _gettext("Page-related settings"));
+            yield nexadb\Html\Generator::getImage("s_cog", _gettext("Page-related settings"));
             yield "
       </span>
       <a id=\"goto_pagetop\" href=\"#\">";
             // line 46
-            yield PhpMyAdmin\Html\Generator::getImage("s_top", _gettext("Click on the bar to scroll to top of page"));
+            yield nexadb\Html\Generator::getImage("s_top", _gettext("Click on the bar to scroll to top of page"));
             yield "</a>
     </span>
   ";
@@ -218,6 +218,6 @@ class __TwigTemplate_8eb8704d76a938b5302a2f522c147a6295cb98fca9e952ec18c100e0ad9
 
     public function getSourceContext()
     {
-        return new Source("", "header.twig", "C:\\xampp\\phpMyAdmin\\templates\\header.twig");
+        return new Source("", "header.twig", "C:\\xampp\\nexadb\\templates\\header.twig");
     }
 }

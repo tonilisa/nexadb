@@ -22,7 +22,7 @@ declare(strict_types=1);
  * Your nexadb URL.
  *
  * Complete the variable below with the full URL ie
- *    https://example.com/path_to_your_phpmyadmin_directory/
+ *    https://example.com/path_to_your_nexadb_directory/
  *
  * It must contain characters that are valid for a URL, and the path is
  * case sensitive on some Web servers, for example Unix-based servers.
@@ -556,7 +556,7 @@ $cfg['Servers'][$i]['AllowDeny']['rules'] = [];
 /**
  * Disable use of INFORMATION_SCHEMA.
  *
- * @see https://github.com/phpmyadmin/phpmyadmin/issues/8970
+ * @see https://github.com/nexadb/nexadb/issues/8970
  * @see https://bugs.mysql.com/19588
  *
  * @global boolean $cfg['Servers'][$i]['DisableIS']
@@ -934,7 +934,7 @@ $cfg['CaptchaSiteVerifyURL'] = '';
 /**
  * Enable drag and drop import
  *
- * @see feature request : https://github.com/phpmyadmin/phpmyadmin/issues/13155
+ * @see feature request : https://github.com/nexadb/nexadb/issues/13155
  *
  * @global bool $cfg['enable_drag_drop_import']
  */

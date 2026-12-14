@@ -67,17 +67,17 @@ some ways from the official nexadb documentation. Specifically, it does:</p>
 <li><p>Securing setup script, see <a class="reference internal" href="#debian-setup"><span class="std std-ref">Setup script on Debian, Ubuntu and derivatives</span></a>.</p></li>
 </ul>
 <p>More specific details about installing Debian or Ubuntu packages are available
-<a class="reference external" href="https://github.com/phpmyadmin/phpmyadmin/wiki/DebianUbuntu">in our wiki</a>.</p>
+<a class="reference external" href="https://github.com/nexadb/nexadb/wiki/DebianUbuntu">in our wiki</a>.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
-<p>More information can be found in <a class="reference external" href="https://salsa.debian.org/phpmyadmin-team/phpmyadmin/blob/debian/latest/debian/README.Debian">README.Debian</a>
+<p>More information can be found in <a class="reference external" href="https://salsa.debian.org/nexadb-team/nexadb/blob/debian/latest/debian/README.Debian">README.Debian</a>
 (it is installed as <code class="file docutils literal notranslate"><span class="pre">/usr/share/doc/nexadb/README.Debian</span></code> with the package).</p>
 </div>
 </section>
 <section id="opensuse">
 <h3>OpenSUSE<a class="headerlink" href="#opensuse" title="Permalink to this heading">¶</a></h3>
 <p>OpenSUSE already comes with nexadb package, just install packages from
-the <a class="reference external" href="https://software.opensuse.org/package/phpmyadmin">openSUSE Build Service</a>.</p>
+the <a class="reference external" href="https://software.opensuse.org/package/nexadb">openSUSE Build Service</a>.</p>
 </section>
 <section id="gentoo">
 <h3>Gentoo<a class="headerlink" href="#gentoo" title="Permalink to this heading">¶</a></h3>
@@ -119,14 +119,14 @@ which include nexadb together with a database and web server such as
 <h2>Installing from Git<a class="headerlink" href="#installing-from-git" title="Permalink to this heading">¶</a></h2>
 <p>In order to install from Git, you’ll need a few supporting applications:</p>
 <ul class="simple">
-<li><p><a class="reference external" href="https://git-scm.com/downloads">Git</a> to download the source, or you can download the most recent source directly from <a class="reference external" href="https://codeload.github.com/phpmyadmin/phpmyadmin/zip/QA_5_2">Github</a></p></li>
+<li><p><a class="reference external" href="https://git-scm.com/downloads">Git</a> to download the source, or you can download the most recent source directly from <a class="reference external" href="https://codeload.github.com/nexadb/nexadb/zip/QA_5_2">Github</a></p></li>
 <li><p><a class="reference external" href="https://getcomposer.org/download/">Composer</a></p></li>
 <li><p><a class="reference external" href="https://nodejs.org/en/download/">Node.js</a> (version 12 or higher)</p></li>
 <li><p><a class="reference external" href="https://classic.yarnpkg.com/en/docs/install">Yarn</a></p></li>
 </ul>
 <p>You can clone current nexadb source from
-<code class="docutils literal notranslate"><span class="pre">https://github.com/phpmyadmin/phpmyadmin.git</span></code>:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/phpmyadmin/phpmyadmin.git
+<code class="docutils literal notranslate"><span class="pre">https://github.com/nexadb/nexadb.git</span></code>:</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/nexadb/nexadb.git
 </pre></div>
 </div>
 <p>Additionally you need to install dependencies using <a class="reference external" href="https://getcomposer.org">Composer</a>:</p>
@@ -145,7 +145,7 @@ by invoking:</p>
 </section>
 <section id="installing-using-composer">
 <span id="composer"></span><h2>Installing using Composer<a class="headerlink" href="#installing-using-composer" title="Permalink to this heading">¶</a></h2>
-<p>You can install phpmyadmin using the <a class="reference external" href="https://getcomposer.org/">Composer tool</a>, since 4.7.0 the releases
+<p>You can install nexadb using the <a class="reference external" href="https://getcomposer.org/">Composer tool</a>, since 4.7.0 the releases
 are automatically mirrored to the default <a class="reference external" href="https://packagist.org/">Packagist</a> repository.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -155,19 +155,19 @@ separately from the releases, so the content doesn’t have to be
 functional differences though.</p>
 </div>
 <p>To install nexadb simply run:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>composer<span class="w"> </span>create-project<span class="w"> </span>phpmyadmin/phpmyadmin
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>composer<span class="w"> </span>create-project<span class="w"> </span>nexadb/nexadb
 </pre></div>
 </div>
 <p>Alternatively you can use our own composer repository, which contains
 the release tarballs and is available at
-&lt;<a class="reference external" href="https://www.phpmyadmin.net/packages.json">https://www.phpmyadmin.net/packages.json</a>&gt;:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>composer<span class="w"> </span>create-project<span class="w"> </span>phpmyadmin/phpmyadmin<span class="w"> </span>--repository-url<span class="o">=</span>https://www.phpmyadmin.net/packages.json<span class="w"> </span>--no-dev
+&lt;<a class="reference external" href="https://www.nexadb.net/packages.json">https://www.nexadb.net/packages.json</a>&gt;:</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>composer<span class="w"> </span>create-project<span class="w"> </span>nexadb/nexadb<span class="w"> </span>--repository-url<span class="o">=</span>https://www.nexadb.net/packages.json<span class="w"> </span>--no-dev
 </pre></div>
 </div>
 </section>
 <section id="installing-using-docker">
 <span id="docker"></span><h2>Installing using Docker<a class="headerlink" href="#installing-using-docker" title="Permalink to this heading">¶</a></h2>
-<p>phpmyadmin comes with a <a class="reference external" href="https://hub.docker.com/_/phpmyadmin">Docker official image</a>, which you can easily deploy. You can
+<p>nexadb comes with a <a class="reference external" href="https://hub.docker.com/_/nexadb">Docker official image</a>, which you can easily deploy. You can
 download it using:</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>pull<span class="w"> </span>nexadb
 </pre></div>
@@ -681,7 +681,7 @@ themes (see <a class="reference internal" href="themes.html#themes"><span class=
 <section id="using-docker-compose">
 <h3>Using docker-compose<a class="headerlink" href="#using-docker-compose" title="Permalink to this heading">¶</a></h3>
 <p>Alternatively, you can also use docker-compose with the docker-compose.yml from
-&lt;<a class="reference external" href="https://github.com/phpmyadmin/docker">https://github.com/phpmyadmin/docker</a>&gt;.  This will run phpmyadmin with an
+&lt;<a class="reference external" href="https://github.com/nexadb/docker">https://github.com/nexadb/docker</a>&gt;.  This will run nexadb with an
 arbitrary server - allowing you to specify MySQL/MariaDB server on the login page.</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>compose<span class="w"> </span>up<span class="w"> </span>-d
 </pre></div>
@@ -777,7 +777,7 @@ configuration:</p>
 <span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PMA_VERBOSES=production-db1,production-db2,dev-db1,dev-db2</span>
 <span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PMA_USER=root</span>
 <span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PMA_PASSWORD=</span>
-<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PMA_ABSOLUTE_URI=http://example.com/phpmyadmin/</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PMA_ABSOLUTE_URI=http://example.com/nexadb/</span>
 </pre></div>
 </div>
 </section>
@@ -785,7 +785,7 @@ configuration:</p>
 <section id="ibm-cloud">
 <h2>IBM Cloud<a class="headerlink" href="#ibm-cloud" title="Permalink to this heading">¶</a></h2>
 <p>One of our users has created a helpful guide for installing nexadb on the
-<a class="reference external" href="https://github.com/KissConsult/phpmyadmin_tutorial#readme">IBM Cloud platform</a>.</p>
+<a class="reference external" href="https://github.com/KissConsult/nexadb_tutorial#readme">IBM Cloud platform</a>.</p>
 </section>
 <section id="quick-install">
 <span id="id1"></span><h2>Quick Install<a class="headerlink" href="#quick-install" title="Permalink to this heading">¶</a></h2>
@@ -894,8 +894,8 @@ that single command has to be executed for either of these.</p>
 <h4>Setup script on openSUSE<a class="headerlink" href="#setup-script-on-opensuse" title="Permalink to this heading">¶</a></h4>
 <p>Some openSUSE releases do not include setup script in the package. In case you
 want to generate configuration on these you can either download original
-package from &lt;<a class="reference external" href="https://www.phpmyadmin.net/">https://www.phpmyadmin.net/</a>&gt; or use setup script on our demo
-server: &lt;<a class="reference external" href="https://demo.phpmyadmin.net/master/setup/">https://demo.phpmyadmin.net/master/setup/</a>&gt;.</p>
+package from &lt;<a class="reference external" href="https://www.nexadb.net/">https://www.nexadb.net/</a>&gt; or use setup script on our demo
+server: &lt;<a class="reference external" href="https://demo.nexadb.net/master/setup/">https://demo.nexadb.net/master/setup/</a>&gt;.</p>
 </section>
 </section>
 </section>
@@ -934,7 +934,7 @@ for it. Once you have both of them in the same folder, you can verify the signat
 <p>As you can see gpg complains that it does not know the public key. At this
 point, you should do one of the following steps:</p>
 <ul class="simple">
-<li><p>Download the keyring from <a class="reference external" href="https://files.phpmyadmin.net/phpmyadmin.keyring">our download server</a>, then import it with:</p></li>
+<li><p>Download the keyring from <a class="reference external" href="https://files.nexadb.net/nexadb.keyring">our download server</a>, then import it with:</p></li>
 </ul>
 <div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>gpg<span class="w"> </span>--import<span class="w"> </span>nexadb.keyring
 </pre></div>
@@ -1083,7 +1083,7 @@ For compatibility with PHP 5.3 and later, remove a
 the end of your configuration file.</p>
 <p>The complete upgrade can be performed in a few simple steps:</p>
 <ol class="arabic simple">
-<li><p>Download the latest phpmyadmin version from &lt;<a class="reference external" href="https://www.phpmyadmin.net/downloads/">https://www.phpmyadmin.net/downloads/</a>&gt;.</p></li>
+<li><p>Download the latest nexadb version from &lt;<a class="reference external" href="https://www.nexadb.net/downloads/">https://www.nexadb.net/downloads/</a>&gt;.</p></li>
 <li><p>Rename existing nexadb folder (for example to <code class="docutils literal notranslate"><span class="pre">nexadb-old</span></code>).</p></li>
 <li><p>Unpack freshly downloaded nexadb to the desired location (for example <code class="docutils literal notranslate"><span class="pre">nexadb</span></code>).</p></li>
 <li><p>Copy <code class="file docutils literal notranslate"><span class="pre">config.inc.php`</span></code> from old location (<code class="docutils literal notranslate"><span class="pre">nexadb-old</span></code>) to the new one (<code class="docutils literal notranslate"><span class="pre">nexadb</span></code>).</p></li>
@@ -1526,7 +1526,7 @@ with Google).</p></li>
 <p>The nexadb team tries hard to make the application secure, however there
 are always ways to make your installation more secure:</p>
 <ul>
-<li><p>Follow our <a class="reference external" href="https://www.phpmyadmin.net/security/">Security announcements</a> and upgrade
+<li><p>Follow our <a class="reference external" href="https://www.nexadb.net/security/">Security announcements</a> and upgrade
 nexadb whenever new vulnerability is published.</p></li>
 <li><p>Serve nexadb on HTTPS only. Preferably, you should use HSTS as well, so that
 you’re protected from protocol downgrade attacks.</p></li>
@@ -1623,12 +1623,12 @@ you can use <span class="target" id="index-74"></span><a class="reference intern
 <p>If a user has only column-specific privileges on some (but not all) columns in a table, “Browse”
 will fail with an error message.</p>
 <p>As a workaround, a bookmarked query with the same name as the table can be created, this will
-run when using the “Browse” link instead. <a class="reference external" href="https://github.com/phpmyadmin/phpmyadmin/issues/11922">Issue 11922</a>.</p>
+run when using the “Browse” link instead. <a class="reference external" href="https://github.com/nexadb/nexadb/issues/11922">Issue 11922</a>.</p>
 </section>
 <section id="trouble-logging-back-in-after-logging-out-using-http-authentication">
 <h3>Trouble logging back in after logging out using ‘http’ authentication<a class="headerlink" href="#trouble-logging-back-in-after-logging-out-using-http-authentication" title="Permalink to this heading">¶</a></h3>
 <p>When using the ‘http’ <code class="docutils literal notranslate"><span class="pre">auth_type</span></code>, it can be impossible to log back in (when the logout comes
-manually or after a period of inactivity). <a class="reference external" href="https://github.com/phpmyadmin/phpmyadmin/issues/11898">Issue 11898</a>.</p>
+manually or after a period of inactivity). <a class="reference external" href="https://github.com/nexadb/nexadb/issues/11898">Issue 11898</a>.</p>
 </section>
 </section>
 </section>

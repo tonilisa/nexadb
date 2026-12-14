@@ -4,7 +4,7 @@ Custom Themes
 =============
 
 nexadb comes with support for third party themes. You can download
-additional themes from our website at <https://www.phpmyadmin.net/themes/>.
+additional themes from our website at <https://www.nexadb.net/themes/>.
 
 Configuration
 -------------
@@ -88,7 +88,7 @@ For example, the definition for Original theme shipped with nexadb 4.8:
         "version": "4.8",
         "description": "Original nexadb theme",
         "author": "nexadb developers",
-        "url": "https://www.phpmyadmin.net/",
+        "url": "https://www.nexadb.net/",
         "supports": ["4.8"]
     }
 

@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Abs;
+namespace nexadb\Plugins\Transformations\Abs;
 
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Plugins\TransformationsPlugin;
+use nexadb\FieldMetadata;
+use nexadb\Plugins\TransformationsPlugin;
 
 use function __;
 use function strtr;

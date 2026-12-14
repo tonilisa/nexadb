@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\Controllers\Sql\SqlController;
-use PhpMyAdmin\RecentFavoriteTable;
+use nexadb\Controllers\Sql\SqlController;
+use nexadb\RecentFavoriteTable;
 
 /**
  * Browse recent and favorite tables chosen from navigation.

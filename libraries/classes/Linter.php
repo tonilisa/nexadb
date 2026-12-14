@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\SqlParser\Lexer;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\UtfString;
-use PhpMyAdmin\SqlParser\Utils\Error as ParserError;
+use nexadb\SqlParser\Lexer;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\UtfString;
+use nexadb\SqlParser\Utils\Error as ParserError;
 
 use function __;
 use function defined;

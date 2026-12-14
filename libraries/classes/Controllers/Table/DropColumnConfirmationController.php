@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\DbTableExists;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\DbTableExists;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 

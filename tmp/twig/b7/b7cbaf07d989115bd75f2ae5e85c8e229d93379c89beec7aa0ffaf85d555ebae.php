@@ -89,6 +89,6 @@ class __TwigTemplate_e61c918b5e5a40d9798221dbc92127e8c646dae9b9525ff0ac7b7f37e37
 
     public function getSourceContext()
     {
-        return new Source("", "display/results/comment_for_row.twig", "C:\\xampp\\phpMyAdmin\\templates\\display\\results\\comment_for_row.twig");
+        return new Source("", "display/results/comment_for_row.twig", "C:\\xampp\\nexadb\\templates\\display\\results\\comment_for_row.twig");
     }
 }

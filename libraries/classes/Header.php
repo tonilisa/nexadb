@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Navigation\Navigation;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Html\Generator;
+use nexadb\Navigation\Navigation;
 
 use function array_merge;
 use function defined;
@@ -36,7 +36,7 @@ class Header
      */
     private $scripts;
     /**
-     * PhpMyAdmin\Console instance
+     * nexadb\Console instance
      *
      * @var Console
      */

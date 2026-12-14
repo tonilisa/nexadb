@@ -47,16 +47,16 @@ class __TwigTemplate_a4ce8e8c3b2b0a598d162b23e9d918d5a2a0dbab54fec788b48378a2508
         if (($context["has_comment"] ?? null)) {
             // line 6
             yield "    <form method=\"post\" action=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/database/operations");
+            yield nexadb\Url::getFromRoute("/database/operations");
             yield "\" id=\"formDatabaseComment\">
       ";
             // line 7
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null));
             yield "
       <div class=\"card mb-2\">
         <div class=\"card-header\">";
             // line 9
-            yield PhpMyAdmin\Html\Generator::getIcon("b_comment", _gettext("Database comment"), true);
+            yield nexadb\Html\Generator::getIcon("b_comment", _gettext("Database comment"), true);
             yield "</div>
         <div class=\"card-body\">
           <div class=\"row g-3\">
@@ -86,15 +86,15 @@ yield _gettext("Go");
         yield "
   <form id=\"createTableMinimalForm\" method=\"post\" action=\"";
         // line 25
-        yield PhpMyAdmin\Url::getFromRoute("/table/create");
+        yield nexadb\Url::getFromRoute("/table/create");
         yield "\" class=\"card mb-2 lock-page\">
     ";
         // line 26
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null));
         yield "
     <div class=\"card-header\">";
         // line 27
-        yield PhpMyAdmin\Html\Generator::getIcon("b_table_add", _gettext("Create new table"), true);
+        yield nexadb\Html\Generator::getIcon("b_table_add", _gettext("Create new table"), true);
         yield "</div>
     <div class=\"card-body row row-cols-lg-auto g-3\">
       <div class=\"col-md-6\">
@@ -125,11 +125,11 @@ yield _gettext("Create");
         if ((($context["db"] ?? null) != "mysql")) {
             // line 44
             yield "    <form id=\"rename_db_form\" class=\"ajax\" method=\"post\" action=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/database/operations");
+            yield nexadb\Url::getFromRoute("/database/operations");
             yield "\">
       ";
             // line 45
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["db"] ?? null));
             yield "
       <input type=\"hidden\" name=\"what\" value=\"data\">
       <input type=\"hidden\" name=\"db_rename\" value=\"true\">
@@ -148,7 +148,7 @@ yield _gettext("Create");
       <div class=\"card mb-2\">
         <div class=\"card-header\">";
             // line 54
-            yield PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Rename database to"), true);
+            yield nexadb\Html\Generator::getIcon("b_edit", _gettext("Rename database to"), true);
             yield "</div>
         <div class=\"card-body\">
           <div class=\"mb-3 row g-3\">
@@ -181,7 +181,7 @@ yield _gettext("You don't have sufficient privileges to perform this operation; 
 yield _gettext("Adjust privileges");
             // line 69
             yield "              ";
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
             yield "
             </label>
           </div>
@@ -206,20 +206,20 @@ yield _gettext("Go");
             yield "    <div class=\"card mb-2\">
       <div class=\"card-header\">";
             // line 83
-            yield PhpMyAdmin\Html\Generator::getIcon("b_deltbl", _gettext("Remove database"), true);
+            yield nexadb\Html\Generator::getIcon("b_deltbl", _gettext("Remove database"), true);
             yield "</div>
       <div class=\"card-body\">
         <div class=\"card-text\">
           ";
             // line 86
-            yield PhpMyAdmin\Html\Generator::linkOrButton(PhpMyAdmin\Url::getFromRoute("/sql"), ["sql_query" => ("DROP DATABASE " . PhpMyAdmin\Util::backquote(            // line 89
-($context["db"] ?? null))), "back" => PhpMyAdmin\Url::getFromRoute("/database/operations"), "goto" => PhpMyAdmin\Url::getFromRoute("/"), "reload" => true, "purge" => true, "message_to_show" => $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("Database %s has been dropped."), PhpMyAdmin\Util::backquote(            // line 94
+            yield nexadb\Html\Generator::linkOrButton(nexadb\Url::getFromRoute("/sql"), ["sql_query" => ("DROP DATABASE " . nexadb\Util::backquote(            // line 89
+($context["db"] ?? null))), "back" => nexadb\Url::getFromRoute("/database/operations"), "goto" => nexadb\Url::getFromRoute("/"), "reload" => true, "purge" => true, "message_to_show" => $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("Database %s has been dropped."), nexadb\Util::backquote(            // line 94
 ($context["db"] ?? null)))), "db" => null], _gettext("Drop the database (DROP)"), ["id" => "drop_db_anchor", "class" => "ajax text-danger"]);
             // line 102
             yield "
           ";
             // line 103
-            yield PhpMyAdmin\Html\MySQLDocumentation::show("DROP_DATABASE");
+            yield nexadb\Html\MySQLDocumentation::show("DROP_DATABASE");
             yield "
         </div>
       </div>
@@ -230,11 +230,11 @@ yield _gettext("Go");
         yield "
   <form id=\"copy_db_form\" class=\"ajax\" method=\"post\" action=\"";
         // line 109
-        yield PhpMyAdmin\Url::getFromRoute("/database/operations");
+        yield nexadb\Url::getFromRoute("/database/operations");
         yield "\">
     ";
         // line 110
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null));
         yield "
     <input type=\"hidden\" name=\"db_copy\" value=\"true\">
 
@@ -252,7 +252,7 @@ yield _gettext("Go");
     <div class=\"card mb-2\">
       <div class=\"card-header\">";
         // line 118
-        yield PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Copy database to"), true);
+        yield nexadb\Html\Generator::getIcon("b_edit", _gettext("Copy database to"), true);
         yield "</div>
       <div class=\"card-body\">
         <div class=\"mb-3 row g-3\">
@@ -344,7 +344,7 @@ yield _gettext("You don't have sufficient privileges to perform this operation; 
 yield _gettext("Adjust privileges");
         // line 174
         yield "            ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
+        yield nexadb\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
         yield "
           </label>
         </div>
@@ -372,17 +372,17 @@ yield _gettext("Go");
 
   <form id=\"change_db_charset_form\" class=\"ajax\" method=\"post\" action=\"";
         // line 190
-        yield PhpMyAdmin\Url::getFromRoute("/database/operations/collation");
+        yield nexadb\Url::getFromRoute("/database/operations/collation");
         yield "\">
     ";
         // line 191
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null));
         yield "
 
     <div class=\"card mb-2\">
       <div class=\"card-header\">";
         // line 194
-        yield PhpMyAdmin\Html\Generator::getIcon("s_asci", _gettext("Collation"), true);
+        yield nexadb\Html\Generator::getIcon("s_asci", _gettext("Collation"), true);
         yield "</div>
       <div class=\"card-body\">
         <div class=\"mb-3 row g-3\">
@@ -495,6 +495,6 @@ yield _gettext("Go");
 
     public function getSourceContext()
     {
-        return new Source("", "database/operations/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\operations\\index.twig");
+        return new Source("", "database/operations/index.twig", "C:\\xampp\\nexadb\\templates\\database\\operations\\index.twig");
     }
 }

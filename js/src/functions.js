@@ -593,7 +593,7 @@ Functions.suggestPassword = function (passwordForm) {
 };
 
 /**
- * for PhpMyAdmin\Display\ChangePassword and /user-password
+ * for nexadb\Display\ChangePassword and /user-password
  */
 Functions.displayPasswordGenerateButton = function () {
     var generatePwdRow = $('<tr></tr>').addClass('align-middle');
@@ -2508,7 +2508,7 @@ AJAX.registerTeardown('functions.js', function () {
 /**
  * jQuery coding for 'Create Table'. Used on /database/operations,
  * /database/structure and /database/tracking (i.e., wherever
- * PhpMyAdmin\Display\CreateTable is used)
+ * nexadb\Display\CreateTable is used)
  *
  * Attach Ajax Event handlers for Create Table
  */
@@ -3586,7 +3586,7 @@ Functions.showIndexEditDialog = function ($outer) {
 
 /**
  * Function to display tooltips that were
- * generated on the PHP side by PhpMyAdmin\Util::showHint()
+ * generated on the PHP side by nexadb\Util::showHint()
  *
  * @param {object} $div a div jquery object which specifies the
  *                    domain for searching for tooltips. If we

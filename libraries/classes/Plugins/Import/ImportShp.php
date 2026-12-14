@@ -5,20 +5,20 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Import;
+namespace nexadb\Plugins\Import;
 
-use PhpMyAdmin\File;
-use PhpMyAdmin\Gis\GisFactory;
-use PhpMyAdmin\Gis\GisMultiLineString;
-use PhpMyAdmin\Gis\GisMultiPoint;
-use PhpMyAdmin\Gis\GisPoint;
-use PhpMyAdmin\Gis\GisPolygon;
-use PhpMyAdmin\Import;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins\ImportPlugin;
-use PhpMyAdmin\Properties\Plugins\ImportPluginProperties;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\ZipExtension;
+use nexadb\File;
+use nexadb\Gis\GisFactory;
+use nexadb\Gis\GisMultiLineString;
+use nexadb\Gis\GisMultiPoint;
+use nexadb\Gis\GisPoint;
+use nexadb\Gis\GisPolygon;
+use nexadb\Import;
+use nexadb\Message;
+use nexadb\Plugins\ImportPlugin;
+use nexadb\Properties\Plugins\ImportPluginProperties;
+use nexadb\Sanitize;
+use nexadb\ZipExtension;
 use ZipArchive;
 
 use function __;

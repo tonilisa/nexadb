@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Command;
+namespace nexadb\Command;
 
-use PhpMyAdmin\Config;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Routing;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Tests\Stubs\DbiDummy;
+use nexadb\Config;
+use nexadb\DatabaseInterface;
+use nexadb\Routing;
+use nexadb\Template;
+use nexadb\Tests\Stubs\DbiDummy;
 use RecursiveDirectoryIterator;
 use RecursiveIteratorIterator;
 use Symfony\Component\Console\Command\Command;

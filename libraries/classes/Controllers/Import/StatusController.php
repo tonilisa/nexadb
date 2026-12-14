@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Import;
+namespace nexadb\Controllers\Import;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Import\Ajax;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Template;
+use nexadb\Core;
+use nexadb\Import\Ajax;
+use nexadb\Message;
+use nexadb\Template;
 
 use function __;
 use function header;

@@ -2,19 +2,19 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\Config\PageSettings;
-use PhpMyAdmin\Export\Options;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\SelectStatement;
-use PhpMyAdmin\SqlParser\Utils\Query;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Config\PageSettings;
+use nexadb\Export\Options;
+use nexadb\Message;
+use nexadb\Plugins;
+use nexadb\ResponseRenderer;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\SelectStatement;
+use nexadb\SqlParser\Utils\Query;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function array_merge;

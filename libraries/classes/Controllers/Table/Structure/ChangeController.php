@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table\Structure;
+namespace nexadb\Controllers\Table\Structure;
 
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Controllers\Table\AbstractController;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Table\ColumnsDefinition;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Url;
+use nexadb\CheckUserPrivileges;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Controllers\Table\AbstractController;
+use nexadb\DatabaseInterface;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\Table\ColumnsDefinition;
+use nexadb\Template;
+use nexadb\Transformations;
+use nexadb\Url;
 
 use function __;
 use function count;

@@ -41,7 +41,7 @@ class __TwigTemplate_716fa11934230bd3f5acbc1500975385f2619dd09d845299ec7ac78db8b
     class=\"ajax favorite_table_anchor\"
     href=\"";
         // line 3
-        yield PhpMyAdmin\Url::getFromRoute("/database/structure/favorite-table", ($context["fav_params"] ?? null));
+        yield nexadb\Url::getFromRoute("/database/structure/favorite-table", ($context["fav_params"] ?? null));
         yield "\"
     title=\"";
         // line 4
@@ -53,7 +53,7 @@ class __TwigTemplate_716fa11934230bd3f5acbc1500975385f2619dd09d845299ec7ac78db8b
         yield "\">
     ";
         // line 6
-        yield ((($context["already_favorite"] ?? null)) ? (PhpMyAdmin\Html\Generator::getIcon("b_favorite")) : (PhpMyAdmin\Html\Generator::getIcon("b_no_favorite")));
+        yield ((($context["already_favorite"] ?? null)) ? (nexadb\Html\Generator::getIcon("b_favorite")) : (nexadb\Html\Generator::getIcon("b_no_favorite")));
         yield "
 </a>
 ";
@@ -86,6 +86,6 @@ class __TwigTemplate_716fa11934230bd3f5acbc1500975385f2619dd09d845299ec7ac78db8b
 
     public function getSourceContext()
     {
-        return new Source("", "database/structure/favorite_anchor.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\structure\\favorite_anchor.twig");
+        return new Source("", "database/structure/favorite_anchor.twig", "C:\\xampp\\nexadb\\templates\\database\\structure\\favorite_anchor.twig");
     }
 }

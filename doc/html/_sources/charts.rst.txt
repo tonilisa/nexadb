@@ -24,7 +24,7 @@ A window layer "Display chart" is shown in which you can customize the chart wit
 Chart implementation
 --------------------
 
-Charts in phpmyadmin are drawn using `jqPlot <http://www.jqplot.com/>`_ jQuery library.
+Charts in nexadb are drawn using `jqPlot <http://www.jqplot.com/>`_ jQuery library.
 
 Examples
 --------

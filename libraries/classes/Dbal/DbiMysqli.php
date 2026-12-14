@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Dbal;
+namespace nexadb\Dbal;
 
 use mysqli;
 use mysqli_stmt;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Query\Utilities;
+use nexadb\DatabaseInterface;
+use nexadb\Query\Utilities;
 
 use function __;
 use function defined;
@@ -94,7 +94,7 @@ class DbiMysqli implements DbiExtension
             /*
              * disables SSL certificate validation on mysqlnd for MySQL 5.6 or later
              * @link https://bugs.php.net/bug.php?id=68344
-             * @link https://github.com/phpmyadmin/phpmyadmin/pull/11838
+             * @link https://github.com/nexadb/nexadb/pull/11838
              */
             if (! $server['ssl_verify']) {
                 $mysqli->options(MYSQLI_OPT_SSL_VERIFY_SERVER_CERT, (int) $server['ssl_verify']);

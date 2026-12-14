@@ -48,7 +48,7 @@ yield _ngettext("%s table", "%s tables", abs(            // line 6
         })())) ? '' : new Markup($tmp, $this->env->getCharset());
         // line 8
         yield "        ";
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(($context["num_tables_trans"] ?? null), PhpMyAdmin\Util::formatNumber(($context["num_tables"] ?? null), 0)), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(($context["num_tables_trans"] ?? null), nexadb\Util::formatNumber(($context["num_tables"] ?? null), 0)), "html", null, true);
         yield "
     </th>
     ";
@@ -80,7 +80,7 @@ yield _gettext("Sum");
         yield "</th>
     ";
         // line 18
-        $context["row_count_sum"] = PhpMyAdmin\Util::formatNumber(($context["sum_entries"] ?? null), 0);
+        $context["row_count_sum"] = nexadb\Util::formatNumber(($context["sum_entries"] ?? null), 0);
         // line 19
         yield "    ";
         // line 20
@@ -104,7 +104,7 @@ yield _gettext("Sum");
             $context["cell_text"] = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
                 // line 30
                 yield "<a href=\"";
-                yield PhpMyAdmin\Url::getFromRoute("/database/structure/real-row-count", ($context["row_sum_url"] ?? null));
+                yield nexadb\Url::getFromRoute("/database/structure/real-row-count", ($context["row_sum_url"] ?? null));
                 yield "\" class=\"ajax row_count_sum\">~";
                 // line 31
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["row_count_sum"] ?? null), "html", null, true);
@@ -184,7 +184,7 @@ yield _gettext("Default");
         if (($context["is_show_stats"] ?? null)) {
             // line 60
             yield "        ";
-            $context["sum"] = PhpMyAdmin\Util::formatByteDown(($context["sum_size"] ?? null), 3, 1);
+            $context["sum"] = nexadb\Util::formatByteDown(($context["sum_size"] ?? null), 3, 1);
             // line 61
             yield "        ";
             $context["sum_formatted"] = (($__internal_compile_0 = ($context["sum"] ?? null)) && is_array($__internal_compile_0) || $__internal_compile_0 instanceof ArrayAccess ? ($__internal_compile_0[0] ?? null) : null);
@@ -200,7 +200,7 @@ yield _gettext("Default");
 
         ";
             // line 65
-            $context["overhead"] = PhpMyAdmin\Util::formatByteDown(($context["overhead_size"] ?? null), 3, 1);
+            $context["overhead"] = nexadb\Util::formatByteDown(($context["overhead_size"] ?? null), 3, 1);
             // line 66
             yield "        ";
             $context["overhead_formatted"] = (($__internal_compile_2 = ($context["overhead"] ?? null)) && is_array($__internal_compile_2) || $__internal_compile_2 instanceof ArrayAccess ? ($__internal_compile_2[0] ?? null) : null);
@@ -302,6 +302,6 @@ yield _gettext("Default");
 
     public function getSourceContext()
     {
-        return new Source("", "database/structure/body_for_table_summary.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\structure\\body_for_table_summary.twig");
+        return new Source("", "database/structure/body_for_table_summary.twig", "C:\\xampp\\nexadb\\templates\\database\\structure\\body_for_table_summary.twig");
     }
 }

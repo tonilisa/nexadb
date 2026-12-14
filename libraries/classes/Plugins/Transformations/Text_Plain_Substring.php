@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations;
+namespace nexadb\Plugins\Transformations;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\SubstringTransformationsPlugin;
+use nexadb\Plugins\Transformations\Abs\SubstringTransformationsPlugin;
 
 /**
  * Handles the substring transformation for text plain

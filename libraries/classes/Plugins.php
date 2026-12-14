@@ -2,25 +2,25 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use FilesystemIterator;
-use PhpMyAdmin\Html\MySQLDocumentation;
-use PhpMyAdmin\Plugins\AuthenticationPlugin;
-use PhpMyAdmin\Plugins\ExportPlugin;
-use PhpMyAdmin\Plugins\ImportPlugin;
-use PhpMyAdmin\Plugins\Plugin;
-use PhpMyAdmin\Plugins\SchemaPlugin;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertySubgroup;
-use PhpMyAdmin\Properties\Options\Items\BoolPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\DocPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\HiddenPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\MessageOnlyPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\NumberPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\RadioPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\SelectPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\TextPropertyItem;
-use PhpMyAdmin\Properties\Options\OptionsPropertyItem;
+use nexadb\Html\MySQLDocumentation;
+use nexadb\Plugins\AuthenticationPlugin;
+use nexadb\Plugins\ExportPlugin;
+use nexadb\Plugins\ImportPlugin;
+use nexadb\Plugins\Plugin;
+use nexadb\Plugins\SchemaPlugin;
+use nexadb\Properties\Options\Groups\OptionsPropertySubgroup;
+use nexadb\Properties\Options\Items\BoolPropertyItem;
+use nexadb\Properties\Options\Items\DocPropertyItem;
+use nexadb\Properties\Options\Items\HiddenPropertyItem;
+use nexadb\Properties\Options\Items\MessageOnlyPropertyItem;
+use nexadb\Properties\Options\Items\NumberPropertyItem;
+use nexadb\Properties\Options\Items\RadioPropertyItem;
+use nexadb\Properties\Options\Items\SelectPropertyItem;
+use nexadb\Properties\Options\Items\TextPropertyItem;
+use nexadb\Properties\Options\OptionsPropertyItem;
 use SplFileInfo;
 use Throwable;
 
@@ -64,7 +64,7 @@ class Plugins
         $plugin_param = $param;
         $pluginType = mb_strtoupper($type[0]) . mb_strtolower(mb_substr($type, 1));
         $pluginFormat = mb_strtoupper($format[0]) . mb_strtolower(mb_substr($format, 1));
-        $class = sprintf('PhpMyAdmin\\Plugins\\%s\\%s%s', $pluginType, $pluginType, $pluginFormat);
+        $class = sprintf('nexadb\\Plugins\\%s\\%s%s', $pluginType, $pluginType, $pluginFormat);
         if (! class_exists($class)) {
             return null;
         }
@@ -136,7 +136,7 @@ class Plugins
                 continue;
             }
 
-            $class = sprintf('PhpMyAdmin\\Plugins\\%s\\%s', $type, $fileInfo->getBasename('.php'));
+            $class = sprintf('nexadb\\Plugins\\%s\\%s', $type, $fileInfo->getBasename('.php'));
             if (! class_exists($class) || ! is_subclass_of($class, Plugin::class) || ! $class::isAvailable()) {
                 continue;
             }
@@ -600,7 +600,7 @@ class Plugins
         global $cfg;
 
         /** @psalm-var class-string $class */
-        $class = 'PhpMyAdmin\\Plugins\\Auth\\Authentication' . ucfirst(strtolower($cfg['Server']['auth_type']));
+        $class = 'nexadb\\Plugins\\Auth\\Authentication' . ucfirst(strtolower($cfg['Server']['auth_type']));
 
         if (! class_exists($class)) {
             Core::fatalError(

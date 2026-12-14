@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Abs;
+namespace nexadb\Plugins\Transformations\Abs;
 
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Plugins\TransformationsPlugin;
+use nexadb\FieldMetadata;
+use nexadb\Html\Generator;
+use nexadb\Plugins\TransformationsPlugin;
 
 use function __;
 

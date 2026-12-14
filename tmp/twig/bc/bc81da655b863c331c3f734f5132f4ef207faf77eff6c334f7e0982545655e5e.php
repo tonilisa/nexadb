@@ -38,7 +38,7 @@ class __TwigTemplate_b6ab3faf3536a70da0f4d814c1cbba3ff27fe59dd407eed4ec38c5a24f0
         yield "<div id=\"prefs_autoload\" class=\"alert alert-primary d-print-none hide\" role=\"alert\">
     <form action=\"";
         // line 2
-        yield PhpMyAdmin\Url::getFromRoute("/preferences/manage");
+        yield nexadb\Url::getFromRoute("/preferences/manage");
         yield "\" method=\"post\" class=\"disableAjax\">
         ";
         // line 3

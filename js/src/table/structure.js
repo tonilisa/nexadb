@@ -155,7 +155,7 @@ AJAX.registerOnload('table/structure.js', function () {
                 // If Collation is changed, Warn and Confirm
                 if (checkIfConfirmRequired($form)) {
                     var question = sprintf(
-                        Messages.strChangeColumnCollation, 'https://wiki.phpmyadmin.net/pma/Garbled_data'
+                        Messages.strChangeColumnCollation, 'https://wiki.nexadb.net/pma/Garbled_data'
                     );
                     $form.confirm(question, $form.attr('action'), function () {
                         submitForm();

@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use FastRoute\DataGenerator\GroupCountBased as DataGeneratorGroupCountBased;
 use FastRoute\Dispatcher;
 use FastRoute\Dispatcher\GroupCountBased as DispatcherGroupCountBased;
 use FastRoute\RouteCollector;
 use FastRoute\RouteParser\Std as RouteParserStd;
-use PhpMyAdmin\Http\ServerRequest;
+use nexadb\Http\ServerRequest;
 use Psr\Container\ContainerInterface;
 
 use function __;
@@ -138,7 +138,7 @@ class Routing
         /**
          * See FAQ 1.34.
          *
-         * @see https://docs.phpmyadmin.net/en/latest/faq.html#faq1-34
+         * @see https://docs.nexadb.net/en/latest/faq.html#faq1-34
          */
         $db = isset($_GET['db']) && is_string($_GET['db']) ? $_GET['db'] : '';
         if ($route === '/' && $db !== '') {

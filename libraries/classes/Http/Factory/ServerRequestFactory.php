@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Http\Factory;
+namespace nexadb\Http\Factory;
 
 use GuzzleHttp\Psr7\HttpFactory;
 use Laminas\Diactoros\ServerRequestFactory as LaminasServerRequestFactory;
 use Laminas\Diactoros\UriFactory as LaminasUriFactory;
 use Nyholm\Psr7\Factory\Psr17Factory;
-use PhpMyAdmin\Http\ServerRequest;
+use nexadb\Http\ServerRequest;
 use Psr\Http\Message\ServerRequestFactoryInterface;
 use Psr\Http\Message\ServerRequestInterface;
 use Psr\Http\Message\UriFactoryInterface;

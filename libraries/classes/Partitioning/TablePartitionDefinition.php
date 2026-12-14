@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Partitioning;
+namespace nexadb\Partitioning;
 
 use function array_intersect_key;
 use function array_merge;

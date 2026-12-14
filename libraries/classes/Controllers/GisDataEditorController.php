@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Gis\GisFactory;
-use PhpMyAdmin\Gis\GisVisualization;
-use PhpMyAdmin\Http\ServerRequest;
+use nexadb\Gis\GisFactory;
+use nexadb\Gis\GisVisualization;
+use nexadb\Http\ServerRequest;
 
 use function array_merge;
 use function in_array;

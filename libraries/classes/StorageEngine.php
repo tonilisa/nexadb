@@ -2,22 +2,22 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Engines\Bdb;
-use PhpMyAdmin\Engines\Berkeleydb;
-use PhpMyAdmin\Engines\Binlog;
-use PhpMyAdmin\Engines\Innobase;
-use PhpMyAdmin\Engines\Innodb;
-use PhpMyAdmin\Engines\Memory;
-use PhpMyAdmin\Engines\Merge;
-use PhpMyAdmin\Engines\MrgMyisam;
-use PhpMyAdmin\Engines\Myisam;
-use PhpMyAdmin\Engines\Ndbcluster;
-use PhpMyAdmin\Engines\Pbxt;
-use PhpMyAdmin\Engines\PerformanceSchema;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Utils\SessionCache;
+use nexadb\Engines\Bdb;
+use nexadb\Engines\Berkeleydb;
+use nexadb\Engines\Binlog;
+use nexadb\Engines\Innobase;
+use nexadb\Engines\Innodb;
+use nexadb\Engines\Memory;
+use nexadb\Engines\Merge;
+use nexadb\Engines\MrgMyisam;
+use nexadb\Engines\Myisam;
+use nexadb\Engines\Ndbcluster;
+use nexadb\Engines\Pbxt;
+use nexadb\Engines\PerformanceSchema;
+use nexadb\Html\Generator;
+use nexadb\Utils\SessionCache;
 
 use function __;
 use function array_key_exists;

@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Html\MySQLDocumentation;
+use nexadb\Html\MySQLDocumentation;
 
 use function __;
 use function array_keys;

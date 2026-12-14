@@ -5,8 +5,8 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\Setup;
+namespace nexadb\Config\Forms\Setup;
 
-class ImportForm extends \PhpMyAdmin\Config\Forms\User\ImportForm
+class ImportForm extends \nexadb\Config\Forms\User\ImportForm
 {
 }

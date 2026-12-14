@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Utils;
+namespace nexadb\Utils;
 
 use function strtolower;
 use function strtoupper;

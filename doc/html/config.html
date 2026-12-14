@@ -86,7 +86,7 @@ your site specific code to be included on start and end of each page.</p>
 </div>
 <p>Sets here the complete <a class="reference internal" href="glossary.html#term-URL"><span class="xref std std-term">URL</span></a> (with full path) to your nexadb
 installation’s directory. E.g.
-<code class="docutils literal notranslate"><span class="pre">https://www.example.net/path_to_your_phpmyadmin_directory/</span></code>. Note also
+<code class="docutils literal notranslate"><span class="pre">https://www.example.net/path_to_your_nexadb_directory/</span></code>. Note also
 that the <a class="reference internal" href="glossary.html#term-URL"><span class="xref std std-term">URL</span></a> on most of web servers are case sensitive (even on
 Windows). Don’t forget the trailing slash at the end.</p>
 <p>Starting with version 2.3.0, it is advisable to try leaving this blank. In
@@ -1313,7 +1313,7 @@ remember that the Variable in <code class="file docutils literal notranslate"><s
 <p class="admonition-title">Note</p>
 <p>For auto-upgrade functionality to work, your
 <span class="target" id="index-94"></span><a class="reference internal" href="#cfg_Servers_controluser"><code class="xref config config-option docutils literal notranslate"><span class="pre">$cfg['Servers'][$i]['controluser']</span></code></a> must have ALTER privilege on
-<code class="docutils literal notranslate"><span class="pre">phpmyadmin</span></code> database. See the <a class="reference external" href="https://dev.mysql.com/doc/refman/8.0/en/grant.html">MySQL documentation for GRANT</a> on how to
+<code class="docutils literal notranslate"><span class="pre">nexadb</span></code> database. See the <a class="reference external" href="https://dev.mysql.com/doc/refman/8.0/en/grant.html">MySQL documentation for GRANT</a> on how to
 <code class="docutils literal notranslate"><span class="pre">GRANT</span></code> privileges to a user.</p>
 </div>
 </dd></dl>
@@ -5222,7 +5222,7 @@ to setup this directory and how to make its usage secure.</p>
 </dl>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
-<p><a class="reference external" href="https://github.com/phpmyadmin/phpmyadmin/issues/11983">Feature request to add a pop-up window back</a></p>
+<p><a class="reference external" href="https://github.com/nexadb/nexadb/issues/11983">Feature request to add a pop-up window back</a></p>
 </div>
 <div class="deprecated">
 <p><span class="versionmodified deprecated">Deprecated since version 4.3.0: </span>This setting was removed.</p>
@@ -5947,7 +5947,7 @@ Requires <span class="target" id="index-163"></span><a class="reference internal
 </dd>
 </dl>
 <p>Enable to let server present itself as demo server.
-This is used for <a class="reference external" href="https://www.phpmyadmin.net/try/">phpmyadmin demo server</a>.</p>
+This is used for <a class="reference external" href="https://www.nexadb.net/try/">nexadb demo server</a>.</p>
 <p>It currently changes following behavior:</p>
 <ul class="simple">
 <li><p>There is welcome message on the main page.</p></li>
@@ -5987,7 +5987,7 @@ configuration options, only the most frequently used ones.</p>
 <span class="sd"> * manual configuration. For easier setup you can use setup/</span>
 <span class="sd"> *</span>
 <span class="sd"> * All directives are explained in documentation in the doc/ folder</span>
-<span class="sd"> * or at &lt;https://docs.phpmyadmin.net/&gt;.</span>
+<span class="sd"> * or at &lt;https://docs.nexadb.net/&gt;.</span>
 <span class="sd"> */</span>
 
 <span class="k">declare</span><span class="p">(</span><span class="nx">strict_types</span><span class="o">=</span><span class="mi">1</span><span class="p">);</span>
@@ -6139,7 +6139,7 @@ configuration options, only the most frequently used ones.</p>
 
 <span class="sd">/**</span>
 <span class="sd"> * You can find more configuration options in the documentation</span>
-<span class="sd"> * in the doc/ folder or at &lt;https://docs.phpmyadmin.net/&gt;.</span>
+<span class="sd"> * in the doc/ folder or at &lt;https://docs.nexadb.net/&gt;.</span>
 <span class="sd"> */</span>
 </pre></div>
 </div>

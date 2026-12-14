@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Config\PageSettings;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Navigation\Navigation;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Utils\SessionCache;
+use nexadb\Config\PageSettings;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Message;
+use nexadb\Navigation\Navigation;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Utils\SessionCache;
 
 use function __;
 

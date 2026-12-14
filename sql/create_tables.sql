@@ -15,11 +15,11 @@
 -- --------------------------------------------------------
 
 --
--- Database : `phpmyadmin`
+-- Database : `nexadb`
 --
-CREATE DATABASE IF NOT EXISTS `phpmyadmin`
+CREATE DATABASE IF NOT EXISTS `nexadb`
   DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
-USE phpmyadmin;
+USE nexadb;
 
 -- --------------------------------------------------------
 
@@ -27,7 +27,7 @@ USE phpmyadmin;
 -- Privileges
 --
 -- (activate this statement if necessary)
--- GRANT SELECT, INSERT, DELETE, UPDATE, ALTER ON `phpmyadmin`.* TO
+-- GRANT SELECT, INSERT, DELETE, UPDATE, ALTER ON `nexadb`.* TO
 --    'pma'@localhost;
 
 -- --------------------------------------------------------
@@ -67,7 +67,7 @@ CREATE TABLE IF NOT EXISTS `pma__column_info` (
   PRIMARY KEY  (`id`),
   UNIQUE KEY `db_name` (`db_name`,`table_name`,`column_name`)
 )
-  COMMENT='Column information for phpMyAdmin'
+  COMMENT='Column information for nexadb'
   DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
 
 -- --------------------------------------------------------
@@ -86,7 +86,7 @@ CREATE TABLE IF NOT EXISTS `pma__history` (
   PRIMARY KEY  (`id`),
   KEY `username` (`username`,`db`,`table`,`timevalue`)
 )
-  COMMENT='SQL history for phpMyAdmin'
+  COMMENT='SQL history for nexadb'
   DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
 
 -- --------------------------------------------------------
@@ -102,7 +102,7 @@ CREATE TABLE IF NOT EXISTS `pma__pdf_pages` (
   PRIMARY KEY  (`page_nr`),
   KEY `db_name` (`db_name`)
 )
-  COMMENT='PDF relation pages for phpMyAdmin'
+  COMMENT='PDF relation pages for nexadb'
   DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
 
 -- --------------------------------------------------------
@@ -183,7 +183,7 @@ CREATE TABLE IF NOT EXISTS `pma__table_coords` (
   `y` float unsigned NOT NULL default '0',
   PRIMARY KEY  (`db_name`,`table_name`,`pdf_page_number`)
 )
-  COMMENT='Table coordinates for phpMyAdmin PDF output'
+  COMMENT='Table coordinates for nexadb PDF output'
   DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
 
 -- --------------------------------------------------------
@@ -198,7 +198,7 @@ CREATE TABLE IF NOT EXISTS `pma__table_info` (
   `display_field` varchar(64) NOT NULL default '',
   PRIMARY KEY  (`db_name`,`table_name`)
 )
-  COMMENT='Table information for phpMyAdmin'
+  COMMENT='Table information for nexadb'
   DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
 
 -- --------------------------------------------------------
@@ -220,7 +220,7 @@ CREATE TABLE IF NOT EXISTS `pma__tracking` (
   `tracking_active` int(1) unsigned NOT NULL default '1',
   PRIMARY KEY  (`db_name`,`table_name`,`version`)
 )
-  COMMENT='Database changes tracking for phpMyAdmin'
+  COMMENT='Database changes tracking for nexadb'
   DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
 
 -- --------------------------------------------------------
@@ -235,7 +235,7 @@ CREATE TABLE IF NOT EXISTS `pma__userconfig` (
   `config_data` text NOT NULL,
   PRIMARY KEY  (`username`)
 )
-  COMMENT='User preferences storage for phpMyAdmin'
+  COMMENT='User preferences storage for nexadb'
   DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
 
 -- --------------------------------------------------------

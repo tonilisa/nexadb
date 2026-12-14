@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Database;
+namespace nexadb\Database;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\Template;
+use nexadb\Util;
 
 use function __;
 use function array_intersect;

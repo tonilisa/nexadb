@@ -2,23 +2,23 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table\Structure;
+namespace nexadb\Controllers\Table\Structure;
 
-use PhpMyAdmin\Config\PageSettings;
-use PhpMyAdmin\Controllers\Table\AbstractController;
-use PhpMyAdmin\Controllers\Table\StructureController;
-use PhpMyAdmin\CreateAddField;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Partitioning\TablePartitionDefinition;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\CreateStatement;
-use PhpMyAdmin\StorageEngine;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
+use nexadb\Config\PageSettings;
+use nexadb\Controllers\Table\AbstractController;
+use nexadb\Controllers\Table\StructureController;
+use nexadb\CreateAddField;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Message;
+use nexadb\Partitioning\TablePartitionDefinition;
+use nexadb\ResponseRenderer;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\CreateStatement;
+use nexadb\StorageEngine;
+use nexadb\Table;
+use nexadb\Template;
+use nexadb\Util;
 
 use function __;
 use function count;

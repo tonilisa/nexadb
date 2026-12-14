@@ -5,15 +5,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Export;
+namespace nexadb\Plugins\Export;
 
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyMainGroup;
-use PhpMyAdmin\Properties\Options\Groups\OptionsPropertyRootGroup;
-use PhpMyAdmin\Properties\Options\Items\BoolPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\HiddenPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\SelectPropertyItem;
-use PhpMyAdmin\Properties\Options\Items\TextPropertyItem;
-use PhpMyAdmin\Properties\Plugins\ExportPluginProperties;
+use nexadb\Properties\Options\Groups\OptionsPropertyMainGroup;
+use nexadb\Properties\Options\Groups\OptionsPropertyRootGroup;
+use nexadb\Properties\Options\Items\BoolPropertyItem;
+use nexadb\Properties\Options\Items\HiddenPropertyItem;
+use nexadb\Properties\Options\Items\SelectPropertyItem;
+use nexadb\Properties\Options\Items\TextPropertyItem;
+use nexadb\Properties\Plugins\ExportPluginProperties;
 
 use function __;
 

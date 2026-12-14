@@ -5,14 +5,14 @@
 
 declare(strict_types=1);
 
-use PhpMyAdmin\Controllers\Setup\ConfigController;
-use PhpMyAdmin\Controllers\Setup\FormController;
-use PhpMyAdmin\Controllers\Setup\HomeController;
-use PhpMyAdmin\Controllers\Setup\ServersController;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Header;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\Controllers\Setup\ConfigController;
+use nexadb\Controllers\Setup\FormController;
+use nexadb\Controllers\Setup\HomeController;
+use nexadb\Controllers\Setup\ServersController;
+use nexadb\Core;
+use nexadb\Header;
+use nexadb\Template;
+use nexadb\Url;
 
 if (! defined('ROOT_PATH')) {
     // phpcs:disable PSR1.Files.SideEffects

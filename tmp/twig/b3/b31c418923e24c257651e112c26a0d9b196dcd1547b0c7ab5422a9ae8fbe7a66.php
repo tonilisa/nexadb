@@ -105,6 +105,6 @@ class __TwigTemplate_41a16b2e970cb213a0c619323e8677e70609695e56a18424a542c2a518d
 
     public function getSourceContext()
     {
-        return new Source("", "display/results/table_headers_for_columns.twig", "C:\\xampp\\phpMyAdmin\\templates\\display\\results\\table_headers_for_columns.twig");
+        return new Source("", "display/results/table_headers_for_columns.twig", "C:\\xampp\\nexadb\\templates\\display\\results\\table_headers_for_columns.twig");
     }
 }

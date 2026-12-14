@@ -5,21 +5,21 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Navigation;
+namespace nexadb\Navigation;
 
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Navigation\Nodes\Node;
-use PhpMyAdmin\Navigation\Nodes\NodeDatabase;
-use PhpMyAdmin\Navigation\Nodes\NodeTable;
-use PhpMyAdmin\Navigation\Nodes\NodeTableContainer;
-use PhpMyAdmin\Navigation\Nodes\NodeViewContainer;
-use PhpMyAdmin\RecentFavoriteTable;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\CheckUserPrivileges;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Navigation\Nodes\Node;
+use nexadb\Navigation\Nodes\NodeDatabase;
+use nexadb\Navigation\Nodes\NodeTable;
+use nexadb\Navigation\Nodes\NodeTableContainer;
+use nexadb\Navigation\Nodes\NodeViewContainer;
+use nexadb\RecentFavoriteTable;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function _ngettext;

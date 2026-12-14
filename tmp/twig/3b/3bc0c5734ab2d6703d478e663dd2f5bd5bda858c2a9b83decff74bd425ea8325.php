@@ -38,11 +38,11 @@ class __TwigTemplate_ae8d1738b1fb7ccc9c5e6904e5388c87c5d3d66d3344ceecd31bebe4a3a
         yield "<div class=\"card mt-3\">
     <form method=\"post\" action=\"";
         // line 2
-        yield PhpMyAdmin\Url::getFromRoute(($context["route"] ?? null), ($context["url_params"] ?? null));
+        yield nexadb\Url::getFromRoute(($context["route"] ?? null), ($context["url_params"] ?? null));
         yield "\">
         ";
         // line 3
-        yield PhpMyAdmin\Url::getHiddenInputs(($context["db"] ?? null));
+        yield nexadb\Url::getHiddenInputs(($context["db"] ?? null));
         yield "
         ";
         // line 4
@@ -225,6 +225,6 @@ yield _gettext("Create version");
 
     public function getSourceContext()
     {
-        return new Source("", "create_tracking_version.twig", "C:\\xampp\\phpMyAdmin\\templates\\create_tracking_version.twig");
+        return new Source("", "create_tracking_version.twig", "C:\\xampp\\nexadb\\templates\\create_tracking_version.twig");
     }
 }

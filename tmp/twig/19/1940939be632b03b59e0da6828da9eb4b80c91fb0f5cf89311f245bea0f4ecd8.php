@@ -79,6 +79,6 @@ class __TwigTemplate_db7f0dee1a6ce1e84c50095391882cbc870f644d2c2e4184f825f1b738c
 
     public function getSourceContext()
     {
-        return new Source("", "navigation/tree/controls.twig", "C:\\xampp\\phpMyAdmin\\templates\\navigation\\tree\\controls.twig");
+        return new Source("", "navigation/tree/controls.twig", "C:\\xampp\\nexadb\\templates\\navigation\\tree\\controls.twig");
     }
 }

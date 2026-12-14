@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Export;
+namespace nexadb\Export;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Encoding;
-use PhpMyAdmin\Plugins;
-use PhpMyAdmin\Plugins\ExportPlugin;
-use PhpMyAdmin\Query\Utilities;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Core;
+use nexadb\Encoding;
+use nexadb\Plugins;
+use nexadb\Plugins\ExportPlugin;
+use nexadb\Query\Utilities;
+use nexadb\Table;
+use nexadb\Util;
 
 use function explode;
 use function function_exists;

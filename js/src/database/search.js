@@ -4,7 +4,7 @@
  * @requires    jQuery
  * @requires    js/functions.js
  *
- * @package PhpMyAdmin
+ * @package nexadb
  */
 
 /* global makeGrid */ // js/makegrid.js

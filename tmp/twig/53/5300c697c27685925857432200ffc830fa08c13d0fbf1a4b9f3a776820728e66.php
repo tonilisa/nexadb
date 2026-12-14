@@ -38,7 +38,7 @@ class __TwigTemplate_798ead77604bb46673f21c054dcd302b441ba7b8423e98b3b1f30138b8b
         yield "<form id=\"insertForm\" class=\"lock-page";
         yield (((($context["has_blob_field"] ?? null) && ($context["is_upload"] ?? null))) ? (" disableAjax") : (""));
         yield "\" method=\"post\" action=\"";
-        yield PhpMyAdmin\Url::getFromRoute("/table/replace");
+        yield nexadb\Url::getFromRoute("/table/replace");
         yield "\" name=\"insertForm\"";
         yield ((($context["is_upload"] ?? null)) ? (" enctype=\"multipart/form-data\"") : (""));
         yield ">";
@@ -71,6 +71,6 @@ class __TwigTemplate_798ead77604bb46673f21c054dcd302b441ba7b8423e98b3b1f30138b8b
 
     public function getSourceContext()
     {
-        return new Source("", "table/insert/get_html_for_insert_edit_form_header.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\insert\\get_html_for_insert_edit_form_header.twig");
+        return new Source("", "table/insert/get_html_for_insert_edit_form_header.twig", "C:\\xampp\\nexadb\\templates\\table\\insert\\get_html_for_insert_edit_form_header.twig");
     }
 }

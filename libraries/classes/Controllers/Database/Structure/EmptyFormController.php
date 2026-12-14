@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database\Structure;
+namespace nexadb\Controllers\Database\Structure;
 
-use PhpMyAdmin\Controllers\Database\AbstractController;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\ForeignKey;
+use nexadb\Controllers\Database\AbstractController;
+use nexadb\Util;
+use nexadb\Utils\ForeignKey;
 
 use function __;
 use function htmlspecialchars;

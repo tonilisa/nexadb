@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
-use PhpMyAdmin\Sanitize;
+use nexadb\Sanitize;
 
 use function __;
 use function sprintf;
@@ -363,7 +363,7 @@ class Descriptions
                 . 'controlhost equals host.'
             ),
             'Servers_DisableIS_desc' => __(
-                'More information on [a@https://github.com/phpmyadmin/phpmyadmin/issues/8970]phpmyadmin '
+                'More information on [a@https://github.com/nexadb/nexadb/issues/8970]nexadb '
                 . 'issue tracker[/a] and [a@https://bugs.mysql.com/19588]MySQL Bugs[/a]'
             ),
             'Servers_history_desc' => __(

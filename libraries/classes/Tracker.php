@@ -5,20 +5,20 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Features\TrackingFeature;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Plugins\Export\ExportSql;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\AlterStatement;
-use PhpMyAdmin\SqlParser\Statements\CreateStatement;
-use PhpMyAdmin\SqlParser\Statements\DeleteStatement;
-use PhpMyAdmin\SqlParser\Statements\DropStatement;
-use PhpMyAdmin\SqlParser\Statements\InsertStatement;
-use PhpMyAdmin\SqlParser\Statements\RenameStatement;
-use PhpMyAdmin\SqlParser\Statements\TruncateStatement;
-use PhpMyAdmin\SqlParser\Statements\UpdateStatement;
+use nexadb\ConfigStorage\Features\TrackingFeature;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Plugins\Export\ExportSql;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\AlterStatement;
+use nexadb\SqlParser\Statements\CreateStatement;
+use nexadb\SqlParser\Statements\DeleteStatement;
+use nexadb\SqlParser\Statements\DropStatement;
+use nexadb\SqlParser\Statements\InsertStatement;
+use nexadb\SqlParser\Statements\RenameStatement;
+use nexadb\SqlParser\Statements\TruncateStatement;
+use nexadb\SqlParser\Statements\UpdateStatement;
 
 use function array_values;
 use function count;

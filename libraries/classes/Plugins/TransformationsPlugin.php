@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins;
+namespace nexadb\Plugins;
 
-use PhpMyAdmin\FieldMetadata;
+use nexadb\FieldMetadata;
 
 /**
  * Provides a common interface that will have to

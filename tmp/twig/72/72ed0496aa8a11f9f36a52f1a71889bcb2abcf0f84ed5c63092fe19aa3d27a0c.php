@@ -42,7 +42,7 @@ class __TwigTemplate_1b0f22f98dc9fee68932a69c271ae99385eab7720967974ba7e5efba9b3
 yield _gettext("Structure");
         // line 5
         yield "        ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::show("CREATE_TABLE");
+        yield nexadb\Html\MySQLDocumentation::show("CREATE_TABLE");
         yield "
     </caption>
     <tr>
@@ -56,7 +56,7 @@ yield _gettext("Name");
 yield _gettext("Type");
         // line 13
         yield "            ";
-        yield PhpMyAdmin\Html\MySQLDocumentation::show("data-types");
+        yield nexadb\Html\MySQLDocumentation::show("data-types");
         yield "
         </th>
         <th>
@@ -64,7 +64,7 @@ yield _gettext("Type");
 yield _gettext("Length/Values");
         // line 17
         yield "            ";
-        yield PhpMyAdmin\Html\Generator::showHint(_gettext("If column type is \"enum\" or \"set\", please enter the values using this format: 'a','b','c'…<br>If you ever need to put a backslash (\"\\\") or a single quote (\"'\") amongst those values, precede it with a backslash (for example '\\\\xyz' or 'a\\'b')."));
+        yield nexadb\Html\Generator::showHint(_gettext("If column type is \"enum\" or \"set\", please enter the values using this format: 'a','b','c'…<br>If you ever need to put a backslash (\"\\\") or a single quote (\"'\") amongst those values, precede it with a backslash (for example '\\\\xyz' or 'a\\'b')."));
         yield "
         </th>
         <th>
@@ -72,7 +72,7 @@ yield _gettext("Length/Values");
 yield _gettext("Default");
         // line 21
         yield "            ";
-        yield PhpMyAdmin\Html\Generator::showHint(_gettext("For default values, please enter just a single value, without backslash escaping or quotes, using this format: a"));
+        yield nexadb\Html\Generator::showHint(_gettext("For default values, please enter just a single value, without backslash escaping or quotes, using this format: a"));
         yield "
         </th>
         <th>
@@ -101,7 +101,7 @@ yield _gettext("Null");
 yield _gettext("Adjust privileges");
             // line 37
             yield "                ";
-            yield PhpMyAdmin\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
+            yield nexadb\Html\MySQLDocumentation::showDocumentation("faq", "faq6-39");
             yield "
             </th>
         ";
@@ -169,7 +169,7 @@ yield _gettext("Media type");
             <th>
                 <a href=\"";
             // line 74
-            yield PhpMyAdmin\Url::getFromRoute("/transformation/overview");
+            yield nexadb\Url::getFromRoute("/transformation/overview");
             yield "#transformation\" title=\"";
 yield _gettext("List of available transformations and their options");
             // line 76
@@ -184,13 +184,13 @@ yield _gettext("Browser display transformation");
 yield _gettext("Browser display transformation options");
             // line 82
             yield "                ";
-            yield PhpMyAdmin\Html\Generator::showHint(_gettext("Please enter the values for transformation options using this format: 'a', 100, b,'c'…<br>If you ever need to put a backslash (\"\\\") or a single quote (\"'\") amongst those values, precede it with a backslash (for example '\\\\xyz' or 'a\\'b')."));
+            yield nexadb\Html\Generator::showHint(_gettext("Please enter the values for transformation options using this format: 'a', 100, b,'c'…<br>If you ever need to put a backslash (\"\\\") or a single quote (\"'\") amongst those values, precede it with a backslash (for example '\\\\xyz' or 'a\\'b')."));
             yield "
             </th>
             <th>
                 <a href=\"";
             // line 85
-            yield PhpMyAdmin\Url::getFromRoute("/transformation/overview");
+            yield nexadb\Url::getFromRoute("/transformation/overview");
             yield "#input_transformation\"
                    title=\"";
 yield _gettext("List of available transformations and their options");
@@ -207,7 +207,7 @@ yield _gettext("Input transformation");
 yield _gettext("Input transformation options");
             // line 93
             yield "                ";
-            yield PhpMyAdmin\Html\Generator::showHint(_gettext("Please enter the values for transformation options using this format: 'a', 100, b,'c'…<br>If you ever need to put a backslash (\"\\\") or a single quote (\"'\") amongst those values, precede it with a backslash (for example '\\\\xyz' or 'a\\'b')."));
+            yield nexadb\Html\Generator::showHint(_gettext("Please enter the values for transformation options using this format: 'a', 100, b,'c'…<br>If you ever need to put a backslash (\"\\\") or a single quote (\"'\") amongst those values, precede it with a backslash (for example '\\\\xyz' or 'a\\'b')."));
             yield "
             </th>
         ";
@@ -293,6 +293,6 @@ yield _gettext("Input transformation options");
 
     public function getSourceContext()
     {
-        return new Source("", "columns_definitions/table_fields_definitions.twig", "C:\\xampp\\phpMyAdmin\\templates\\columns_definitions\\table_fields_definitions.twig");
+        return new Source("", "columns_definitions/table_fields_definitions.twig", "C:\\xampp\\nexadb\\templates\\columns_definitions\\table_fields_definitions.twig");
     }
 }

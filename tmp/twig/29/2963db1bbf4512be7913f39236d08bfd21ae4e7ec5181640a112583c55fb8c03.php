@@ -92,10 +92,10 @@ class __TwigTemplate_35e595dcf553715cc544f9dfde724e41993767be4de6b619070241b9593
                 yield ">
         <a class=\"ajax browse_foreign\" href=\"";
                 // line 23
-                yield PhpMyAdmin\Url::getFromRoute("/browse-foreigners");
+                yield nexadb\Url::getFromRoute("/browse-foreigners");
                 yield "\" data-post=\"";
                 // line 24
-                yield PhpMyAdmin\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)], "", false);
+                yield nexadb\Url::getCommon(["db" => ($context["db"] ?? null), "table" => ($context["table"] ?? null)], "", false);
                 // line 25
                 yield "&amp;field=";
                 yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::urlencode(($context["column_name"] ?? null)), "html", null, true);
@@ -105,13 +105,13 @@ class __TwigTemplate_35e595dcf553715cc544f9dfde724e41993767be4de6b619070241b9593
                 yield "&amp;fromsearch=1\">
             ";
                 // line 27
-                yield PhpMyAdmin\Html\Generator::getIcon("b_browse", _gettext("Browse foreign values"));
+                yield nexadb\Html\Generator::getIcon("b_browse", _gettext("Browse foreign values"));
                 yield "
         </a>
     ";
             }
         } elseif (CoreExtension::inFilter(        // line 30
-($context["column_type"] ?? null), PhpMyAdmin\Utils\Gis::getDataTypes())) {
+($context["column_type"] ?? null), nexadb\Utils\Gis::getDataTypes())) {
             // line 31
             yield "    <input type=\"text\"
         name=\"criteriaValues[";
@@ -131,7 +131,7 @@ class __TwigTemplate_35e595dcf553715cc544f9dfde724e41993767be4de6b619070241b9593
                 yield "        <span class=\"open_search_gis_editor\">
             ";
                 // line 38
-                yield PhpMyAdmin\Html\Generator::linkOrButton("#", null, PhpMyAdmin\Html\Generator::getIcon("b_edit", _gettext("Edit/Insert")));
+                yield nexadb\Html\Generator::linkOrButton("#", null, nexadb\Html\Generator::getIcon("b_edit", _gettext("Edit/Insert")));
                 yield "
         </span>
     ";
@@ -144,7 +144,7 @@ class __TwigTemplate_35e595dcf553715cc544f9dfde724e41993767be4de6b619070241b9593
             $context["in_zoom_search_edit"] = false;
             // line 44
             yield "    ";
-            $context["value"] = PhpMyAdmin\Util::parseEnumSetValues(($context["column_type"] ?? null));
+            $context["value"] = nexadb\Util::parseEnumSetValues(($context["column_type"] ?? null));
             // line 45
             yield "    ";
             $context["cnt_value"] = Twig\Extension\CoreExtension::length($this->env->getCharset(), ($context["value"] ?? null));
@@ -316,6 +316,6 @@ class __TwigTemplate_35e595dcf553715cc544f9dfde724e41993767be4de6b619070241b9593
 
     public function getSourceContext()
     {
-        return new Source("", "table/search/input_box.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\search\\input_box.twig");
+        return new Source("", "table/search/input_box.twig", "C:\\xampp\\nexadb\\templates\\table\\search\\input_box.twig");
     }
 }

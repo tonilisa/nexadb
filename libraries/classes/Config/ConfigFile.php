@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
-use PhpMyAdmin\Core;
+use nexadb\Core;
 
 use function array_diff;
 use function array_flip;
@@ -84,7 +84,7 @@ class ConfigFile
 
     /**
      * @param array|null $baseConfig base configuration read from
-     *                               {@link PhpMyAdmin\Config::$base_config},
+     *                               {@link nexadb\Config::$base_config},
      *                               use only when not in PMA Setup
      */
     public function __construct($baseConfig = null)
@@ -267,7 +267,7 @@ class ConfigFile
 
     /**
      * Updates config with values read from given array
-     * (config will contain differences to defaults from {@see \PhpMyAdmin\Config\Settings}).
+     * (config will contain differences to defaults from {@see \nexadb\Config\Settings}).
      *
      * @param array $cfg Configuration
      */
@@ -303,7 +303,7 @@ class ConfigFile
 
     /**
      * Returns default config value or $default it it's not set ie. it doesn't
-     * exist in {@see \PhpMyAdmin\Config\Settings} ($cfg) and config.values.php
+     * exist in {@see \nexadb\Config\Settings} ($cfg) and config.values.php
      * ($_cfg_db['_overrides'])
      *
      * @param string $canonicalPath Canonical path

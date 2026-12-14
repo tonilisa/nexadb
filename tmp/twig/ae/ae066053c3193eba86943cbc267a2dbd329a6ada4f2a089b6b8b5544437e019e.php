@@ -96,6 +96,6 @@ yield _gettext("Close");
 
     public function getSourceContext()
     {
-        return new Source("", "modals/preview_sql_confirmation.twig", "C:\\xampp\\phpMyAdmin\\templates\\modals\\preview_sql_confirmation.twig");
+        return new Source("", "modals/preview_sql_confirmation.twig", "C:\\xampp\\nexadb\\templates\\modals\\preview_sql_confirmation.twig");
     }
 }

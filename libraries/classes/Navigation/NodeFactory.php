@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Navigation;
+namespace nexadb\Navigation;
 
-use PhpMyAdmin\Navigation\Nodes\Node;
+use nexadb\Navigation\Nodes\Node;
 
 use function __;
 use function class_exists;
@@ -25,7 +25,7 @@ use const PHP_VERSION_ID;
 class NodeFactory
 {
     /** @var string */
-    protected static $namespace = 'PhpMyAdmin\\Navigation\\Nodes\\%s';
+    protected static $namespace = 'nexadb\\Navigation\\Nodes\\%s';
 
     /**
      * Sanitizes the name of a Node class

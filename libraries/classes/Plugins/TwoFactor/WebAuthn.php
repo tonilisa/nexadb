@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\TwoFactor;
+namespace nexadb\Plugins\TwoFactor;
 
-use PhpMyAdmin\Plugins\TwoFactorPlugin;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\TwoFactor;
-use PhpMyAdmin\WebAuthn\CustomServer;
-use PhpMyAdmin\WebAuthn\Server;
-use PhpMyAdmin\WebAuthn\WebauthnLibServer;
+use nexadb\Plugins\TwoFactorPlugin;
+use nexadb\ResponseRenderer;
+use nexadb\TwoFactor;
+use nexadb\WebAuthn\CustomServer;
+use nexadb\WebAuthn\Server;
+use nexadb\WebAuthn\WebauthnLibServer;
 use SodiumException;
 use Throwable;
 use Webauthn\Server as WebauthnServer;

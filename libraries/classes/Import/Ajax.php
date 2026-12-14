@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Import;
+namespace nexadb\Import;
 
-use PhpMyAdmin\Core;
+use nexadb\Core;
 
 use function function_exists;
 use function ini_get;
@@ -52,7 +52,7 @@ final class Ajax
             $check = $plugin . 'Check';
 
             if (self::$check()) {
-                $upload_class = 'PhpMyAdmin\Plugins\Import\Upload\Upload' . ucwords($plugin);
+                $upload_class = 'nexadb\Plugins\Import\Upload\Upload' . ucwords($plugin);
                 $_SESSION[$SESSION_KEY]['handler'] = $upload_class;
                 break;
             }
@@ -66,7 +66,7 @@ final class Ajax
     }
 
     /**
-     * Checks if PhpMyAdmin\Plugins\Import\Upload\UploadProgress bar extension is
+     * Checks if nexadb\Plugins\Import\Upload\UploadProgress bar extension is
      * available.
      */
     public static function progressCheck(): bool

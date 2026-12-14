@@ -48,11 +48,11 @@ class __TwigTemplate_ffd5d32ddd70be58b15db8d8ebcead473d37b4446dcd36f5bb229c35a37
 <div class=\"col-12\">
 <a href=\"";
         // line 7
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(PhpMyAdmin\Core::linkURL("https://www.phpmyadmin.net/"), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/"), "html", null, true);
         yield "\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"logo\">
 <img src=\"";
         // line 8
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['PhpMyAdmin\Twig\AssetExtension']->getImagePath("logo_right.png", "pma_logo.png"), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape($this->extensions['nexadb\Twig\AssetExtension']->getImagePath("logo_right.png", "pma_logo.png"), "html", null, true);
         yield "\" id=\"imLogo\" name=\"imLogo\" alt=\"nexadb\" border=\"0\">
 </a>
 <h1>";

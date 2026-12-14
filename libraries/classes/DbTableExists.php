@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Controllers\Database\SqlController;
+use nexadb\Controllers\Database\SqlController;
 
 use function __;
 use function defined;

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\Controllers\AbstractController as Controller;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\AbstractController as Controller;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 abstract class AbstractController extends Controller
 {

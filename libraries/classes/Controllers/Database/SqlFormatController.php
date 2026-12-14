@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Database;
+namespace nexadb\Controllers\Database;
 
-use PhpMyAdmin\SqlParser\Utils\Formatter;
+use nexadb\SqlParser\Utils\Formatter;
 
 use function strlen;
 

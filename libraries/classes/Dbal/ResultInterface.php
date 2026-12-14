@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Dbal;
+namespace nexadb\Dbal;
 
 use Generator;
 use IteratorAggregate;
-use PhpMyAdmin\FieldMetadata;
+use nexadb\FieldMetadata;
 
 /**
  * Extension independent database result interface

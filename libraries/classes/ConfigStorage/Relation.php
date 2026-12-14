@@ -2,19 +2,19 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\ConfigStorage;
+namespace nexadb\ConfigStorage;
 
-use PhpMyAdmin\ConfigStorage\Features\PdfFeature;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\TableName;
-use PhpMyAdmin\InternalRelations;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\CreateStatement;
-use PhpMyAdmin\SqlParser\Utils\Table as TableUtils;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Version;
+use nexadb\ConfigStorage\Features\PdfFeature;
+use nexadb\DatabaseInterface;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\TableName;
+use nexadb\InternalRelations;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\CreateStatement;
+use nexadb\SqlParser\Utils\Table as TableUtils;
+use nexadb\Table;
+use nexadb\Util;
+use nexadb\Version;
 
 use function __;
 use function array_keys;

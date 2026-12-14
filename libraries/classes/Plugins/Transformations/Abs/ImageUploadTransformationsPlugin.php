@@ -5,11 +5,11 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Abs;
+namespace nexadb\Plugins\Transformations\Abs;
 
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Plugins\IOTransformationsPlugin;
-use PhpMyAdmin\Url;
+use nexadb\FieldMetadata;
+use nexadb\Plugins\IOTransformationsPlugin;
+use nexadb\Url;
 
 use function __;
 use function bin2hex;

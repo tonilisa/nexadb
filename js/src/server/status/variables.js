@@ -1,7 +1,7 @@
 /**
  *
  *
- * @package PhpMyAdmin
+ * @package nexadb
  */
 
 /**

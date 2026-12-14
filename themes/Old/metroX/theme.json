@@ -3,6 +3,6 @@
     "version": "5.0",
     "description": "Metro theme for nexadb",
     "author": "nexadb developers and hplhu",
-    "url": "https://www.phpmyadmin.net/",
+    "url": "https://www.nexadb.net/",
     "supports": ["5.0", "5.1", "5.2"]
 }

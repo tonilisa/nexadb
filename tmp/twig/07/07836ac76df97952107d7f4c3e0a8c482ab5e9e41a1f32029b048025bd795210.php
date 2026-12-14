@@ -65,7 +65,7 @@ class __TwigTemplate_2651e124710113120ea6f7eec3bd5a4e8065c8c37053b7dcea21dac4b83
             // line 10
             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["doc"] ?? null), "html", null, true);
             yield "\" target=\"documentation\">";
-            yield PhpMyAdmin\Html\Generator::getImage("b_help", _gettext("Documentation"));
+            yield nexadb\Html\Generator::getImage("b_help", _gettext("Documentation"));
             yield "</a>
       </span>
     ";
@@ -267,7 +267,7 @@ yield _gettext("Disabled");
             yield "      <a class=\"userprefs-comment\" title=\"";
             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(($context["comment"] ?? null), "html", null, true);
             yield "\">";
-            yield PhpMyAdmin\Html\Generator::getImage("b_tblops", _gettext("Comment"));
+            yield nexadb\Html\Generator::getImage("b_tblops", _gettext("Comment"));
             yield "</a>
     ";
         }
@@ -285,7 +285,7 @@ yield _gettext("Disabled");
             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::sprintf(_gettext("Set value: %s"), ($context["set_value"] ?? null)), "html", null, true);
             yield "\">";
             // line 58
-            yield PhpMyAdmin\Html\Generator::getImage("b_edit", Twig\Extension\CoreExtension::sprintf(_gettext("Set value: %s"), ($context["set_value"] ?? null)));
+            yield nexadb\Html\Generator::getImage("b_edit", Twig\Extension\CoreExtension::sprintf(_gettext("Set value: %s"), ($context["set_value"] ?? null)));
             // line 59
             yield "</a>
     ";
@@ -302,7 +302,7 @@ yield _gettext("Disabled");
 yield _gettext("Restore default value");
             yield "\">";
             // line 64
-            yield PhpMyAdmin\Html\Generator::getImage("s_reload", _gettext("Restore default value"));
+            yield nexadb\Html\Generator::getImage("s_reload", _gettext("Restore default value"));
             // line 65
             yield "</a>
     ";
@@ -391,6 +391,6 @@ yield _gettext("Allow users to customize this value");
 
     public function getSourceContext()
     {
-        return new Source("", "config/form_display/input.twig", "C:\\xampp\\phpMyAdmin\\templates\\config\\form_display\\input.twig");
+        return new Source("", "config/form_display/input.twig", "C:\\xampp\\nexadb\\templates\\config\\form_display\\input.twig");
     }
 }

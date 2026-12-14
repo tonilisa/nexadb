@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Gis;
+namespace nexadb\Gis;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Image\ImageWrapper;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\Util;
+use nexadb\Core;
+use nexadb\Image\ImageWrapper;
+use nexadb\Sanitize;
+use nexadb\Util;
 use TCPDF;
 
 use function array_merge;

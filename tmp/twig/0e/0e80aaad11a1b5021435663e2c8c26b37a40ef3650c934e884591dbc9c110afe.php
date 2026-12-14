@@ -75,6 +75,6 @@ class __TwigTemplate_12558574d5a860e69889dca17d079f7a7b5b4f0f92322cec2b65a778f95
 
     public function getSourceContext()
     {
-        return new Source("", "table/search/column_comparison_operators.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\search\\column_comparison_operators.twig");
+        return new Source("", "table/search/column_comparison_operators.twig", "C:\\xampp\\nexadb\\templates\\table\\search\\column_comparison_operators.twig");
     }
 }

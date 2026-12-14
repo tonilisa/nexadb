@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Output;
+namespace nexadb\Plugins\Transformations\Output;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\DownloadTransformationsPlugin;
+use nexadb\Plugins\Transformations\Abs\DownloadTransformationsPlugin;
 
 /**
  * Handles the download transformation for application octetstream

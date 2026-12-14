@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Output;
+namespace nexadb\Plugins\Transformations\Output;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\DateFormatTransformationsPlugin;
+use nexadb\Plugins\Transformations\Abs\DateFormatTransformationsPlugin;
 
 /**
  * Handles the date format transformation for text plain

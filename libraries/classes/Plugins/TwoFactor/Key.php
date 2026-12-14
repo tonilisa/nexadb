@@ -5,13 +5,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\TwoFactor;
+namespace nexadb\Plugins\TwoFactor;
 
 use CodeLts\U2F\U2FServer\U2FException;
 use CodeLts\U2F\U2FServer\U2FServer;
-use PhpMyAdmin\Plugins\TwoFactorPlugin;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\TwoFactor;
+use nexadb\Plugins\TwoFactorPlugin;
+use nexadb\ResponseRenderer;
+use nexadb\TwoFactor;
 use stdClass;
 use Throwable;
 use Twig\Error\LoaderError;

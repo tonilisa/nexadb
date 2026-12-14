@@ -2,26 +2,26 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\Charsets;
-use PhpMyAdmin\CheckUserPrivileges;
-use PhpMyAdmin\Config;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Git;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\LanguageManager;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\RecentFavoriteTable;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Select;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\ThemeManager;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Version;
+use nexadb\Charsets;
+use nexadb\CheckUserPrivileges;
+use nexadb\Config;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\Git;
+use nexadb\Html\Generator;
+use nexadb\LanguageManager;
+use nexadb\Message;
+use nexadb\RecentFavoriteTable;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Select;
+use nexadb\Template;
+use nexadb\ThemeManager;
+use nexadb\Url;
+use nexadb\Util;
+use nexadb\Version;
 
 use function __;
 use function count;
@@ -77,7 +77,7 @@ class HomeController extends AbstractController
         $this->addScriptFiles(['home.js']);
 
         // This is for $cfg['ShowDatabasesNavigationAsTree'] = false;
-        // See: https://github.com/phpmyadmin/phpmyadmin/issues/16520
+        // See: https://github.com/nexadb/nexadb/issues/16520
         // The DB is defined here and sent to the JS front-end to refresh the DB tree
         $db = $_POST['db'] ?? '';
         $table = '';
@@ -446,7 +446,7 @@ class HomeController extends AbstractController
 
         $this->errors[] = [
             'message' => 'You are using an incomplete translation, please help to make it '
-                . 'better by [a@https://www.phpmyadmin.net/translate/'
+                . 'better by [a@https://www.nexadb.net/translate/'
                 . '@_blank]contributing[/a].',
             'severity' => 'notice',
         ];

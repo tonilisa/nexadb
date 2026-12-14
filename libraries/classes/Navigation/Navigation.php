@@ -6,18 +6,18 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Navigation;
+namespace nexadb\Navigation;
 
-use PhpMyAdmin\Config\PageSettings;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\Server\Select;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Theme;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Config\PageSettings;
+use nexadb\ConfigStorage\Relation;
+use nexadb\DatabaseInterface;
+use nexadb\ResponseRenderer;
+use nexadb\Sanitize;
+use nexadb\Server\Select;
+use nexadb\Template;
+use nexadb\Theme;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function count;

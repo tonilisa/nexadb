@@ -68,6 +68,6 @@ class __TwigTemplate_6848b53d88a390e94b14877815349030a242d63b069c008e9e17c44d438
 
     public function getSourceContext()
     {
-        return new Source("", "display/results/empty_display.twig", "C:\\xampp\\phpMyAdmin\\templates\\display\\results\\empty_display.twig");
+        return new Source("", "display/results/empty_display.twig", "C:\\xampp\\nexadb\\templates\\display\\results\\empty_display.twig");
     }
 }

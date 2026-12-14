@@ -40,7 +40,7 @@ on that column structure page for "Browser display transformation" and
 transformation that is available on your system.
 
 For a tutorial on how to effectively use transformations, see our
-`Link section <https://www.phpmyadmin.net/docs/>`_ on the
+`Link section <https://www.nexadb.net/docs/>`_ on the
 official nexadb homepage.
 
 .. _transformationshowto:

@@ -4,21 +4,21 @@
  * transformation.
  * For instructions, read the documentation
  *
- * @package    PhpMyAdmin-Transformations
+ * @package    nexadb-Transformations
  * @subpackage [TransformationName]
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Abs;
+namespace nexadb\Plugins\Transformations\Abs;
 
-use PhpMyAdmin\Plugins\IOTransformationsPlugin;
+use nexadb\Plugins\IOTransformationsPlugin;
 use stdClass;
 
 /**
  * Provides common methods for all of the [TransformationName] transformations plugins.
  *
- * @package PhpMyAdmin
+ * @package nexadb
  */
 abstract class [TransformationName]TransformationsPlugin
     extends IOTransformationsPlugin

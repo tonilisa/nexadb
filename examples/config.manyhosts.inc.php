@@ -29,7 +29,7 @@ foreach ($hosts as $host) {
     $cfg['Servers'][$i]['password'] = '';
     $cfg['Servers'][$i]['only_db'] = '';
     $cfg['Servers'][$i]['verbose'] = '';
-    $cfg['Servers'][$i]['pmadb'] = 'phpmyadmin';
+    $cfg['Servers'][$i]['pmadb'] = 'nexadb';
     $cfg['Servers'][$i]['bookmarktable'] = 'pma__bookmark';
     $cfg['Servers'][$i]['relation'] = 'pma__relation';
     $cfg['Servers'][$i]['table_info'] = 'pma__table_info';

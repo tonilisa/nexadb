@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Table;
+namespace nexadb\Controllers\Table;
 
-use PhpMyAdmin\ConfigStorage\Features\DisplayFeature;
-use PhpMyAdmin\ConfigStorage\Features\RelationFeature;
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\ForeignKey;
+use nexadb\ConfigStorage\Features\DisplayFeature;
+use nexadb\ConfigStorage\Features\RelationFeature;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Core;
+use nexadb\DatabaseInterface;
+use nexadb\Html\Generator;
+use nexadb\Index;
+use nexadb\ResponseRenderer;
+use nexadb\Table;
+use nexadb\Template;
+use nexadb\Util;
+use nexadb\Utils\ForeignKey;
 
 use function __;
 use function array_key_exists;

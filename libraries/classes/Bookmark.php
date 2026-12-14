@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Features\BookmarkFeature;
-use PhpMyAdmin\ConfigStorage\Relation;
+use nexadb\ConfigStorage\Features\BookmarkFeature;
+use nexadb\ConfigStorage\Relation;
 
 use function count;
 use function preg_match_all;

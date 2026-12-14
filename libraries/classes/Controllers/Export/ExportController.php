@@ -2,26 +2,26 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Export;
+namespace nexadb\Controllers\Export;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Controllers\Database\ExportController as DatabaseExportController;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Encoding;
-use PhpMyAdmin\Exceptions\ExportException;
-use PhpMyAdmin\Export;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\Plugins;
-use PhpMyAdmin\Plugins\ExportPlugin;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\SelectStatement;
-use PhpMyAdmin\SqlParser\Utils\Misc;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\Controllers\AbstractController;
+use nexadb\Controllers\Database\ExportController as DatabaseExportController;
+use nexadb\Core;
+use nexadb\Encoding;
+use nexadb\Exceptions\ExportException;
+use nexadb\Export;
+use nexadb\Http\ServerRequest;
+use nexadb\Message;
+use nexadb\Plugins;
+use nexadb\Plugins\ExportPlugin;
+use nexadb\ResponseRenderer;
+use nexadb\Sanitize;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\SelectStatement;
+use nexadb\SqlParser\Utils\Misc;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function count;
@@ -300,7 +300,7 @@ final class ExportController extends AbstractController
 
         /**
          * If we are sending the export file (as opposed to just displaying it
-         * as text), we have to bypass the usual PhpMyAdmin\Response mechanism
+         * as text), we have to bypass the usual nexadb\Response mechanism
          */
         if ($outputFormat === 'sendit' && ! $save_on_server) {
             $this->response->disable();

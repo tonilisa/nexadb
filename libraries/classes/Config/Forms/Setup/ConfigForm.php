@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms\Setup;
+namespace nexadb\Config\Forms\Setup;
 
-use PhpMyAdmin\Config\Forms\BaseForm;
+use nexadb\Config\Forms\BaseForm;
 
 class ConfigForm extends BaseForm
 {

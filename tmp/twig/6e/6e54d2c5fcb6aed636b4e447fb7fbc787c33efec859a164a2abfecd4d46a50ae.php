@@ -73,7 +73,7 @@ class __TwigTemplate_7084611d5e05b2c782b164b2174c67607181da421872692ecb09b4583af
 yield _gettext("Traffic");
             // line 15
             yield "          ";
-            yield PhpMyAdmin\Html\Generator::showHint(_gettext("On a busy server, the byte counters may overrun, so those statistics as reported by the MySQL server may be incorrect."));
+            yield nexadb\Html\Generator::showHint(_gettext("On a busy server, the byte counters may overrun, so those statistics as reported by the MySQL server may be incorrect."));
             yield "
         </th>
         <th class=\"text-end\" scope=\"col\">#</th>
@@ -249,6 +249,6 @@ yield _gettext("Replication status");
 
     public function getSourceContext()
     {
-        return new Source("", "server/status/status/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\status\\status\\index.twig");
+        return new Source("", "server/status/status/index.twig", "C:\\xampp\\nexadb\\templates\\server\\status\\status\\index.twig");
     }
 }

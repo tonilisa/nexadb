@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Database\Designer;
+namespace nexadb\Database\Designer;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\Query\Generator as QueryGenerator;
-use PhpMyAdmin\Table;
-use PhpMyAdmin\Util;
-use PhpMyAdmin\Utils\ForeignKey;
+use nexadb\ConfigStorage\Relation;
+use nexadb\DatabaseInterface;
+use nexadb\Index;
+use nexadb\Query\Generator as QueryGenerator;
+use nexadb\Table;
+use nexadb\Util;
+use nexadb\Utils\ForeignKey;
 
 use function __;
 use function _pgettext;

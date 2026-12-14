@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Export;
+namespace nexadb\Controllers\Export;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Controllers\Database\ExportController;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\AbstractController;
+use nexadb\Controllers\Database\ExportController;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 use function __;
 

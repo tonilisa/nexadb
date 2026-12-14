@@ -114,7 +114,7 @@ yield _gettext("Edit next row");
       <td>
         ";
         // line 32
-        yield PhpMyAdmin\Html\Generator::showHint(_gettext("Use TAB key to move from value to value, or CTRL+arrows to move anywhere."));
+        yield nexadb\Html\Generator::showHint(_gettext("Use TAB key to move from value to value, or CTRL+arrows to move anywhere."));
         yield "
       </td>
       <td colspan=\"3\" class=\"text-end align-middle\">
@@ -188,6 +188,6 @@ yield _gettext("Close");
 
     public function getSourceContext()
     {
-        return new Source("", "table/insert/actions_panel.twig", "C:\\xampp\\phpMyAdmin\\templates\\table\\insert\\actions_panel.twig");
+        return new Source("", "table/insert/actions_panel.twig", "C:\\xampp\\nexadb\\templates\\table\\insert\\actions_panel.twig");
     }
 }

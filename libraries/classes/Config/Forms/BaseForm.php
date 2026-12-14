@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Forms;
+namespace nexadb\Config\Forms;
 
-use PhpMyAdmin\Config\ConfigFile;
-use PhpMyAdmin\Config\FormDisplay;
+use nexadb\Config\ConfigFile;
+use nexadb\Config\FormDisplay;
 
 use function is_int;
 

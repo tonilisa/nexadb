@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers;
+namespace nexadb\Controllers;
 
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\ThemeManager;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\UserPreferences;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
+use nexadb\ThemeManager;
+use nexadb\Url;
+use nexadb\UserPreferences;
 
 final class ThemeSetController extends AbstractController
 {

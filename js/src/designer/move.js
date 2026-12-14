@@ -1,5 +1,5 @@
 /**
- * @package PhpMyAdmin-Designer
+ * @package nexadb-Designer
  */
 
 /* global DesignerObjects */ // js/designer/objects.js

@@ -36,7 +36,7 @@ class __TwigTemplate_3380e71601069e28244e47d7f9f350a6aa85ed8f6ef20a8a92405a4601a
         $macros = $this->macros;
         // line 1
         $context['_parent'] = $context;
-        $context['_seq'] = CoreExtension::ensureTraversable($this->env->getRuntime('PhpMyAdmin\FlashMessages')->getMessages());
+        $context['_seq'] = CoreExtension::ensureTraversable($this->env->getRuntime('nexadb\FlashMessages')->getMessages());
         foreach ($context['_seq'] as $context["flash_key"] => $context["flash_messages"]) {
             // line 2
             yield "  ";
@@ -87,15 +87,15 @@ class __TwigTemplate_3380e71601069e28244e47d7f9f350a6aa85ed8f6ef20a8a92405a4601a
   <p class=\"d-print-none\">
     <button type=\"button\" class=\"btn btn-link p-0 jsPrintButton\">";
             // line 19
-            yield PhpMyAdmin\Html\Generator::getIcon("b_print", _gettext("Print"), true);
+            yield nexadb\Html\Generator::getIcon("b_print", _gettext("Print"), true);
             yield "</button>
     <a href=\"";
             // line 20
-            yield PhpMyAdmin\Url::getFromRoute("/database/data-dictionary", ["db" => ($context["database"] ?? null), "goto" => PhpMyAdmin\Url::getFromRoute("/database/structure")]);
+            yield nexadb\Url::getFromRoute("/database/data-dictionary", ["db" => ($context["database"] ?? null), "goto" => nexadb\Url::getFromRoute("/database/structure")]);
             yield "\">
       ";
             // line 21
-            yield PhpMyAdmin\Html\Generator::getIcon("b_tblanalyse", _gettext("Data dictionary"), true);
+            yield nexadb\Html\Generator::getIcon("b_tblanalyse", _gettext("Data dictionary"), true);
             yield "
     </a>
   </p>
@@ -147,6 +147,6 @@ class __TwigTemplate_3380e71601069e28244e47d7f9f350a6aa85ed8f6ef20a8a92405a4601a
 
     public function getSourceContext()
     {
-        return new Source("", "database/structure/index.twig", "C:\\xampp\\phpMyAdmin\\templates\\database\\structure\\index.twig");
+        return new Source("", "database/structure/index.twig", "C:\\xampp\\nexadb\\templates\\database\\structure\\index.twig");
     }
 }

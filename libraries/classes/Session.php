@@ -7,7 +7,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
 use function function_exists;
 use function htmlspecialchars;
@@ -76,7 +76,7 @@ class Session
     /**
      * Session failed function
      *
-     * @param array $errors PhpMyAdmin\ErrorHandler array
+     * @param array $errors nexadb\ErrorHandler array
      */
     private static function sessionFailed(array $errors): void
     {
@@ -164,7 +164,7 @@ class Session
             session_save_path($path);
             // We can not do this unconditionally as this would break
             // any more complex setup (eg. cluster), see
-            // https://github.com/phpmyadmin/phpmyadmin/issues/8346
+            // https://github.com/nexadb/nexadb/issues/8346
             ini_set('session.save_handler', 'files');
         }
 

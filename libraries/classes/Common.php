@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\TableName;
-use PhpMyAdmin\Http\Factory\ServerRequestFactory;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\Plugins\AuthenticationPlugin;
-use PhpMyAdmin\SqlParser\Lexer;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\TableName;
+use nexadb\Http\Factory\ServerRequestFactory;
+use nexadb\Http\ServerRequest;
+use nexadb\Plugins\AuthenticationPlugin;
+use nexadb\SqlParser\Lexer;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use Webmozart\Assert\Assert;
 use Webmozart\Assert\InvalidArgumentException;
@@ -209,7 +209,7 @@ final class Common
         /**
          * save some settings in cookies
          *
-         * @todo should be done in PhpMyAdmin\Config
+         * @todo should be done in nexadb\Config
          */
         $config->setCookie('pma_lang', (string) $lang);
 

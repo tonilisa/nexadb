@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Import;
+namespace nexadb\Controllers\Import;
 
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Import\SimulateDml;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\SqlParser\Lexer;
-use PhpMyAdmin\SqlParser\Parser;
-use PhpMyAdmin\SqlParser\Statements\DeleteStatement;
-use PhpMyAdmin\SqlParser\Statements\UpdateStatement;
-use PhpMyAdmin\SqlParser\Token;
-use PhpMyAdmin\SqlParser\TokensList;
-use PhpMyAdmin\SqlParser\Utils\Query;
-use PhpMyAdmin\Template;
+use nexadb\Controllers\AbstractController;
+use nexadb\Import\SimulateDml;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\SqlParser\Lexer;
+use nexadb\SqlParser\Parser;
+use nexadb\SqlParser\Statements\DeleteStatement;
+use nexadb\SqlParser\Statements\UpdateStatement;
+use nexadb\SqlParser\Token;
+use nexadb\SqlParser\TokensList;
+use nexadb\SqlParser\Utils\Query;
+use nexadb\Template;
 
 use function __;
 use function array_filter;

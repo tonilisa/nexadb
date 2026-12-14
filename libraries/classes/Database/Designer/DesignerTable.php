@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Database\Designer;
+namespace nexadb\Database\Designer;
 
-use PhpMyAdmin\Utils\ForeignKey;
+use nexadb\Utils\ForeignKey;
 
 /**
  * Common functions for Designer

@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Utils\HttpRequest;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Utils\HttpRequest;
 
 use function count;
 use function http_build_query;
@@ -31,7 +31,7 @@ class ErrorReport
      *
      * @var string
      */
-    private $submissionUrl = 'https://reports.phpmyadmin.net/incidents/create';
+    private $submissionUrl = 'https://reports.nexadb.net/incidents/create';
 
     /** @var HttpRequest */
     private $httpRequest;

@@ -49,11 +49,11 @@ yield _gettext("Replica replication");
 yield _gettext("Primary connection:");
             // line 6
             yield "    <form method=\"get\" action=\"";
-            yield PhpMyAdmin\Url::getFromRoute("/server/replication");
+            yield nexadb\Url::getFromRoute("/server/replication");
             yield "\">
       ";
             // line 7
-            yield PhpMyAdmin\Url::getHiddenInputs(($context["url_params"] ?? null));
+            yield nexadb\Url::getHiddenInputs(($context["url_params"] ?? null));
             yield "
       <select name=\"primary_connection\">
         <option value=\"\">";
@@ -144,7 +144,7 @@ yield _gettext("Control replica:");
               <li>
                 <a href=\"";
             // line 42
-            yield PhpMyAdmin\Url::getFromRoute("/server/replication");
+            yield nexadb\Url::getFromRoute("/server/replication");
             yield "\" data-post=\"";
             yield ($context["replica_control_full_link"] ?? null);
             yield "\">
@@ -157,7 +157,7 @@ yield _gettext("Control replica:");
               <li>
                 <a class=\"ajax\" id=\"reset_replica\" href=\"";
             // line 47
-            yield PhpMyAdmin\Url::getFromRoute("/server/replication");
+            yield nexadb\Url::getFromRoute("/server/replication");
             yield "\" data-post=\"";
             yield ($context["replica_control_reset_link"] ?? null);
             yield "\">
@@ -169,7 +169,7 @@ yield _gettext("Reset replica");
               <li>
                 <a href=\"";
             // line 52
-            yield PhpMyAdmin\Url::getFromRoute("/server/replication");
+            yield nexadb\Url::getFromRoute("/server/replication");
             yield "\" data-post=\"";
             yield ($context["replica_control_sql_link"] ?? null);
             yield "\">
@@ -194,7 +194,7 @@ yield _gettext("Stop SQL Thread only");
               <li>
                 <a href=\"";
             // line 61
-            yield PhpMyAdmin\Url::getFromRoute("/server/replication");
+            yield nexadb\Url::getFromRoute("/server/replication");
             yield "\" data-post=\"";
             yield ($context["replica_control_io_link"] ?? null);
             yield "\">
@@ -234,7 +234,7 @@ yield _gettext("Error management:");
               <li>
                 <a href=\"";
             // line 80
-            yield PhpMyAdmin\Url::getFromRoute("/server/replication");
+            yield nexadb\Url::getFromRoute("/server/replication");
             yield "\" data-post=\"";
             yield ($context["replica_skip_error_link"] ?? null);
             yield "\">
@@ -246,11 +246,11 @@ yield _gettext("Skip current error");
               <li>
                 <form method=\"post\" action=\"";
             // line 85
-            yield PhpMyAdmin\Url::getFromRoute("/server/replication");
+            yield nexadb\Url::getFromRoute("/server/replication");
             yield "\">
                   ";
             // line 86
-            yield PhpMyAdmin\Url::getHiddenInputs("", "");
+            yield nexadb\Url::getHiddenInputs("", "");
             yield "
                   ";
             // line 87
@@ -269,7 +269,7 @@ yield _gettext("Go");
         <li>
           <a href=\"";
             // line 96
-            yield PhpMyAdmin\Url::getFromRoute("/server/replication");
+            yield nexadb\Url::getFromRoute("/server/replication");
             yield "\" data-post=\"";
             yield ($context["reconfigure_primary_link"] ?? null);
             yield "\">
@@ -294,7 +294,7 @@ yield _gettext("This server is not configured as replica in a replication proces
                 return; yield '';
             })())) ? '' : new Markup($tmp, $this->env->getCharset());
             // line 103
-            yield Twig\Extension\CoreExtension::sprintf($___internal_parse_0_, (((("<a href=\"" . PhpMyAdmin\Url::getFromRoute("/server/replication")) . "\" data-post=\"") . PhpMyAdmin\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["replica_configure" => true, "repl_clear_scr" => true]))) . "\">"), "</a>");
+            yield Twig\Extension\CoreExtension::sprintf($___internal_parse_0_, (((("<a href=\"" . nexadb\Url::getFromRoute("/server/replication")) . "\" data-post=\"") . nexadb\Url::getCommon(Twig\Extension\CoreExtension::merge(($context["url_params"] ?? null), ["replica_configure" => true, "repl_clear_scr" => true]))) . "\">"), "</a>");
             // line 109
             yield "  ";
         }
@@ -331,6 +331,6 @@ yield _gettext("This server is not configured as replica in a replication proces
 
     public function getSourceContext()
     {
-        return new Source("", "server/replication/replica_configuration.twig", "C:\\xampp\\phpMyAdmin\\templates\\server\\replication\\replica_configuration.twig");
+        return new Source("", "server/replication/replica_configuration.twig", "C:\\xampp\\nexadb\\templates\\server\\replication\\replica_configuration.twig");
     }
 }

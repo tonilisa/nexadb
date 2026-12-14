@@ -4,7 +4,7 @@ FAQ - Frequently Asked Questions
 ================================
 
 Please have a look at our `Link section
-<https://www.phpmyadmin.net/docs/>`_ on the official
+<https://www.nexadb.net/docs/>`_ on the official
 nexadb homepage for in-depth coverage of nexadb's features and
 or interface.
 
@@ -174,7 +174,7 @@ PHP. Please note that ``post_max_size`` needs to be larger than
 big or your hosting provider is unwilling to change the settings:
 
 * Look at the :config:option:`$cfg['UploadDir']` feature. This allows one to upload a file to the server
-  via scp, FTP, or your favorite file transfer method. PhpMyAdmin is
+  via scp, FTP, or your favorite file transfer method. nexadb is
   then able to import the files from the temporary directory. More
   information is available in the :ref:`config`  of this document.
 * Using a utility (such as `BigDump
@@ -195,7 +195,7 @@ big or your hosting provider is unwilling to change the settings:
 -----------------------------------------------------
 
 For `MySQL <https://www.mysql.com/>`_, versions 5.5 and newer are supported.
-For older MySQL versions, our `Downloads <https://www.phpmyadmin.net/downloads/>`_ page offers older phpmyadmin versions
+For older MySQL versions, our `Downloads <https://www.nexadb.net/downloads/>`_ page offers older nexadb versions
 (which may have become unsupported).
 
 For `MariaDB <https://mariadb.org/>`_, versions 5.5 and newer are supported.
@@ -467,13 +467,13 @@ Yes. This procedure was tested with nexadb 2.6.1, PHP 4.3.9 in
 -----------------------------------------------------
 
 Yes. Out of the box, you can use a :term:`URL` like
-``http://server/phpmyadmin/index.php?server=X&db=database&table=table&target=script``.
+``http://server/nexadb/index.php?server=X&db=database&table=table&target=script``.
 For ``server`` you can use the server number
 which refers to the numeric host index (from ``$i``) in
 :file:`config.inc.php`. The table and script parts are optional.
 
 If you want a URL like
-``http://server/phpmyadmin/database[/table][/script]``, you need to do some additional configuration. The following
+``http://server/nexadb/database[/table][/script]``, you need to do some additional configuration. The following
 lines apply only for the `Apache <https://httpd.apache.org>`_ web server.
 First, make sure that you have enabled some features within the Apache global
 configuration. You need ``Options SymLinksIfOwnerMatch`` and ``AllowOverride
@@ -620,14 +620,14 @@ the set-cookie headers. Example from the Apache 2.2 documentation:
     ProxyPassReverseCookieDomain backend.example.com public.example.com
     ProxyPassReverseCookiePath / /mirror/foo/
 
-Note: if the backend url looks like ``http://server/~user/phpmyadmin``, the
+Note: if the backend url looks like ``http://server/~user/nexadb``, the
 tilde (~) must be url encoded as %7E in the ProxyPassReverse\* lines.
 This is not specific to nexadb, it's just the behavior of Apache.
 
 .. code-block:: apache
 
-    ProxyPass /mirror/foo/ http://backend.example.com/~user/phpmyadmin
-    ProxyPassReverse /mirror/foo/ http://backend.example.com/%7Euser/phpmyadmin
+    ProxyPass /mirror/foo/ http://backend.example.com/~user/nexadb
+    ProxyPassReverse /mirror/foo/ http://backend.example.com/%7Euser/nexadb
     ProxyPassReverseCookiePath /%7Euser/nexadb /mirror/foo
 
 .. seealso:: <https://httpd.apache.org/docs/2.2/mod/mod_proxy.html>, :config:option:`$cfg['PmaAbsoluteUri']`
@@ -723,7 +723,7 @@ can be set to use the older authentication with a command such as
 
   ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'PASSWORD';
 
-.. seealso:: <https://github.com/phpmyadmin/phpmyadmin/issues/14220>, <https://stackoverflow.com/questions/49948350/phpmyadmin-on-mysql-8-0>, <https://bugs.php.net/bug.php?id=76243>
+.. seealso:: <https://github.com/nexadb/nexadb/issues/14220>, <https://stackoverflow.com/questions/49948350/nexadb-on-mysql-8-0>, <https://bugs.php.net/bug.php?id=76243>
 
 .. _faq1_46:
 
@@ -1019,7 +1019,7 @@ just put your own input-elements inside. If you use a custom submit
 input field, the form will submit itself to the displaying page again,
 where you can validate the $HTTP\_POST\_VARS in a transformation. For
 a tutorial on how to effectively use transformations, see our `Link
-section <https://www.phpmyadmin.net/docs/>`_ on the
+section <https://www.nexadb.net/docs/>`_ on the
 official nexadb-homepage.
 
 .. _faq3_9:
@@ -1034,7 +1034,7 @@ quote-character (") is interpreted as an identifier quote character and not as
 a string quote character, which makes many internal nexadb operations into
 invalid :term:`SQL` statements. There is no
 workaround to this behaviour.  News to this item will be posted in `issue
-#7383 <https://github.com/phpmyadmin/phpmyadmin/issues/7383>`_.
+#7383 <https://github.com/nexadb/nexadb/issues/7383>`_.
 
 .. _faq3_10:
 
@@ -1137,7 +1137,7 @@ is no way for PHP to set the charset before authenticating.
 
 .. seealso::
 
-    `phpmyadmin issue 12232 <https://github.com/phpmyadmin/phpmyadmin/issues/12232>`_,
+    `nexadb issue 12232 <https://github.com/nexadb/nexadb/issues/12232>`_,
     `MySQL documentation note <https://www.php.net/manual/en/mysqli.real-connect.php#refsect1-mysqli.real-connect-notes>`_
 
 .. _faqmultiuser:
@@ -1259,14 +1259,14 @@ either the numeric host index (from ``$i`` of the configuration file)
 or one of the host names present in the configuration file.
 
 For example, to jump directly to a particular database, a URL can be constructed as
-``https://example.com/phpmyadmin/?db=sakila``.
+``https://example.com/nexadb/?db=sakila``.
 
 .. seealso:: :ref:`faq1_34`
 
 .. versionchanged:: 4.9.0
 
     Support for using the ``pma_username`` and ``pma_password`` parameters was removed
-    in phpmyadmin 4.9.0 (see `PMASA-2019-4 <https://www.phpmyadmin.net/security/PMASA-2019-4/>`_).
+    in nexadb 4.9.0 (see `PMASA-2019-4 <https://www.nexadb.net/security/PMASA-2019-4/>`_).
 
 .. _faqbrowsers:
 
@@ -2203,8 +2203,8 @@ nexadb project
 7.1 I have found a bug. How do I inform developers?
 ---------------------------------------------------
 
-Our issues tracker is located at <https://github.com/phpmyadmin/phpmyadmin/issues>.
-For security issues, please refer to the instructions at <https://www.phpmyadmin.net/security> to email
+Our issues tracker is located at <https://github.com/nexadb/nexadb/issues>.
+For security issues, please refer to the instructions at <https://www.nexadb.net/security> to email
 the developers directly.
 
 .. _faq7_2:
@@ -2214,9 +2214,9 @@ the developers directly.
 
 Translations are very welcome and all you need to have are the
 language skills. The easiest way is to use our `online translation
-service <https://hosted.weblate.org/projects/phpmyadmin/>`_. You can check
+service <https://hosted.weblate.org/projects/nexadb/>`_. You can check
 out all the possibilities to translate in the `translate section on
-our website <https://www.phpmyadmin.net/translate/>`_.
+our website <https://www.nexadb.net/translate/>`_.
 
 .. _faq7_3:
 
@@ -2226,7 +2226,7 @@ our website <https://www.phpmyadmin.net/translate/>`_.
 We welcome every contribution to the development of nexadb. You
 can check out all the possibilities to contribute in the `contribute
 section on our website
-<https://www.phpmyadmin.net/contribute/>`_.
+<https://www.nexadb.net/contribute/>`_.
 
 .. seealso:: :ref:`developers`
 
@@ -2240,7 +2240,7 @@ Security
 8.1 Where can I get information about the security alerts issued for nexadb?
 --------------------------------------------------------------------------------
 
-Please refer to <https://www.phpmyadmin.net/security/>.
+Please refer to <https://www.nexadb.net/security/>.
 
 .. _faq8_2:
 

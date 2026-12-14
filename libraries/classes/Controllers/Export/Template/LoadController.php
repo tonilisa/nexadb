@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Export\Template;
+namespace nexadb\Controllers\Export\Template;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\Controllers\AbstractController;
-use PhpMyAdmin\Export\Template as ExportTemplate;
-use PhpMyAdmin\Export\TemplateModel;
-use PhpMyAdmin\Http\ServerRequest;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Template;
+use nexadb\ConfigStorage\Relation;
+use nexadb\Controllers\AbstractController;
+use nexadb\Export\Template as ExportTemplate;
+use nexadb\Export\TemplateModel;
+use nexadb\Http\ServerRequest;
+use nexadb\ResponseRenderer;
+use nexadb\Template;
 
 final class LoadController extends AbstractController
 {

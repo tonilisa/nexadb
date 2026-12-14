@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Transformations\Input;
+namespace nexadb\Plugins\Transformations\Input;
 
-use PhpMyAdmin\Plugins\Transformations\Abs\TextFileUploadTransformationsPlugin;
+use nexadb\Plugins\Transformations\Abs\TextFileUploadTransformationsPlugin;
 
 /**
  * Handles the input text file upload transformation for text plain.

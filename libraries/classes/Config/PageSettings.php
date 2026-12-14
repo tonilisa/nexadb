@@ -5,13 +5,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
-use PhpMyAdmin\Config\Forms\Page\PageFormList;
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Message;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\UserPreferences;
+use nexadb\Config\Forms\Page\PageFormList;
+use nexadb\Core;
+use nexadb\Message;
+use nexadb\ResponseRenderer;
+use nexadb\UserPreferences;
 
 use function __;
 

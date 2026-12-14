@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-use PhpMyAdmin\Common;
-use PhpMyAdmin\Controllers\JavaScriptMessagesController;
-use PhpMyAdmin\OutputBuffering;
+use nexadb\Common;
+use nexadb\Controllers\JavaScriptMessagesController;
+use nexadb\OutputBuffering;
 
 /** @psalm-suppress InvalidGlobal */
 global $containerBuilder;
@@ -32,7 +32,7 @@ if (! @is_readable(AUTOLOAD_FILE)) {
     die(
         '<p>File <samp>' . AUTOLOAD_FILE . '</samp> missing or not readable.</p>'
         . '<p>Most likely you did not run Composer to '
-        . '<a href="https://docs.phpmyadmin.net/en/latest/setup.html#installing-from-git">'
+        . '<a href="https://docs.nexadb.net/en/latest/setup.html#installing-from-git">'
         . 'install library files</a>.</p>'
     );
 }

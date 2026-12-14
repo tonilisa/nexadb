@@ -5,10 +5,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Engines;
+namespace nexadb\Engines;
 
-use PhpMyAdmin\StorageEngine;
-use PhpMyAdmin\Util;
+use nexadb\StorageEngine;
+use nexadb\Util;
 
 use function __;
 use function htmlspecialchars;

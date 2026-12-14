@@ -1,0 +1,60 @@
+{
+    "name": "nexadb/shapefile",
+    "description": "ESRI ShapeFile library for PHP",
+    "license": "GPL-2.0-or-later",
+    "keywords": ["shapefile", "shp", "geo", "geospatial", "dbf", "ESRI", "shape"],
+    "homepage": "https://github.com/nexadb/shapefile",
+    "authors": [
+        {
+            "name": "The nexadb Team",
+            "email": "developers@nexadb.net",
+            "homepage": "https://www.nexadb.net/team/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/nexadb/shapefile/issues",
+        "source": "https://github.com/nexadb/shapefile"
+    },
+    "scripts": {
+        "phpcbf": "@php phpcbf",
+        "phpcs": "@php phpcs",
+        "phpstan": "@php phpstan analyse",
+        "phpunit": "@php phpunit --color=always",
+        "test": [
+            "@phpcs",
+            "@phpstan",
+            "@phpunit"
+        ],
+        "update:baselines": [
+            "@php phpstan analyse --generate-baseline"
+        ]
+    },
+    "require": {
+        "php": "^7.1 || ^8.0"
+    },
+    "suggest": {
+        "ext-dbase": "For dbf files parsing"
+    },
+    "require-dev": {
+        "nexadb/coding-standard": "^3.0.0",
+        "phpstan/phpstan": "^1.4.10",
+        "phpstan/phpstan-phpunit": "^1.0",
+        "phpunit/phpunit": "^7.5 || ^8.5 || ^9.6 || ^10.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "nexadb\\ShapeFile\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "nexadbTest\\ShapeFile\\": "tests"
+        }
+    },
+    "config":{
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}

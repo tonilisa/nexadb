@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Table;
+namespace nexadb\Table;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\TableName;
-use PhpMyAdmin\Dbal\Warning;
-use PhpMyAdmin\Index;
-use PhpMyAdmin\Table\Maintenance\Message;
-use PhpMyAdmin\Util;
+use nexadb\DatabaseInterface;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\TableName;
+use nexadb\Dbal\Warning;
+use nexadb\Index;
+use nexadb\Table\Maintenance\Message;
+use nexadb\Util;
 
 use function __;
 use function htmlspecialchars;

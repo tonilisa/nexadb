@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\TwoFactor;
+namespace nexadb\Plugins\TwoFactor;
 
-use PhpMyAdmin\Plugins\TwoFactorPlugin;
+use nexadb\Plugins\TwoFactorPlugin;
 
 /**
  * Invalid two-factor authentication showing that configured choice is not available.

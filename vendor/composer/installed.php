@@ -1,6 +1,6 @@
 <?php return array(
     'root' => array(
-        'name' => 'phpmyadmin/phpmyadmin',
+        'name' => 'nexadb/nexadb',
         'pretty_version' => '5.2.3',
         'version' => '5.2.3.0',
         'reference' => null,
@@ -145,16 +145,16 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
-        'phpmyadmin/motranslator' => array(
+        'nexadb/motranslator' => array(
             'pretty_version' => '5.4.0',
             'version' => '5.4.0.0',
             'reference' => '6aca7c750ce27328c56b8d66f9883e9ec7357a0e',
             'type' => 'library',
-            'install_path' => __DIR__ . '/../phpmyadmin/motranslator',
+            'install_path' => __DIR__ . '/../nexadb/motranslator',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
-        'phpmyadmin/phpmyadmin' => array(
+        'nexadb/nexadb' => array(
             'pretty_version' => '5.2.3',
             'version' => '5.2.3.0',
             'reference' => null,
@@ -163,30 +163,30 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
-        'phpmyadmin/shapefile' => array(
+        'nexadb/shapefile' => array(
             'pretty_version' => '3.0.2',
             'version' => '3.0.2.0',
             'reference' => 'c8240ec25d04c8d03ca83ab7eed7aec165b57a1e',
             'type' => 'library',
-            'install_path' => __DIR__ . '/../phpmyadmin/shapefile',
+            'install_path' => __DIR__ . '/../nexadb/shapefile',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
-        'phpmyadmin/sql-parser' => array(
+        'nexadb/sql-parser' => array(
             'pretty_version' => '5.11.1',
             'version' => '5.11.1.0',
             'reference' => '1b70d03526df92bd1e170e2670b7d3510e1b722b',
             'type' => 'library',
-            'install_path' => __DIR__ . '/../phpmyadmin/sql-parser',
+            'install_path' => __DIR__ . '/../nexadb/sql-parser',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
-        'phpmyadmin/twig-i18n-extension' => array(
+        'nexadb/twig-i18n-extension' => array(
             'pretty_version' => '4.1.5',
             'version' => '4.1.5.0',
             'reference' => '6ba51d4f6fdc545f5fa3274ac30be628eba1583e',
             'type' => 'library',
-            'install_path' => __DIR__ . '/../phpmyadmin/twig-i18n-extension',
+            'install_path' => __DIR__ . '/../nexadb/twig-i18n-extension',
             'aliases' => array(),
             'dev_requirement' => false,
         ),

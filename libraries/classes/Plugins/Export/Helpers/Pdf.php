@@ -1,19 +1,19 @@
 <?php
 /**
- * PhpMyAdmin\Plugins\Export\Helpers\Pdf class
+ * nexadb\Plugins\Export\Helpers\Pdf class
  */
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Plugins\Export\Helpers;
+namespace nexadb\Plugins\Export\Helpers;
 
-use PhpMyAdmin\ConfigStorage\Relation;
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\Dbal\ResultInterface;
-use PhpMyAdmin\FieldMetadata;
-use PhpMyAdmin\Pdf as PdfLib;
-use PhpMyAdmin\Transformations;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Relation;
+use nexadb\DatabaseInterface;
+use nexadb\Dbal\ResultInterface;
+use nexadb\FieldMetadata;
+use nexadb\Pdf as PdfLib;
+use nexadb\Transformations;
+use nexadb\Util;
 use TCPDF_STATIC;
 
 use function __;

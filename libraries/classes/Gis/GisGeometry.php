@@ -5,9 +5,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Gis;
+namespace nexadb\Gis;
 
-use PhpMyAdmin\Image\ImageWrapper;
+use nexadb\Image\ImageWrapper;
 use TCPDF;
 
 use function explode;

@@ -5,12 +5,12 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config;
+namespace nexadb\Config;
 
-use PhpMyAdmin\Core;
-use PhpMyAdmin\Sanitize;
-use PhpMyAdmin\Setup\Index as SetupIndex;
-use PhpMyAdmin\Url;
+use nexadb\Core;
+use nexadb\Sanitize;
+use nexadb\Setup\Index as SetupIndex;
+use nexadb\Url;
 
 use function __;
 use function function_exists;

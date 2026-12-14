@@ -4,7 +4,7 @@ $( function() {
         {# Hide form #}
         $("#upload_form_form").css("display", "none");
 
-        {% if handler != 'PhpMyAdmin\\Plugins\\Import\\Upload\\UploadNoplugin' %}
+        {% if handler != 'nexadb\\Plugins\\Import\\Upload\\UploadNoplugin' %}
             {# Some variable for javascript #}
             {% set ajax_url = 'index.php?route=/import-status&id=' ~ upload_id ~ get_common_raw({
                 'import_status': 1

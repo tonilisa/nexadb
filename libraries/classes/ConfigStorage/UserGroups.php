@@ -5,13 +5,13 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\ConfigStorage;
+namespace nexadb\ConfigStorage;
 
-use PhpMyAdmin\ConfigStorage\Features\ConfigurableMenusFeature;
-use PhpMyAdmin\Html\Generator;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
-use PhpMyAdmin\Util;
+use nexadb\ConfigStorage\Features\ConfigurableMenusFeature;
+use nexadb\Html\Generator;
+use nexadb\Template;
+use nexadb\Url;
+use nexadb\Util;
 
 use function __;
 use function array_keys;
@@ -22,7 +22,7 @@ use function mb_substr;
 use function substr;
 
 /**
- * PhpMyAdmin\Server\UserGroups class
+ * nexadb\Server\UserGroups class
  */
 class UserGroups
 {

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin;
+namespace nexadb;
 
-use PhpMyAdmin\Utils\SessionCache;
+use nexadb\Utils\SessionCache;
 
 /**
  * Statement resource usage.

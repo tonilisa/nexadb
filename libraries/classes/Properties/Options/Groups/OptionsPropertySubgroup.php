@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Properties\Options\Groups;
+namespace nexadb\Properties\Options\Groups;
 
-use PhpMyAdmin\Properties\Options\OptionsPropertyGroup;
-use PhpMyAdmin\Properties\PropertyItem;
+use nexadb\Properties\Options\OptionsPropertyGroup;
+use nexadb\Properties\PropertyItem;
 
 /**
  * Group property item class of type subgroup
@@ -22,11 +22,11 @@ class OptionsPropertySubgroup extends OptionsPropertyGroup
 
     /**
      * Returns the property item type of either an instance of
-     *  - PhpMyAdmin\Properties\Options\OptionsPropertyOneItem ( f.e. "bool",
+     *  - nexadb\Properties\Options\OptionsPropertyOneItem ( f.e. "bool",
      *  "text", "radio", etc ) or
-     *  - PhpMyAdmin\Properties\Options\OptionsPropertyGroup   ( "root", "main"
+     *  - nexadb\Properties\Options\OptionsPropertyGroup   ( "root", "main"
      *  or "subgroup" )
-     *  - PhpMyAdmin\Properties\Plugins\PluginPropertyItem     ( "export", "import", "transformations" )
+     *  - nexadb\Properties\Plugins\PluginPropertyItem     ( "export", "import", "transformations" )
      *
      * @return string
      */

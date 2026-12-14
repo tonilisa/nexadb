@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Server;
+namespace nexadb\Server;
 
-use PhpMyAdmin\DatabaseInterface;
+use nexadb\DatabaseInterface;
 
 use function __;
 

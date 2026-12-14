@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Controllers\Server\Status;
+namespace nexadb\Controllers\Server\Status;
 
-use PhpMyAdmin\DatabaseInterface;
-use PhpMyAdmin\ResponseRenderer;
-use PhpMyAdmin\Server\Status\Data;
-use PhpMyAdmin\Server\Status\Processes;
-use PhpMyAdmin\Template;
-use PhpMyAdmin\Url;
+use nexadb\DatabaseInterface;
+use nexadb\ResponseRenderer;
+use nexadb\Server\Status\Data;
+use nexadb\Server\Status\Processes;
+use nexadb\Template;
+use nexadb\Url;
 
 class ProcessesController extends AbstractController
 {

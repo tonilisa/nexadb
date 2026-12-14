@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\Config\Settings;
+namespace nexadb\Config\Settings;
 
 use function count;
 use function in_array;
@@ -455,7 +455,7 @@ final class Server
     /**
      * Disable use of INFORMATION_SCHEMA.
      *
-     * @see https://github.com/phpmyadmin/phpmyadmin/issues/8970
+     * @see https://github.com/nexadb/nexadb/issues/8970
      * @see https://bugs.mysql.com/19588
      *
      * @var bool

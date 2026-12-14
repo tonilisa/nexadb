@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhpMyAdmin\ConfigStorage\Features;
+namespace nexadb\ConfigStorage\Features;
 
-use PhpMyAdmin\Dbal\DatabaseName;
-use PhpMyAdmin\Dbal\TableName;
+use nexadb\Dbal\DatabaseName;
+use nexadb\Dbal\TableName;
 
 /**
  * @psalm-immutable
