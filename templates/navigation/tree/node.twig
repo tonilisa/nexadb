@@ -27,7 +27,7 @@
     {% else %}
       <div class="block second{{ has_second_icon ? ' double' }}">
         {% for link in icon_links %}
-          <a href="{{ url(link.route, link.params) }}"{{ link.is_ajax ? ' class="ajax"' }}>
+          <a href="{{ url(link.route, link.params) }}" title="{{ 'database' in node.classes ? node.name : link.title }}"{{ link.is_ajax ? ' class="ajax"' }}>
             {{- get_image(link.image, link.title) -}}
           </a>
         {% endfor %}

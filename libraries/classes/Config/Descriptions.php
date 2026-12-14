@@ -312,7 +312,7 @@ class Descriptions
             'NavigationTreeAutoexpandSingleDb_desc' => __(
                 'Whether to expand single database in the navigation tree automatically.'
             ),
-            'NavigationWidth_desc' => __('Set to 0 to collapse navigation panel.'),
+            'NavigationWidth_desc' => __('Set to 0 to hide the navigation panel. Use the collapse button to switch to the 60px mini panel.'),
             'NavigationDisplayLogo_desc' => __('Show logo in navigation panel.'),
             'NavigationLogoLink_desc' => __('URL where logo in the navigation panel will point to.'),
             'NavigationDisplayServers_desc' => __('Display server choice at the top of the navigation panel.'),

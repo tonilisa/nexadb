@@ -136,6 +136,8 @@ class __TwigTemplate_74854d90c9d5adb72239877c82a1fa60111ea6d75276f48a50ccfa54c3c
                     // line 30
                     yield "          <a href=\"";
                     yield nexadb\Url::getFromRoute(CoreExtension::getAttribute($this->env, $this->source, $context["link"], "route", [], "any", false, false, false, 30), CoreExtension::getAttribute($this->env, $this->source, $context["link"], "params", [], "any", false, false, false, 30));
+                    yield "\" title=\"";
+                    yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(((CoreExtension::inFilter("database", CoreExtension::getAttribute($this->env, $this->source, ($context["node"] ?? null), "classes", [], "any", false, false, false, 30))) ? (CoreExtension::getAttribute($this->env, $this->source, ($context["node"] ?? null), "name", [], "any", false, false, false, 30)) : (CoreExtension::getAttribute($this->env, $this->source, $context["link"], "title", [], "any", false, false, false, 30))), "html", null, true);
                     yield "\"";
                     yield ((CoreExtension::getAttribute($this->env, $this->source, $context["link"], "is_ajax", [], "any", false, false, false, 30)) ? (" class=\"ajax\"") : (""));
                     yield ">";
@@ -280,7 +282,7 @@ class __TwigTemplate_74854d90c9d5adb72239877c82a1fa60111ea6d75276f48a50ccfa54c3c
      */
     public function getDebugInfo()
     {
-        return array (  256 => 71,  254 => 70,  251 => 69,  246 => 66,  244 => 65,  240 => 64,  233 => 61,  231 => 60,  228 => 59,  218 => 57,  216 => 56,  212 => 54,  208 => 52,  206 => 51,  201 => 49,  198 => 48,  195 => 47,  191 => 45,  189 => 44,  181 => 43,  177 => 41,  175 => 40,  167 => 39,  165 => 38,  158 => 37,  156 => 36,  152 => 34,  145 => 32,  143 => 31,  137 => 30,  133 => 29,  128 => 28,  123 => 26,  118 => 24,  113 => 23,  111 => 22,  108 => 21,  104 => 19,  102 => 18,  99 => 17,  89 => 15,  87 => 14,  81 => 12,  71 => 10,  69 => 9,  61 => 8,  57 => 7,  52 => 6,  50 => 5,  46 => 4,  40 => 2,  38 => 1,);
+        return array (  258 => 71,  256 => 70,  253 => 69,  248 => 66,  246 => 65,  242 => 64,  235 => 61,  233 => 60,  230 => 59,  220 => 57,  218 => 56,  214 => 54,  210 => 52,  208 => 51,  203 => 49,  200 => 48,  197 => 47,  193 => 45,  191 => 44,  183 => 43,  179 => 41,  177 => 40,  169 => 39,  167 => 38,  160 => 37,  158 => 36,  154 => 34,  147 => 32,  145 => 31,  137 => 30,  133 => 29,  128 => 28,  123 => 26,  118 => 24,  113 => 23,  111 => 22,  108 => 21,  104 => 19,  102 => 18,  99 => 17,  89 => 15,  87 => 14,  81 => 12,  71 => 10,  69 => 9,  61 => 8,  57 => 7,  52 => 6,  50 => 5,  46 => 4,  40 => 2,  38 => 1,);
     }
 
     public function getSourceContext()

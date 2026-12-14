@@ -1055,6 +1055,7 @@ Navigation.ResizeHandler = function () {
      *                      back to when uncollapsing the panel
      */
     this.panelWidth = 0;
+    this.miniWidth = 60;
     /**
      * @var {string} left Used to provide support for RTL languages
      */
@@ -1070,6 +1071,9 @@ Navigation.ResizeHandler = function () {
         var pos = position;
         if (typeof pos !== 'number') {
             pos = 240;
+        }
+        if (pos > 0 && pos < this.miniWidth) {
+            pos = this.miniWidth;
         }
         var $resizer = $('#pma_navigation_resizer');
         var resizerWidth = $resizer.width();
@@ -1120,7 +1124,7 @@ Navigation.ResizeHandler = function () {
             $collapser
                 .css(this.left, pos)
                 .html(this.getSymbol(pos))
-                .prop('title', Messages.strHidePanel);
+                .prop('title', pos === this.miniWidth ? Messages.strShowPanel : Messages.strHidePanel);
             $('#pma_navigation_resizer').css({ 'width': '3px' });
         } else {
             $collapser
@@ -1131,7 +1135,8 @@ Navigation.ResizeHandler = function () {
             $('body').css('margin-' + this.left, '0px');
             $('#pma_navigation_resizer').css({ 'width': '0px' });
         }
-        $collapser.toggleClass('collapsed', pos === 0);
+        $('#pma_navigation').toggleClass('mini', pos === this.miniWidth && windowWidth > 768);
+        $collapser.toggleClass('collapsed', pos === 0 || (pos === this.miniWidth && windowWidth > 768));
         setTimeout(function () {
             $(window).trigger('resize');
         }, 4);
@@ -1159,6 +1164,10 @@ Navigation.ResizeHandler = function () {
         } else {
             this.panelWidth = 0;
         }
+        if (pos > 0 && pos < this.miniWidth) {
+            pos = this.miniWidth;
+        }
+
         return pos;
     };
     /**
@@ -1170,13 +1179,13 @@ Navigation.ResizeHandler = function () {
      */
     this.getSymbol = function (width) {
         if (this.left === 'left') {
-            if (width === 0) {
+            if (width <= this.miniWidth) {
                 return '&rarr;';
             } else {
                 return '&larr;';
             }
         } else {
-            if (width === 0) {
+            if (width <= this.miniWidth) {
                 return '&larr;';
             } else {
                 return '&rarr;';
@@ -1237,14 +1246,19 @@ Navigation.ResizeHandler = function () {
      */
     this.collapse = function (event) {
         event.preventDefault();
-        var panelWidth = event.data.resize_handler.panelWidth;
+        var resizeHandler = event.data.resize_handler;
         var width = $('#pma_navigation').width();
-        if (width === 0 && panelWidth === 0) {
-            panelWidth = 240;
+        var isMobile = $(window).width() <= 768;
+        var isCollapsed = isMobile ? width === 0 : width <= resizeHandler.miniWidth;
+        var panelWidth;
+        if (isCollapsed) {
+            panelWidth = resizeHandler.panelWidth || 240;
+        } else {
+            resizeHandler.panelWidth = width;
+            panelWidth = isMobile ? 0 : resizeHandler.miniWidth;
         }
         Functions.configSet('NavigationWidth', panelWidth);
-        event.data.resize_handler.setWidth(panelWidth);
-        event.data.resize_handler.panelWidth = width;
+        resizeHandler.setWidth(panelWidth);
     };
     /**
      * Event handler for resizing the navigation tree height on window resize
