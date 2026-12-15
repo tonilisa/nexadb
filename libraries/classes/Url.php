@@ -352,6 +352,6 @@ class Url
     public static function getFromRoute(string $route, array $additionalParameters = [], bool $encrypt = true): string
     {
         //return 'index.php?route=' . $route . self::getCommon($additionalParameters, self::getArgSeparator(), $encrypt);
-        return '?route=' . $route . self::getCommon($additionalParameters, self::getArgSeparator(), $encrypt);
+        return 'index.php?route=' . $route . self::getCommon($additionalParameters, self::getArgSeparator(), $encrypt);
     }
 }

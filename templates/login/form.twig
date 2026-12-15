@@ -1,5 +1,379 @@
 {{ login_header|raw }}
+<style>
+/* nexadb — login para gerenciador de banco de dados
+   Visual técnico, escuro e com painel lateral decorativo.
+   Funciona com a estrutura atual: body > form. */
 
+:root {
+  --bg: #060a12;
+  --panel: #0a101d;
+  --card: #0d1526;
+  --card-2: #101b30;
+  --line: #1d2b45;
+  --line-soft: rgba(148, 163, 184, 0.14);
+  --text: #e6edf7;
+  --muted: #8b9bb4;
+  --accent: #2dd4bf;
+  --accent-2: #38bdf8;
+  --accent-ink: #04121a;
+  --danger: #fb7185;
+  --focus: rgba(45, 212, 191, 0.22);
+}
+
+* { box-sizing: border-box; }
+
+html, body { min-height: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: clamp(20px, 5vw, 80px);
+  overflow-x: hidden;
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background:
+    radial-gradient(800px 500px at 78% 18%, rgba(56, 189, 248, 0.10), transparent 62%),
+    radial-gradient(700px 500px at 20% 85%, rgba(45, 212, 191, 0.10), transparent 60%),
+    var(--bg);
+}
+
+/* Painel lateral esquerdo: grade técnica + brilho */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 46% 0 0;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(45, 212, 191, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 212, 191, 0.055) 1px, transparent 1px),
+    radial-gradient(500px 360px at 28% 34%, rgba(45, 212, 191, 0.16), transparent 70%),
+    linear-gradient(160deg, #08101d 0%, #060a12 70%);
+  background-size: 44px 44px, 44px 44px, auto, auto;
+  border-right: 1px solid var(--line-soft);
+}
+
+/* Detalhe luminoso no painel */
+body::after {
+  content: "";
+  position: fixed;
+  left: 12%;
+  top: 22%;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(45, 212, 191, 0.18), transparent 68%);
+  filter: blur(10px);
+}
+
+/* Cartão */
+.login-card,
+body > form,
+body > .container,
+body > .login {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 410px);
+  padding: 34px 32px 28px;
+  background: linear-gradient(180deg, rgba(16, 27, 48, 0.96), rgba(13, 21, 38, 0.98));
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* Linha de acento no topo do cartão */
+.login-card::before,
+body > form::before {
+  content: "●  ACESSO AO SERVIDOR";
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: var(--accent);
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+
+
+/* Marca */
+.login-card h1,
+.login-card .brand,
+body > form > a:first-child {
+  display: block;
+  margin: 0 0 24px;
+  color: var(--text);
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+/* Idioma */
+select {
+  width: 100%;
+  min-height: 42px;
+  margin: 0 0 20px;
+  padding: 9px 38px 9px 12px;
+  color: var(--text);
+  background-color: #0a1222;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font: inherit;
+  font-size: 0.86rem;
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: calc(100% - 17px) 50%, calc(100% - 12px) 50%;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+select:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+/* Rótulos */
+label {
+  display: block;
+  margin: 0 0 7px;
+  color: var(--muted);
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Campos */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[aria-label="Usuário:"],
+input[aria-label="Senha:"] {
+  width: 100%;
+  min-height: 46px;
+  margin: 0 0 18px;
+  padding: 11px 13px 11px 40px;
+  color: var(--text);
+  background-color: #080f1c;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font: inherit;
+  font-size: 0.92rem;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+input[aria-label="Usuário:"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%238b9bb4' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c0-4 3.6-7 8-7s8 3 8 7'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 13px 50%;
+}
+
+input[aria-label="Senha:"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%238b9bb4' stroke-width='1.8' stroke-linecap='round'%3E%3Crect x='4' y='10' width='16' height='10' rx='2'/%3E%3Cpath d='M8 10V7a4 4 0 0 1 8 0v3'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 13px 50%;
+}
+
+input::placeholder { color: #5f708a; }
+
+input:hover { border-color: #2a3b5a; }
+
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+  background-color: #0b1424;
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+/* Botão */
+button,
+input[type="submit"],
+button[type="submit"] {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 6px;
+  padding: 11px 18px;
+  color: var(--accent-ink);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border: 0;
+  border-radius: 9px;
+  font: inherit;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  box-shadow: 0 10px 24px rgba(45, 212, 191, 0.20);
+}
+
+button:hover,
+input[type="submit"]:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(45, 212, 191, 0.28);
+}
+
+button:active,
+input[type="submit"]:active { transform: translateY(0); }
+
+button:focus-visible,
+input[type="submit"]:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+/* Links */
+a {
+  color: var(--accent-2);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover { text-decoration: underline; }
+
+/* Rodapé do cartão */
+.login-card::after,
+body > form::after {
+  content: "nexadb · database manager";
+  display: block;
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line-soft);
+  color: #5f708a;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+/* Erros */
+.error,
+.alert,
+.message {
+  margin: 0 0 16px;
+  padding: 11px 13px;
+  border-radius: 9px;
+  font-size: 0.86rem;
+  background: rgba(251, 113, 133, 0.10);
+  border: 1px solid rgba(251, 113, 133, 0.30);
+  color: #fecdd3;
+}
+
+/* Tablets e celulares */
+@media (max-width: 900px) {
+  body {
+    justify-content: center;
+    padding: 20px;
+  }
+
+  body::before,
+  body::after { display: none; }
+}
+
+@media (max-width: 480px) {
+  .login-card,
+  body > form,
+  body > .container,
+  body > .login {
+    padding: 28px 22px 24px;
+    border-radius: 14px;
+  }
+
+  .login-card h1,
+  .login-card .brand,
+  body > form > a:first-child {
+    font-size: 1.35rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+
+/* ===== Correção de sobreposição do logo ===== */
+/* Mantém o logo acima do painel decorativo e do conteúdo do cartão. */
+body > header,
+body > .header,
+body > .topbar,
+.logo,
+#logo,
+.logo img,
+#logo img,
+.login-card .brand,
+.login-card h1,
+body > form > a:first-child,
+body > form > img:first-child {
+  position: relative !important;
+  z-index: 5 !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+}
+
+/* Se o logo for uma imagem, impede que ela seja esticada ou cortada */
+.logo img,
+#logo img,
+body > form > img:first-child {
+  display: block;
+  max-width: 160px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Reserva espaço no topo do cartão para o logo não encostar no rótulo */
+.login-card,
+body > form,
+body > .container,
+body > .login {
+  padding-top: 64px;
+}
+
+/* O painel decorativo fica atrás de todo o conteúdo */
+body::before,
+body::after {
+  z-index: 0;
+}
+
+/* Remove o rótulo injetado caso ele esteja se sobrepondo ao logo */
+.login-card::before,
+body > form::before {
+  position: static;
+  margin-top: 0;
+}
+
+/* Em telas pequenas, mantém o logo dentro do cartão */
+@media (max-width: 480px) {
+  .login-card,
+  body > form,
+  body > .container,
+  body > .login {
+    padding-top: 56px;
+  }
+
+  .logo img,
+  #logo img,
+  body > form > img:first-child {
+    max-width: 500px;
+  }
+}
+
+</style>
 {% if is_demo %}
   <div class="card mb-4">
     <div class="card-header">{% trans 'nexadb Demo Server' %}</div>
@@ -14,11 +388,12 @@
 {% endif %}
 
 {{ error_messages|raw }}
-
+<!--
 {% if available_languages is not empty %}
   <div class='hide js-show'>
     <div class="card mb-4">
       <div class="card-header">
+      
         <span id="languageSelectLabel">
           {% trans 'Language' %}
           {% if 'Language'|trans != 'Language' %}
@@ -27,7 +402,9 @@
             <i lang="en" dir="ltr">(Language)</i>
           {% endif %}
         </span>
+        
       </div>
+      
       <div class="card-body">
         <form method="get" action="{{ url('/') }}" class="disableAjax">
           {{ get_hidden_inputs(form_params) }}
@@ -40,9 +417,12 @@
           </select>
         </form>
       </div>
+      
     </div>
   </div>
 {% endif %}
+
+-->
 
 <form method="post" id="login_form" action="index.php?route=/" name="login_form" class="
   {{- not is_session_expired ? 'disableAjax hide ' }}js-show"{{ not has_autocomplete ? ' autocomplete="off"' }}>

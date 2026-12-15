@@ -64,7 +64,7 @@ final class DbTableExists
             $urlParams['show_as_php'] = $show_as_php;
         }
 
-        Core::sendHeaderLocation('./index.php?route=/' . Url::getCommonRaw($urlParams, '&'));
+        Core::sendHeaderLocation('.index.php?route=/' . Url::getCommonRaw($urlParams, '&'));
 
         exit;
     }

@@ -95,8 +95,8 @@ abstract class AbstractController
      */
     protected function redirect(string $route, array $params = []): void
     {
-        //$uri = './index.php?route=' . $route . Url::getCommonRaw($params, '&');
-        $uri = './?route=' . $route . Url::getCommonRaw($params, '&');
+        //$uri = '.index.php?route=' . $route . Url::getCommonRaw($params, '&');
+        $uri = '.index.php?route=' . $route . Url::getCommonRaw($params, '&');
         Core::sendHeaderLocation($uri);
     }
 }

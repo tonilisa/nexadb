@@ -356,7 +356,11 @@ td.disabled {
  * login form
  */
 body#loginform {
-  margin: 1em 0 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
   text-align: center;
 
   h1,

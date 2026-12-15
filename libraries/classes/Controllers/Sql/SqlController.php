@@ -96,7 +96,7 @@ class SqlController extends AbstractController
                 ! str_contains($errorUrl, '?') ? '?' : '&'
             );
             if (
-                (mb_strpos(' ' . $errorUrl, 'db_') !== 1 || ! str_contains($errorUrl, '?route=/database/'))
+                (mb_strpos(' ' . $errorUrl, 'db_') !== 1 || ! str_contains($errorUrl, 'index.php?route=/database/'))
                 && strlen($table) > 0
             ) {
                 $errorUrl .= '&amp;table=' . urlencode($table);

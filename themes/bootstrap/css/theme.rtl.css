@@ -25,3 +25,4 @@
 #pma_navigation.mini #pma_navigation_tree>ul>li.database>.clearfloat,#pma_navigation.mini #pma_navigation_tree>ul>li.database>.list_container{display:none}
 #pma_navigation_topmenu_items{display:none}
 body.navigation-mini #topmenucontainer{display:none!important}
+body#loginform{display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}

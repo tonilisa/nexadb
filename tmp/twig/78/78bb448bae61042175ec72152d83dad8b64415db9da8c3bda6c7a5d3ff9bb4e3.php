@@ -196,7 +196,7 @@ class __TwigTemplate_2d5ad8f81c67068a94506d677694831ced682615a82cbc9b0f660f0a3de
             if (($context["show_buttons"] ?? null)) {
                 // line 45
                 yield "            <div class=\"card-footer\">
-              <input class=\"btn btn-primary\" type=\"submit\" name=\"submit_save\" value=\"";
+              <input class=\"btn btn-primary y\" type=\"submit\" name=\"submit_save\" value=\"";
 yield _gettext("Apply");
                 // line 46
                 yield "\">

@@ -150,7 +150,7 @@ abstract class AuthenticationPlugin
             /* Redirect to other authenticated server */
             $_SESSION['partial_logout'] = true;
             Core::sendHeaderLocation(
-                './index.php?route=/' . Url::getCommonRaw(['server' => $server], '&')
+                '.index.php?route=/' . Url::getCommonRaw(['server' => $server], '&')
             );
         }
     }
@@ -162,7 +162,7 @@ abstract class AuthenticationPlugin
      */
     public function getLoginFormURL()
     {
-        return './index.php?route=/';
+        return '.index.php?route=/';
     }
 
     /**

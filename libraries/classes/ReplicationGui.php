@@ -503,7 +503,7 @@ class ReplicationGui
                 );
             } else {
                 Core::sendHeaderLocation(
-                    './index.php?route=/server/replication'
+                    '.index.php?route=/server/replication'
                     . Url::getCommonRaw($GLOBALS['urlParams'], '&')
                 );
             }

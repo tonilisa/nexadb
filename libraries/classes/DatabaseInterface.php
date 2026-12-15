@@ -250,7 +250,7 @@ class DatabaseInterface implements DbalInterface
                 syslog(
                     LOG_INFO,
                     sprintf(
-                        'SQL[%s?route=%s]: %0.3f(W:%d,C:%s,L:0x%02X) > %s',
+                        'SQL[%sindex.php?route=%s]: %0.3f(W:%d,C:%s,L:0x%02X) > %s',
                         basename($_SERVER['SCRIPT_NAME']),
                         Routing::getCurrentRoute(),
                         $this->lastQueryExecutionTime,

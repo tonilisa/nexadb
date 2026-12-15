@@ -500,7 +500,7 @@ class AuthenticationCookie extends AuthenticationPlugin
         ResponseRenderer::getInstance()->disable();
 
         Core::sendHeaderLocation(
-            './index.php?route=/' . Url::getCommonRaw($url_params, '&'),
+            '.index.php?route=/' . Url::getCommonRaw($url_params, '&'),
             true
         );
 
