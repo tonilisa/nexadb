@@ -1,5 +1,202 @@
 <div id="maincontainer">
   <div class="container-fluid">
-    <h1 class="my-4">Dashboard</h1>
+    <div
+      id="myDashboard"
+      data-monitor-enabled="{{ has_server ? '1' : '0' }}"
+      data-initial-questions="{{ initial_metrics.questions is not null ? initial_metrics.questions : '' }}"
+      data-system-info-available="{{ system_info_available ? '1' : '0' }}"
+      data-cpu-available="{{ cpu_available ? '1' : '0' }}"
+      data-memory-multiplier="{{ memory_multiplier }}"
+      data-initial-cpu="{{ initial_metrics.cpu is not null ? initial_metrics.cpu : '' }}"
+      data-initial-memory-used="{{ initial_metrics.memory_used is not null ? initial_metrics.memory_used : '' }}"
+      data-initial-memory-total="{{ initial_metrics.memory_total is not null ? initial_metrics.memory_total : '' }}"
+    >
+      <h5 class="my-4"></h5>
+
+      {% if not has_server %}
+        <div class="alert alert-info" role="status">
+          {% if server_selected %}
+            {% trans 'Server status metrics are currently unavailable.' %}
+          {% else %}
+            {% trans 'Select a server to display live metrics.' %}
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <div class="row g-3">
+        <div class="col-12 col-md-4">
+          <section class="card h-100">
+            <div class="card-body">
+              <div class="d-flex align-items-center gap-3">
+                <svg class="text-primary flex-shrink-0" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 12h4l3-8 4 16 3-8h4"/>
+                </svg>
+                <div>
+                  <h2 class="h6 text-secondary mb-1">{% trans 'Query rate' %}</h2>
+                  <div class="fs-3 fw-semibold"><span id="myDashboardQps" aria-live="polite">—</span> <span class="fs-6 text-secondary">QPS</span></div>
+                </div>
+              </div>
+              <p
+                class="small text-secondary mb-0 mt-3"
+                id="myDashboardQpsStatus"
+                data-live-label="{% trans 'Live; refreshed every 5 seconds.' %}"
+                data-error-label="{% trans 'Unable to load live metrics; retrying.' %}"
+              >
+                {% trans 'Waiting for live samples.' %}
+              </p>
+            </div>
+          </section>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <section class="card h-100">
+            <div class="card-body">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <svg class="text-warning flex-shrink-0" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <path d="M7 8h.01M7 12h.01M7 16h.01M11 8h6M11 12h6M11 16h6"/>
+                </svg>
+                <h2 class="h6 text-secondary mb-0">{% trans 'CPU and memory' %}</h2>
+              </div>
+              {% if system_info_available %}
+                {% if cpu_available %}
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>{% trans 'CPU' %}</span>
+                    <span><span id="myDashboardCpu">{{ initial_metrics.cpu is not null ? initial_metrics.cpu|number_format(0) : '—' }}</span>%</span>
+                  </div>
+                  <div class="progress mb-3" role="progressbar" aria-label="{% trans 'CPU usage' %}" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar bg-warning" id="myDashboardCpuBar" style="width: 0%"></div>
+                  </div>
+                {% else %}
+                  <p class="small text-secondary mb-3">{% trans 'CPU metrics are not available on this operating system.' %}</p>
+                {% endif %}
+                <div class="d-flex justify-content-between small mb-1">
+                  <span>{% trans 'Memory' %}</span>
+                  <span><span id="myDashboardMemoryUsed">—</span> / <span id="myDashboardMemoryTotal">—</span> GB</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="{% trans 'Memory usage' %}" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-info" id="myDashboardMemoryBar" style="width: 0%"></div>
+                </div>
+              {% else %}
+                <p class="text-secondary mb-0">{% trans 'System metrics are not available on this operating system.' %}</p>
+              {% endif %}
+            </div>
+          </section>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <section class="card h-100">
+            <div class="card-body">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <svg class="text-success flex-shrink-0" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="8" cy="8" r="3"/>
+                  <circle cx="16" cy="8" r="3"/>
+                  <path d="M2.5 20v-1.5A4.5 4.5 0 0 1 7 14h2a4.5 4.5 0 0 1 4.5 4.5V20M14 14h2a4.5 4.5 0 0 1 4.5 4.5V20"/>
+                </svg>
+                <h2 class="h6 text-secondary mb-0">{% trans 'Active connections' %}</h2>
+              </div>
+              <div class="fs-3 fw-semibold"><span id="myDashboardConnections">{{ initial_metrics.threads_connected is not null ? initial_metrics.threads_connected|number_format(0) : '—' }}</span></div>
+              <div class="d-flex justify-content-between small text-secondary mb-1">
+                <span>{% trans 'Connections in use' %}</span>
+                <span id="myDashboardConnectionLimit">{{ initial_metrics.max_connections is not null ? '/ ' ~ initial_metrics.max_connections|number_format(0) : '' }}</span>
+              </div>
+              <div class="progress" role="progressbar" aria-label="{% trans 'Active connections' %}" aria-valuemin="0">
+                <div class="progress-bar bg-success" id="myDashboardConnectionsBar" style="width: 0%"></div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="col-12">
+          <section class="card">
+            <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <h2 class="h5 mb-0">{% trans 'Throughput' %}</h2>
+              <label class="d-flex align-items-center gap-2 small">
+                <span>{% trans 'History' %}</span>
+                <select class="form-select form-select-sm w-auto" id="myDashboardRange" aria-label="{% trans 'Chart history range' %}">
+                  <option value="5">{% trans 'Last 5 minutes' %}</option>
+                  <option value="15">{% trans 'Last 15 minutes' %}</option>
+                  <option value="60" selected>{% trans 'Last 60 minutes' %}</option>
+                </select>
+              </label>
+            </div>
+            <div class="card-body">
+              <div class="table-responsive">
+                <svg id="myDashboardThroughputChart" class="w-100" viewBox="0 0 900 220" role="img" aria-labelledby="myDashboardChartTitle myDashboardChartDescription">
+                  <title id="myDashboardChartTitle">{% trans 'Query throughput over time' %}</title>
+                  <desc id="myDashboardChartDescription">{% trans 'Live queries per second samples collected while this page is open.' %}</desc>
+                  <line x1="55" y1="25" x2="880" y2="25" stroke="currentColor" opacity=".12"/>
+                  <line x1="55" y1="65" x2="880" y2="65" stroke="currentColor" opacity=".12"/>
+                  <line x1="55" y1="105" x2="880" y2="105" stroke="currentColor" opacity=".12"/>
+                  <line x1="55" y1="145" x2="880" y2="145" stroke="currentColor" opacity=".12"/>
+                  <line x1="55" y1="185" x2="880" y2="185" stroke="currentColor" opacity=".25"/>
+                  <text id="myDashboardYAxisTop" x="48" y="29" text-anchor="end" fill="currentColor" opacity=".65" font-size="11">—</text>
+                  <text id="myDashboardYAxisMid" x="48" y="109" text-anchor="end" fill="currentColor" opacity=".65" font-size="11">—</text>
+                  <text x="48" y="189" text-anchor="end" fill="currentColor" opacity=".65" font-size="11">0</text>
+                  <path id="myDashboardThroughputArea" fill="currentColor" opacity=".1"></path>
+                  <polyline id="myDashboardThroughputLine" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                  <circle id="myDashboardThroughputPoint" r="4" fill="currentColor" visibility="hidden"></circle>
+                  <text id="myDashboardXAxisStart" x="55" y="210" fill="currentColor" opacity=".65" font-size="11"></text>
+                  <text id="myDashboardXAxisEnd" x="880" y="210" text-anchor="end" fill="currentColor" opacity=".65" font-size="11"></text>
+                </svg>
+              </div>
+              <p
+                class="small text-secondary mb-0"
+                id="myDashboardChartStatus"
+                data-single-sample="{% trans 'One live sample collected.' %}"
+                data-samples-label="{% trans 'live samples collected.' %}"
+              >{% trans 'History starts collecting when the dashboard is opened.' %}</p>
+            </div>
+          </section>
+        </div>
+
+        <div class="col-12">
+          <section class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+              <h2 class="h5 mb-0">{% trans 'Active and slow queries' %}</h2>
+              <a href="{{ url('/server/status/processes') }}" class="btn btn-sm btn-outline-secondary">
+                {% trans 'View processes' %}
+              </a>
+            </div>
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0">
+                <thead>
+                  <tr>
+                    <th scope="col">{% trans 'ID' %}</th>
+                    <th scope="col">{% trans 'Database' %}</th>
+                    <th scope="col">{% trans 'Duration' %}</th>
+                    <th scope="col">{% trans 'Status' %}</th>
+                    <th scope="col">{% trans 'SQL query' %}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for process in processes.rows %}
+                    <tr>
+                      <td>{{ process.id }}</td>
+                      <td>{{ process.db is not empty ? process.db : '—' }}</td>
+                      <td>{{ process.time }}s</td>
+                      <td>
+                        {% if process.time >= slow_query_threshold %}
+                          <span class="badge text-bg-warning">{% trans 'Slow' %}</span>
+                        {% else %}
+                          <span class="badge text-bg-success">{% trans 'Active' %}</span>
+                        {% endif %}
+                      </td>
+                      <td class="text-break" dir="ltr">{{ process.info|raw }}</td>
+                    </tr>
+                  {% else %}
+                    <tr>
+                      <td colspan="5" class="text-center text-secondary py-4">
+                        {% trans 'No active queries.' %}
+                      </td>
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
   </div>
 </div>

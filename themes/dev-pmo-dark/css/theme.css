@@ -4307,8 +4307,8 @@ textarea.form-control-lg {
 }
 
 .card {
-  --bs-card-spacer-y: 1.25rem;
-  --bs-card-spacer-x: 1.25rem;
+  --bs-card-spacer-y: 0.5rem;
+  --bs-card-spacer-x: 0.5rem;
   --bs-card-title-spacer-y: 0.5rem;
   --bs-card-title-color: ;
   --bs-card-subtitle-color: ;
@@ -7293,7 +7293,7 @@ textarea.form-control-lg {
 
 .text-secondary {
   --bs-text-opacity: 1;
-  color: rgba(var(--bs-secondary-rgb), var(--bs-text-opacity)) !important;
+  color: rgba(146, 149, 153, var(--bs-text-opacity)) !important;
 }
 
 .text-success {
@@ -13200,6 +13200,7 @@ li.fast_filter.db_fast_filter {
   position: relative;
   margin-top: 5px;
   margin-left: 2px;
+  display: none;
 }
 .pma_quick_warp .drop_list {
   float: left;

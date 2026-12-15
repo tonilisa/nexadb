@@ -577,6 +577,8 @@ return [
             'arguments' => [
                 '$response' => '@response',
                 '$template' => '@template',
+                '$statusData' => '@status_data',
+                '$processes' => '@status_processes',
             ],
         ],
         Import\ImportController::class => [
