@@ -20,6 +20,7 @@ use nexadb\Controllers\Import;
 use nexadb\Controllers\LicenseController;
 use nexadb\Controllers\LintController;
 use nexadb\Controllers\LogoutController;
+use nexadb\Controllers\MyDashboardController;
 use nexadb\Controllers\NavigationController;
 use nexadb\Controllers\NormalizationController;
 use nexadb\Controllers\PhpInfoController;
@@ -42,7 +43,10 @@ if (! defined('nexadb')) {
 }
 
 return static function (RouteCollector $routes): void {
-    $routes->addRoute(['GET', 'POST'], '[/]', HomeController::class);
+    $routes->get('[/]', MyDashboardController::class);
+    $routes->post('[/]', HomeController::class);
+    $routes->get('/myDashboard', MyDashboardController::class);
+    $routes->addRoute(['GET', 'POST'], '/home', HomeController::class);
     $routes->addRoute(['GET', 'POST'], '/browse-foreigners', BrowseForeignersController::class);
     $routes->get('/changelog', ChangeLogController::class);
     $routes->addRoute(['GET', 'POST'], '/check-relations', CheckRelationsController::class);

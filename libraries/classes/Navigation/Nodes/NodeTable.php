@@ -298,7 +298,7 @@ class NodeTable extends NodeDatabaseChild
 
         switch ($page) {
             case Url::getFromRoute('/table/structure'):
-                return ['image' => 'b_props', 'title' => __('Structure')];
+                return ['image' => 's_tbl', 'title' => __('Structure')];
 
             case Url::getFromRoute('/table/search'):
                 return ['image' => 'b_search', 'title' => __('Search')];

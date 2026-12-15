@@ -456,6 +456,7 @@ return array(
     'nexadb\\Controllers\\LicenseController' => $baseDir . '/libraries/classes/Controllers/LicenseController.php',
     'nexadb\\Controllers\\LintController' => $baseDir . '/libraries/classes/Controllers/LintController.php',
     'nexadb\\Controllers\\LogoutController' => $baseDir . '/libraries/classes/Controllers/LogoutController.php',
+    'nexadb\\Controllers\\MyDashboardController' => $baseDir . '/libraries/classes/Controllers/MyDashboardController.php',
     'nexadb\\Controllers\\NavigationController' => $baseDir . '/libraries/classes/Controllers/NavigationController.php',
     'nexadb\\Controllers\\NormalizationController' => $baseDir . '/libraries/classes/Controllers/NormalizationController.php',
     'nexadb\\Controllers\\PhpInfoController' => $baseDir . '/libraries/classes/Controllers/PhpInfoController.php',

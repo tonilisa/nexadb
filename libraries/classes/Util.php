@@ -1935,6 +1935,8 @@ class Util
     {
         $tabList = [
             'server' => [
+                'myDashboard' => __('myDashboard'),
+                'configuration' => __('Configurações'),
                 'databases' => __('Databases'),
                 'sql' => __('SQL'),
                 'status' => __('Status'),
@@ -1950,6 +1952,8 @@ class Util
                 'engine' => __('Engines'),
             ],
             'db' => [
+                'myDashboard' => __('myDashboard'),
+                'configuration' => __('Configurações'),
                 'structure' => __('Structure'),
                 'sql' => __('SQL'),
                 'search' => __('Search'),
@@ -1966,6 +1970,8 @@ class Util
                 'central_columns' => __('Central columns'),
             ],
             'table' => [
+                'myDashboard' => __('myDashboard'),
+                'configuration' => __('Configurações'),
                 'browse' => __('Browse'),
                 'structure' => __('Structure'),
                 'sql' => __('SQL'),

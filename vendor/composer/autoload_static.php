@@ -885,6 +885,7 @@ class ComposerStaticInitd2f78de6ca6cc5a2f720364892092038
         'nexadb\\Controllers\\LicenseController' => __DIR__ . '/../..' . '/libraries/classes/Controllers/LicenseController.php',
         'nexadb\\Controllers\\LintController' => __DIR__ . '/../..' . '/libraries/classes/Controllers/LintController.php',
         'nexadb\\Controllers\\LogoutController' => __DIR__ . '/../..' . '/libraries/classes/Controllers/LogoutController.php',
+        'nexadb\\Controllers\\MyDashboardController' => __DIR__ . '/../..' . '/libraries/classes/Controllers/MyDashboardController.php',
         'nexadb\\Controllers\\NavigationController' => __DIR__ . '/../..' . '/libraries/classes/Controllers/NavigationController.php',
         'nexadb\\Controllers\\NormalizationController' => __DIR__ . '/../..' . '/libraries/classes/Controllers/NormalizationController.php',
         'nexadb\\Controllers\\PhpInfoController' => __DIR__ . '/../..' . '/libraries/classes/Controllers/PhpInfoController.php',

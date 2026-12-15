@@ -117,7 +117,7 @@ class Menu
      */
     private function getAllowedTabs($level)
     {
-        $cacheKey = 'menu-levels-' . $level;
+        $cacheKey = 'menu-levels-v3-' . $level;
         if (SessionCache::has($cacheKey)) {
             return SessionCache::get($cacheKey);
         }
@@ -236,6 +236,16 @@ class Menu
 
         $tabs = [];
 
+        $tabs['myDashboard']['icon'] = 'b_chart';
+        $tabs['myDashboard']['route'] = '/myDashboard';
+        $tabs['myDashboard']['text'] = __('myDashboard');
+        $tabs['myDashboard']['active'] = $route === '/myDashboard' || $route === '/';
+
+        $tabs['configuration']['icon'] = 'b_tblops';
+        $tabs['configuration']['route'] = '/home';
+        $tabs['configuration']['text'] = __('Home');
+        $tabs['configuration']['active'] = $route === '/home';
+
         $tabs['browse']['icon'] = 'b_browse';
         $tabs['browse']['text'] = __('Browse');
         $tabs['browse']['route'] = '/sql';
@@ -352,6 +362,16 @@ class Menu
         $relationParameters = $this->relation->getRelationParameters();
 
         $tabs = [];
+
+        $tabs['myDashboard']['icon'] = 'b_chart';
+        $tabs['myDashboard']['route'] = '/myDashboard';
+        $tabs['myDashboard']['text'] = __('myDashboard');
+        $tabs['myDashboard']['active'] = $route === '/myDashboard' || $route === '/';
+
+        $tabs['configuration']['icon'] = 'b_tblops';
+        $tabs['configuration']['route'] = '/home';
+        $tabs['configuration']['text'] = __('Home');
+        $tabs['configuration']['active'] = $route === '/home';
 
         $tabs['structure']['route'] = '/database/structure';
         $tabs['structure']['text'] = __('Structure');
@@ -471,6 +491,16 @@ class Menu
         }
 
         $tabs = [];
+
+        $tabs['myDashboard']['icon'] = 'b_chart';
+        $tabs['myDashboard']['route'] = '/myDashboard';
+        $tabs['myDashboard']['text'] = __('myDashboard');
+        $tabs['myDashboard']['active'] = $route === '/myDashboard' || $route === '/';
+
+        $tabs['configuration']['icon'] = 'b_tblops';
+        $tabs['configuration']['route'] = '/home';
+        $tabs['configuration']['text'] = __('Home');
+        $tabs['configuration']['active'] = $route === '/home';
 
         $tabs['databases']['icon'] = 's_db';
         $tabs['databases']['route'] = '/server/databases';

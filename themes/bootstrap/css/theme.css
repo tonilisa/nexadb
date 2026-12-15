@@ -27,3 +27,38 @@
 #pma_navigation_topmenu_items{display:none}
 body.navigation-mini #topmenucontainer{display:none!important}
 body#loginform{display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}
+
+
+#maincontainer .card-header > .accordion-button {
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0.875rem 1rem;
+  color: #121213;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  /*background: linear-gradient(135deg, #111827, #0b1220); */
+  border-radius: inherit;
+}
+
+#maincontainer .card-header > .accordion-button:hover {
+ color: #121213;
+  background: linear-gradient(135deg, #f3f4f6, #f3f4f6);
+}
+
+#maincontainer .card-header > .accordion-button:not(.collapsed) {
+  color: #121213;
+  background: linear-gradient(135deg, #f3f4f6, #f3f4f6);
+}
+
+#maincontainer .card-header > .accordion-button:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: -2px;
+  box-shadow: none;
+}
+
+#maincontainer .card-header > .accordion-button .home-card-icon {
+  flex: 0 0 1.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #60a5fa;
+}

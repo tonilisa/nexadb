@@ -20,6 +20,7 @@ use nexadb\Controllers\JavaScriptMessagesController;
 use nexadb\Controllers\LicenseController;
 use nexadb\Controllers\LintController;
 use nexadb\Controllers\LogoutController;
+use nexadb\Controllers\MyDashboardController;
 use nexadb\Controllers\NavigationController;
 use nexadb\Controllers\NormalizationController;
 use nexadb\Controllers\PhpInfoController;
@@ -569,6 +570,13 @@ return [
                 '$themeManager' => '@theme_manager',
                 '$dbi' => '@dbi',
                 '$processes' => '@status_processes',
+            ],
+        ],
+        MyDashboardController::class => [
+            'class' => MyDashboardController::class,
+            'arguments' => [
+                '$response' => '@response',
+                '$template' => '@template',
             ],
         ],
         Import\ImportController::class => [

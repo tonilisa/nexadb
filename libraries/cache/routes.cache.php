@@ -3,8 +3,10 @@
   array (
     'GET' => 
     array (
-      '' => 'nexadb\\Controllers\\HomeController',
-      '/' => 'nexadb\\Controllers\\HomeController',
+      '' => 'nexadb\\Controllers\\MyDashboardController',
+      '/' => 'nexadb\\Controllers\\MyDashboardController',
+      '/myDashboard' => 'nexadb\\Controllers\\MyDashboardController',
+      '/home' => 'nexadb\\Controllers\\HomeController',
       '/browse-foreigners' => 'nexadb\\Controllers\\BrowseForeignersController',
       '/changelog' => 'nexadb\\Controllers\\ChangeLogController',
       '/check-relations' => 'nexadb\\Controllers\\CheckRelationsController',
@@ -103,6 +105,7 @@
     array (
       '' => 'nexadb\\Controllers\\HomeController',
       '/' => 'nexadb\\Controllers\\HomeController',
+      '/home' => 'nexadb\\Controllers\\HomeController',
       '/browse-foreigners' => 'nexadb\\Controllers\\BrowseForeignersController',
       '/check-relations' => 'nexadb\\Controllers\\CheckRelationsController',
       '/collation-connection' => 'nexadb\\Controllers\\CollationConnectionController',

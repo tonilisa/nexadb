@@ -77,7 +77,7 @@ $icons: (
   // table header + plus (insert row)
   'b_insrow': '<rect x="3" y="3" width="18" height="9" rx="2"/><path d="M3 7.5h18"/><path #{$green} d="M12 15v6"/><path #{$green} d="M9 18h6"/>',
   // minus
-  'b_minus': '<path d="M5 12h14"/>',
+  'b_minus': '<path d="m6 9 6 6 6-6"/>',
   // chevron-down
   'b_more': '<path d="m6 9 6 6 6-6"/>',
   // move
@@ -91,7 +91,7 @@ $icons: (
   // plug
   'b_plugin': '<path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/>',
   // plus
-  'b_plus': '<path d="M5 12h14"/><path d="M12 5v14"/>',
+  'b_plus': '<path d="m9 18 6-6-6-6"/>',
   // key
   'b_primary': '<circle cx="7.5" cy="16.5" r="4.5"/><path d="M10.9 13.1 21 3"/><path d="m15.5 2.5 6 6"/>',
   // printer
