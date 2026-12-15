@@ -613,63 +613,78 @@ yield _gettext("Version information:");
         yield "</span>
               </li>
               <li class=\"list-group-item\">
-                <a href=\"";
+                ";
         // line 286
+        $___internal_parse_1_ = ('' === $tmp = \Twig\Extension\CoreExtension::captureOutput((function () use (&$context, $macros, $blocks) {
+            // line 287
+            yield "                  ";
+yield _gettext("NexaDB is a fork of %s.");
+            // line 288
+            yield "                ";
+            return; yield '';
+        })())) ? '' : new Markup($tmp, $this->env->getCharset());
+        // line 286
+        yield Twig\Extension\CoreExtension::sprintf($___internal_parse_1_, "<a href=\"https://github.com/phpmyadmin/phpmyadmin\" target=\"_blank\" rel=\"noopener noreferrer\">phpMyAdmin</a>");
+        // line 289
+        yield "              </li>
+              <li class=\"list-group-item\">
+                <a href=\"";
+        // line 291
         yield nexadb\Html\MySQLDocumentation::getDocumentationLink("index");
         yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
                   ";
 yield _gettext("Documentation");
-        // line 288
-        yield "                </a>
-              </li>
-              <li class=\"list-group-item\">
-                <a href=\"";
-        // line 291
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/"), "html", null, true);
-        yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
-                  ";
-yield _gettext("Official Homepage");
         // line 293
         yield "                </a>
               </li>
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 296
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/contribute/"), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/"), "html", null, true);
         yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
                   ";
-yield _gettext("Contribute");
+yield _gettext("Official Homepage");
         // line 298
         yield "                </a>
               </li>
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 301
-        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/support/"), "html", null, true);
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/contribute/"), "html", null, true);
         yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
                   ";
-yield _gettext("Get support");
+yield _gettext("Contribute");
         // line 303
         yield "                </a>
               </li>
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 306
-        yield nexadb\Url::getFromRoute("/changelog");
-        yield "\" target=\"_blank\">
+        yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/support/"), "html", null, true);
+        yield "\" target=\"_blank\" rel=\"noopener noreferrer\">
                   ";
-yield _gettext("List of changes");
+yield _gettext("Get support");
         // line 308
         yield "                </a>
               </li>
               <li class=\"list-group-item\">
                 <a href=\"";
         // line 311
+        yield nexadb\Url::getFromRoute("/changelog");
+        yield "\" target=\"_blank\">
+                  ";
+yield _gettext("List of changes");
+        // line 313
+        yield "                </a>
+              </li>
+              <li class=\"list-group-item\">
+                <a href=\"";
+        // line 316
         yield nexadb\Url::getFromRoute("/license");
         yield "\" target=\"_blank\">
                   ";
 yield _gettext("License");
-        // line 313
+        // line 318
         yield "                </a>
               </li>
             </ul>
@@ -678,32 +693,32 @@ yield _gettext("License");
       </div>
 
       ";
-        // line 320
+        // line 325
         $context['_parent'] = $context;
         $context['_seq'] = CoreExtension::ensureTraversable(($context["errors"] ?? null));
         foreach ($context['_seq'] as $context["_key"] => $context["error"]) {
-            // line 321
+            // line 326
             yield "        <div class=\"alert ";
-            yield (((CoreExtension::getAttribute($this->env, $this->source, $context["error"], "severity", [], "any", false, false, false, 321) == "warning")) ? ("alert-warning") : ("alert-info"));
+            yield (((CoreExtension::getAttribute($this->env, $this->source, $context["error"], "severity", [], "any", false, false, false, 326) == "warning")) ? ("alert-warning") : ("alert-info"));
             yield "\" role=\"alert\">
           ";
-            // line 322
-            if ((CoreExtension::getAttribute($this->env, $this->source, $context["error"], "severity", [], "any", false, false, false, 322) == "warning")) {
-                // line 323
+            // line 327
+            if ((CoreExtension::getAttribute($this->env, $this->source, $context["error"], "severity", [], "any", false, false, false, 327) == "warning")) {
+                // line 328
                 yield "            ";
                 yield nexadb\Html\Generator::getImage("s_attention", _gettext("Warning"));
                 yield "
           ";
             } else {
-                // line 325
+                // line 330
                 yield "            ";
                 yield nexadb\Html\Generator::getImage("s_notice", _gettext("Notice"));
                 yield "
           ";
             }
-            // line 327
+            // line 332
             yield "          ";
-            yield nexadb\Sanitize::sanitizeMessage(CoreExtension::getAttribute($this->env, $this->source, $context["error"], "message", [], "any", false, false, false, 327));
+            yield nexadb\Sanitize::sanitizeMessage(CoreExtension::getAttribute($this->env, $this->source, $context["error"], "message", [], "any", false, false, false, 332));
             yield "
         </div>
       ";
@@ -711,15 +726,15 @@ yield _gettext("License");
         $_parent = $context['_parent'];
         unset($context['_seq'], $context['_iterated'], $context['_key'], $context['error'], $context['_parent'], $context['loop']);
         $context = array_intersect_key($context, $_parent) + $_parent;
-        // line 330
+        // line 335
         yield "    </div>
     
     <div class=\"row mb-3\">
       <div class=\"col-lg-12 col-12\">
         ";
-        // line 334
+        // line 339
         if ((($context["server"] ?? null) > 0)) {
-            // line 335
+            // line 340
             yield "          <div class=\"card mt-4\">
             <div class=\"card-header p-0\">
               <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#homeProcessListContent\" aria-expanded=\"false\" aria-controls=\"homeProcessListContent\">
@@ -739,73 +754,73 @@ yield _gettext("License");
                     <tr>
                       <th scope=\"col\">";
 yield _gettext("ID");
-            // line 352
+            // line 357
             yield "</th>
                       <th scope=\"col\">";
 yield _gettext("User");
-            // line 353
+            // line 358
             yield "</th>
                       <th scope=\"col\">";
 yield _gettext("Database");
-            // line 354
+            // line 359
             yield "</th>
                       <th scope=\"col\">";
 yield _gettext("Time");
-            // line 355
+            // line 360
             yield "</th>
                       <th scope=\"col\">";
 yield _gettext("Status");
-            // line 356
+            // line 361
             yield "</th>
                       <th scope=\"col\">";
 yield _gettext("SQL query");
-            // line 357
+            // line 362
             yield "</th>
                     </tr>
                   </thead>
                   <tbody>
                     ";
-            // line 361
+            // line 366
             $context['_parent'] = $context;
-            $context['_seq'] = CoreExtension::ensureTraversable(CoreExtension::getAttribute($this->env, $this->source, ($context["process_list"] ?? null), "rows", [], "any", false, false, false, 361));
+            $context['_seq'] = CoreExtension::ensureTraversable(CoreExtension::getAttribute($this->env, $this->source, ($context["process_list"] ?? null), "rows", [], "any", false, false, false, 366));
             $context['_iterated'] = false;
             foreach ($context['_seq'] as $context["_key"] => $context["process"]) {
-                // line 362
+                // line 367
                 yield "                      <tr>
                         <td class=\"font-monospace text-end\">";
-                // line 363
-                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["process"], "id", [], "any", false, false, false, 363), "html", null, true);
+                // line 368
+                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["process"], "id", [], "any", false, false, false, 368), "html", null, true);
                 yield "</td>
                         <td>";
-                // line 364
-                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["process"], "user", [], "any", false, false, false, 364), "html", null, true);
+                // line 369
+                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["process"], "user", [], "any", false, false, false, 369), "html", null, true);
                 yield "</td>
                         <td>";
-                // line 365
-                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((((CoreExtension::getAttribute($this->env, $this->source, $context["process"], "db", [], "any", false, false, false, 365) != "")) ? (CoreExtension::getAttribute($this->env, $this->source, $context["process"], "db", [], "any", false, false, false, 365)) : (_gettext("None"))), "html", null, true);
+                // line 370
+                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape((((CoreExtension::getAttribute($this->env, $this->source, $context["process"], "db", [], "any", false, false, false, 370) != "")) ? (CoreExtension::getAttribute($this->env, $this->source, $context["process"], "db", [], "any", false, false, false, 370)) : (_gettext("None"))), "html", null, true);
                 yield "</td>
                         <td class=\"font-monospace text-end\">";
-                // line 366
-                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["process"], "time", [], "any", false, false, false, 366), "html", null, true);
+                // line 371
+                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["process"], "time", [], "any", false, false, false, 371), "html", null, true);
                 yield "</td>
                         <td>";
-                // line 367
-                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["process"], "state", [], "any", false, false, false, 367), "html", null, true);
+                // line 372
+                yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(CoreExtension::getAttribute($this->env, $this->source, $context["process"], "state", [], "any", false, false, false, 372), "html", null, true);
                 yield "</td>
                         <td class=\"font-monospace text-break\" dir=\"ltr\">";
-                // line 368
-                yield CoreExtension::getAttribute($this->env, $this->source, $context["process"], "info", [], "any", false, false, false, 368);
+                // line 373
+                yield CoreExtension::getAttribute($this->env, $this->source, $context["process"], "info", [], "any", false, false, false, 373);
                 yield "</td>
                       </tr>
                     ";
                 $context['_iterated'] = true;
             }
             if (!$context['_iterated']) {
-                // line 371
+                // line 376
                 yield "                      <tr>
                         <td colspan=\"6\" class=\"text-center text-body-secondary\">";
 yield _gettext("No active processes");
-                // line 372
+                // line 377
                 yield "</td>
                       </tr>
                     ";
@@ -813,7 +828,7 @@ yield _gettext("No active processes");
             $_parent = $context['_parent'];
             unset($context['_seq'], $context['_iterated'], $context['_key'], $context['process'], $context['_parent'], $context['loop']);
             $context = array_intersect_key($context, $_parent) + $_parent;
-            // line 375
+            // line 380
             yield "                  </tbody>
                 </table>
               </div>
@@ -821,51 +836,51 @@ yield _gettext("No active processes");
           </div>
         ";
         }
-        // line 381
+        // line 386
         yield "      </div>
     </div>
 
   </div>
 
 ";
-        // line 386
+        // line 391
         if (($context["has_theme_manager"] ?? null)) {
-            // line 387
+            // line 392
             yield "  <div class=\"modal fade\" id=\"themesModal\" tabindex=\"-1\" aria-labelledby=\"themesModalLabel\" aria-hidden=\"true\">
     <div class=\"modal-dialog modal-xl\">
       <div class=\"modal-content\">
         <div class=\"modal-header\">
           <h5 class=\"modal-title\" id=\"themesModalLabel\">";
 yield _gettext("nexadb Themes");
-            // line 391
+            // line 396
             yield "</h5>
           <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"modal\" aria-label=\"";
 yield _gettext("Close");
-            // line 392
+            // line 397
             yield "\"></button>
         </div>
         <div class=\"modal-body\">
           <div class=\"spinner-border\" role=\"status\">
             <span class=\"visually-hidden\">";
 yield _gettext("Loading…");
-            // line 396
+            // line 401
             yield "</span>
           </div>
         </div>
         <div class=\"modal-footer\">
           <button type=\"button\" class=\"btn btn-secondary\" data-bs-dismiss=\"modal\">";
 yield _gettext("Close");
-            // line 400
+            // line 405
             yield "</button>
           <a href=\"";
-            // line 401
+            // line 406
             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(nexadb\Core::linkURL("https://www.nexadb.net/themes/"), "html", null, true);
             yield "#pma_";
             yield $this->env->getRuntime('Twig\Runtime\EscaperRuntime')->escape(Twig\Extension\CoreExtension::replace(($context["nexadb_major_version"] ?? null), ["." => "_"]), "html", null, true);
             yield "\" class=\"btn btn-primary\" rel=\"noopener noreferrer\" target=\"_blank\">
             ";
 yield _gettext("Get more themes!");
-            // line 403
+            // line 408
             yield "          </a>
         </div>
       </div>
@@ -873,10 +888,10 @@ yield _gettext("Get more themes!");
   </div>
 ";
         }
-        // line 409
+        // line 414
         yield "
 ";
-        // line 410
+        // line 415
         yield ($context["config_storage_message"] ?? null);
         yield "
 ";
@@ -904,7 +919,7 @@ yield _gettext("Get more themes!");
      */
     public function getDebugInfo()
     {
-        return array (  880 => 410,  877 => 409,  869 => 403,  862 => 401,  859 => 400,  852 => 396,  845 => 392,  841 => 391,  834 => 387,  832 => 386,  825 => 381,  817 => 375,  809 => 372,  805 => 371,  797 => 368,  793 => 367,  789 => 366,  785 => 365,  781 => 364,  777 => 363,  774 => 362,  769 => 361,  763 => 357,  759 => 356,  755 => 355,  751 => 354,  747 => 353,  743 => 352,  723 => 335,  721 => 334,  715 => 330,  705 => 327,  699 => 325,  693 => 323,  691 => 322,  686 => 321,  682 => 320,  673 => 313,  668 => 311,  663 => 308,  658 => 306,  653 => 303,  648 => 301,  643 => 298,  638 => 296,  633 => 293,  628 => 291,  623 => 288,  618 => 286,  611 => 283,  606 => 281,  590 => 267,  585 => 264,  580 => 261,  575 => 259,  572 => 258,  569 => 257,  562 => 254,  557 => 251,  549 => 249,  544 => 248,  539 => 247,  531 => 243,  527 => 241,  521 => 238,  518 => 237,  515 => 236,  513 => 235,  507 => 231,  497 => 224,  495 => 223,  492 => 222,  483 => 216,  480 => 215,  472 => 211,  464 => 207,  456 => 203,  448 => 199,  440 => 195,  432 => 191,  424 => 185,  414 => 178,  412 => 177,  407 => 174,  402 => 171,  394 => 165,  389 => 162,  376 => 160,  372 => 159,  363 => 153,  357 => 150,  353 => 149,  350 => 148,  348 => 147,  345 => 146,  338 => 141,  331 => 139,  329 => 138,  323 => 137,  319 => 136,  310 => 131,  306 => 127,  303 => 126,  298 => 124,  292 => 121,  288 => 120,  285 => 119,  283 => 118,  277 => 114,  267 => 107,  265 => 106,  262 => 105,  257 => 102,  250 => 98,  246 => 97,  240 => 93,  235 => 90,  228 => 88,  221 => 86,  219 => 85,  211 => 84,  207 => 83,  200 => 82,  196 => 81,  192 => 79,  187 => 77,  185 => 76,  178 => 73,  173 => 71,  167 => 68,  163 => 67,  159 => 65,  152 => 61,  148 => 60,  145 => 59,  142 => 58,  140 => 57,  137 => 56,  131 => 53,  127 => 52,  124 => 51,  122 => 50,  116 => 46,  103 => 36,  98 => 33,  96 => 28,  92 => 32,  89 => 29,  87 => 28,  81 => 24,  70 => 16,  67 => 15,  65 => 14,  58 => 10,  52 => 7,  47 => 5,  44 => 4,  40 => 2,  38 => 1,);
+        return array (  895 => 415,  892 => 414,  884 => 408,  877 => 406,  874 => 405,  867 => 401,  860 => 397,  856 => 396,  849 => 392,  847 => 391,  840 => 386,  832 => 380,  824 => 377,  820 => 376,  812 => 373,  808 => 372,  804 => 371,  800 => 370,  796 => 369,  792 => 368,  789 => 367,  784 => 366,  778 => 362,  774 => 361,  770 => 360,  766 => 359,  762 => 358,  758 => 357,  738 => 340,  736 => 339,  730 => 335,  720 => 332,  714 => 330,  708 => 328,  706 => 327,  701 => 326,  697 => 325,  688 => 318,  683 => 316,  678 => 313,  673 => 311,  668 => 308,  663 => 306,  658 => 303,  653 => 301,  648 => 298,  643 => 296,  638 => 293,  633 => 291,  629 => 289,  627 => 286,  623 => 288,  620 => 287,  618 => 286,  611 => 283,  606 => 281,  590 => 267,  585 => 264,  580 => 261,  575 => 259,  572 => 258,  569 => 257,  562 => 254,  557 => 251,  549 => 249,  544 => 248,  539 => 247,  531 => 243,  527 => 241,  521 => 238,  518 => 237,  515 => 236,  513 => 235,  507 => 231,  497 => 224,  495 => 223,  492 => 222,  483 => 216,  480 => 215,  472 => 211,  464 => 207,  456 => 203,  448 => 199,  440 => 195,  432 => 191,  424 => 185,  414 => 178,  412 => 177,  407 => 174,  402 => 171,  394 => 165,  389 => 162,  376 => 160,  372 => 159,  363 => 153,  357 => 150,  353 => 149,  350 => 148,  348 => 147,  345 => 146,  338 => 141,  331 => 139,  329 => 138,  323 => 137,  319 => 136,  310 => 131,  306 => 127,  303 => 126,  298 => 124,  292 => 121,  288 => 120,  285 => 119,  283 => 118,  277 => 114,  267 => 107,  265 => 106,  262 => 105,  257 => 102,  250 => 98,  246 => 97,  240 => 93,  235 => 90,  228 => 88,  221 => 86,  219 => 85,  211 => 84,  207 => 83,  200 => 82,  196 => 81,  192 => 79,  187 => 77,  185 => 76,  178 => 73,  173 => 71,  167 => 68,  163 => 67,  159 => 65,  152 => 61,  148 => 60,  145 => 59,  142 => 58,  140 => 57,  137 => 56,  131 => 53,  127 => 52,  124 => 51,  122 => 50,  116 => 46,  103 => 36,  98 => 33,  96 => 28,  92 => 32,  89 => 29,  87 => 28,  81 => 24,  70 => 16,  67 => 15,  65 => 14,  58 => 10,  52 => 7,  47 => 5,  44 => 4,  40 => 2,  38 => 1,);
     }
 
     public function getSourceContext()

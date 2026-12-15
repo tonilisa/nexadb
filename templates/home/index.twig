@@ -283,6 +283,11 @@
                 <span class="version">{{ nexadb_version }}</span>
               </li>
               <li class="list-group-item">
+                {% apply format('<a href="https://github.com/phpmyadmin/phpmyadmin" target="_blank" rel="noopener noreferrer">phpMyAdmin</a>')|raw %}
+                  {% trans %}NexaDB is a fork of %s.{% endtrans %}
+                {% endapply %}
+              </li>
+              <li class="list-group-item">
                 <a href="{{ get_docu_link('index') }}" target="_blank" rel="noopener noreferrer">
                   {% trans 'Documentation' %}
                 </a>
