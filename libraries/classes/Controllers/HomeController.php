@@ -17,6 +17,7 @@ use nexadb\Message;
 use nexadb\RecentFavoriteTable;
 use nexadb\ResponseRenderer;
 use nexadb\Server\Select;
+use nexadb\Server\Status\Processes;
 use nexadb\Template;
 use nexadb\ThemeManager;
 use nexadb\Url;
@@ -47,6 +48,9 @@ class HomeController extends AbstractController
     /** @var DatabaseInterface */
     private $dbi;
 
+    /** @var Processes */
+    private $processes;
+
     /**
      * @var array<int, array<string, string>>
      * @psalm-var list<array{message: string, severity: 'warning'|'notice'}>
@@ -58,12 +62,14 @@ class HomeController extends AbstractController
         Template $template,
         Config $config,
         ThemeManager $themeManager,
-        DatabaseInterface $dbi
+        DatabaseInterface $dbi,
+        Processes $processes
     ) {
         parent::__construct($response, $template);
         $this->config = $config;
         $this->themeManager = $themeManager;
         $this->dbi = $dbi;
+        $this->processes = $processes;
     }
 
     public function __invoke(): void
@@ -107,6 +113,17 @@ class HomeController extends AbstractController
             ->getHtmlSyncFavoriteTables();
 
         $hasServer = $server > 0 || count($cfg['Servers']) > 1;
+        $processList = null;
+        if ($server > 0) {
+            $processList = $this->processes->getList([
+                'showExecuting' => 'on',
+                'full' => 1,
+                'column_name' => null,
+                'order_by_field' => null,
+                'sort_order' => null,
+            ]);
+        }
+
         if ($hasServer) {
             $hasServerSelection = $cfg['ServerDefault'] == 0
                 || (
@@ -242,6 +259,7 @@ class HomeController extends AbstractController
             'charsets' => $charsetsList ?? [],
             'available_languages' => $availableLanguages,
             'database_server' => $databaseServer,
+            'process_list' => $processList,
             'web_server' => $webServer,
             'show_php_info' => $cfg['ShowPhpInfo'],
             'is_version_checked' => $cfg['VersionCheck'],

@@ -568,6 +568,7 @@ return [
                 '$config' => '@config',
                 '$themeManager' => '@theme_manager',
                 '$dbi' => '@dbi',
+                '$processes' => '@status_processes',
             ],
         ],
         Import\ImportController::class => [

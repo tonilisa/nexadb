@@ -67,6 +67,40 @@
   }
 }
 
+#maincontainer .card-header > .accordion-button {
+  gap: .75rem;
+  min-height: 3.25rem;
+  padding: .875rem 1rem;
+  color: $pma-gray-200;
+  font-weight: 600;
+  letter-spacing: .01em;
+  background: linear-gradient(135deg, $pma-gray-900, #0b1220);
+  border-radius: inherit;
+
+  &:hover {
+    color: #f9fafb;
+    background: linear-gradient(135deg, $pma-gray-800, $pma-gray-900);
+  }
+
+  &:not(.collapsed) {
+    color: #f9fafb;
+    background: linear-gradient(135deg, $pma-gray-800, #172554);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $pma-blue-400;
+    outline-offset: -2px;
+    box-shadow: none;
+  }
+
+  .home-card-icon {
+    flex: 0 0 1.25rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    color: $pma-blue-400;
+  }
+}
+
 // Buttons — Tailwind-style buttons
 // -----------------------------------------------------------------------------
 .btn {
